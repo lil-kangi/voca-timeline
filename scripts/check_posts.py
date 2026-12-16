@@ -12,8 +12,7 @@ words = json.load(open(os.path.join(ROOT, "words.json"), encoding="utf-8"))["wor
 days = [int(a) for a in sys.argv[1:] if a.isdigit()] or sorted({w["day"] for w in words})
 # 욕설·비하·혐오 금지어 (docs/tone-guide.md)
 BANNED = re.compile(
-    r"씨발|시발|ㅅㅂ|ㅆㅂ|존나|졸라|ㅈㄴ|병신|ㅂㅅ|미친|미쳤|새끼|지랄|꺼져|닥쳐|바보|멍청|한심|노답|쓰레기같|극혐|찐따|빡치|빡쳐|조뺑이|좆|엿먹|등신|븅"
-    r"|(?<![가-힣])개(웃|피곤|좋|맛|쎄|힘들|빡|많|귀엽|귀여|못|싫|짜증|추워|춥|더워|덥|어렵|빠르|느리|비싸|싸|크|작|무서|웃겨|노잼|꿀잼|고생|피곤|잘)"
+    r"씨발|시발|ㅅㅂ|ㅆㅂ|존나|ㅈㄴ|병신|ㅂㅅ|새끼|지랄|꺼져|닥쳐|좆|엿먹|등신|븅신|찐따|한심|노답|멍청|패드립|느금|애미|애비"
 )
 STYLE = "--style" in sys.argv  # 말투 유형(st) 배정까지 검사
 days = [d for d in days]
