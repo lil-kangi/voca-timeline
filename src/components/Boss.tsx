@@ -9,7 +9,7 @@ import { BackBar, Confetti } from './ui'
 
 const LIMIT = 60
 const BOSS = { name: '주간 보스 👹', handle: 'weekly_boss' }
-const TAUNTS = ['이번 주에 봤던 단어예요ㅋㅋ', '빨리빨리~ ⏱️', '이거 맞히면 인정!', '3초 안에 가능?', '거의 다 왔어요 힘내요 🔥', '이번엔 기억나죠?', '보스 체력 깎는 중 (흔들흔들)']
+const TAUNTS = ['이것도 모름?ㅋㅋ', '이번주에 틀린거잖아ㅋㅋㅋ', '빨리빨리~', '기억 안나지?', '이거 맞히면 인정', '3초 안에 가능?', '보스 체력 깎는 중 (흔들흔들)']
 
 /** X 스페이스(라이브) 카드 */
 export function BossSpaceCard({ count, best, onJoin }: { count: number; best: number; onJoin: () => void }) {
