@@ -2,854 +2,716 @@
   "d28-c01": {
     "en": "The elevators will be closed for **routine maintenance**.",
     "ko": "엘리베이터는 **정기 점검**으로 운행이 중단된다.",
-    "tw": "엘리베이터 **routine maintenance** 로 멈춰서 8층까지 걸어 올라감",
-    "st": 1
+    "tw": "엘베 **routine maintenance** 로 계단 12층 등반중 🥵 하체운동 공짜로 함"
   },
   "d28-c02": {
     "en": "The company decided to **pause** the project.",
     "ko": "회사는 프로젝트를 **중지하기로** 결정했다.",
-    "tw": "영상**pause**하고알바가려다결국끝까지보고지각함",
-    "cf": "pause 멈추다 ↔ paws 발",
-    "st": 2
+    "tw": "보던 드라마 **pause** 눌렀는데 엄마가 들어옴ㅋㅋ 정지화면이 하필 키스신",
+    "cf": "pause 멈추다 ↔ paws 발"
   },
   "d28-c03": {
     "en": "The staff will **attempt** to fix the server today.",
     "ko": "직원들이 오늘 서버를 고치려고 **시도할** 것이다.",
-    "tw": "새벽 기상 **attempt** 5일째(성공은 이틀)",
-    "cf": "attempt 시도하다 ↔ tempt 유혹하다",
-    "st": 3
+    "tw": "오늘도 새벽기상 **attempt** 해봄 결과는 알람 5번 끄고 지각ㅠㅠ",
+    "cf": "attempt 시도하다 ↔ tempt 유혹하다"
   },
   "d28-c04": {
     "en": "The plan will be **realized** by next spring.",
     "ko": "그 계획은 내년 봄까지 **실현될** 것이다.",
-    "tw": "드디어 계획 **realize** 했어요!! 오늘 헬스장 다녀왔어요 🫶",
-    "cf": "realize 실현하다 (깨닫다 의미도 있음)",
-    "st": 4
+    "tw": "올해 목표 다이어트 **realize** 하려고 헬스 끊음 가기는 안감 ㅋㅋ",
+    "cf": "realize 실현하다 (깨닫다 의미도 있음)"
   },
   "d28-c05": {
     "en": "A **power outage** shut down the office.",
     "ko": "**정전** 때문에 사무실이 멈췄다.",
-    "tw": "트친들 **power outage** 나면 폰 충전 어떻게 하세요?",
-    "st": 5
+    "tw": "재택중에 **power outage** 났음 노트북 배터리 8%임 팀장님 저 살아있어요"
   },
   "d28-c06": {
     "en": "Please **disconnect** the device before cleaning.",
     "ko": "청소 전에 기기의 **연결을 끊어** 주세요.",
-    "tw": "와이파이 / **disconnect** / 재부팅 / 다시 됨",
-    "cf": "disconnect 연결 끊다 ↔ connect 연결하다",
-    "st": 6
+    "tw": "와이파이 **disconnect** 되는 순간 화상회의 중이엇음 나만 사라짐ㅋㅋㅋ",
+    "cf": "disconnect 연결 끊다 ↔ connect 연결하다"
   },
   "d28-c07": {
     "en": "The noise from the street was **distracting**.",
     "ko": "거리의 소음이 **방해가 되었다**.",
-    "tw": "상상: 카페 공부 집중 100%\n현실: 음악이 **distracting** 해서 폰만 봄",
-    "st": 7
+    "tw": "옆자리 껌씹는 소리가 너무 **distracting** 해서 집중 못함 진심 미칠듯"
   },
   "d28-c08": {
     "en": "Thank you for your **patience** during the repairs.",
     "ko": "수리 동안 보여주신 **양해**에 감사드립니다.",
-    "tw": "**patience** 시험 중 줄 40분째 (덜덜) 배가 고픔",
-    "cf": "patience 인내 ↔ patient 환자",
-    "st": 8
+    "tw": "은행 대기번호 98번.. **patience** 가 필요한 하루임 ㅠㅠ 내 앞에 90명",
+    "cf": "patience 인내 ↔ patient 환자"
   },
   "d28-c09": {
     "en": "The mayor announced his **intention** to run again.",
     "ko": "시장은 재출마할 **의사**를 밝혔다.",
-    "tw": "운동할 **intention** 은 있었는데…… 소파가 날 안 놔줌……",
-    "st": 9
+    "tw": "나 사실 운동 갈 **intention** 은 있엇음 침대가 안놔줘서 못감ㅋㅋ"
   },
   "d28-c10": {
     "en": "Contact the event **coordinator** for details.",
     "ko": "자세한 사항은 행사 **담당자**에게 문의하세요.",
-    "tw": "와 행사 **coordinator** 로 지정됨 나 일 많아짐",
-    "st": 10
+    "tw": "동아리 행사 **coordinator** 됐는데 연락해야 할 사람만 50명임 도와줘ㅠㅠ"
   },
   "d28-c11": {
     "en": "The rise in sales does not **warrant** more staff.",
     "ko": "매출 증가가 인력 증원을 **정당화하지는** 않는다.",
-    "tw": "택시비 써도 돼?\nㄴ 새벽 퇴근이면 **warrant** 되지",
-    "cf": "warrant 정당화하다 ↔ warranty 보증",
-    "st": 11
+    "tw": "이 가격에 이 맛이면 줄 서도 **warrant** 됨 성수 맛집 인정 ㄹㅇ",
+    "cf": "warrant 정당화하다 ↔ warranty 보증"
   },
   "d28-c12": {
     "en": "Officials **urge** residents to save water.",
     "ko": "관계자들은 주민들에게 물 절약을 **촉구한다**.",
-    "tw": "독감 예방접종 **urge** 하는 시즌엔 미리 예약하기 ✔️",
-    "st": 12
+    "tw": "친구가 계속 퇴사하라고 **urge** 함ㅋㅋ 근데 내 월세는 누가 내줌?"
   },
   "d28-c13": {
     "en": "An **impending** storm forced the airport to close.",
     "ko": "**임박한** 폭풍 때문에 공항이 폐쇄되었다.",
-    "tw": "**impending** 마감 때문에 점심을 책상에서 먹음",
-    "st": 1
+    "tw": "**impending** 마감 때문에 심장이 두근 야근 확정이라 치킨 시킴"
   },
   "d28-c14": {
     "en": "Each intern received a different **assignment**.",
     "ko": "각 인턴은 서로 다른 **과제**를 받았다.",
-    "tw": "**assignment**제출10분전에서야이름정함",
-    "st": 2
+    "tw": "**assignment** 마감 10분전인데 아직 제목만 씀 손이 안멈추는중임"
   },
   "d28-c15": {
     "en": "The new safety rules are now **in effect**.",
     "ko": "새 안전 규정이 지금 **시행 중이다**.",
-    "tw": "새 근무 규칙 **in effect** 래(적용되는 날 나는 휴가)",
-    "st": 3
+    "tw": "새 육아휴직 제도 **in effect** 래서 사무실 분위기 확 바뀜 좋은 변화임"
   },
   "d28-c16": {
     "en": "Staff may **telecommute** two days a week.",
     "ko": "직원들은 주 2일 **재택 근무할** 수 있다.",
-    "tw": "오늘 **telecommute** 라서 잠옷 출근했어요!! 상체만 단정 ㅎㅎ",
-    "st": 4
+    "tw": "재택 **telecommute** 하는 날은 상의만 입음 하의는 비밀 ㅋㅋㅋ"
   },
   "d28-c17": {
     "en": "The contract **stipulates** a 30-day notice.",
     "ko": "계약서는 30일 전 통보를 **규정한다**.",
-    "tw": "트친들 계약서에 퇴근 시간 **stipulate** 되어 있는지 어떻게 확인하나요?",
-    "st": 5
+    "tw": "계약서에 **stipulate** 돼 있는데 아무도 안읽음ㅋㅋ 저도 서명만 했음"
   },
   "d28-c18": {
     "en": "The firm will **adopt** a new payroll system.",
     "ko": "회사는 새 급여 시스템을 **도입할** 것이다.",
-    "tw": "새 앱 **adopt** / 공유 캘린더 / 슬랙 / 회사 도구 4종",
-    "cf": "adopt 채택하다 ↔ adapt 적응하다",
-    "st": 6
+    "tw": "우리 회사 드디어 새 메신저 **adopt** 함 근데 다들 카톡으로 말함 ㅋㅋ",
+    "cf": "adopt 채택하다 ↔ adapt 적응하다"
   },
   "d28-c19": {
     "en": "Employees must read the **revised policy**.",
     "ko": "직원들은 **개정된 정책**을 읽어야 한다.",
-    "tw": "상상: **revised policy** 로 야근 사라짐\n현실: 야근 이름만 바뀜",
-    "st": 7
+    "tw": "**revised policy** 메일 왔는데 3줄 요약해달라는 사람 많음 ㅋㅋ 나도"
   },
   "d28-c20": {
     "en": "The new software will **streamline** the process.",
     "ko": "새 소프트웨어는 절차를 **간소화할** 것이다.",
-    "tw": "업무 **streamline** 하려고 엑셀 매크로 짜는 중 (두근두근) 오류 폭탄",
-    "st": 8
+    "tw": "결재 라인 **streamline** 하자던 부장님 결재 5단계 신설함 이왜진"
   },
   "d28-c21": {
     "en": "The **switch** to digital billing saves paper.",
     "ko": "디지털 청구서로의 **전환**은 종이를 절약한다.",
-    "tw": "안경에서 렌즈로 **switch** 했는데 아침이 더 바빠짐……",
-    "st": 9
+    "tw": "아이폰에서 갤럭시로 **switch** 했는데 카톡 대화 다 날림 ㅠㅠ 현타"
   },
   "d28-c22": {
     "en": "The upgrade is an **enhancement** to the old model.",
     "ko": "그 업그레이드는 구형 모델의 **개선**이다.",
-    "tw": "와 폰 업데이트로 카메라 **enhancement** 됨 밤 사진 선명함",
-    "st": 10
+    "tw": "새 폰 카메라 **enhancement** 대박임 내 얼굴만 그대로 아쉬움ㅋㅋ"
   },
   "d28-c23": {
     "en": "Please **familiarize** yourself with the safety rules.",
     "ko": "안전 수칙을 **숙지하시기** 바랍니다.",
-    "tw": "신입 적응 잘 돼?\nㄴ 사무실 **familiarize** 하는 중",
-    "cf": "familiarize 익숙하게 하다 ↔ familiar 익숙한",
-    "st": 11
+    "tw": "신입이라 사내 시스템 **familiarize** 중인데 비밀번호부터 틀림 ㅠㅠ",
+    "cf": "familiarize 익숙하게 하다 ↔ familiar 익숙한"
   },
   "d28-c24": {
     "en": "The company's **dress code** bans sandals.",
     "ko": "회사의 **복장 규정**은 샌들을 금지한다.",
-    "tw": "면접 **dress code** 헷갈리면 단정한 셔츠가 무난 ✔️",
-    "st": 12
+    "tw": "우리 회사 **dress code** 비즈니스 캐주얼인데 다들 후드티 입음 뭔가요 이게"
   },
   "d28-c25": {
     "en": "Refunds are available **provided that** you have a receipt.",
     "ko": "영수증이 **있다면** 환불이 가능하다.",
-    "tw": "날씨 좋으면 **provided (that)** 소풍 가기로 함(비 오면 배달 시킴)",
-    "st": 1
+    "tw": "**provided** 비 안오면 소풍 간대 일기예보 20분마다 새로고침중ㅠㅠ"
   },
   "d28-c26": {
     "en": "The company ensured a **seamless** transition.",
     "ko": "회사는 **매끄러운** 전환을 보장했다.",
-    "tw": "환승이**seamless**해서8분만에도착신기함",
-    "st": 2
+    "tw": "출근길 환승이 **seamless** 하게 이어져서 하루 운 다씀 ㄹㅇ 기분 좋다"
   },
   "d28-c27": {
     "en": "Our team handles all **logistical** matters for the trip.",
     "ko": "우리 팀이 여행의 모든 **제반 업무**를 처리한다.",
-    "tw": "**logistical** 문제로 회식 연기됨(내심 좋음)",
-    "st": 3
+    "tw": "여행 **logistical** 준비가 제일 귀찮음 비행기 숙소 렌트 머리 터질듯"
   },
   "d28-c28": {
     "en": "The new method **proved** more efficient.",
     "ko": "새로운 방법이 더 효율적**임이 드러났다**.",
-    "tw": "열심히 한 게 **prove** 됐어요!! 점수 올랐어요 ㅠㅠ",
-    "cf": "prove 판명되다 ↔ proof 증거",
-    "st": 4
+    "tw": "열심히 만든 계획이 **prove** 하는건 결국 내일 아침 지각임ㅋㅋ",
+    "cf": "prove 판명되다 ↔ proof 증거"
   },
   "d28-c29": {
     "en": "The hotel is closed for **refurbishment**.",
     "ko": "그 호텔은 **재단장**으로 문을 닫았다.",
-    "tw": "트친들 집 **refurbishment** 하면 며칠 정도 걸리나요?",
-    "st": 5
+    "tw": "**refurbishment** 끝난 편의점 새 단장하고 나니까 같은 컵라면도 더 맛있음"
   },
   "d28-c30": {
     "en": "We will run a **pilot test** next week.",
     "ko": "다음 주에 **시범 테스트**를 진행한다.",
-    "tw": "앱 **pilot test** / 버그 / 수정 / 또 돌려봄",
-    "st": 6
+    "tw": "신메뉴 **pilot test** 한다고 우리가 시식단임 맛 평가하다 배불러서 퇴근함"
   },
   "d28-c31": {
     "en": "**Beginning on** March 1, the office opens at 8.",
     "ko": "3월 1일 **부터** 사무실은 8시에 문을 연다.",
-    "tw": "상상: **beginning (on)** 월요일 운동 시작 / 현실: 월요일에 또 내일로 미룸",
-    "st": 7
+    "tw": "**beginning** 월요일부터 다이어트 시작.. 이라고 6개월째 말하는중임 ㅋㅋ"
   },
   "d28-c32": {
     "en": "Your **pay stub** is available online.",
     "ko": "**급여 명세서**는 온라인에서 확인할 수 있다.",
-    "tw": "**pay stub** 확인하는 순간 두근두근 (덜덜) 공제가 많아",
-    "st": 8
+    "tw": "월급 날 **pay stub** 보고 현타 세금이 내 월급을 먹음 ㅠㅠ"
   },
   "d28-c33": {
     "en": "Please check the **contents** of the package.",
     "ko": "소포의 **내용물**을 확인해 주세요.",
-    "tw": "택배 **content** 확인했더니 주문한 거랑 다름……",
-    "st": 9
+    "tw": "택배 **content** 확인하는데 시키지도 않은 사은품이 가득 신남ㅋㅋ"
   },
   "d28-c34": {
     "en": "The board reached a **unanimous** decision.",
     "ko": "이사회는 **만장일치**로 결정했다.",
-    "tw": "헐 점심 메뉴 **unanimous** 로 라면 나옴 ㅋㅋ",
-    "st": 10
+    "tw": "점심 메뉴 **unanimous** 로 치킨 결정 이런 일 1년에 한번 있음 진짜 기적임"
   },
   "d28-c35": {
     "en": "The city **council** voted to build a new park.",
     "ko": "시 **의회**는 새 공원 건설을 의결했다.",
-    "tw": "동아리 **council** 회의 몇 시?\nㄴ 5시임",
-    "st": 11
+    "tw": "아파트 입주민 **council** 회의 갔다가 층간소음 얘기만 두시간 들음 ㅋㅋ"
   },
   "d28-c36": {
     "en": "The **municipal** office will close early on Friday.",
     "ko": "**시** 청사는 금요일에 일찍 닫는다.",
-    "tw": "**municipal** 도서관은 대출 기한 연장 앱에서 가능함 ✔️",
-    "st": 12
+    "tw": "**municipal** 도서관 처음 가봤는데 조용하고 공짜고 에어컨 빵빵함 성지임"
   },
   "d28-c37": {
     "en": "Many residents **voiced** concerns about the noise.",
     "ko": "많은 주민이 소음에 대한 우려를 **표했다**.",
-    "tw": "회의에서 용기 내서 의견 **voice** 함 반응은 조용했음",
-    "st": 1
+    "tw": "회의에서 불만 **voice** 하고 싶은데 눈치보다 입 못열고 끝남ㅠㅠ"
   },
   "d28-c38": {
     "en": "She is a long-time **advocate** for clean energy.",
     "ko": "그녀는 청정 에너지의 오랜 **지지자**이다.",
-    "tw": "나는주4일**advocate**임월급은그대로면더좋겠음",
-    "cf": "advocate 지지자 ↔ avocado 아보카도(ㅋ)",
-    "st": 2
+    "tw": "난 주 4일제 **advocate** 임 알티 부탁 퇴근이 인권이다",
+    "cf": "advocate 지지자 ↔ avocado 아보카도(ㅋ)"
   },
   "d28-c39": {
     "en": "The old **structure** will be torn down.",
     "ko": "그 낡은 **건물**은 철거될 것이다.",
-    "tw": "**structure** 가 복잡해서(길 잃음) 3층만 세 번 감",
-    "st": 3
+    "tw": "우리 동네 옛날 **structure** 건물 철거한대 어릴때 추억 사라지는 기분 ㅠㅠ"
   },
   "d28-c40": {
     "en": "A new shopping **complex** opens next month.",
     "ko": "새 쇼핑 **단지**가 다음 달 문을 연다.",
-    "tw": "영화관 식당 다 모인 **complex** 에 맛집 많아서 신나요!! 점심 벌써 정했어요 ㅎㅎ",
-    "st": 4
+    "tw": "아파트 **complex** 단지 내에 카페 생김 이사 오길 잘했다 진심"
   },
   "d28-c41": {
     "en": "The **restoration** of the bridge took two years.",
     "ko": "다리의 **복구**에 2년이 걸렸다.",
-    "tw": "트친들 폰 사진 **restoration** 되는 앱 알려주세요 ㅠㅠ",
-    "st": 5
+    "tw": "옛날 사진 **restoration** 맡겼는데 우리 할머니 젊은 얼굴 복원됨 눈물난다ㅠㅠ"
   },
   "d28-c42": {
     "en": "The city plans to invest in **infrastructure**.",
     "ko": "시는 **기반 시설**에 투자할 계획이다.",
-    "tw": "지하철 / 버스 / 따릉이 / 이 동네 **infrastructure** 최고",
-    "st": 6
+    "tw": "오늘 폭우에 도로 **infrastructure** 부족 실감함 출근길이 수영장이엇음"
   },
   "d28-c43": {
     "en": "The **unoccupied** office will be rented out.",
     "ko": "**비어 있는** 사무실은 임대될 것이다.",
-    "tw": "상상: **unoccupied** 자리 발견\n현실: 가방이 있음",
-    "st": 7
+    "tw": "퇴근길 **unoccupied** 자리 발견 앉으려는 순간 가방이 먼저 앉음 ㅋㅋㅋ"
   },
   "d28-c44": {
     "en": "Downtown streets are **congested** at rush hour.",
     "ko": "시내 도로는 출퇴근 시간에 **혼잡하다**.",
-    "tw": "출근길 **congested** 해서 (낑낑) 지하철에서 발이 둥둥",
-    "st": 8
+    "tw": "오늘 지하철 **congested** 해서 발이 땅에 안닿고 이동함 ㄹㅇ 공중부양"
   },
   "d28-c45": {
     "en": "Police will **divert** traffic away from the bridge.",
     "ko": "경찰은 교통을 다리에서 **우회시킬** 것이다.",
-    "tw": "길이 막혀서 **divert** 했는데 더 막힘……",
-    "cf": "divert 우회시키다 ↔ diverse 다양한",
-    "st": 9
+    "tw": "공사로 **divert** 된 버스 탔다가 완전 다른 동네 도착함ㅋㅋㅋ 여긴 어디",
+    "cf": "divert 우회시키다 ↔ diverse 다양한"
   },
   "d28-c46": {
     "en": "A **feasibility** study was done before the project.",
     "ko": "프로젝트 전에 **실행 가능성** 조사가 이루어졌다.",
-    "tw": "와 퇴사 **feasibility** 계산해보니 석 달 버팀",
-    "st": 10
+    "tw": "부업 **feasibility** 따져보니 시급이 커피값도 안됨 접자 ㅠㅠ"
   },
   "d28-c47": {
     "en": "The new website is **up and running**.",
     "ko": "새 웹사이트가 **제대로 운영되고 있다**.",
-    "tw": "서버 복구됐어?\nㄴ 지금 **up and running**",
-    "st": 11
+    "tw": "새로 산 공유기 드디어 **up and running** 이다 집 와이파이 속도 미침 ㅋㅋ"
   },
   "d28-c48": {
     "en": "The new plant will be **operational** by May.",
     "ko": "새 공장은 5월까지 **가동될** 것이다.",
-    "tw": "새 매장은 **operational** 전에 점검 리스트로 확인 ✔️",
-    "st": 12
+    "tw": "새 키오스크 **operational** 인줄 알고 줄섰는데 고장이엇음 20분 낭비ㅠㅠ"
   },
   "d28-c49": {
     "en": "The **reopening** of the museum is set for June.",
     "ko": "박물관의 **재개장**은 6월로 예정되어 있다.",
-    "tw": "단골 카페 **reopening** 소식에 오늘 바로 달려감",
-    "st": 1
+    "tw": "단골 분식집 **reopening** 소식 오픈런 필수 줄서러 감 사랑해요 사장님"
   },
   "d28-c50": {
     "en": "The **transformation** of the old mill was dramatic.",
     "ko": "옛 방앗간의 **변신**은 극적이었다.",
-    "tw": "다이어트**transformation**사진은3개월뒤에올릴게요",
-    "st": 2
+    "tw": "살빼고 **transformation** 한 친구 못알아볼뻔 비포 애프터 어쩌구ㅋㅋ 부러움"
   },
   "d28-c51": {
     "en": "The road will be ready **in time for** the festival.",
     "ko": "도로는 축제 **시기에 맞춰** 준비될 것이다.",
-    "tw": "마감 **in time for** 겨우 냈음(1분 남았음)",
-    "st": 3
+    "tw": "크리스마스 **in time for** 맞춰서 케이크 예약함 이거 안하면 큰일남"
   },
   "d28-c52": {
     "en": "The city is full of **festivities** this week.",
     "ko": "시는 이번 주 **축제 행사**로 가득하다.",
-    "tw": "저 학교 **festivity** 에서 공연해요!! 떨리지만 신나요 ✨",
-    "st": 4
+    "tw": "벚꽃 **festivity** 가서 인파에 쓸려다녀서 벚꽃은 한장도 못봄 ㅠㅠ"
   },
   "d28-c53": {
     "en": "The **founder** of the firm retired last year.",
     "ko": "그 회사의 **창립자**는 작년에 은퇴했다.",
-    "tw": "트친들 **founder** 이야기 담긴 책 추천 부탁드려요!",
-    "cf": "founder 창립자 ↔ flounder 허우적대다",
-    "st": 5
+    "tw": "이 가게 **founder** 인터뷰 봤는데 월세 걱정이 똑같더라 동질감 느낌ㅋㅋ",
+    "cf": "founder 창립자 ↔ flounder 허우적대다"
   },
   "d28-c54": {
     "en": "The **operator** of the hotel is based in Seoul.",
     "ko": "그 호텔의 **운영사**는 서울에 본사가 있다.",
-    "tw": "콜센터 **operator** / 대기 / 연결 / 마침내 사람 목소리",
-    "st": 6
+    "tw": "공유 킥보드 **operator** 에 문의했더니 챗봇만 대답함 사람 어디 계세요"
   },
   "d28-c55": {
     "en": "The **distributor** delivers goods to 200 stores.",
     "ko": "**유통업체**는 200개 매장에 물품을 배송한다.",
-    "tw": "상상: 상품 **distributor** 와 바로 계약\n현실: 샘플부터 3번 보냄",
-    "cf": "distributor 유통업자 ↔ contributor 기부자",
-    "st": 7
+    "tw": "**distributor** 직거래하면 싸다던데 박스로 사야돼서 결국 친구랑 나눔함",
+    "cf": "distributor 유통업자 ↔ contributor 기부자"
   },
   "d28-c56": {
     "en": "The **provider** supplies fresh fruit to cafes.",
     "ko": "**공급업체**는 카페에 신선한 과일을 공급한다.",
-    "tw": "인터넷 **provider** 바꾸려는데 (덜덜) 위약금 확인 중",
-    "st": 8
+    "tw": "통신 **provider** 바꾸려는데 약정 보다가 머리 아파서 닫음 ㅋㅋ 또 1년"
   },
   "d28-c57": {
     "en": "The firm raised **capital** through a stock sale.",
     "ko": "회사는 주식 매각으로 **자본금**을 조달했다.",
-    "tw": "창업 **capital** 은 마련했는데 아이디어가 없다……",
-    "cf": "capital 자본 ↔ capitol 국회의사당",
-    "st": 9
+    "tw": "사업 **capital** 모으려고 자린고비 모드 중임 오늘 점심은 삼각김밥",
+    "cf": "capital 자본 ↔ capitol 국회의사당"
   },
   "d28-c58": {
     "en": "Chambers of **commerce** support local firms.",
     "ko": "**상공**회의소는 지역 기업을 지원한다.",
-    "tw": "와 온라인 **commerce** 로 월 매출 두 배 됐다는 후기 봄",
-    "st": 10
+    "tw": "**commerce** 쪽으로 취업하고 싶은데 스펙이 안맞음 이왜진 ㅠㅠ"
   },
   "d28-c59": {
     "en": "Chip **exports** grew sharply last quarter.",
     "ko": "반도체 **수출**이 지난 분기에 급증했다.",
-    "tw": "한국 라면 인기 많아?\nㄴ **export** 폭발이래",
-    "cf": "export 수출 ↔ import 수입",
-    "st": 11
+    "tw": "우리나라 **export** 대박이라던데 내 월급은 왜 수출 안되냐 ㅋㅋ",
+    "cf": "export 수출 ↔ import 수입"
   },
   "d28-c60": {
     "en": "A large **portion** of the profit goes to R&D.",
     "ko": "이익의 큰 **부분**이 연구개발에 쓰인다.",
-    "tw": "폭식 막으려면 **portion** 을 작은 접시에 덜어먹기 ✔️",
-    "cf": "portion 부분 ↔ proportion 비율",
-    "st": 12
+    "tw": "케이크 **portion** 하나가 너무 작은데 가격은 크다 눈물 ㅠㅠ",
+    "cf": "portion 부분 ↔ proportion 비율"
   },
   "d28-c61": {
     "en": "The shop is expanding its **customer base**.",
     "ko": "그 가게는 **고객층**을 넓히고 있다.",
-    "tw": "알바하던 가게 **customer base** 가 탄탄해서 점심때 줄이 김",
-    "st": 1
+    "tw": "이 가게 단골만 **customer base** 인지 항상 늘 같은 얼굴 ㅋㅋ 나도 포함"
   },
   "d28-c62": {
     "en": "The firm adopted a **strategic** plan for growth.",
     "ko": "회사는 성장을 위한 **전략적** 계획을 채택했다.",
-    "tw": "이번달**strategic**하게소비하기로했는데카페에서무너짐",
-    "st": 2
+    "tw": "오늘 점심은 **strategic** 하게 줄 짧은 곳 골랏음 개꿀팁 인정?"
   },
   "d28-c63": {
     "en": "The two firms launched a **joint** venture.",
     "ko": "두 회사는 **공동** 사업을 시작했다.",
-    "tw": "**joint** 프로젝트인데(나만 헤매는 느낌) 열심히 따라가는 중",
-    "st": 3
+    "tw": "**joint** 프로젝트라 해서 반반 하는줄 알았는데 나 혼자 다하는중ㅋㅋ"
   },
   "d28-c64": {
     "en": "The new model improved the **profit margin**.",
     "ko": "신모델은 **이윤**을 개선했다.",
-    "tw": "저 알바로 **profit margin** 계산해봤는데 용돈 되네요!! 신나요 ㅎㅎ",
-    "st": 4
+    "tw": "사장님 **profit margin** 낮다는데 아메리카노 6천원은 무슨 일임"
   },
   "d28-c65": {
     "en": "The company hopes to **reap** the benefits soon.",
     "ko": "회사는 곧 혜택을 **거두기를** 희망한다.",
-    "tw": "트친들 꾸준히 하면 **reap** 한다는 게 진짜인가요?",
-    "st": 5
+    "tw": "꾸준히 한 덕질이 **reap** 되는 순간 콘서트 앞자리 당첨ㅠㅠ 나 울어"
   },
   "d28-c66": {
     "en": "The firm wants to **strengthen** its brand.",
     "ko": "회사는 브랜드를 **강화하고** 싶어 한다.",
-    "tw": "스쿼트 / 플랭크 / 스트레칭 / 체력 **strengthen** 루틴",
-    "st": 6
+    "tw": "친구랑 사이 **strengthen** 하려고 같이 여행 갔다가 싸우고 돌아옴ㅋㅋ"
   },
   "d28-c67": {
     "en": "The company has a unique **formula** for success.",
     "ko": "그 회사는 성공을 위한 독자적 **방식**이 있다.",
-    "tw": "상상: 성공 **formula** 딱 찾음\n현실: 엑셀 수식도 못 찾음",
-    "st": 7
+    "tw": "합격하는 **formula** 가 있다면 내가 먼저 샀을듯 ㅋㅋ 스터디원 모집"
   },
   "d28-c68": {
     "en": "The CEO is **reportedly** planning to retire.",
     "ko": "CEO가 **전하는 바에 따르면** 은퇴를 계획 중이다.",
-    "tw": "**reportedly** 내일 눈 온다는데 (덜덜) 구두 신고 나왔는데",
-    "st": 8
+    "tw": "**reportedly** 이번 겨울이 제일 춥대 나 벌써 패딩 두개 입음 ㅠㅠ"
   },
   "d28-c69": {
     "en": "A **spokesperson** denied the rumor.",
     "ko": "**대변인**은 그 소문을 부인했다.",
-    "tw": "회사 **spokesperson** 이 되는 꿈은 접고 오늘도 메일만 씀……",
-    "st": 9
+    "tw": "회사 **spokesperson** 입장문 보고 느낀점 말은 길었는데 요약하면 아무말"
   },
   "d28-c70": {
     "en": "The chairman will **step down** in December.",
     "ko": "회장은 12월에 **퇴임할** 것이다.",
-    "tw": "와 팀장님 **step down** 하신대 후임이 궁금함",
-    "st": 10
+    "tw": "사장님이 다음달에 **step down** 한대 우리 가게 어떡하지 불안함 ㅠㅠ"
   },
   "d28-c71": {
     "en": "A film **critic** praised the new movie.",
     "ko": "영화 **평론가**가 신작을 극찬했다.",
-    "tw": "영화 어땠어?\nㄴ **critic** 평점은 높은데 난 졸았음",
-    "cf": "critic 비평가 ↔ critique 비평",
-    "st": 11
+    "tw": "영화 **critic** 평점이랑 내 평점 왜이렇게 다름? 나만 재밌게 봤음?",
+    "cf": "critic 비평가 ↔ critique 비평"
   },
   "d28-c72": {
     "en": "Speed is a key **characteristic** of this model.",
     "ko": "속도는 이 모델의 핵심 **특징**이다.",
-    "tw": "사람마다 **characteristic** 이 다르니 팀 구성할 땐 강점부터 묻기 ✔️",
-    "st": 12
+    "tw": "우리집 고양이 **characteristic** 은 아침 5시에 밥 달라고 깨우기임 ㅋㅋ"
   },
   "d28-c73": {
     "en": "The film **portrays** life in a small town.",
     "ko": "그 영화는 작은 마을의 삶을 **묘사한다**.",
-    "tw": "이 영화 직장인 일상 **portray** 한 건데 너무 내 얘기임",
-    "st": 1
+    "tw": "드라마가 회사 생활을 **portray** 했는데 현실은 저런 로맨스 없음 눈물"
   },
   "d28-c74": {
     "en": "The **acclaimed** director released a new film.",
     "ko": "**호평 받는** 감독이 신작을 공개했다.",
-    "tw": "**acclaimed**감독신작이라무조건봐야함",
-    "st": 2
+    "tw": "**acclaimed** 영화라 보러갔는데 졸아서 중간부터 모름 호평 받을만한듯?"
   },
   "d28-c75": {
     "en": "The theater **dates** back to 1920.",
     "ko": "그 극장은 1920년으로 **거슬러 올라간다**.",
-    "tw": "이 가게 역사가 1980년대로 **date** 함(웨이팅은 2시간)",
-    "st": 3
+    "tw": "이 가게 20년 전부터 **date** 한 맛집이라 줄이 끝도 없음 ㅠㅠ"
   },
   "d28-c76": {
     "en": "Staff **rotate** shifts every week.",
     "ko": "직원들은 매주 근무조를 **교대한다**.",
-    "tw": "청소 당번 **rotate** 로 돌아가요!! 이번 주는 제가 해요 ㅎㅎ",
-    "st": 4
+    "tw": "우리 팀 청소 당번 **rotate** 하는데 내 차례만 유독 자주 오는듯?? 이왜진"
   },
   "d28-c77": {
     "en": "The **award-winning** chef opened a new cafe.",
     "ko": "**상을 받은** 셰프가 새 카페를 열었다.",
-    "tw": "트친들 **award-winning** 영화 중에 편하게 볼 거 있나요?",
-    "st": 5
+    "tw": "**award-winning** 카페라길래 갔는데 라떼 맛 평범함 내 입맛이 문제인듯"
   },
   "d28-c78": {
     "en": "He is well known in the local music **scene**.",
     "ko": "그는 지역 음악 **계**에서 잘 알려져 있다.",
-    "tw": "인디 **scene** / 공연 / 굿즈 / 이번 주말 일정",
-    "cf": "scene 분야 ↔ seen 본 (see의 p.p.)",
-    "st": 6
+    "tw": "요즘 아이돌 **scene** 은 진짜 빨리 바뀜 덕질도 체력전임 ㅠㅠ",
+    "cf": "scene 분야 ↔ seen 본 (see의 p.p.)"
   },
   "d28-c79": {
     "en": "Critics **praised** the performance highly.",
     "ko": "평론가들은 공연을 높이 **칭찬했다**.",
-    "tw": "상상: 팀장님 **praise** 한마디\n현실: \"수고\" 한 단어",
-    "cf": "praise 칭찬하다 ↔ prize 상",
-    "st": 7
+    "tw": "엄마가 처음으로 **praise** 해줌 나 오늘 잘 살앗나봄 울컥했음",
+    "cf": "praise 칭찬하다 ↔ prize 상"
   },
   "d28-c80": {
     "en": "The festival features **emerging** artists.",
     "ko": "그 축제는 **떠오르는** 예술가들을 소개한다.",
-    "tw": "**emerging** 작가 전시 갔다가 감동 (울컥) 눈물 글썽",
-    "st": 8
+    "tw": "**emerging** 가수 발굴했다 이 사람 곧 뜰거임 알티 부탁 먼저 알았음"
   },
   "d28-c81": {
     "en": "The novel was **adapted** into a movie.",
     "ko": "그 소설은 영화로 **각색되었다**.",
-    "tw": "웹툰을 **adapt** 한 드라마 보다가 원작이 더 좋은 걸 알았다……",
-    "cf": "adapt 각색하다 ↔ adopt 채택하다",
-    "st": 9
+    "tw": "웹툰 **adapt** 한 드라마 보는데 원작이 더 낫다 주인공 왜 저럼 ㅋㅋ",
+    "cf": "adapt 각색하다 ↔ adopt 채택하다"
   },
   "d28-c82": {
     "en": "The **playwright** wrote several award-winning plays.",
     "ko": "그 **극작가**는 여러 상 받은 희곡을 썼다.",
-    "tw": "와 **playwright** 직접 만난 후기 봤는데 부럽다",
-    "st": 10
+    "tw": "**playwright** 한 명 인터뷰 봤는데 월세 걱정은 우리랑 같더라 ㅠㅠ"
   },
   "d28-c83": {
     "en": "The musical will **run** until July.",
     "ko": "그 뮤지컬은 7월까지 **상영된다**.",
-    "tw": "전시 언제까지야?\nㄴ 이번 달까지 **run**",
-    "st": 11
+    "tw": "내가 보고싶던 연극 **run** 끝났대 하필 어제까지임 ㅠㅠ 티켓팅 실패"
   },
   "d28-c84": {
     "en": "The magazine is a monthly **publication**.",
     "ko": "그 잡지는 월간 **출판물**이다.",
-    "tw": "**publication** 한 달 전에 서점에서 예약하면 사인본 받기 쉬움 ✔️",
-    "st": 12
+    "tw": "동아리 **publication** 만드는데 오타 5개 인쇄 후에 발견함 내 눈은 장식임"
   },
   "d28-c85": {
     "en": "The book is **entitled** \"A Year in Seoul.\"",
     "ko": "그 책은 '서울에서의 1년'이라는 **제목이 붙었다**.",
-    "tw": "일기장 맨 위에 '월요일'이라 **entitle** 했음 내용은 한 줄임",
-    "cf": "entitle 제목을 붙이다 ↔ title 제목",
-    "st": 1
+    "tw": "내 보고서 **entitle** 하는데 한시간 걸림 제목이 본문보다 어려움 ㅠㅠ",
+    "cf": "entitle 제목을 붙이다 ↔ title 제목"
   },
   "d28-c86": {
     "en": "She teaches modern **literature** at a university.",
     "ko": "그녀는 대학에서 현대 **문학**을 가르친다.",
-    "tw": "소설읽다가**literature**수업들으러갔다가잠들었음",
-    "st": 2
+    "tw": "국어 시간엔 졸았는데 이제는 **literature** 읽는 맛을 암 나이 먹음ㅋㅋ"
   },
   "d28-c87": {
     "en": "An **excerpt** from the novel was published online.",
     "ko": "소설의 **발췌문**이 온라인에 실렸다.",
-    "tw": "책 **excerpt** 만 읽었음(리뷰 쓸 때는 다 읽은 척)",
-    "st": 3
+    "tw": "책 **excerpt** 읽다가 끌려서 전권 구매함 작전 성공 서점에 당했다"
   },
   "d28-c88": {
     "en": "The firm will **unveil** its new phone on Friday.",
     "ko": "회사는 금요일에 신형 폰을 **공개할** 것이다.",
-    "tw": "신제품 **unveil** 날이에요!! 새벽부터 생중계 기다려요 ㅎㅎ",
-    "st": 4
+    "tw": "새 아이폰 **unveil** 날 폰 바꿀까 고민중 통장이 고개를 저음 ㅠㅠ"
   },
   "d28-e01": {
     "en": "Details of the **upcoming event** are on our website.",
     "ko": "**다가오는 행사**의 세부 사항은 웹사이트에 있다.",
-    "tw": "트친들 **upcoming event** 알림 켜두시나요? 놓칠까 봐요",
-    "st": 5
+    "tw": "**upcoming event** 알림 설정햇는데 일정이 많아서 내 주말 이미 마감임"
   },
   "d28-e02": {
     "en": "The city will **tear down** the old stadium.",
     "ko": "시는 낡은 경기장을 **철거할** 것이다.",
-    "tw": "옆 건물 **tear down** / 포크레인 / 소음 / 이어폰",
-    "cf": "tear down 철거하다 ↔ tear apart 갈기갈기 찢다",
-    "st": 6
+    "tw": "동네 낡은 건물 **tear down** 한다는데 거기 붕어빵 가게는 어디로 가나요 ㅠㅠ",
+    "cf": "tear down 철거하다 ↔ tear apart 갈기갈기 찢다"
   },
   "d28-e03": {
     "en": "All staff must follow **company policy**.",
     "ko": "모든 직원은 **사내 규정**을 따라야 한다.",
-    "tw": "상상: **company policy** 보고 칼퇴 당당\n현실: 눈치 보며 가방 챙김",
-    "st": 7
+    "tw": "**company policy** 상 점심은 1시간인데 밥 먹는 시간이 40분이라 못쉬는중"
   },
   "d28-e04": {
     "en": "Your **attendance record** will be reviewed monthly.",
     "ko": "귀하의 **출석 기록**은 매달 검토된다.",
-    "tw": "**attendance record** 확인하는 순간 (덜덜) 지각 5번",
-    "st": 8
+    "tw": "교수님 **attendance record** 확인 하시는데 나 반은 결석임 ㅋㅋㅋ 큰일"
   },
   "d28-e05": {
     "en": "The club uses its **operating fund** for repairs.",
     "ko": "동호회는 **운영 자금**을 수리에 쓴다.",
-    "tw": "동아리 **operating fund** 통장이 비었다……",
-    "st": 9
+    "tw": "동아리 **operating fund** 바닥나서 회식은 급식으로 대체함 ㅠㅠ"
   },
   "d28-e06": {
     "en": "Please include a **brief summary** of the report.",
     "ko": "보고서의 **간단한 요약**을 포함해 주세요.",
-    "tw": "와 **brief summary** 3줄 덕분에 회의 이해됨",
-    "st": 10
+    "tw": "회의 **brief summary** 해달랬는데 팀장님은 3장 씀 이왜진 ㅋㅋ"
   },
   "d28-e07": {
     "en": "Please **sort out** the mail by department.",
     "ko": "우편물을 부서별로 **분류해** 주세요.",
-    "tw": "서류 다 정리했어?\nㄴ 아니 지금 **sort out** 중",
-    "st": 11
+    "tw": "이사하고 짐 **sort out** 하는데 3일째임 아직도 박스 속에서 사는중ㅠㅠ"
   },
   "d28-e08": {
     "en": "The security guard is **on duty** until midnight.",
     "ko": "경비원은 자정까지 **근무 중이다**.",
-    "tw": "**on duty** 일 땐 휴대폰 알림 소리를 줄여두기 ✔️",
-    "st": 12
+    "tw": "**on duty** 인데 졸려서 커피 4잔 째 마시는중 심장이 두근두근"
   },
   "d28-e09": {
     "en": "The project began to **fall behind** schedule.",
     "ko": "프로젝트가 일정에 **뒤처지기** 시작했다.",
-    "tw": "업무가 **fall behind** 해서 주말 출근 확정임",
-    "st": 1
+    "tw": "드라마 **fall behind** 해서 스포 피하느라 SNS 못켜는중ㅠㅠ 트친들 스포금지"
   },
   "d28-e10": {
     "en": "The new law will **take effect** in March.",
     "ko": "새 법은 3월에 **시행될** 것이다.",
-    "tw": "새규칙이내일부터**take effect**라서지각하면안됨",
-    "st": 2
+    "tw": "새 근무제 다음주에 **take effect** 라는데 좋은지 나쁜지 몰라서 불안함ㅋㅋ"
   },
   "d28-e11": {
     "en": "The board decided to **withdraw the proposal**.",
     "ko": "이사회는 **제안을 철회하기로** 결정했다.",
-    "tw": "메일 쓰다가 **withdraw the proposal** 하고 싶어짐(이미 보냄)",
-    "st": 3
+    "tw": "너무 욕먹어서 **withdraw the proposal** 하고 싶다 근데 이미 보냄 ㅠㅠ"
   },
   "d28-e12": {
     "en": "A **start-up company** hired ten engineers.",
     "ko": "한 **신생 기업**이 엔지니어 열 명을 채용했다.",
-    "tw": "저 **start-up company** 면접 봤어요!! 분위기가 자유로워서 설렜어요 ✨",
-    "st": 4
+    "tw": "친구 **start-up company** 에서 스톡옵션 준대 대박나면 나 밥 사줘 ㅋㅋ"
   },
   "d28-e13": {
     "en": "She **is credited with** saving the firm.",
     "ko": "그녀는 회사를 구한 **공로를 인정받는다**.",
-    "tw": "트친들 아이디어 낸 사람이 **be credited with** 되는 게 맞죠?",
-    "st": 5
+    "tw": "그 사장님은 맛집 **be credited with** 로 유명함 줄이 끝도 없음 ㅋㅋ"
   },
   "d28-e14": {
     "en": "Prices are **bound to** rise this winter.",
     "ko": "가격은 이번 겨울 **오르기 마련이다**.",
-    "tw": "월요일엔 / 지하철 / 지연 / **be bound to** 일어남",
-    "st": 6
+    "tw": "월요일엔 **be bound to** 피곤하기 마련임 진심 일요일이 하루만 더 있엇으면"
   },
   "d28-e15": {
     "en": "The bonus plan will **motivate** the sales team.",
     "ko": "보너스 제도가 영업팀에게 **동기를 부여할** 것이다.",
-    "tw": "상상: 책상 앞에서 **motivate** 되는 명언\n현실: 폰 보다 3시간",
-    "st": 7
+    "tw": "팀장님이 우리 **motivate** 한다고 치킨 쏨 동기부여 대성공 ㅋㅋㅋ"
   },
   "d28-e16": {
     "en": "We must **meet the customer demand** this season.",
     "ko": "이번 시즌 **소비자 수요를 충족시켜야** 한다.",
-    "tw": "주문 폭주 (헉헉) **meet the customer demand** 하려고 알바 총출동",
-    "st": 8
+    "tw": "오픈런 줄 보고 **meet the customer demand** 못하는 가게 사장님 표정 생각남"
   },
   "d28-e17": {
     "en": "The airline plans to **extend the service** to Asia.",
     "ko": "항공사는 아시아로 **서비스를 확대할** 계획이다.",
-    "tw": "우리 동네 **extend the service** 소식 기다리는 중…… 배달이 안 옴……",
-    "st": 9
+    "tw": "배달앱이 **extend the service** 해서 새벽 3시에도 치킨 가능 건강 어쩌지"
   },
   "d28-e18": {
     "en": "The changes will be introduced **in phases**.",
     "ko": "변경 사항은 **단계적으로** 도입될 것이다.",
-    "tw": "와 배포가 **in phases** 로 나뉘어 있어서 안 놀람",
-    "st": 10
+    "tw": "이사 짐을 **in phases** 로 옮겼더니 일주일 내내 지침ㅋㅋ 다시는 안함"
   },
   "d28-e19": {
     "en": "The website offers **a wealth of information**.",
     "ko": "그 웹사이트는 **풍부한 정보**를 제공한다.",
-    "tw": "이 사이트 볼 거 많아? / ㄴ **a wealth of information** 있음 ㅇㅇ",
-    "st": 11
+    "tw": "**a wealth of information** 이라더니 전부 광고임 실망 ㅠㅠ 시간만 날림"
   },
   "d28-e20": {
     "en": "The **winning entry** will be posted online.",
     "ko": "**수상작**은 온라인에 게시될 것이다.",
-    "tw": "**winning entry** 는 공모전 심사 기준 보고 참고하기 ✔️",
-    "st": 12
+    "tw": "공모전에서 **winning entry** 봤는데 내 작품이랑 급이 다름 눈물 ㅠㅠ"
   },
   "d28-e21": {
     "en": "The **rain date** is next Saturday.",
     "ko": "**우천 시 변경일**은 다음 주 토요일이다.",
-    "tw": "야유회가 **rain date** 로 다음 주로 밀림 아쉬움",
-    "st": 1
+    "tw": "야외행사 **rain date** 는 다음주인데 그때 또 비올 확률 90%임 ㅋㅋ"
   },
   "d28-e22": {
     "en": "The merger **marks a change** in company history.",
     "ko": "합병은 회사 역사에 **변화의 한 획을 긋는다**.",
-    "tw": "이직이**mark a change**가될줄알았는데야근은똑같음",
-    "st": 2
+    "tw": "드디어 퇴사함 **mark a change** 할 수 있을까 일단 오늘은 늦잠 잠"
   },
   "d28-e23": {
     "en": "Sales have **leveled off** after the holidays.",
     "ko": "매출은 연휴 후 **안정되었다**.",
-    "tw": "체중이 **level off** 했음(안 빠진다는 뜻임)",
-    "st": 3
+    "tw": "이번 달 내 몸무게 **level off** 됨 빠지지도 안빠지고 정체기 오지게 길다"
   },
   "d28-e24": {
     "en": "The **quarterly report** shows steady growth.",
     "ko": "**분기 보고서**는 꾸준한 성장을 보여준다.",
-    "tw": "**quarterly report** 제출 끝났어요!! 이제 한숨 돌려요 ㅎㅎ",
-    "st": 4
+    "tw": "**quarterly report** 쓰다보니 올해가 벌써 끝나가는게 믿기지 않음 ㅠㅠ"
   },
   "d28-e25": {
     "en": "The firm announced a **job cutback** of 5 percent.",
     "ko": "회사는 5% **인력 감축**을 발표했다.",
-    "tw": "트친들 **job cutback** 뉴스 보면 불안한데 어떻게 대비하세요?",
-    "st": 5
+    "tw": "**job cutback** 소문 돌아서 사무실 분위기 싸함 다들 이력서 업뎃중이래"
   },
   "d28-e26": {
     "en": "An **on-site inspection** will be held on Friday.",
     "ko": "금요일에 **현장 점검**이 실시된다.",
-    "tw": "**on-site inspection** / 안전모 / 체크리스트 / 사진 20장",
-    "st": 6
+    "tw": "**on-site inspection** 나온다고 청소 하는데 평소에도 이러면 좋았잖아ㅠㅠ"
   },
   "d28-e27": {
     "en": "Staff receive an **overtime allowance** after 6 p.m.",
     "ko": "직원들은 오후 6시 이후 **초과 근무 수당**을 받는다.",
-    "tw": "상상: **overtime allowance** 로 부자 / 현실: 야근 식비로 증발",
-    "st": 7
+    "tw": "**overtime allowance** 계산해 보니까 커피값도 안나옴 이게 정상임?"
   },
   "d28-e28": {
     "en": "Visitors must wear a **temporary security badge**.",
     "ko": "방문객은 **임시 보안 신분증**을 착용해야 한다.",
-    "tw": "**temporary security badge** 목에 걸고 (두근두근) 출입문 스캔",
-    "st": 8
+    "tw": "**temporary security badge** 받았는데 이름 칸에 임시라고 적혀있음 상처"
   },
   "d28-e29": {
     "en": "The success came from **deliberate planning**.",
     "ko": "그 성공은 **신중한 계획**에서 비롯되었다.",
-    "tw": "**deliberate planning** 을 했는데도 일정이 꼬였다……",
-    "st": 9
+    "tw": "여행 **deliberate planning** 해서 엑셀까지 만들었는데 비행기 놓침 ㅋㅋㅋ"
   },
   "d28-e30": {
     "en": "The school received **financial grants** from the city.",
     "ko": "학교는 시로부터 **재정 보조금**을 받았다.",
-    "tw": "와 **financial grants** 선정됨 이거 진짜임?",
-    "st": 10
+    "tw": "**financial grants** 신청했는데 서류가 너무 많아서 포기할뻔함 ㅠㅠ 간신히 제출"
   },
   "d28-e31": {
     "en": "The new store should **generate more revenue**.",
     "ko": "새 매장은 **더 많은 수익을 창출할** 것이다.",
-    "tw": "매출 어떻게 올려?\nㄴ **generate more revenue** 하려면 신메뉴부터",
-    "st": 11
+    "tw": "부업 시작함 **generate more revenue** 하려는데 일단 시간부터 만들어야함 ㅋㅋ"
   },
   "d28-e32": {
     "en": "We hope for a **smooth transition** to the new system.",
     "ko": "새 시스템으로 **순조로운 전환**을 기대한다.",
-    "tw": "팀 이동 땐 **smooth transition** 위해 인수인계 문서를 꼭 쓰기 ✔️",
-    "st": 12
+    "tw": "부서 이동하고 **smooth transition** 하길 바랫는데 첫날부터 길 잃음 ㅠㅠ"
   },
   "d28-e33": {
     "en": "The new **business strategy** focuses on online sales.",
     "ko": "새로운 **사업 전략**은 온라인 판매에 집중한다.",
-    "tw": "**business strategy** 회의 3시간 하고 결론은 점심 메뉴였음",
-    "st": 1
+    "tw": "내 **business strategy** 는 일단 버티기임 존버가 최고의 전략이다"
   },
   "d28-e34": {
     "en": "The company runs a **lucrative business** in Asia.",
     "ko": "그 회사는 아시아에서 **수익성 있는 사업**을 운영한다.",
-    "tw": "치킨집이**lucrative business**라는데내위장만수익창출중",
-    "st": 2
+    "tw": "친구 가게가 **lucrative business** 라더니 하루종일 서서 일하는 중 부럽지 않음"
   },
   "d28-e35": {
     "en": "He **attributes his success to** hard work.",
     "ko": "그는 **성공을 노력의 덕으로 돌린다**.",
-    "tw": "시험 합격은 **attribute one's success to** 커피 덕(공부도 함)",
-    "st": 3
+    "tw": "합격한 친구 **attribute one's success to** 엄마 밥 이라는데 나도 먹고 싶다 ㅋㅋ"
   },
   "d28-e36": {
     "en": "The manager showed **good judgement** in hiring.",
     "ko": "매니저는 채용에서 **뛰어난 판단력**을 보였다.",
-    "tw": "오늘 우산 챙긴 거 **good judgement** 였어요!! 소나기 펑펑 ㅎㅎ",
-    "st": 4
+    "tw": "저 사람 **good judgement** 이 대단함 메뉴판 보자마자 제일 맛있는거 시킴"
   },
   "d28-e37": {
     "en": "The retailer **filed for bankruptcy** last week.",
     "ko": "그 소매업체는 지난주 **파산 신청을 했다**.",
-    "tw": "동네 가게가 **file for bankruptcy** 한다는데 응원할 방법 있을까요?",
-    "st": 5
+    "tw": "가게 **file for bankruptcy** 한대서 단골로서 마음 아픔.. 마지막으로 먹으러 감"
   },
   "d28-e38": {
     "en": "The sale **coincides with** the holiday weekend.",
     "ko": "세일은 연휴 주말**과 일치한다**.",
-    "tw": "시험 / 면접 / 회식 / 전부 **coincide with** 같은 날",
-    "cf": "coincide 일치하다 ↔ coincidence 우연",
-    "st": 6
+    "tw": "내 월급날이랑 카드값 **coincide with** 해서 월급이 통장 스쳐감 ㅋㅋㅋ",
+    "cf": "coincide 일치하다 ↔ coincidence 우연"
   },
   "d28-e39": {
     "en": "The machine is **fully functional** again.",
     "ko": "그 기계는 다시 **제 기능을 다한다**.",
-    "tw": "상상: 새 노트북 **fully functional** 바로 사용\n현실: 업데이트 2시간",
-    "st": 7
+    "tw": "새 노트북 **fully functional** 인지 확인하느라 게임부터 켬 성능 테스트임"
   },
   "d28-e40": {
     "en": "The firm publishes a **periodical** for members.",
     "ko": "회사는 회원용 **정기 간행물**을 발행한다.",
-    "tw": "**periodical** 구독 신청했는데 (두근두근) 첫 호 도착 기다림",
-    "st": 8
+    "tw": "지하철에 **periodical** 잡지 옛날엔 있었는데 이젠 다 폰만 봄 ㅠㅠ"
   },
   "d28-e41": {
     "en": "Past issues are found in the **online archive**.",
     "ko": "지난 호는 **온라인 자료실**에서 찾을 수 있다.",
-    "tw": "**online archive** 뒤지다가 옛날 사진 발견…… 하…… 웃음이 남……",
-    "st": 9
+    "tw": "**online archive** 에서 옛날 드라마 찾음 추억 폭발 밤샐듯 ㅋㅋ"
   },
   "d28-e42": {
     "en": "The museum has a **permanent exhibit** on space.",
     "ko": "박물관에는 우주에 관한 **상설 전시**가 있다.",
-    "tw": "**permanent exhibit** 이라 언제든 갈 수 있다 했다가 1년 지남……",
-    "st": 10
+    "tw": "박물관 **permanent exhibit** 안 바뀌는 줄 알앗는데 매번 갈때마다 새로움"
   },
   "d28-e43": {
     "en": "Each **original submission** will be judged.",
     "ko": "각 **독창적인 출품작**은 심사를 받는다.",
-    "tw": "**original submission** 날짜가 어제였음 ㄷㄷ 와",
-    "st": 11
+    "tw": "공모전 **original submission** 냈는데 표절이라 오해받음 억울해서 잠 못잠ㅠㅠ"
   },
   "d28-e44": {
     "en": "All entries must **conform to the guideline**.",
     "ko": "모든 출품작은 **지침을 따라야** 한다.",
-    "tw": "양식 맞아?\nㄴ **conform to the guideline** 해서 다시 쓰는 중",
-    "st": 12
+    "tw": "우리 팀 **conform to the guideline** 하라는데 가이드라인 자체가 3개나 있음 ㅋㅋ"
   },
   "d28-e45": {
     "en": "Citizens will **cast a ballot** on Tuesday.",
     "ko": "시민들은 화요일에 **투표를 한다**.",
-    "tw": "투표소 갈 땐 신분증 챙겨 **cast a ballot** 하기 ✔️",
-    "st": 1
+    "tw": "오늘 투표하고 왔다 **cast a ballot** 하는 기분이 은근 뿌듯함 인증샷 ㅋㅋ"
   },
   "d28-e46": {
     "en": "The firm suffered a **financial setback**.",
     "ko": "회사는 **재정 악화**를 겪었다.",
-    "tw": "월세 인상으로 **financial setback** 맞음 이번 달 외식 금지임",
-    "st": 2
+    "tw": "이번달 **financial setback** 심하다 카드값에 월세에 경조사까지 ㅠㅠ"
   },
   "d28-e47": {
     "en": "The drug has an **adverse effect** on sleep.",
     "ko": "그 약은 수면에 **부작용**이 있다.",
-    "tw": "커피**adverse effect**로밤새뒤척였다",
-    "cf": "adverse 해로운 ↔ averse 싫어하는",
-    "st": 3
+    "tw": "새 다이어트약 **adverse effect** 로 계속 졸림 낮에도 눈이 안떠짐 ㅋㅋ",
+    "cf": "adverse 해로운 ↔ averse 싫어하는"
   },
   "d28-e48": {
     "en": "Interest will **accrue** monthly.",
     "ko": "이자는 매월 **쌓인다**.",
-    "tw": "연차가 **accrue** 되는 중(쓸 시간은 없음)",
-    "cf": "accrue 쌓이다 ↔ accuse 고발하다",
-    "st": 4
+    "tw": "적금 **accrue** 되는 이자 확인하면서 뿌듯해 하는중 하루 12원 ㅋㅋ 소소함",
+    "cf": "accrue 쌓이다 ↔ accuse 고발하다"
   },
   "d28-e49": {
     "en": "She **pioneered** a new teaching method.",
     "ko": "그녀는 새로운 교육법을 **개척했다**.",
-    "tw": "트친들 팀에서 **pioneer** 처럼 새 업무를 맡았는데 어디부터 시작할까요?",
-    "st": 5
+    "tw": "전기차 **pioneer** 인 우리 삼촌 요즘 충전소 줄서는중이래 개척자의 길 험함ㅋㅋ"
   },
   "d28-e50": {
     "en": "The report described the **company's ailing fortunes**.",
     "ko": "보고서는 **기우는 회사 상황**을 설명했다.",
-    "tw": "월급 / 야근 / 한숨 / **company's ailing fortunes** 걱정",
-    "st": 6
+    "tw": "**company's ailing fortunes** 걱정되서 이직 준비중 근데 나도 갈데가 없음"
   }
 }
