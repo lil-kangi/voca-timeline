@@ -1,0 +1,768 @@
+{
+  "d30-c01": {
+    "en": "The website features a **testimonial** from a happy customer.",
+    "ko": "웹사이트에는 만족한 고객의 **추천의 글**이 실려 있다.",
+    "tw": "쇼핑몰 후기 **testimonial** 이 너무 좋아서 일단 담음",
+    "cf": "testimonial 추천의 글 ↔ testament 증거",
+    "st": 1
+  },
+  "d30-c02": {
+    "en": "Please leave a **comment** on our page.",
+    "ko": "저희 페이지에 **의견**을 남겨 주세요.",
+    "tw": "영상에**comment**남겼는데좋아요1개받음기분좋음",
+    "st": 2
+  },
+  "d30-c03": {
+    "en": "An online **poll** asked users about the new design.",
+    "ko": "온라인 **여론조사**는 새 디자인에 대해 사용자들에게 물었다.",
+    "tw": "점심 메뉴 **poll** 돌림(결과는 내가 이미 정함)",
+    "cf": "poll 여론조사 ↔ pole 기둥",
+    "st": 3
+  },
+  "d30-c04": {
+    "en": "Fill out the **electronic form** below.",
+    "ko": "아래의 **온라인 양식**을 작성하세요.",
+    "tw": "**electronic form** 으로 서류 제출 끝!! 종이 안 써도 돼서 편해요 ㅎㅎ",
+    "st": 4
+  },
+  "d30-c05": {
+    "en": "Our hotel is **ranked** first in the city.",
+    "ko": "우리 호텔은 시내 1위로 **평가된다**.",
+    "tw": "트친들 **rank** 올리려면 게임 어떻게 해야 하나요? 점점 내려가요 ㅠㅠ",
+    "cf": "rank 순위 ↔ rack 선반",
+    "st": 5
+  },
+  "d30-c06": {
+    "en": "The ad gave a **compelling** reason to buy.",
+    "ko": "광고는 구매해야 할 **설득력 있는** 이유를 제시했다.",
+    "tw": "**compelling** 후기 / 별점 5 / 사진 / 가격 / 결국 결제",
+    "cf": "compelling 설득력 있는 ↔ compulsory 의무적인",
+    "st": 6
+  },
+  "d30-c07": {
+    "en": "Winners will be chosen in a prize **drawing**.",
+    "ko": "당첨자는 경품 **추첨**으로 선정된다.",
+    "tw": "상상: **drawing** 당첨 문자 도착\n현실: 광고 문자임",
+    "st": 7
+  },
+  "d30-c08": {
+    "en": "The comment seemed **out of place** on the site.",
+    "ko": "그 댓글은 사이트에서 **부적절해** 보였다.",
+    "tw": "정장 입고 갔는데 다들 캐주얼이라 **out of place** (덜덜)",
+    "st": 8
+  },
+  "d30-c09": {
+    "en": "The ad was **misleading** about the price.",
+    "ko": "광고는 가격에 대해 **오해하게 만들었다**.",
+    "tw": "**misleading** 썸네일에 낚여서 영상 20분 봄……",
+    "cf": "misleading 오해하게 하는 ↔ misreading 잘못 읽음",
+    "st": 9
+  },
+  "d30-c10": {
+    "en": "Customers **associate** the logo with quality.",
+    "ko": "고객들은 그 로고를 품질과 **연관 짓는다**.",
+    "tw": "와 이 노래만 들으면 고3 때가 **associate** 됨",
+    "cf": "associate 연관 짓다 ↔ assemble 조립하다",
+    "st": 10
+  },
+  "d30-c11": {
+    "en": "The site will **deduct** the fee from your balance.",
+    "ko": "사이트는 잔액에서 수수료를 **공제한다**.",
+    "tw": "이번 달 세금 얼마 빠졌어?\nㄴ **deduct** 하고 나니 허탈함",
+    "cf": "deduct 빼다 ↔ deduce 추론하다",
+    "st": 11
+  },
+  "d30-c12": {
+    "en": "A **reduction** of 10 percent applies to members.",
+    "ko": "회원에게는 10% **할인**이 적용된다.",
+    "tw": "가격 **reduction** 알림 켜두면 장바구니 세일 놓치지 않음 ✔️",
+    "st": 12
+  },
+  "d30-c13": {
+    "en": "You will receive an **itemized** receipt by email.",
+    "ko": "**항목별로 구분된** 영수증이 이메일로 발송된다.",
+    "tw": "**itemized** 영수증 받아서 하나하나 확인함 커피가 반이었음",
+    "st": 1
+  },
+  "d30-c14": {
+    "en": "Use the **tracking system** to follow your package.",
+    "ko": "**추적 시스템**으로 소포를 확인하세요.",
+    "tw": "택배**tracking system**보면서퇴근하고도주문한걸기다림",
+    "st": 2
+  },
+  "d30-c15": {
+    "en": "Your name will **appear** on the confirmation page.",
+    "ko": "확인 페이지에 이름이 **나타날** 것이다.",
+    "tw": "하늘에 무지개 **appear** 했음(사진은 흐림)",
+    "st": 3
+  },
+  "d30-c16": {
+    "en": "Rate your experience on a **scale** of one to five.",
+    "ko": "경험을 1점에서 5점 **척도**로 평가해 주세요.",
+    "tw": "저 영어 레벨이 한 단계 올랐어요!! **scale** 에서 B2 됐어요 ㅎㅎ",
+    "cf": "scale 척도 ↔ skill 기술",
+    "st": 4
+  },
+  "d30-c17": {
+    "en": "Financial **aid** is available for students.",
+    "ko": "학생들은 재정 **지원**을 받을 수 있다.",
+    "tw": "트친들 시험 준비에 **aid** 되는 앱 있나요?",
+    "cf": "aid 도움 ↔ aide 보좌관",
+    "st": 5
+  },
+  "d30-c18": {
+    "en": "The sign warns of a safety **hazard**.",
+    "ko": "표지판은 안전 **위험**을 경고한다.",
+    "tw": "비 / 빙판 / 지하철 계단 / 출근길 **hazard** 총정리",
+    "cf": "hazard 위험 ↔ hazardous 위험한",
+    "st": 6
+  },
+  "d30-c19": {
+    "en": "A refund is available **upon request**.",
+    "ko": "환불은 **요청 시** 가능하다.",
+    "tw": "상상: **upon request** 메뉴 바로 나옴\n현실: 15분 대기",
+    "st": 7
+  },
+  "d30-c20": {
+    "en": "Our staff will **attend to** your complaint.",
+    "ko": "직원들이 귀하의 불만을 **처리할** 것이다.",
+    "tw": "고객 문의 **attend to** 하느라 (헉헉) 점심 시간 지나감",
+    "cf": "attend to 처리하다 ↔ attend 참석하다",
+    "st": 8
+  },
+  "d30-c21": {
+    "en": "The room needs better **ventilation**.",
+    "ko": "그 방은 더 나은 **환기**가 필요하다.",
+    "tw": "**ventilation** 안 되는 방에서 공부 중…… 창문 열면 추워서……",
+    "st": 9
+  },
+  "d30-c22": {
+    "en": "The fabric may **shrink** after washing.",
+    "ko": "그 천은 세탁 후 **줄어들** 수 있다.",
+    "tw": "헐 니트 세탁했더니 **shrink** 돼서 인형 옷 됨",
+    "cf": "shrink 줄어들다 ↔ shrank 줄었다",
+    "st": 10
+  },
+  "d30-c23": {
+    "en": "Staff should not **mishandle** the equipment.",
+    "ko": "직원은 장비를 **잘못 다뤄서는** 안 된다.",
+    "tw": "택배 파손됐어?\nㄴ 응 **mishandle** 됐나 봐 박스가 찌그러짐",
+    "st": 11
+  },
+  "d30-c24": {
+    "en": "The website improves **accessibility** for all users.",
+    "ko": "웹사이트는 모든 사용자에 대한 **접근성**을 높인다.",
+    "tw": "숙소는 지하철 **accessibility** 부터 확인하면 이동이 편함 ✔️",
+    "cf": "accessibility 접근성 ↔ accessory 액세서리",
+    "st": 12
+  },
+  "d30-c25": {
+    "en": "Read the manual for proper **operation**.",
+    "ko": "올바른 **조작**을 위해 설명서를 읽으세요.",
+    "tw": "새 커피머신 **operation** 이 어려워서 설명서 세 번 읽음",
+    "st": 1
+  },
+  "d30-c26": {
+    "en": "We sell **energy-efficient** appliances.",
+    "ko": "우리는 **에너지 효율이 좋은** 가전을 판다.",
+    "tw": "**energy-efficient**가전으로바꿨더니전기세줄어서뿌듯함",
+    "st": 2
+  },
+  "d30-c27": {
+    "en": "The park is home to rare **wildlife**.",
+    "ko": "그 공원에는 희귀 **야생동물**이 산다.",
+    "tw": "공원에서 **wildlife** 봤음(고양이였음)",
+    "st": 3
+  },
+  "d30-c28": {
+    "en": "The tour includes a visit to a **nature reserve**.",
+    "ko": "투어는 **자연 보호구역** 방문을 포함한다.",
+    "tw": "이번 주말에 **nature reserve** 가요!! 도시락 싸요 ✨",
+    "st": 4
+  },
+  "d30-c29": {
+    "en": "Please reduce **waste** by recycling.",
+    "ko": "재활용으로 **쓰레기**를 줄여 주세요.",
+    "tw": "트친들 음식물 **waste** 줄이는 방법 알려주세요",
+    "cf": "waste 쓰레기 ↔ waist 허리",
+    "st": 5
+  },
+  "d30-c30": {
+    "en": "The city plans to close the **landfill**.",
+    "ko": "시는 쓰레기 **매립지**를 폐쇄할 계획이다.",
+    "tw": "분리수거 / 일반 / **landfill** 행 / 줄이기 / 도전",
+    "st": 6
+  },
+  "d30-c31": {
+    "en": "The tour explores the Alaskan **wilderness**.",
+    "ko": "투어는 알래스카 **황야**를 탐험한다.",
+    "tw": "상상: **wilderness** 캠핑 감성\n현실: 모기 100마리",
+    "st": 7
+  },
+  "d30-c32": {
+    "en": "Keep **flammable** items away from heat.",
+    "ko": "**타기 쉬운** 물건은 열원에서 멀리 두세요.",
+    "tw": "**flammable** 표시 보고 (덜덜) 라이터 조심조심",
+    "cf": "flammable 타기 쉬운 ↔ inflammable (동의어)",
+    "st": 8
+  },
+  "d30-c33": {
+    "en": "We use **environmentally friendly** packaging.",
+    "ko": "우리는 **환경 친화적인** 포장재를 사용한다.",
+    "tw": "**environmentally friendly** 텀블러 샀는데 집에 두고 옴……",
+    "st": 9
+  },
+  "d30-c34": {
+    "en": "She is known for her **advocacy** of clean air.",
+    "ko": "그녀는 깨끗한 공기에 대한 **옹호**로 유명하다.",
+    "tw": "와 동네 **advocacy** 모임 나갔는데 사람들 열정 대단함",
+    "st": 10
+  },
+  "d30-c35": {
+    "en": "Our **sightseeing** tours start at 9 a.m.",
+    "ko": "우리 **관광** 투어는 오전 9시에 시작된다.",
+    "tw": "첫날 뭐 해?\nㄴ **sightseeing** 은 오전에 끝내자",
+    "st": 11
+  },
+  "d30-c36": {
+    "en": "A **travel agent** can book your flights.",
+    "ko": "**여행사 직원**이 항공편을 예약해 준다.",
+    "tw": "**travel agent** 에게 물어볼 땐 예산과 날짜를 먼저 적어가기 ✔️",
+    "st": 12
+  },
+  "d30-c37": {
+    "en": "**Airfare** is included in the tour price.",
+    "ko": "투어 가격에 **항공료**가 포함되어 있다.",
+    "tw": "**airfare** 가 주말마다 올라서 평일 새벽 편 예매함",
+    "cf": "airfare 항공료 ↔ airline 항공사",
+    "st": 1
+  },
+  "d30-c38": {
+    "en": "Each passenger may bring one **carry-on** bag.",
+    "ko": "승객은 **기내 반입** 가방 하나를 가져올 수 있다.",
+    "tw": "**carry-on**만챙기고공항가려했는데화장품때문에실패함",
+    "st": 2
+  },
+  "d30-c39": {
+    "en": "Every **passenger** must show a passport.",
+    "ko": "모든 **승객**은 여권을 보여야 한다.",
+    "tw": "버스 **passenger** 로 졸다가(내릴 곳 지나침)",
+    "cf": "passenger 승객 ↔ passerby 행인",
+    "st": 3
+  },
+  "d30-c40": {
+    "en": "Please show your **boarding pass** at the gate.",
+    "ko": "게이트에서 **탑승권**을 보여 주세요.",
+    "tw": "**boarding pass** 받았어요!! 이제 진짜 출발이에요 🫶",
+    "st": 4
+  },
+  "d30-c41": {
+    "en": "**Advance reservation** is required for the tour.",
+    "ko": "투어는 **사전 예약**이 필수이다.",
+    "tw": "트친들 맛집 **advance reservation** 은 며칠 전에 해야 하나요?",
+    "st": 5
+  },
+  "d30-c42": {
+    "en": "Meet at the **baggage claim** area.",
+    "ko": "**수하물 찾는 곳**에서 만나요.",
+    "tw": "도착 / 입국 / **baggage claim** / 내 캐리어 / 안녕",
+    "st": 6
+  },
+  "d30-c43": {
+    "en": "The hotel has **stunning** views of the sea.",
+    "ko": "호텔은 바다의 **놀랄 만큼 멋진** 전망을 가졌다.",
+    "tw": "상상: **stunning** 한 풍경 사진\n현실: 손가락이 렌즈에 찍힘",
+    "cf": "stunning 놀랄 만큼 멋진 ↔ stunt 묘기",
+    "st": 7
+  },
+  "d30-c44": {
+    "en": "The area has many **dining establishments**.",
+    "ko": "그 지역에는 **식당**이 많다.",
+    "tw": "**dining establishment** 앞에서 (두근두근) 웨이팅 번호 기다림",
+    "st": 8
+  },
+  "d30-c45": {
+    "en": "The spa is a great place to **unwind**.",
+    "ko": "스파는 **긴장을 풀기에** 좋은 장소이다.",
+    "tw": "퇴근하고 **unwind** 하려는데 이미 12시……",
+    "cf": "unwind 긴장을 풀다 ↔ wind 감다",
+    "st": 9
+  },
+  "d30-c46": {
+    "en": "**Seasonality** affects hotel prices.",
+    "ko": "**계절 변동**은 호텔 가격에 영향을 준다.",
+    "tw": "와 **seasonality** 때문에 겨울엔 과일이 비쌈 ㄷㄷ",
+    "st": 10
+  },
+  "d30-c47": {
+    "en": "Try our **self-guided** tour with an audio app.",
+    "ko": "오디오 앱을 이용한 **셀프 가이드** 투어를 해 보세요.",
+    "tw": "투어 사람 있어? / ㄴ 아니 **self-guided** 로 앱 켜고 돔",
+    "st": 11
+  },
+  "d30-c48": {
+    "en": "Escape the **hustle and bustle** of the city.",
+    "ko": "도시의 **번잡함**에서 벗어나세요.",
+    "tw": "**hustle and bustle** 도심 벗어나서 한적한 산책하면 기분 전환됨 ✔️",
+    "st": 12
+  },
+  "d30-c49": {
+    "en": "The tower is an **iconic** landmark of the city.",
+    "ko": "그 탑은 도시의 **상징적인** 명소이다.",
+    "tw": "**iconic** 한 탑 앞에서 인증샷 찍음 인파 속에서 3장 건짐",
+    "cf": "iconic 상징적인 ↔ ironic 아이러니한",
+    "st": 1
+  },
+  "d30-c50": {
+    "en": "Check in **via** our mobile app.",
+    "ko": "저희 모바일 앱**을 통해** 체크인하세요.",
+    "tw": "환승**via**지하철로공항가는게제일싸더라",
+    "st": 2
+  },
+  "d30-c51": {
+    "en": "The mountain road is **inaccessible** in winter.",
+    "ko": "그 산길은 겨울에 **접근할 수 없다**.",
+    "tw": "산 정상은 **inaccessible** 이라서(라고 쓰고 힘들어서 포기라 읽음)",
+    "st": 3
+  },
+  "d30-c52": {
+    "en": "Heavy rain **impeded** traffic.",
+    "ko": "폭우가 교통을 **방해했다**.",
+    "tw": "저 졸음이 **impede** 하지만 오늘 공부 목표 채웠어요!! 뿌듯해요 🥲",
+    "cf": "impede 방해하다 ↔ impeach 탄핵하다",
+    "st": 4
+  },
+  "d30-c53": {
+    "en": "Guests are invited to a film **preview**.",
+    "ko": "손님들은 영화 **시사회**에 초대된다.",
+    "tw": "트친들 영화 **preview** 당첨됐는데 같이 갈 분 계신가요?",
+    "cf": "preview 시사회 ↔ review 평론",
+    "st": 5
+  },
+  "d30-c54": {
+    "en": "The singer will **autograph** posters after the show.",
+    "ko": "가수는 공연 후 포스터에 **서명할** 것이다.",
+    "tw": "팬싸 / **autograph** / 사진 / 손편지 / 울컥",
+    "cf": "autograph 서명 ↔ biography 전기",
+    "st": 6
+  },
+  "d30-c55": {
+    "en": "The **composer** wrote a famous opera.",
+    "ko": "그 **작곡가**는 유명한 오페라를 썼다.",
+    "tw": "상상: 클래식 **composer** 이름 줄줄\n현실: 베토벤 다음은 모르겠음",
+    "cf": "composer 작곡가 ↔ composure 침착",
+    "st": 7
+  },
+  "d30-c56": {
+    "en": "The orchestra's **string** section played beautifully.",
+    "ko": "오케스트라의 **현악기** 파트가 아름답게 연주했다.",
+    "tw": "**string** 악기 연주회 (두근두근) 숨소리도 못 냄",
+    "cf": "string 줄 ↔ strain 부담",
+    "st": 8
+  },
+  "d30-c57": {
+    "en": "The actors wore beautiful **costumes**.",
+    "ko": "배우들은 아름다운 **의상**을 입었다.",
+    "tw": "핼러윈 **costume** 준비했는데 사무실에선 나만 코스프레……",
+    "cf": "costume 의상 ↔ custom 관습",
+    "st": 9
+  },
+  "d30-c58": {
+    "en": "Members **are entitled to** free parking.",
+    "ko": "회원은 무료 주차를 **받을 자격이 있다**.",
+    "tw": "와 입사 1년이면 연차 **be entitled to** 래",
+    "st": 10
+  },
+  "d30-c59": {
+    "en": "There will be a 15-minute **intermission**.",
+    "ko": "15분의 **중간 휴식 시간**이 있을 것이다.",
+    "tw": "공연 어땠어?\nㄴ **intermission** 에 화장실 줄이 더 길었음",
+    "st": 11
+  },
+  "d30-c60": {
+    "en": "The dance **troupe** will tour Asia.",
+    "ko": "그 무용 **공연단**은 아시아를 순회할 것이다.",
+    "tw": "동네 **troupe** 공연은 무료 티켓 이벤트가 많으니 SNS 팔로우하면 좋음 ✔️",
+    "cf": "troupe 공연단 ↔ troop 군대",
+    "st": 12
+  },
+  "d30-c61": {
+    "en": "Visit our **virtual** tour of the museum.",
+    "ko": "박물관의 **가상** 투어를 이용해 보세요.",
+    "tw": "오늘 **virtual** 회의에서 카메라는 껐고 정장 상의만 입음",
+    "cf": "virtual 가상의 ↔ virtue 미덕",
+    "st": 1
+  },
+  "d30-c62": {
+    "en": "The concert takes place in the **atrium**.",
+    "ko": "콘서트는 **중앙 홀**에서 열린다.",
+    "tw": "백화점**atrium**에서쇼핑하려고했는데구경만하다옴",
+    "st": 2
+  },
+  "d30-c63": {
+    "en": "The museum shows **an array of** modern art.",
+    "ko": "박물관은 **다양한** 현대 미술을 전시한다.",
+    "tw": "뷔페에 **an array of** 음식이 있었음(접시는 하나뿐)",
+    "st": 3
+  },
+  "d30-c64": {
+    "en": "The school **choir** will sing on Friday.",
+    "ko": "학교 **합창단**은 금요일에 노래한다.",
+    "tw": "저 **choir** 오디션 붙었어요!! 매주 노래해요 ㅎㅎ",
+    "cf": "choir 합창단 ↔ quire 한 첩",
+    "st": 4
+  },
+  "d30-c65": {
+    "en": "The **exhibition** opens on May 1.",
+    "ko": "**전시회**는 5월 1일에 개막한다.",
+    "tw": "트친들 이번 주말 **exhibition** 추천해주세요",
+    "cf": "exhibition 전시 ↔ exhibit 전시품",
+    "st": 5
+  },
+  "d30-c66": {
+    "en": "The **venue** can hold 500 guests.",
+    "ko": "그 **장소**는 500명을 수용할 수 있다.",
+    "tw": "결혼식 **venue** / 주차 / 교통 / 식사 / 체크",
+    "cf": "venue 장소 ↔ avenue 대로",
+    "st": 6
+  },
+  "d30-c67": {
+    "en": "You are **cordially** invited to our opening.",
+    "ko": "개막식에 **정중히** 초대합니다.",
+    "tw": "상상: **cordially** 초대장 받음\n현실: 스팸함에서 발견",
+    "st": 7
+  },
+  "d30-c68": {
+    "en": "A famous **celebrity** attended the gala.",
+    "ko": "한 유명 **인사**가 갈라에 참석했다.",
+    "tw": "길에서 **celebrity** 닮은 사람 보고 (두근) 알고 보니 아님",
+    "cf": "celebrity 유명인 ↔ celebration 축하",
+    "st": 8
+  },
+  "d30-c69": {
+    "en": "The fair benefits a **non-profit** group.",
+    "ko": "박람회는 **비영리** 단체에 도움이 된다.",
+    "tw": "**non-profit** 단체 봉사 신청했는데 토요일 아침이 걱정……",
+    "st": 9
+  },
+  "d30-c70": {
+    "en": "The gallery will **showcase** local artists.",
+    "ko": "갤러리는 지역 예술가들을 **소개할** 것이다.",
+    "tw": "와 졸업 **showcase** 에 내 작품이 걸렸음",
+    "st": 10
+  },
+  "d30-e01": {
+    "en": "The **unit price** is listed on the invoice.",
+    "ko": "**단가**는 청구서에 기재되어 있다.",
+    "tw": "이게 더 싸?\nㄴ **unit price** 로 비교하니 큰 게 더 쌈",
+    "st": 11
+  },
+  "d30-e02": {
+    "en": "Check the **item description** before you buy.",
+    "ko": "구매 전에 **품목 명세**를 확인하세요.",
+    "tw": "온라인 쇼핑은 **item description** 에서 사이즈 표부터 보면 안전함 ✔️",
+    "st": 12
+  },
+  "d30-e03": {
+    "en": "Enter the **drop-off date** on the repair form.",
+    "ko": "수리 양식에 **맡긴 날짜**를 입력하세요.",
+    "tw": "세탁소 **drop-off date** 가 어제인 걸 지금 알았음",
+    "st": 1
+  },
+  "d30-e04": {
+    "en": "Our team will **fix the problem** today.",
+    "ko": "우리 팀이 오늘 **문제를 해결할** 것이다.",
+    "tw": "인터넷끊겼는데전원껐다켜서**fix the problem**했다신기",
+    "st": 2
+  },
+  "d30-e05": {
+    "en": "Please **call for assistance** if you are lost.",
+    "ko": "길을 잃으면 **전화로 도움을 요청하세요**.",
+    "tw": "모르는 건 **call for assistance** 하는 게 맞음(전화하기 무서움)",
+    "st": 3
+  },
+  "d30-e06": {
+    "en": "We will upgrade the **existing facilities**.",
+    "ko": "우리는 **기존 시설**을 개선할 것이다.",
+    "tw": "**existing facilities** 가 새로 깔끔하게 정리됐어요!! 쓰기 편해요 ㅎㅎ",
+    "st": 4
+  },
+  "d30-e07": {
+    "en": "Please give **prompt attention to** this complaint.",
+    "ko": "이 불만 사항에 **즉각적인 관심**을 기울여 주세요.",
+    "tw": "트친들 고객 문의엔 **prompt attention to** 해야겠죠? 몇 시간 안에 답하세요?",
+    "st": 5
+  },
+  "d30-e08": {
+    "en": "The firm is improving **workplace conditions**.",
+    "ko": "회사는 **작업장 환경**을 개선하고 있다.",
+    "tw": "책상 / 의자 / 조명 / **workplace condition** 개선 요청",
+    "st": 6
+  },
+  "d30-e09": {
+    "en": "The project is **on track** for July.",
+    "ko": "프로젝트는 7월에 맞춰 **제대로 진행되고 있다**.",
+    "tw": "상상: 계획이 **on track** 으로 순항\n현실: 월요일부터 어긋남",
+    "st": 7
+  },
+  "d30-e10": {
+    "en": "Please confirm the **estimated date** of arrival.",
+    "ko": "도착 **추정 날짜**를 확인해 주세요.",
+    "tw": "배송 **estimated date** 확인하며 (두근두근) 새로고침 중",
+    "st": 8
+  },
+  "d30-e11": {
+    "en": "The building uses **solar energy** for heating.",
+    "ko": "그 건물은 난방에 **태양열 에너지**를 사용한다.",
+    "tw": "옥상 **solar energy** 패널 소식에 마음이 따뜻해졌는데 우리 집은 빌라……",
+    "st": 9
+  },
+  "d30-e12": {
+    "en": "We installed **water-saving** toilets.",
+    "ko": "우리는 **절수형** 변기를 설치했다.",
+    "tw": "와 **water-saving** 샤워기로 바꿨더니 수도세 줄음",
+    "st": 10
+  },
+  "d30-e13": {
+    "en": "The mayor supports **urban development**.",
+    "ko": "시장은 **도시 개발**을 지지한다.",
+    "tw": "우리 동네 바뀌어? / ㄴ **urban development** 계획 나왔대",
+    "st": 11
+  },
+  "d30-e14": {
+    "en": "Scientists warn about **climate change**.",
+    "ko": "과학자들은 **기후 변화**에 대해 경고한다.",
+    "tw": "**climate change** 걱정되면 텀블러·대중교통부터 실천하면 좋음 ✔️",
+    "st": 12
+  },
+  "d30-e15": {
+    "en": "The **domestic flight** departs at 8 a.m.",
+    "ko": "**국내선**은 오전 8시에 출발한다.",
+    "tw": "**domestic flight** 은 공항 도착 한 시간 전에 가도 충분함",
+    "st": 1
+  },
+  "d30-e16": {
+    "en": "We had a two-hour **stopover** in Dubai.",
+    "ko": "우리는 두바이에서 두 시간 **경유**했다.",
+    "tw": "**stopover**가길어서공항에서라면두그릇먹음",
+    "st": 2
+  },
+  "d30-e17": {
+    "en": "Please place bags in the **overhead compartment**.",
+    "ko": "가방은 **머리 위 짐칸**에 넣어 주세요.",
+    "tw": "**overhead compartment** 에 짐 넣었는데(내리기 전에 까먹을 뻔함)",
+    "st": 3
+  },
+  "d30-e18": {
+    "en": "**Frequent flyers** get free lounge access.",
+    "ko": "**자주 여행하는 고객**은 라운지를 무료로 이용한다.",
+    "tw": "저 **frequent flyer** 포인트로 무료 좌석 업그레이드 됐어요!! 신나요 ✨",
+    "st": 4
+  },
+  "d30-e19": {
+    "en": "Paris has many **tourist attractions**.",
+    "ko": "파리에는 **관광 명소**가 많다.",
+    "tw": "트친들 제주 **tourist attraction** 중 안 가도 되는 곳 있을까요?",
+    "st": 5
+  },
+  "d30-e20": {
+    "en": "The museum is a **must-see** in the city.",
+    "ko": "그 박물관은 도시의 **꼭 봐야 할** 곳이다.",
+    "tw": "파리 / 에펠탑 / 루브르 / **must-see** 리스트",
+    "st": 6
+  },
+  "d30-e21": {
+    "en": "We visited the ancient **ruins** on foot.",
+    "ko": "우리는 고대 **유적**을 걸어서 방문했다.",
+    "tw": "상상: **ruins** 에서 인생샷\n현실: 햇볕에 눈 감음",
+    "st": 7
+  },
+  "d30-e22": {
+    "en": "She received a prize **in recognition of** her work.",
+    "ko": "그녀는 업적**을 인정하여** 상을 받았다.",
+    "tw": "**in recognition of** 성과로 상 받는 날 (두근두근) 무대 계단에서 덜덜",
+    "st": 8
+  },
+  "d30-e23": {
+    "en": "The **seating plan** is posted at the door.",
+    "ko": "**좌석 배치도**는 문에 게시되어 있다.",
+    "tw": "결혼식 **seating plan** 에 내 이름이 없다…… 아 옆 테이블이구나……",
+    "st": 9
+  },
+  "d30-e24": {
+    "en": "The **conclusion** of the movie surprised everyone.",
+    "ko": "영화의 **결말**은 모두를 놀라게 했다.",
+    "tw": "와 드라마 **conclusion** 보고 소리 지름",
+    "st": 10
+  },
+  "d30-e25": {
+    "en": "The **parking attendant** will guide you.",
+    "ko": "**주차 요원**이 안내해 줄 것이다.",
+    "tw": "차 어디에 대? / ㄴ **parking attendant** 분이 안내해주심",
+    "st": 11
+  },
+  "d30-e26": {
+    "en": "The charity accepts **monetary donations**.",
+    "ko": "자선단체는 **금전적 기부**를 받는다.",
+    "tw": "**monetary donation** 은 영수증 챙겨두면 연말정산에 쓸 수 있음 ✔️",
+    "st": 12
+  },
+  "d30-e27": {
+    "en": "The report lists the **pros and cons** of the plan.",
+    "ko": "보고서는 계획의 **장단점**을 나열한다.",
+    "tw": "이직 **pros and cons** 적었더니 장점 1개 단점 7개였음",
+    "st": 1
+  },
+  "d30-e28": {
+    "en": "The insurance covers **breakage** during shipping.",
+    "ko": "보험은 배송 중 **파손**을 보장한다.",
+    "tw": "택배**breakage**로접시가세조각났다",
+    "st": 2
+  },
+  "d30-e29": {
+    "en": "The old bridge may **collapse** soon.",
+    "ko": "낡은 다리가 곧 **붕괴할** 수 있다.",
+    "tw": "아침 내내 괜찮다가 퇴근하니 **collapse** 함(소파로)",
+    "st": 3
+  },
+  "d30-e30": {
+    "en": "Rent covers normal **wear and tear**.",
+    "ko": "임대료는 일반적인 **마모와 손상**을 포함한다.",
+    "tw": "가방 **wear and tear** 보니 3년 쓴 티가 나요!! 정들었어요 ㅎㅎ",
+    "st": 4
+  },
+  "d30-e31": {
+    "en": "Please review the **specifics** of the contract.",
+    "ko": "계약의 **세부 사항**을 검토해 주세요.",
+    "tw": "트친들 계약 전에 **specifics** 는 어디까지 확인해야 하나요?",
+    "st": 5
+  },
+  "d30-e32": {
+    "en": "The new model shows great **adaptability**.",
+    "ko": "새 모델은 뛰어난 **적응성**을 보여준다.",
+    "tw": "신입 조건 / 성실 / **adaptability** / 눈치 / 커피",
+    "cf": "adaptability 적응성 ↔ adoptability 입양 가능성",
+    "st": 6
+  },
+  "d30-e33": {
+    "en": "The plant reduced its **emissions** by 20 percent.",
+    "ko": "공장은 **배출물**을 20% 줄였다.",
+    "tw": "상상: 친환경 차 **emission** 0\n현실: 아직 뚜벅이",
+    "cf": "emission 배출 ↔ omission 누락",
+    "st": 7
+  },
+  "d30-e34": {
+    "en": "Many species face **extinction**.",
+    "ko": "많은 종이 **멸종**에 직면해 있다.",
+    "tw": "다큐 보다가 **extinction** 위기 종 소식에 (울컥)",
+    "cf": "extinction 멸종 ↔ distinction 구별",
+    "st": 8
+  },
+  "d30-e35": {
+    "en": "Water **scarcity** is a growing problem.",
+    "ko": "물 **부족**은 커지는 문제이다.",
+    "tw": "월말 용돈 **scarcity** 에…… 편의점 삼각김밥이 최고 사치……",
+    "cf": "scarcity 부족 ↔ scarce 부족한",
+    "st": 9
+  },
+  "d30-e36": {
+    "en": "The plant can **purify** drinking water.",
+    "ko": "그 시설은 식수를 **정화할** 수 있다.",
+    "tw": "와 정수기 **purify** 필터 교체했더니 물맛 달라짐",
+    "cf": "purify 정화하다 ↔ pure 순수한",
+    "st": 10
+  },
+  "d30-e37": {
+    "en": "The storm **devastated** the coastal town.",
+    "ko": "폭풍은 해안 마을을 **황폐하게 했다**.",
+    "tw": "태풍 소식 봤어?\nㄴ 응 **devastate** 된 마을 기부 링크 공유함",
+    "cf": "devastate 황폐하게 하다 ↔ devote 바치다",
+    "st": 11
+  },
+  "d30-e38": {
+    "en": "The campaign promotes **energy conservation**.",
+    "ko": "캠페인은 **에너지 절약**을 장려한다.",
+    "tw": "**energy conservation** 은 안 쓰는 플러그부터 뽑는 게 쉬움 ✔️",
+    "st": 12
+  },
+  "d30-e39": {
+    "en": "Logging destroys **natural habitats**.",
+    "ko": "벌목은 **자연 서식지**를 파괴한다.",
+    "tw": "**natural habitats** 다큐 봤더니 동물이 이렇게 사는구나 싶어 감동함",
+    "st": 1
+  },
+  "d30-e40": {
+    "en": "The report warns about the **depletion** of oil.",
+    "ko": "보고서는 석유 **고갈**에 대해 경고한다.",
+    "tw": "체력**depletion**상태로퇴근하고눕자마자잠듦",
+    "cf": "depletion 고갈 ↔ deletion 삭제",
+    "st": 2
+  },
+  "d30-e41": {
+    "en": "The **criteria** for selection are clear.",
+    "ko": "선정 **기준**은 명확하다.",
+    "tw": "맛집 고르는 **criteria** 가 있음(줄 길면 안 감)",
+    "cf": "criteria 기준(복수) ↔ criterion 기준(단수)",
+    "st": 3
+  },
+  "d30-e42": {
+    "en": "The panda is an **endangered species**.",
+    "ko": "판다는 **멸종 위기종**이다.",
+    "tw": "저 **endangered species** 관련 책 읽었어요!! 보호 활동도 알아보려구요 🫶",
+    "st": 4
+  },
+  "d30-e43": {
+    "en": "**Contamination** of the river worried residents.",
+    "ko": "강의 **오염**이 주민들을 걱정시켰다.",
+    "tw": "트친들 냉장고 **contamination** 방지 방법 알려주세요",
+    "cf": "contamination 오염 ↔ contemplation 사색",
+    "st": 5
+  },
+  "d30-e44": {
+    "en": "Factories release harmful **pollutants**.",
+    "ko": "공장은 해로운 **오염 물질**을 배출한다.",
+    "tw": "미세먼지 / **pollutant** / 마스크 / 공기청정기 / 오늘도",
+    "cf": "pollutant 오염 물질 ↔ pollution 오염",
+    "st": 6
+  },
+  "d30-e45": {
+    "en": "The country is cutting its use of **fossil fuels**.",
+    "ko": "그 나라는 **화석 연료** 사용을 줄이고 있다.",
+    "tw": "상상: **fossil fuel** 줄이고 자전거 출근\n현실: 5분 늦잠 자고 택시",
+    "st": 7
+  },
+  "d30-e46": {
+    "en": "He enjoyed a short **sojourn** in Italy.",
+    "ko": "그는 이탈리아에서 짧은 **체류**를 즐겼다.",
+    "tw": "제주 **sojourn** 일주일째 (두근두근) 돌아갈 생각 하니 눈물",
+    "st": 8
+  },
+  "d30-e47": {
+    "en": "The film faced **censorship** in some countries.",
+    "ko": "그 영화는 일부 국가에서 **검열**을 받았다.",
+    "tw": "댓글 **censorship** 은 어렵다고 하던데…… 말 조심해야지……",
+    "cf": "censorship 검열 ↔ sensor 감지기",
+    "st": 9
+  },
+  "d30-e48": {
+    "en": "The marketing **tactics** boosted sales.",
+    "ko": "마케팅 **전략**이 매출을 끌어올렸다.",
+    "tw": "와 시험 **tactics** 알려주는 영상 봤는데 핵심 정리 잘함",
+    "cf": "tactics 전술 ↔ strategy 전략",
+    "st": 10
+  },
+  "d30-e49": {
+    "en": "The film's **premiere** will be held in Seoul.",
+    "ko": "영화의 **개봉**은 서울에서 열릴 것이다.",
+    "tw": "영화 언제 나와? / ㄴ 금요일 **premiere**",
+    "cf": "premiere 개봉 ↔ premier 수상",
+    "st": 11
+  },
+  "d30-e50": {
+    "en": "The film is a **sequel to** the 2020 hit.",
+    "ko": "그 영화는 2020년 흥행작**의 속편**이다.",
+    "tw": "**sequel to** 영화는 1편 복습하고 보면 이해가 쉬움 ✔️",
+    "cf": "sequel 속편 ↔ prequel 전편(시간상)",
+    "st": 12
+  }
+}

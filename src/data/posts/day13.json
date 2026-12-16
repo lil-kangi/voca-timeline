@@ -1,0 +1,698 @@
+{
+  "d13-c01": {
+    "en": "Please **reserve** a table for six at seven o'clock.",
+    "ko": "7시에 여섯 명 테이블을 **예약해** 주세요.",
+    "tw": "주말 맛집 4인 자리 **reserve** 함. 이름은 내 이름, 인원은 아직 미정임",
+    "cf": "reserve 예약하다 ↔ preserve 보존하다",
+    "st": 1
+  },
+  "d13-c02": {
+    "en": "Our firm will **partner** with a local supplier.",
+    "ko": "우리 회사는 현지 공급업체와 **협력할** 것이다.",
+    "tw": "스터디**partner**가되어서같이도서관가기로함",
+    "cf": "partner 협력하다 ↔ part 부분",
+    "st": 2
+  },
+  "d13-c03": {
+    "en": "We need to **determine** the cause of the delay.",
+    "ko": "우리는 지연의 원인을 **알아내야** 한다.",
+    "tw": "오늘 점심 메뉴를 **determine** 했음 (내일은 또 모름)",
+    "cf": "determine 결정하다 ↔ terminate 끝내다",
+    "st": 3
+  },
+  "d13-c04": {
+    "en": "The auditor will **examine** the company's accounts.",
+    "ko": "감사관이 회사 장부를 **검토할** 것이다.",
+    "tw": "계약서 꼼꼼히 **examine** 했어요!! 오타 한 개 찾았어요 ✨",
+    "cf": "examine 검토하다 ↔ exam 시험",
+    "st": 4
+  },
+  "d13-c05": {
+    "en": "She can **handle** customer complaints calmly.",
+    "ko": "그녀는 고객 불만을 침착하게 **처리할** 수 있다.",
+    "tw": "트친들 새벽에 갑자기 오는 업무 메일 **handle** 어떻게 하세요?",
+    "cf": "handle 처리하다 ↔ handel 헨델",
+    "st": 5
+  },
+  "d13-c06": {
+    "en": "He will **coordinate** the whole conference schedule.",
+    "ko": "그는 컨퍼런스 전체 일정을 **조정할** 것이다.",
+    "tw": "친구 일정 / 우리 일정 / 모두 **coordinate** / 결국 불발",
+    "cf": "coordinate 조정하다 ↔ cooperate 협력하다",
+    "st": 6
+  },
+  "d13-c07": {
+    "en": "The company must **maintain** high safety standards.",
+    "ko": "회사는 높은 안전 기준을 **유지해야** 한다.",
+    "tw": "상상: 새해 운동 루틴 **maintain** / 현실: 사흘 만에 종료",
+    "cf": "maintain 유지하다 ↔ obtain 얻다",
+    "st": 7
+  },
+  "d13-c08": {
+    "en": "Please **ensure** that all doors are locked.",
+    "ko": "모든 문이 잠겨 있는지 **확실히** 해 주세요.",
+    "tw": "마감 전에 파일 저장했는지 **ensure** 하려고 세 번 클릭 (딸깍딸깍)",
+    "cf": "ensure 확실히 하다 ↔ insure 보험 들다",
+    "st": 8
+  },
+  "d13-c09": {
+    "en": "Drivers should **avoid** the downtown area at noon.",
+    "ko": "운전자는 정오에 시내를 **피해야** 한다.",
+    "tw": "엘리베이터에서 아는 사람 **avoid** 하려고 계단 탔다……",
+    "cf": "avoid 피하다 ↔ void 무효의",
+    "st": 9
+  },
+  "d13-c10": {
+    "en": "The committee **consists** of seven members.",
+    "ko": "위원회는 일곱 명의 위원으로 **구성된다**.",
+    "tw": "헐 내 점심이 라면이랑 김밥으로만 **consist** 돼 있음 와",
+    "cf": "consist 이루어지다 ↔ insist 주장하다",
+    "st": 10
+  },
+  "d13-c11": {
+    "en": "New staff must **follow** the safety procedures.",
+    "ko": "신입 직원은 안전 절차를 **따라야** 한다.",
+    "tw": "순서대로 **follow** 하면 되죠?\nㄴ 설명서 두 번째 장부터 읽음",
+    "cf": "follow 따르다 ↔ fellow 동료",
+    "st": 11
+  },
+  "d13-c12": {
+    "en": "The city will **enforce** the new parking rules.",
+    "ko": "시는 새로운 주차 규정을 **시행할** 것이다.",
+    "tw": "집에서 규칙 **enforce** 하려면 벌금 통이 효과 있음 ✔️",
+    "cf": "enforce 시행하다 ↔ reinforce 강화하다",
+    "st": 12
+  },
+  "d13-c13": {
+    "en": "The firm was **established** in 1995.",
+    "ko": "그 회사는 1995년에 **설립되었다**.",
+    "tw": "동네 독서 모임을 **establish** 함. 회원은 나와 친구 둘임",
+    "cf": "establish 설립하다 ↔ stabilize 안정시키다",
+    "st": 1
+  },
+  "d13-c14": {
+    "en": "Please **refrain** from using phones during the meeting.",
+    "ko": "회의 중에는 휴대폰 사용을 **삼가** 주세요.",
+    "tw": "야식**refrain**하겠다는다짐은밤10시에끝남",
+    "cf": "refrain 삼가다 ↔ restrain 억제하다",
+    "st": 2
+  },
+  "d13-c15": {
+    "en": "Heavy rain **caused** delays at the airport.",
+    "ko": "폭우가 공항에서 지연을 **일으켰다**.",
+    "tw": "회의 지각을 **cause** 한 건 알람이 아니라 내 의지 (약함)임",
+    "cf": "cause 일으키다 ↔ because 때문에",
+    "st": 3
+  },
+  "d13-c16": {
+    "en": "You can **enroll** in the course online.",
+    "ko": "온라인으로 강좌에 **등록할** 수 있다.",
+    "tw": "저 드디어 요가 학원 **enroll** 했어요!!! 첫 수업은 내일이에요 🧘",
+    "cf": "enroll 등록하다 ↔ enrol 영국식 철자",
+    "st": 4
+  },
+  "d13-c17": {
+    "en": "Police will **investigate** the cause of the fire.",
+    "ko": "경찰이 화재 원인을 **조사할** 것이다.",
+    "tw": "트친들 냉장고 속 정체불명 반찬 **investigate** 해도 되겠죠?",
+    "cf": "investigate 조사하다 ↔ instigate 부추기다",
+    "st": 5
+  },
+  "d13-c18": {
+    "en": "The CEO plans to **resign** next month.",
+    "ko": "CEO는 다음 달 **사임할** 계획이다.",
+    "tw": "퇴사 편지 / 썼다 지움 / 썼다 지움 / **resign** 버튼 앞",
+    "cf": "resign 사임하다 ↔ re-sign 재서명하다",
+    "st": 6
+  },
+  "d13-c19": {
+    "en": "The error **occurred** during the system update.",
+    "ko": "오류는 시스템 업데이트 중에 **발생했다**.",
+    "tw": "상상: 아무 일도 안 **occur** / 현실: 출근길에 우산 날아감",
+    "cf": "occur 발생하다 ↔ recur 재발하다",
+    "st": 7
+  },
+  "d13-c20": {
+    "en": "Ms. Kim will **succeed** Mr. Park as director.",
+    "ko": "김 씨가 박 씨의 뒤를 이어 이사가 **될** 것이다.",
+    "tw": "오늘 면접 **succeed** 하길 기도 중 (두근두근)",
+    "cf": "succeed 뒤를 잇다 ↔ proceed 진행하다",
+    "st": 8
+  },
+  "d13-c21": {
+    "en": "She will **assume** the role of project leader.",
+    "ko": "그녀는 프로젝트 리더 역할을 **떠맡을** 것이다.",
+    "tw": "내 책임인 줄 **assume** 하고 야근했는데 아니었음……",
+    "cf": "assume 떠맡다 ↔ presume 추정하다",
+    "st": 9
+  },
+  "d13-c22": {
+    "en": "A new competitor has **emerged** in the market.",
+    "ko": "시장에 새로운 경쟁자가 **떠올랐다**.",
+    "tw": "헐 숨어 있던 내 양말이 침대 밑에서 **emerge** 했다 와",
+    "cf": "emerge 나타나다 ↔ merge 합병하다",
+    "st": 10
+  },
+  "d13-c23": {
+    "en": "All drivers must **observe** the speed limit.",
+    "ko": "모든 운전자는 제한 속도를 **지켜야** 한다.",
+    "tw": "고양이 하루 종일 **observe** 하면?\nㄴ 자고 먹고 또 잠",
+    "cf": "observe 준수하다 ↔ absorb 흡수하다",
+    "st": 11
+  },
+  "d13-c24": {
+    "en": "Do not **expose** the product to direct sunlight.",
+    "ko": "제품을 직사광선에 **노출시키지** 마세요.",
+    "tw": "사진은 햇빛에 오래 **expose** 하면 색이 바램 ✔️ 앨범은 그늘에",
+    "cf": "expose 노출시키다 ↔ expel 추방하다",
+    "st": 12
+  },
+  "d13-c25": {
+    "en": "The new rule **restricts** access to the lab.",
+    "ko": "새 규정은 연구실 출입을 **제한한다**.",
+    "tw": "다이어트 중이라 야식을 **restrict** 함. 냉장고 문만 열었다 닫음",
+    "cf": "restrict 제한하다 ↔ restore 복원하다",
+    "st": 1
+  },
+  "d13-c26": {
+    "en": "We hope to **finalize** the deal by Friday.",
+    "ko": "우리는 금요일까지 거래를 **마무리하기를** 바란다.",
+    "tw": "보고서**finalize**했는데오타발견함이게맞나",
+    "cf": "finalize 마무리하다 ↔ finalist 결승 진출자",
+    "st": 2
+  },
+  "d13-c27": {
+    "en": "He **argued** that the budget was too small.",
+    "ko": "그는 예산이 너무 적다고 **주장했다**.",
+    "tw": "치킨 vs 피자를 두고 **argue** 함 (결국 둘 다 먹음)",
+    "cf": "argue 주장하다 ↔ arouse 불러일으키다",
+    "st": 3
+  },
+  "d13-c28": {
+    "en": "Please **forward** the email to the sales team.",
+    "ko": "그 이메일을 영업팀에 **전달해** 주세요.",
+    "tw": "받은 메일 **forward** 했어요!! 근데 참조를 빼먹었어요 ㅠㅠ",
+    "cf": "forward 전달하다 ↔ foreword 머리말",
+    "st": 4
+  },
+  "d13-c29": {
+    "en": "**Insert** the card into the reader to pay.",
+    "ko": "결제하려면 카드를 리더기에 **꽂으세요**.",
+    "tw": "트친들 USB 꽂을 때 항상 반대로 **insert** 하는 거 저만 그런가요?",
+    "cf": "insert 끼워 넣다 ↔ inset 삽입물",
+    "st": 5
+  },
+  "d13-c30": {
+    "en": "Analysts **speculate** that prices will rise next year.",
+    "ko": "분석가들은 내년에 가격이 오를 것이라고 **추측한다**.",
+    "tw": "합격 발표 날 / 불안 / 혼자 소설 쓰기 / **speculate** / 새로고침",
+    "cf": "speculate 추측하다 ↔ spectate 관람하다",
+    "st": 6
+  },
+  "d13-c31": {
+    "en": "You must pass a test to **qualify** for the job.",
+    "ko": "그 일에 **자격을 얻으려면** 시험을 통과해야 한다.",
+    "tw": "상상: 서류 합격에 **qualify** / 현실: 사진 파일 크기가 너무 큼",
+    "cf": "qualify 자격을 얻다 ↔ quantify 수량화하다",
+    "st": 7
+  },
+  "d13-c32": {
+    "en": "Online sales have **surpassed** in-store sales.",
+    "ko": "온라인 판매가 매장 판매를 **넘어섰다**.",
+    "tw": "만보 걷기 **surpass** 했다 (헥헥) 이제 앉을래",
+    "cf": "surpass 넘어서다 ↔ bypass 우회하다",
+    "st": 8
+  },
+  "d13-c33": {
+    "en": "Loud noise can **interfere** with your work.",
+    "ko": "시끄러운 소음은 업무를 **방해할** 수 있다.",
+    "tw": "집중하려는데 옆자리 대화가 **interfere** 함…… 이어폰은 방전",
+    "cf": "interfere 방해하다 ↔ interview 면접",
+    "st": 9
+  },
+  "d13-c34": {
+    "en": "Please **refer** to the manual for details.",
+    "ko": "자세한 내용은 설명서를 **참조하세요**.",
+    "tw": "헐 회의에서 내 이름이 **refer** 됐다 와 갑자기 심장",
+    "cf": "refer 참조하다 ↔ defer 연기하다",
+    "st": 10
+  },
+  "d13-c35": {
+    "en": "We **strive** to provide the best service.",
+    "ko": "우리는 최고의 서비스를 제공하기 위해 **노력한다**.",
+    "tw": "오늘도 칼퇴 **strive** 하는 중?\nㄴ 퇴근 5분 전 회의 호출",
+    "cf": "strive 노력하다 ↔ stride 성큼 걷다",
+    "st": 11
+  },
+  "d13-c36": {
+    "en": "Do not **disregard** the safety warnings.",
+    "ko": "안전 경고를 **무시하지** 마세요.",
+    "tw": "경고 알림 **disregard** 하면 나중에 후회함 ✔️ 업데이트 바로 하기",
+    "cf": "disregard 무시하다 ↔ regard 여기다",
+    "st": 12
+  },
+  "d13-c37": {
+    "en": "Some shareholders **objected** to the plan.",
+    "ko": "일부 주주들이 그 계획에 **반대했다**.",
+    "tw": "회식 2차에 **object** 했더니 의외로 다들 동의함. 칼퇴 성공",
+    "cf": "object 반대하다 ↔ abject 비참한",
+    "st": 1
+  },
+  "d13-c38": {
+    "en": "Please **summarize** the meeting in three lines.",
+    "ko": "회의 내용을 세 줄로 **요약해** 주세요.",
+    "tw": "3시간회의를한줄로**summarize**하면다음주에또회의",
+    "cf": "summarize 요약하다 ↔ summon 소환하다",
+    "st": 2
+  },
+  "d13-c39": {
+    "en": "The bank agreed to **waive** the late fee.",
+    "ko": "은행은 연체료를 **면제하기로** 했다.",
+    "tw": "연체료를 **waive** 해줬다 (고마워요, 도서관 사서님)",
+    "cf": "waive 포기하다 ↔ wave 파도",
+    "st": 3
+  },
+  "d13-c40": {
+    "en": "The firm will **overhaul** its computer systems.",
+    "ko": "회사는 컴퓨터 시스템을 **전면 점검할** 것이다.",
+    "tw": "저 이번 주말에 책상 서랍 싹 **overhaul** 했어요!!! 속이 시원해요 😇",
+    "cf": "overhaul 점검하다 ↔ overlook 간과하다",
+    "st": 4
+  },
+  "d13-c41": {
+    "en": "New software will **facilitate** online payments.",
+    "ko": "새 소프트웨어는 온라인 결제를 **가능하게** 할 것이다.",
+    "tw": "트친들 팀 회의 **facilitate** 맡았는데 진행 팁 있나요?",
+    "cf": "facilitate 촉진하다 ↔ facility 시설",
+    "st": 5
+  },
+  "d13-c42": {
+    "en": "The investment **yielded** a high return.",
+    "ko": "그 투자는 높은 수익을 **냈다**.",
+    "tw": "텃밭 / 상추 / 방울토마토 / 한 알 / **yield** 겨우 이 정도",
+    "cf": "yield 산출하다 ↔ yell 소리치다",
+    "st": 6
+  },
+  "d13-c43": {
+    "en": "After the holiday, many workers **revert** to old habits.",
+    "ko": "휴일 후 많은 직원이 옛 습관으로 **돌아간다**.",
+    "tw": "상상: 새 습관 정착 / 현실: 일주일 뒤 원래대로 **revert**",
+    "cf": "revert 되돌아가다 ↔ reverse 뒤바꾸다",
+    "st": 7
+  },
+  "d13-c44": {
+    "en": "He had to **relinquish** control of the company.",
+    "ko": "그는 회사 경영권을 **넘겨야** 했다.",
+    "tw": "동생이 리모컨 **relinquish** 하라고 눈빛 쏨 (째릿)",
+    "cf": "relinquish 포기하다 ↔ relish 즐기다",
+    "st": 8
+  },
+  "d13-c45": {
+    "en": "Many small shops **rely** on seasonal customers.",
+    "ko": "많은 소규모 상점은 계절 손님에게 **의존한다**.",
+    "tw": "큰일 앞에서는 결국 엄마한테 **rely** 하게 되네…… 효도해야지……",
+    "cf": "rely 의존하다 ↔ reply 답장하다",
+    "st": 9
+  },
+  "d13-c46": {
+    "en": "Please **affix** your signature to the contract.",
+    "ko": "계약서에 서명을 **붙여** 주세요.",
+    "tw": "헐 우표 **affix** 하는 거 깜빡해서 편지가 돌아옴 와",
+    "cf": "affix 붙이다 ↔ prefix 접두사",
+    "st": 10
+  },
+  "d13-c47": {
+    "en": "The company plans to **integrate** the two systems.",
+    "ko": "회사는 두 시스템을 **통합할** 계획이다.",
+    "tw": "앱 세 개 **integrate** 해서 쓰면 편함?\nㄴ 설정만 두 시간 걸림",
+    "cf": "integrate 통합하다 ↔ interrogate 심문하다",
+    "st": 11
+  },
+  "d13-c48": {
+    "en": "The partnership will **solidify** our market position.",
+    "ko": "그 제휴는 우리의 시장 지위를 **굳힐** 것이다.",
+    "tw": "공부 내용을 **solidify** 하려면 직접 설명해 보기 ✔️",
+    "cf": "solidify 굳히다 ↔ solitary 고독한",
+    "st": 12
+  },
+  "d13-c49": {
+    "en": "The contract **encompasses** all labor and materials.",
+    "ko": "계약에는 모든 인건비와 자재가 **포함된다**.",
+    "tw": "이번 프로젝트가 기획부터 배포까지 다 **encompass** 함. 나는 한 명임",
+    "cf": "encompass 포함하다 ↔ compass 나침반",
+    "st": 1
+  },
+  "d13-c50": {
+    "en": "The city will **institute** a new recycling program.",
+    "ko": "시는 새로운 재활용 제도를 **마련할** 것이다.",
+    "tw": "우리팀에서새규칙**institute**했는데첫날부터안지켜짐",
+    "cf": "institute 마련하다 ↔ institution 기관",
+    "st": 2
+  },
+  "d13-c51": {
+    "en": "Please **discard** all expired products.",
+    "ko": "유통기한이 지난 제품은 모두 **폐기해** 주세요.",
+    "tw": "유통기한 지난 소스들을 **discard** 함 (이사 전 대청소임)",
+    "cf": "discard 버리다 ↔ discord 불화",
+    "st": 3
+  },
+  "d13-c52": {
+    "en": "The firm will **introduce** a new pricing system.",
+    "ko": "회사는 새로운 가격 체계를 **도입할** 것이다.",
+    "tw": "새로 들어온 신입한테 우리 팀 맛집을 **introduce** 해줬어요!! ✨",
+    "cf": "introduce 도입하다 ↔ induce 유도하다",
+    "st": 4
+  },
+  "d13-e01": {
+    "en": "He **tied** the boxes with strong rope.",
+    "ko": "그는 상자를 튼튼한 줄로 **묶었다**.",
+    "tw": "트친들 운동화 끈 **tie** 하는 법 하나만 아시는 분? 맨날 풀려요",
+    "cf": "tie 묶다 ↔ tide 조수",
+    "st": 5
+  },
+  "d13-e02": {
+    "en": "Members will **elect** a new chairperson on Friday.",
+    "ko": "회원들은 금요일에 새 의장을 **선출할** 것이다.",
+    "tw": "동아리 / 회장 **elect** / 투표 / 나 불출마 / 당선",
+    "cf": "elect 선출하다 ↔ select 선택하다",
+    "st": 6
+  },
+  "d13-e03": {
+    "en": "Bad reviews can **weaken** a brand's image.",
+    "ko": "나쁜 후기는 브랜드 이미지를 **약화시킬** 수 있다.",
+    "tw": "상상: 근육 안 **weaken** / 현실: 한 달 쉬었더니 팔이 젤리",
+    "cf": "weaken 약화시키다 ↔ weakness 약점",
+    "st": 7
+  },
+  "d13-e04": {
+    "en": "Please **refill** the printer with paper.",
+    "ko": "프린터에 종이를 **다시 채워** 주세요.",
+    "tw": "텀블러 **refill** 하는 중 (쪼르륵) 오늘 물 2리터 도전",
+    "cf": "refill 다시 채우다 ↔ refund 환불하다",
+    "st": 8
+  },
+  "d13-e05": {
+    "en": "The manager tried to **make clear** the new policy to everyone.",
+    "ko": "매니저는 정책을 모두에게 **명료하게 하려** 애썼다.",
+    "tw": "의견 차이는 일찍 **make clear** 했어야 했는데…… 이미 늦음",
+    "st": 9
+  },
+  "d13-e06": {
+    "en": "Guests must **vacate** their rooms by noon.",
+    "ko": "투숙객은 정오까지 객실을 **비워야** 한다.",
+    "tw": "헐 월말까지 방 **vacate** 해야 하는데 짐이 산더미 와",
+    "cf": "vacate 비우다 ↔ vacation 휴가",
+    "st": 10
+  },
+  "d13-e07": {
+    "en": "Only half of the staff **showed up** for the meeting.",
+    "ko": "직원의 절반만 회의에 **나타났다**.",
+    "tw": "약속 시간에 **show up** 했어?\nㄴ 아니 아직 지하철 안임",
+    "st": 11
+  },
+  "d13-e08": {
+    "en": "The supplier **failed to** deliver the goods on time.",
+    "ko": "공급업체는 제때 물건을 배달**하지 못했다**.",
+    "tw": "알람 **fail to** 안 하려면 폰 멀리 두기 ✔️ 일어나서 꺼야 하게",
+    "st": 12
+  },
+  "d13-e09": {
+    "en": "The investigation **uncovered** a major fraud.",
+    "ko": "조사로 대형 사기가 **폭로되었다**.",
+    "tw": "친구가 비밀을 **uncover** 함. 내가 제일 먼저 웃음",
+    "cf": "uncover 폭로하다 ↔ discover 발견하다",
+    "st": 1
+  },
+  "d13-e10": {
+    "en": "You can **try out** the product for free.",
+    "ko": "제품을 무료로 **써 볼** 수 있다.",
+    "tw": "새로나온앱**try out**하는중일단무료체험부터",
+    "st": 2
+  },
+  "d13-e11": {
+    "en": "The manager **warned** staff about the new scam.",
+    "ko": "매니저는 직원들에게 새로운 사기에 대해 **경고했다**.",
+    "tw": "엄마가 장마라고 우산 챙기라고 **warn** 했는데 (안 챙김) 비 옴",
+    "cf": "warn 경고하다 ↔ warm 따뜻한",
+    "st": 3
+  },
+  "d13-e12": {
+    "en": "She **finished** the report before the deadline.",
+    "ko": "그녀는 마감 전에 보고서를 **끝냈다**.",
+    "tw": "저 드디어 논문 **finish** 했어요!!! 이제 자도 되나요?? 🙏",
+    "cf": "finish 끝내다 ↔ finishing 마무리",
+    "st": 4
+  },
+  "d13-e13": {
+    "en": "We will **do our best** to meet your needs.",
+    "ko": "고객님의 요구를 맞추기 위해 **최선을 다하겠습니다**.",
+    "tw": "트친들 시험 전날 **do one's best** 하려면 몇 시에 자는 게 좋아요?",
+    "st": 5
+  },
+  "d13-e14": {
+    "en": "All employees must **obey** the company rules.",
+    "ko": "모든 직원은 회사 규칙을 **따라야** 한다.",
+    "tw": "알람 / 스누즈 / 알람 / 스누즈 / **obey** 못 하는 나",
+    "cf": "obey 복종하다 ↔ obvious 명백한",
+    "st": 6
+  },
+  "d13-e15": {
+    "en": "This memo **has nothing to do with** payroll.",
+    "ko": "이 메모는 급여와 **관련이 없다**.",
+    "tw": "상상: 이 일은 나랑 **have nothing to do with** / 현실: 내 담당 업무",
+    "st": 7
+  },
+  "d13-e16": {
+    "en": "The delay **has something to do with** the weather.",
+    "ko": "지연은 날씨와 **관련이 있다**.",
+    "tw": "보일러 소리가 어제 내가 만진 거랑 **have something to do with** 일까 (덜덜)",
+    "st": 8
+  },
+  "d13-e17": {
+    "en": "She can **translate** technical terms into plain language.",
+    "ko": "그녀는 전문 용어를 쉬운 말로 **풀어 설명할** 수 있다.",
+    "tw": "해외 메일을 기계한테 맡겨 **translate** 했더니 이상한 문장만 나옴……",
+    "cf": "translate 번역하다 ↔ transfer 이전하다",
+    "st": 9
+  },
+  "d13-e18": {
+    "en": "Ms. Lee will **take charge of** the new project.",
+    "ko": "이 씨가 새 프로젝트를 **담당할** 것이다.",
+    "tw": "헐 내가 이번 행사 **take charge of** 하게 됐다 와",
+    "st": 10
+  },
+  "d13-e19": {
+    "en": "The new app will **enable** users to book online.",
+    "ko": "새 앱은 사용자가 온라인으로 예약**할 수 있게** 해줄 것이다.",
+    "tw": "새 앱이 퇴근을 **enable** 해줘?\nㄴ 아니 일을 더 시킴 ㅋㅋ",
+    "cf": "enable 가능하게 하다 ↔ unable ~할 수 없는",
+    "st": 11
+  },
+  "d13-e20": {
+    "en": "Heavy traffic **hindered** the delivery trucks.",
+    "ko": "교통 체증이 배달 트럭을 **방해했다**.",
+    "tw": "집중에 **hinder** 되는 건 폰 알림부터 끄기 ✔️",
+    "cf": "hinder 방해하다 ↔ hint 암시",
+    "st": 12
+  },
+  "d13-e21": {
+    "en": "She **composed** a formal letter to the client.",
+    "ko": "그녀는 고객에게 보낼 공식 서한을 **작성했다**.",
+    "tw": "생일 축하 문자 **compose** 하는데 한 시간 걸림. 이모지만 고름",
+    "cf": "compose 작성하다 ↔ compost 퇴비",
+    "st": 1
+  },
+  "d13-e22": {
+    "en": "The team will **look into** the customer complaint.",
+    "ko": "팀이 고객 불만을 **조사할** 것이다.",
+    "tw": "알바비입금안된거**look into**해달라고사장님께문자함",
+    "st": 2
+  },
+  "d13-e23": {
+    "en": "Never **underestimate** the importance of teamwork.",
+    "ko": "팀워크의 중요성을 결코 **과소평가하지** 마세요.",
+    "tw": "월요일의 힘을 **underestimate** 했음 (어제의 나 반성해)",
+    "cf": "underestimate 과소평가하다 ↔ overestimate 과대평가하다",
+    "st": 3
+  },
+  "d13-e24": {
+    "en": "The customer plans to **sue** the company.",
+    "ko": "그 고객은 회사를 **고소할** 계획이다.",
+    "tw": "환불 안 해주면 **sue** 할 거예요!! 라고 쓰다 지웠어요 ㅎㅎ",
+    "cf": "sue 고소하다 ↔ suit 정장",
+    "st": 4
+  },
+  "d13-e25": {
+    "en": "A technician will **service** the elevator tomorrow.",
+    "ko": "기술자가 내일 엘리베이터를 **수리할** 것이다.",
+    "tw": "트친들 세탁기 **service** 맡기려는데 비용 보통 얼마인가요?",
+    "st": 5
+  },
+  "d13-e26": {
+    "en": "Our rivals are **outpacing** us in sales.",
+    "ko": "경쟁사들이 매출에서 우리를 **앞지르고** 있다.",
+    "tw": "월세 / 전기세 / 물가 / 월급 / **outpace** 당하는 중",
+    "st": 6
+  },
+  "d13-e27": {
+    "en": "All products must **conform to** safety standards.",
+    "ko": "모든 제품은 안전 기준을 **충족해야** 한다.",
+    "tw": "상상: 사내 복장 규정에 **conform to** / 현실: 후드티 입고 출근",
+    "st": 7
+  },
+  "d13-e28": {
+    "en": "He **meditated** a plan to expand the business.",
+    "ko": "그는 사업을 확장할 계획을 **꾀했다**.",
+    "tw": "아침에 5분 **meditate** 하려고 앉았는데 졸음 (꾸벅)",
+    "cf": "meditate 꾀하다/명상하다 ↔ mediate 중재하다",
+    "st": 8
+  },
+  "d13-e29": {
+    "en": "The shelf is **propped** against the wall.",
+    "ko": "선반은 벽에 **기대어** 있다.",
+    "tw": "책 더미로 노트북 **prop** 해서 쓰는 중…… 목은 이미 포기",
+    "cf": "prop 지지하다 ↔ drop 떨어뜨리다",
+    "st": 9
+  },
+  "d13-e30": {
+    "en": "Shareholders can **exercise their right** to vote.",
+    "ko": "주주들은 투표할 **권리를 행사할** 수 있다.",
+    "tw": "헐 연차 **exercise one's right** 하려는데 눈치 보임 와",
+    "st": 10
+  },
+  "d13-e31": {
+    "en": "The company will **break ground** on the new plant in May.",
+    "ko": "회사는 5월에 새 공장 **착공할** 것이다.",
+    "tw": "새 카페 공사 **break ground** 했대?\nㄴ 이번엔 진짜 열리나 봄",
+    "st": 11
+  },
+  "d13-e32": {
+    "en": "The storm **threatens** to delay all flights.",
+    "ko": "폭풍이 모든 항공편을 지연시킬 듯 **위협하고** 있다.",
+    "tw": "먹구름이 **threaten** 하는 날엔 접이식 우산 챙기기 ✔️",
+    "cf": "threaten 위협하다 ↔ thread 실",
+    "st": 12
+  },
+  "d13-e33": {
+    "en": "The company will **restructure** its sales department.",
+    "ko": "회사는 영업 부서를 **구조조정할** 것이다.",
+    "tw": "회사가 팀을 **restructure** 한대. 내 자리는 아직 안 정해짐",
+    "cf": "restructure 재구성하다 ↔ structure 구조",
+    "st": 1
+  },
+  "d13-e34": {
+    "en": "The two firms plan to **consolidate** their operations.",
+    "ko": "두 회사는 사업을 **통합할** 계획이다.",
+    "tw": "흩어져있던구독서비스**consolidate**하니통장이숨쉼",
+    "cf": "consolidate 통합하다 ↔ console 위로하다",
+    "st": 2
+  },
+  "d13-e35": {
+    "en": "Many employees **dwell** in the suburbs.",
+    "ko": "많은 직원이 교외에 **거주한다**.",
+    "tw": "나는 지금 반지하에 **dwell** 중 (습기와 동거함)",
+    "cf": "dwell 살다 ↔ dwarf 난쟁이",
+    "st": 3
+  },
+  "d13-e36": {
+    "en": "He refused to **succumb to** pressure.",
+    "ko": "그는 압력에 **굴복하기를** 거부했다.",
+    "tw": "저 오늘도 야식 유혹에 **succumb to** 했어요 ㅠㅠ 치킨 맛있었어요",
+    "st": 4
+  },
+  "d13-e37": {
+    "en": "Her success **exemplifies** the value of hard work.",
+    "ko": "그녀의 성공은 노력의 가치를 **예증한다**.",
+    "tw": "트친들 닮고 싶은 팀장님 태도를 **exemplify** 하면 뭐가 있을까요?",
+    "cf": "exemplify 예증하다 ↔ example 예",
+    "st": 5
+  },
+  "d13-e38": {
+    "en": "The magician **captivated** the entire audience.",
+    "ko": "마술사는 청중 전체를 **사로잡았다**.",
+    "tw": "새 노래 / 첫 소절 / 무한 반복 / **captivate** 당한 일주일",
+    "cf": "captivate 사로잡다 ↔ captive 포로",
+    "st": 6
+  },
+  "d13-e39": {
+    "en": "He was fired for **fabricating** sales figures.",
+    "ko": "그는 매출 수치를 **조작해서** 해고되었다.",
+    "tw": "상상: 변명 완벽 **fabricate** / 현실: 말하다 꼬임",
+    "cf": "fabricate 날조하다 ↔ fabric 직물",
+    "st": 7
+  },
+  "d13-e40": {
+    "en": "Stress can **impair** your ability to concentrate.",
+    "ko": "스트레스는 집중력을 **손상시킬** 수 있다.",
+    "tw": "밤샘 때문에 집중력이 **impair** 됨 (멍하니)",
+    "cf": "impair 손상시키다 ↔ repair 수리하다",
+    "st": 8
+  },
+  "d13-e41": {
+    "en": "The new law will **come into effect** on January 1.",
+    "ko": "새 법은 1월 1일부터 **효력이 발생한다**.",
+    "tw": "새 규정이 내일부터 **come into effect** 라는데 아직 읽지도 못함……",
+    "st": 9
+  },
+  "d13-e42": {
+    "en": "The speaker had to **improvise** when the slides failed.",
+    "ko": "슬라이드가 먹통이 되자 연사는 **즉흥적으로** 해야 했다.",
+    "tw": "헐 발표 자료 날아가서 **improvise** 했는데 박수 받음 와",
+    "cf": "improvise 즉흥으로 하다 ↔ improve 개선하다",
+    "st": 10
+  },
+  "d13-e43": {
+    "en": "Guests **strewed** flower petals along the aisle.",
+    "ko": "하객들은 복도를 따라 꽃잎을 **뿌렸다**.",
+    "tw": "방 바닥에 옷 **strew** 했어?\nㄴ 입었던 순서대로임",
+    "cf": "strew 뿌리다 ↔ strewn 흩어진",
+    "st": 11
+  },
+  "d13-e44": {
+    "en": "Strong demand will **propel** the company's growth.",
+    "ko": "강한 수요가 회사의 성장을 **추진할** 것이다.",
+    "tw": "아침 커피는 하루를 **propel** 하는 연료 ✔️ 적당히만",
+    "cf": "propel 추진하다 ↔ repel 물리치다",
+    "st": 12
+  },
+  "d13-e45": {
+    "en": "The new CEO will **steer** the firm through the crisis.",
+    "ko": "새 CEO가 위기를 거쳐 회사를 **이끌** 것이다.",
+    "tw": "차 핸들 **steer** 하다가 주차장 기둥이랑 인사할 뻔함",
+    "cf": "steer 조종하다 ↔ stir 젓다",
+    "st": 1
+  },
+  "d13-e46": {
+    "en": "The report **sets forth** the main objectives.",
+    "ko": "보고서는 주요 목표를 **제시한다**.",
+    "tw": "아침6시에**set forth**했는데도지각한건왜일까",
+    "st": 2
+  },
+  "d13-e47": {
+    "en": "The company will **demolish** the old warehouse.",
+    "ko": "회사는 낡은 창고를 **허물** 것이다.",
+    "tw": "옆 건물 **demolish** 하는 소리에 깼음 (아침 7시)",
+    "cf": "demolish 파괴하다 ↔ diminish 줄이다",
+    "st": 3
+  },
+  "d13-e48": {
+    "en": "The project was **put on hold** due to budget cuts.",
+    "ko": "예산 삭감으로 프로젝트가 **보류되었다**.",
+    "tw": "퇴근 후 계획은 일단 **put on hold** 예요!! 야근이 먼저예요 ㅠㅠ",
+    "st": 4
+  },
+  "d13-e49": {
+    "en": "The architect **envisions** a green office building.",
+    "ko": "건축가는 친환경 사무실 건물을 **구상한다**.",
+    "tw": "트친들 5년 뒤 내 모습 **envision** 해본 적 있어요? 저는 안 그려져요",
+    "cf": "envision 구상하다 ↔ envy 부러워하다",
+    "st": 5
+  },
+  "d13-e50": {
+    "en": "Our sales **lag** behind those of our rivals.",
+    "ko": "우리 매출은 경쟁사에 **뒤처져** 있다.",
+    "tw": "와이파이 / 화면 / **lag** / 게임 / 접속 끊김",
+    "cf": "lag 뒤처지다 ↔ leg 다리",
+    "st": 6
+  }
+}

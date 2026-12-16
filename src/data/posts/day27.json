@@ -1,0 +1,830 @@
+{
+  "d27-c01": {
+    "en": "Please check the **dimensions** of the desk before ordering.",
+    "ko": "주문 전에 책상의 **치수**를 확인해 주세요.",
+    "tw": "가구 **dimensions** 안 재고 샀다가 문 앞에서 막힘 자취생 눈물임",
+    "st": 1
+  },
+  "d27-c02": {
+    "en": "We offer **customized** uniforms for large groups.",
+    "ko": "단체를 위해 **맞춤** 유니폼을 제공합니다.",
+    "tw": "폰케이스**customized**로맞췄더니내이름이너무커서웃김",
+    "st": 2
+  },
+  "d27-c03": {
+    "en": "You can track your **online order** through our website.",
+    "ko": "웹사이트에서 **온라인 주문**을 추적할 수 있습니다.",
+    "tw": "**online order** 하면 새벽에 오는데(내 지갑은 새벽에 운다)",
+    "st": 3
+  },
+  "d27-c04": {
+    "en": "The blue jackets are **in stock** at all branches.",
+    "ko": "파란 재킷은 모든 지점에 **재고가 있습니다**.",
+    "tw": "찜해둔 신발 **in stock** 으로 떴어요!! 바로 결제했어요 🫶",
+    "st": 4
+  },
+  "d27-c05": {
+    "en": "Your sofa is on **back order** until June.",
+    "ko": "소파는 6월까지 **밀린 주문** 상태입니다.",
+    "tw": "트친들 **back order** 걸린 상품은 취소하고 다른 데서 사는 게 낫겠죠?",
+    "st": 5
+  },
+  "d27-c06": {
+    "en": "The balance is **due** on the first of the month.",
+    "ko": "잔액은 매월 1일에 **지불해야 합니다**.",
+    "tw": "이번 주 할 일 / 공과금 **due** 금요일 / 보고서 / 빨래",
+    "st": 6
+  },
+  "d27-c07": {
+    "en": "We have sofas in every **price range**.",
+    "ko": "모든 **가격대**의 소파가 있습니다.",
+    "tw": "상상: **price range** 3만원 맞춰 쇼핑\n현실: 장바구니 8만원",
+    "st": 7
+  },
+  "d27-c08": {
+    "en": "Please use the **prepaid** envelope to return the item.",
+    "ko": "반품은 **선불** 봉투를 이용해 주세요.",
+    "tw": "**prepaid** 교통카드 찍는데 삑삑 잔액 부족 (덜덜)",
+    "st": 8
+  },
+  "d27-c09": {
+    "en": "Your **credit card statement** will arrive next week.",
+    "ko": "**신용 카드 명세서**가 다음 주에 도착합니다.",
+    "tw": "**credit card statement** 열어보는 순간 말을 잃음……",
+    "st": 9
+  },
+  "d27-c10": {
+    "en": "The accessories are sold in a **separate** package.",
+    "ko": "액세서리는 **별도** 포장으로 판매됩니다.",
+    "tw": "헐 주문 하나인데 **separate** 박스 세 개로 옴 ㅋㅋ",
+    "st": 10
+  },
+  "d27-c11": {
+    "en": "Our **wholesale** prices apply to orders over 100 units.",
+    "ko": "100개 이상 주문에는 **도매** 가격이 적용됩니다.",
+    "tw": "휴지 싸게 사는 법? / ㄴ **wholesale** 마트에서 박스째",
+    "st": 11
+  },
+  "d27-c12": {
+    "en": "Please contact us to discuss **payment arrangements**.",
+    "ko": "**결제 방식**을 상의하려면 연락 주십시오.",
+    "tw": "**payment arrangements** 정할 땐 할부 수수료부터 확인하면 편함 ✔️",
+    "st": 12
+  },
+  "d27-c13": {
+    "en": "Thank you for your **continued** support.",
+    "ko": "**계속되는** 성원에 감사드립니다.",
+    "tw": "**continued** 야근 3일 차라 눈이 저절로 감김임",
+    "st": 1
+  },
+  "d27-c14": {
+    "en": "Please send any **query** about billing to our help desk.",
+    "ko": "청구에 관한 **문의**는 고객센터로 보내주세요.",
+    "tw": "고객센터에**query**남겼더니자동응답만옴ㅋㅋ",
+    "st": 2
+  },
+  "d27-c15": {
+    "en": "We will do our best to **accommodate** your request.",
+    "ko": "요청에 **부응하도록** 최선을 다하겠습니다.",
+    "tw": "사장님이 내 일정에 **accommodate** 해주심(감동임)",
+    "st": 3
+  },
+  "d27-c16": {
+    "en": "You will receive a **confirmation** by email shortly.",
+    "ko": "곧 이메일로 **확인서**를 받게 됩니다.",
+    "tw": "숙소 **confirmation** 메일 왔어요!! 이제 진짜 가는 거예요 ✨",
+    "st": 4
+  },
+  "d27-c17": {
+    "en": "The cracked screen made the phone **unusable**.",
+    "ko": "화면이 깨져 휴대폰이 **사용 불가능**해졌다.",
+    "tw": "이어폰 한쪽이 **unusable** 인데 AS 보내야 할까요 트친들?",
+    "st": 5
+  },
+  "d27-c18": {
+    "en": "We apologize for any **discomfort** caused.",
+    "ko": "불편**을** 끼쳐 드려 사과드립니다.",
+    "tw": "새 구두 / 물집 / 밴드 / **discomfort** 로 퇴근",
+    "st": 6
+  },
+  "d27-c19": {
+    "en": "I was **disappointed** with the quality of the item.",
+    "ko": "상품 품질에 **실망했습니다**.",
+    "tw": "상상: 후기 사진 그대로 도착\n현실: 달라서 **disappointed**",
+    "st": 7
+  },
+  "d27-c20": {
+    "en": "**Unfortunately**, the item is sold out.",
+    "ko": "**유감스럽게도** 그 상품은 품절되었습니다.",
+    "tw": "**unfortunately** 지갑 놓고 나옴 (덜덜) 교통카드도 없음",
+    "st": 8
+  },
+  "d27-c21": {
+    "en": "The vase arrived with a **crack** in it.",
+    "ko": "꽃병이 **금이 간** 채로 도착했다.",
+    "tw": "폰 액정에 **crack** 이 생겼다…… 모른 척하고 쓰는 중……",
+    "st": 9
+  },
+  "d27-c22": {
+    "en": "The toaster has a **defect** in its heating coil.",
+    "ko": "토스터의 열선에 **결함**이 있다.",
+    "tw": "와 새 가방 지퍼에 **defect** 있음 바로 교환 신청함",
+    "st": 10
+  },
+  "d27-c23": {
+    "en": "The **faulty** blender was replaced free of charge.",
+    "ko": "**흠이 있는** 믹서기는 무료로 교체되었다.",
+    "tw": "이 선풍기 왜 안 돌아?\nㄴ **faulty** 제품이래 교환 가능",
+    "st": 11
+  },
+  "d27-c24": {
+    "en": "If the problem **persists**, call our hotline.",
+    "ko": "문제가 **지속되면** 핫라인으로 전화하세요.",
+    "tw": "감기 증상이 **persist** 하면 참지 말고 병원 가기 ✔️",
+    "st": 12
+  },
+  "d27-c25": {
+    "en": "The product **fell short of** my expectations.",
+    "ko": "제품이 내 기대**에 못 미쳤다**.",
+    "tw": "이번 달 저축이 목표에 **fall short of** 함 치킨 때문임",
+    "st": 1
+  },
+  "d27-c26": {
+    "en": "Items must be returned in their **original packaging**.",
+    "ko": "상품은 **원래 포장** 상태로 반품해야 합니다.",
+    "tw": "**original packaging**버렸다가반품못함ㅠㅠ",
+    "st": 2
+  },
+  "d27-c27": {
+    "en": "Each **component** is tested before shipping.",
+    "ko": "각 **구성품**은 배송 전에 검사됩니다.",
+    "tw": "조립 가구 **component** 하나 빠짐(설명서는 있음)",
+    "st": 3
+  },
+  "d27-c28": {
+    "en": "The product comes with a 30-day **money-back guarantee**.",
+    "ko": "제품은 30일 **환불 보증**이 제공된다.",
+    "tw": "**money-back guarantee** 있대요!! 마음 편히 사볼게요 ㅎㅎ",
+    "st": 4
+  },
+  "d27-c29": {
+    "en": "The remaining **balance** will be charged to your card.",
+    "ko": "남은 **잔액**은 카드로 청구됩니다.",
+    "tw": "트친들 통장 **balance** 확인하기 무서울 땐 어떡하나요?",
+    "st": 5
+  },
+  "d27-c30": {
+    "en": "We will **credit** the refund to your account.",
+    "ko": "환불금은 계정에 **입금해** 드리겠습니다.",
+    "tw": "**credit card** / 월세 / 통신비 / 25일에 한꺼번에 나감",
+    "st": 6
+  },
+  "d27-c31": {
+    "en": "**Repayment** of the loan begins next month.",
+    "ko": "대출 **상환**은 다음 달부터 시작된다.",
+    "tw": "상상: 학자금 **repayment** 금방 끝\n현실: 아직 8년 남음",
+    "st": 7
+  },
+  "d27-c32": {
+    "en": "The airline will **reimburse** you for the extra fee.",
+    "ko": "항공사는 추가 요금을 **돌려줄** 것이다.",
+    "tw": "출장비 **reimburse** 신청했는데 입금 두근두근 확인 중",
+    "st": 8
+  },
+  "d27-c33": {
+    "en": "Please keep your **proof of purchase** for returns.",
+    "ko": "반품을 위해 **구매 증명서**를 보관하세요.",
+    "tw": "**proof of purchase** 영수증 버렸는데 교환하러 왔다……",
+    "st": 9
+  },
+  "d27-c34": {
+    "en": "Customers are entitled to a **full refund**.",
+    "ko": "고객은 **전액 환불**을 받을 수 있다.",
+    "tw": "와 **full refund** 받음 반품 성공이라니",
+    "st": 10
+  },
+  "d27-c35": {
+    "en": "Submit all **application materials** by Friday.",
+    "ko": "금요일까지 모든 **지원 서류**를 제출하세요.",
+    "tw": "**application materials** 다 냈어?\nㄴ 아니 자소서가 남음",
+    "st": 11
+  },
+  "d27-c36": {
+    "en": "The job requires an **advanced degree** in finance.",
+    "ko": "그 직무는 재무학 **석사 이상 학위**를 요한다.",
+    "tw": "대학원 가려면 **advanced degree** 후기부터 찾아보기 ✔️",
+    "st": 12
+  },
+  "d27-c37": {
+    "en": "She is **well suited** for the sales position.",
+    "ko": "그녀는 영업직에 **적합하다**.",
+    "tw": "카페 알바가 나한테 **well suited** 한 듯 커피 냄새만 맡아도 행복함",
+    "st": 1
+  },
+  "d27-c38": {
+    "en": "He serves in the **capacity** of project manager.",
+    "ko": "그는 프로젝트 매니저 **직책**을 맡고 있다.",
+    "tw": "신입**capacity**로첫회의들어갔는데물만마심ㅋㅋ",
+    "st": 2
+  },
+  "d27-c39": {
+    "en": "The **hiring decision** will be announced on Monday.",
+    "ko": "**채용 결정**은 월요일에 발표된다.",
+    "tw": "**hiring decision** 은 다음 주래(심장은 이미 터짐)",
+    "st": 3
+  },
+  "d27-c40": {
+    "en": "Mr. Han is a **good fit** for our team.",
+    "ko": "한 씨는 우리 팀에 **적임자**이다.",
+    "tw": "면접관님이 **good fit** 이라고 하셨어요!! 합격 기원 ㅠㅠ",
+    "st": 4
+  },
+  "d27-c41": {
+    "en": "The applicant has a **strong background** in marketing.",
+    "ko": "지원자는 마케팅 분야에 **탄탄한 배경**이 있다.",
+    "tw": "트친들 **strong background** 없어도 신입 지원 가능할까요?",
+    "st": 5
+  },
+  "d27-c42": {
+    "en": "Her **work ethic** impressed the interviewers.",
+    "ko": "그녀의 **직업 윤리**는 면접관들에게 깊은 인상을 주었다.",
+    "tw": "출근 10분 전 / 마감 엄수 / 메일 칼답 / **work ethic** 은 습관임",
+    "st": 6
+  },
+  "d27-c43": {
+    "en": "He made a **tremendous** contribution to the project.",
+    "ko": "그는 프로젝트에 **엄청난** 기여를 했다.",
+    "tw": "상상: 발표 끝나고 **tremendous** 박수\n현실: 에어컨 소리만 들림",
+    "st": 7
+  },
+  "d27-c44": {
+    "en": "Her advice was **invaluable** to our team.",
+    "ko": "그녀의 조언은 우리 팀에 **매우 유용했다**.",
+    "tw": "**invaluable** 한 선배 조언에 (끄덕끄덕) 필기 폭주",
+    "st": 8
+  },
+  "d27-c45": {
+    "en": "I got the job through a **referral** from a friend.",
+    "ko": "친구의 **추천서** 덕분에 취직했다.",
+    "tw": "친구 **referral** 로 면접까지 갔는데 결과는…… 아직……",
+    "st": 9
+  },
+  "d27-c46": {
+    "en": "New staff should **report to** the front desk at 9 a.m.",
+    "ko": "신입 직원은 오전 9시에 안내 데스크로 **출근해야 합니다**.",
+    "tw": "헐 내일 본사로 **report to** 해야 함 지하철 1시간 늘음",
+    "st": 10
+  },
+  "d27-c47": {
+    "en": "Please sign the **employment agreement** and return it.",
+    "ko": "**고용 계약서**에 서명 후 반송해 주세요.",
+    "tw": "**employment agreement** 사인했어?\nㄴ ㅇㅇ 서명하는 손 떨림",
+    "st": 11
+  },
+  "d27-c48": {
+    "en": "This is a one-year **contract position**.",
+    "ko": "이 자리는 1년 **계약직**이다.",
+    "tw": "**contract position** 지원 전엔 계약 기간과 갱신 조건 꼭 확인 ✔️",
+    "st": 12
+  },
+  "d27-c49": {
+    "en": "The **probationary period** lasts three months.",
+    "ko": "**수습 기간**은 3개월간 지속된다.",
+    "tw": "**probationary period** 3개월 동안 실수 안 하려고 메모 폭주함",
+    "st": 1
+  },
+  "d27-c50": {
+    "en": "She will **supervise** the new interns.",
+    "ko": "그녀가 신입 인턴들을 **감독할** 것이다.",
+    "tw": "**supervise**해주는선배덕에첫출근무사히끝냄",
+    "st": 2
+  },
+  "d27-c51": {
+    "en": "He **excels** at solving customer problems.",
+    "ko": "그는 고객 문제 해결에 **뛰어나다**.",
+    "tw": "일 **excel** 하고 싶은데(엑셀 함수부터 모름)",
+    "st": 3
+  },
+  "d27-c52": {
+    "en": "Thank you for your **dedication** to the company.",
+    "ko": "회사에 대한 당신의 **헌신**에 감사드립니다.",
+    "tw": "저 오늘 **dedication** 상 받았어요!! 열심히 한 보람 있네요 ㅠㅠ",
+    "st": 4
+  },
+  "d27-c53": {
+    "en": "The startup is seeking **funding** from investors.",
+    "ko": "그 스타트업은 투자자들로부터 **자금**을 구하고 있다.",
+    "tw": "트친들 동아리 **funding** 어디서 신청하나요?",
+    "st": 5
+  },
+  "d27-c54": {
+    "en": "Please review the attached **business plan**.",
+    "ko": "첨부된 **사업 계획서**를 검토해 주십시오.",
+    "tw": "카페 창업 / 메뉴 / 위치 / **business plan** 은 아직 한 줄",
+    "st": 6
+  },
+  "d27-c55": {
+    "en": "Your **loan application** has been approved.",
+    "ko": "귀하의 **대출 신청서**가 승인되었습니다.",
+    "tw": "상상: **loan application** 5분 컷\n현실: 서류 7개 요구",
+    "st": 7
+  },
+  "d27-c56": {
+    "en": "We will **proceed with** the plan as scheduled.",
+    "ko": "계획을 예정대로 **진행하겠습니다**.",
+    "tw": "이사 계약 **proceed with** 하려는데 손이 덜덜 도장 쾅",
+    "st": 8
+  },
+  "d27-c57": {
+    "en": "The **calculation** shows a profit of $2,000.",
+    "ko": "**계산** 결과 2,000달러의 이익이 나왔다.",
+    "tw": "영수증 **calculation** 다시 해봤는데 내 월급이 그대로임……",
+    "st": 9
+  },
+  "d27-c58": {
+    "en": "The lawyer will **draw up** a new contract.",
+    "ko": "변호사가 새 계약서를 **작성할** 것이다.",
+    "tw": "와 회의록 한 시간 만에 **draw up** 함 나 일잘러?!",
+    "st": 10
+  },
+  "d27-c59": {
+    "en": "The terms are **acceptable** to both sides.",
+    "ko": "조건은 양측 모두에게 **받아들일 수 있다**.",
+    "tw": "이 가격 괜찮아?\nㄴ **acceptable** 한 선임",
+    "st": 11
+  },
+  "d27-c60": {
+    "en": "Please **take into account** the shipping costs.",
+    "ko": "배송비를 **고려해** 주세요.",
+    "tw": "예산은 배송비까지 **take into account** 해서 잡으면 안 놀람 ✔️",
+    "st": 12
+  },
+  "d27-c61": {
+    "en": "We made an **adjustment** to the delivery date.",
+    "ko": "우리는 배송일을 **조정했다**.",
+    "tw": "오늘 환율 **adjustment** 로 직구 가격 올라서 지갑 닫음",
+    "st": 1
+  },
+  "d27-c62": {
+    "en": "Late delivery is a **breach** of contract.",
+    "ko": "배송 지연은 계약 **위반**이다.",
+    "tw": "보안규정**breach**하면안된다는교육들었음잘지킬게요",
+    "st": 2
+  },
+  "d27-c63": {
+    "en": "The **pricing** of the new plan is very competitive.",
+    "ko": "새 요금제의 **가격 책정**은 매우 경쟁력 있다.",
+    "tw": "이 **pricing** 이면 사겠는데(월급날 지나서)",
+    "st": 3
+  },
+  "d27-c64": {
+    "en": "The **scope** of work includes cleaning and repairs.",
+    "ko": "작업 **범위**에는 청소와 수리가 포함된다.",
+    "tw": "프로젝트 **scope** 가 딱 정해졌어요!! 이제 야근 줄겠죠? ㅎㅎ",
+    "st": 4
+  },
+  "d27-c65": {
+    "en": "The firm **subcontracted** the painting to a local company.",
+    "ko": "회사는 도장 작업을 지역 업체에 **하도급 주었다**.",
+    "tw": "트친들 디자인은 **subcontract** 로 맡기면 보통 얼마 드나요?",
+    "st": 5
+  },
+  "d27-c66": {
+    "en": "We hope you will **renew your contract** this year.",
+    "ko": "올해 **계약을 갱신해** 주시기 바랍니다.",
+    "tw": "집 계약 / 보증금 / 중개수수료 / **renew one's contract** 할지 고민",
+    "st": 6
+  },
+  "d27-c67": {
+    "en": "The project was completed **within budget**.",
+    "ko": "프로젝트는 **예산 범위 내에서** 완료되었다.",
+    "tw": "상상: 여행 **within budget** 으로 완성\n현실: 기념품에서 터짐",
+    "st": 7
+  },
+  "d27-c68": {
+    "en": "I will **follow up on** your inquiry tomorrow.",
+    "ko": "내일 귀하의 문의에 **후속 조치를 하겠습니다**.",
+    "tw": "면접 후 메일로 **follow up on** 할까 (두근두근) 말까 고민 중",
+    "st": 8
+  },
+  "d27-c69": {
+    "en": "The company decided to **outsource** its payroll work.",
+    "ko": "회사는 급여 업무를 **외부에 위탁하기로** 했다.",
+    "tw": "청소는 **outsource** 하고 싶다…… 월급이 허락 안 함……",
+    "st": 9
+  },
+  "d27-c70": {
+    "en": "A **provision** in the contract allows early exit.",
+    "ko": "계약서의 한 **조항**은 조기 해지를 허용한다.",
+    "tw": "와 계약서 **provision** 한 줄 때문에 의미가 바뀜 ㄷㄷ",
+    "st": 10
+  },
+  "d27-c71": {
+    "en": "The company held a **celebratory** dinner.",
+    "ko": "회사는 **축하** 만찬을 열었다.",
+    "tw": "회식 뭐야?\nㄴ **celebratory** 파티래 케이크도 있음",
+    "st": 11
+  },
+  "d27-c72": {
+    "en": "The annual **outing** will be held at the beach.",
+    "ko": "연례 **야유회**가 해변에서 열린다.",
+    "tw": "회사 **outing** 가기 전엔 날씨와 이동 시간부터 확인하기 ✔️",
+    "st": 12
+  },
+  "d27-c73": {
+    "en": "The picnic will go ahead **rain or shine**.",
+    "ko": "소풍은 **날씨에 관계없이** 진행된다.",
+    "tw": "알바는 **rain or shine** 출근임 오늘도 우산 챙김",
+    "st": 1
+  },
+  "d27-c74": {
+    "en": "The **turnout** at the seminar was higher than expected.",
+    "ko": "세미나의 **참석률**은 예상보다 높았다.",
+    "tw": "동아리모임**turnout**이저포함세명이었음ㅋㅋ",
+    "st": 2
+  },
+  "d27-c75": {
+    "en": "The final **count** of attendees was 250.",
+    "ko": "참석자 최종 **총계**는 250명이었다.",
+    "tw": "이번 주 야근 **count** 4회(세는 것도 지침)",
+    "st": 3
+  },
+  "d27-c76": {
+    "en": "The **presenter** forgot to bring his slides.",
+    "ko": "**발표자**는 슬라이드를 가져오는 것을 잊었다.",
+    "tw": "저 오늘 **presenter** 로 뽑혔어요!! 떨리지만 신나요 ㅎㅎ",
+    "st": 4
+  },
+  "d27-c77": {
+    "en": "Each **panelist** will speak for ten minutes.",
+    "ko": "각 **토론자**는 10분간 발언할 것이다.",
+    "tw": "트친들 **panelist** 로 초대받았는데 뭐 입고 가요?",
+    "st": 5
+  },
+  "d27-c78": {
+    "en": "Please confirm your **availability** for the interview.",
+    "ko": "면접 **가능한 일정**을 확인해 주세요.",
+    "tw": "이번 주 **availability** / 월 오후 / 수 저녁 / 금 하루종일",
+    "st": 6
+  },
+  "d27-c79": {
+    "en": "Speakers will present in their **respective** fields.",
+    "ko": "연사들은 **각자의** 분야에서 발표할 것이다.",
+    "tw": "상상: 팀원 **respective** 역할 딱딱\n현실: 결국 내 몫",
+    "st": 7
+  },
+  "d27-c80": {
+    "en": "The chairman **adjourned** the meeting at noon.",
+    "ko": "의장은 정오에 회의를 **휴회했다**.",
+    "tw": "회의 **adjourn** 되는 순간 (와아) 심장이 퇴근함",
+    "st": 8
+  },
+  "d27-c81": {
+    "en": "A **biographical** note about the speaker is attached.",
+    "ko": "연사에 관한 **전기** 소개가 첨부되어 있다.",
+    "tw": "작가 **biographical** 소개글 읽다가 나는 뭐 했나 싶음……",
+    "st": 9
+  },
+  "d27-c82": {
+    "en": "The **duration** of the training is two weeks.",
+    "ko": "교육 **기간**은 2주이다.",
+    "tw": "와 출장 **duration** 2주래 캐리어 큰 거 꺼냄",
+    "st": 10
+  },
+  "d27-c83": {
+    "en": "Please choose a convenient **time slot** online.",
+    "ko": "온라인으로 편한 **시간대**를 선택하세요.",
+    "tw": "면접 몇 시?\nㄴ 3시 **time slot** 받음",
+    "st": 11
+  },
+  "d27-c84": {
+    "en": "The workshop is likely to **fill up** quickly.",
+    "ko": "워크숍은 빨리 **자리가 찰** 것이다.",
+    "tw": "인기 강의는 **fill up** 빨라서 오픈 시간에 맞춰 접속 ✔️",
+    "st": 12
+  },
+  "d27-c85": {
+    "en": "Please submit your questions **beforehand**.",
+    "ko": "질문은 **사전에** 제출해 주세요.",
+    "tw": "모임 장소 **beforehand** 확인 안 했다가 길 헤맴",
+    "st": 1
+  },
+  "d27-c86": {
+    "en": "Details of the **forthcoming** event will be sent soon.",
+    "ko": "**다가오는** 행사의 세부사항은 곧 발송됩니다.",
+    "tw": "**forthcoming** 시험인데아직교재도못폈다",
+    "st": 2
+  },
+  "d27-c87": {
+    "en": "The restaurant has a warm, relaxing **ambience**.",
+    "ko": "그 식당은 따뜻하고 편안한 **분위기**를 지닌다.",
+    "tw": "카페 **ambience** 좋아서 갔는데(공부는 안 함)",
+    "st": 3
+  },
+  "d27-c88": {
+    "en": "The room has **audiovisual** equipment for presentations.",
+    "ko": "그 방에는 발표용 **시청각** 장비가 갖춰져 있다.",
+    "tw": "**audiovisual** 장비 세팅 끝났어요!! 발표 준비 완료예요 ✨",
+    "st": 4
+  },
+  "d27-e01": {
+    "en": "We scheduled a **trial run** of the new machine.",
+    "ko": "우리는 새 기계의 **시운전**을 예정했다.",
+    "tw": "트친들 새 앱 **trial run** 해볼 사람 있나요?",
+    "st": 5
+  },
+  "d27-e02": {
+    "en": "Please read the **product manual** before use.",
+    "ko": "사용 전에 **사용설명서**를 읽어 주세요.",
+    "tw": "새 청소기 / 박스 / 케이블 / **product manual** 은 서랍 속",
+    "st": 6
+  },
+  "d27-e03": {
+    "en": "New members get a **fee waiver** this month.",
+    "ko": "신규 회원은 이번 달 **수수료 면제**를 받는다.",
+    "tw": "상상: **fee waiver** 받아 무료 이체 / 현실: 500원 나감",
+    "st": 7
+  },
+  "d27-e04": {
+    "en": "Returns are accepted only in **unused condition**.",
+    "ko": "반품은 **미사용 상태**일 때만 가능하다.",
+    "tw": "**unused condition** 이라 환불될까 (덜덜) 택 안 뗐는데",
+    "st": 8
+  },
+  "d27-e05": {
+    "en": "Please review our **refund policy** before buying.",
+    "ko": "구매 전에 **환불 정책**을 확인해 주세요.",
+    "tw": "**refund policy** 읽다가 7일 지난 걸 알았다……",
+    "st": 9
+  },
+  "d27-e06": {
+    "en": "The company will **repair damage** caused during shipping.",
+    "ko": "회사는 배송 중 생긴 **손상을 복구해** 줄 것이다.",
+    "tw": "헐 침수된 폰 **repair damage** 견적이 새 폰 값임",
+    "st": 10
+  },
+  "d27-e07": {
+    "en": "The **warranty service** covers parts for two years.",
+    "ko": "**보증 서비스**는 부품을 2년간 보장한다.",
+    "tw": "고장났어?\nㄴ ㅇㅇ **warranty service** 로 무료 수리받음",
+    "st": 11
+  },
+  "d27-e08": {
+    "en": "You may return items **within ten days of purchase**.",
+    "ko": "**구매 후 10일 이내**에 반품할 수 있다.",
+    "tw": "환불은 **within ten days of purchase** 라니 날짜를 캘린더에 적어두기 ✔️",
+    "st": 12
+  },
+  "d27-e09": {
+    "en": "Refunds are issued **within five business days**.",
+    "ko": "환불은 **영업일 기준 5일 이내에** 처리된다.",
+    "tw": "환불은 **within five business days** 라는데 벌써 일주일임",
+    "st": 1
+  },
+  "d27-e10": {
+    "en": "**To this end**, we have hired two more engineers.",
+    "ko": "**이 목적을 위해** 엔지니어 두 명을 더 채용했다.",
+    "tw": "**to this end**일찍자기로했는데새벽3시임",
+    "st": 2
+  },
+  "d27-e11": {
+    "en": "I am writing to **inquire about** your rates.",
+    "ko": "귀사의 요금**에 대해 문의하려고** 이 글을 씁니다.",
+    "tw": "배송 **inquire about** 하려고 전화함(대기 22분째)",
+    "st": 3
+  },
+  "d27-e12": {
+    "en": "Attach a **cover letter** to your resume.",
+    "ko": "이력서에 **자기소개서**를 첨부하세요.",
+    "tw": "**cover letter** 드디어 완성했어요!! 제출 버튼만 누르면 돼요 🥲",
+    "st": 4
+  },
+  "d27-e13": {
+    "en": "His **length of service** at the firm is 20 years.",
+    "ko": "그의 회사 **근무 기간**은 20년이다.",
+    "tw": "트친들 **length of service** 1년 채우면 퇴직금 나오는 거 맞죠?",
+    "st": 5
+  },
+  "d27-e14": {
+    "en": "My **greatest strength** is my attention to detail.",
+    "ko": "나의 **가장 큰 강점**은 꼼꼼함이다.",
+    "tw": "면접 질문 / 장단점 / **the greatest strength** 는 성실함 / 단점은 지각",
+    "st": 6
+  },
+  "d27-e15": {
+    "en": "Please include your **official title** in the letter.",
+    "ko": "편지에 **공식 직함**을 포함해 주세요.",
+    "tw": "상상: 명함에 **official title** 멋있게\n현실: 인턴이라고 적힘",
+    "st": 7
+  },
+  "d27-e16": {
+    "en": "The guests received **a warm reception** at the hotel.",
+    "ko": "손님들은 호텔에서 **따뜻한 환영**을 받았다.",
+    "tw": "첫 출근 **a warm reception** 에 (울컥) 눈물 글썽",
+    "st": 8
+  },
+  "d27-e17": {
+    "en": "Her former boss **spoke highly of** her skills.",
+    "ko": "전 상사는 그녀의 능력**을 높이 평가했다**.",
+    "tw": "선배가 나를 **speak highly of** 했다는데…… 잘해야지……",
+    "st": 9
+  },
+  "d27-e18": {
+    "en": "He took **early retirement** at the age of 55.",
+    "ko": "그는 55세에 **조기 은퇴**했다.",
+    "tw": "와 **early retirement** 하고 싶다는 꿈 오늘도 장바구니에 담음",
+    "st": 10
+  },
+  "d27-e19": {
+    "en": "A **farewell gathering** will be held on Friday.",
+    "ko": "금요일에 **환송 모임**이 열린다.",
+    "tw": "부장님 **farewell gathering** 언제야?\nㄴ 금요일 저녁",
+    "st": 11
+  },
+  "d27-e20": {
+    "en": "You will receive an **official invitation** next week.",
+    "ko": "다음 주에 **공식 초대장**을 받으실 겁니다.",
+    "tw": "**official invitation** 받으면 참석 여부는 바로 답장해두기 ✔️",
+    "st": 12
+  },
+  "d27-e21": {
+    "en": "Check the **shipping details** in your confirmation email.",
+    "ko": "확인 메일에서 **배송 정보**를 확인하세요.",
+    "tw": "**shipping details** 보니 오늘 도착인데 문 앞엔 아무것도 없음",
+    "st": 1
+  },
+  "d27-e22": {
+    "en": "The order arrived **earlier than requested**.",
+    "ko": "주문품이 **요청한 날짜보다 일찍** 도착했다.",
+    "tw": "택배가**earlier than requested**와서문앞에서기다림",
+    "st": 2
+  },
+  "d27-e23": {
+    "en": "The team completed a **cost analysis** of the project.",
+    "ko": "팀은 프로젝트의 **비용 분석**을 완료했다.",
+    "tw": "밥값 **cost analysis** 해봤다(배달이 범인이었음)",
+    "st": 3
+  },
+  "d27-e24": {
+    "en": "Please submit your complaint **in writing**.",
+    "ko": "불만 사항은 **서면으로** 제출해 주세요.",
+    "tw": "계약 조건 **in writing** 으로 받았어요!! 마음이 놓여요 ㅎㅎ",
+    "st": 4
+  },
+  "d27-e25": {
+    "en": "This plan should **suit the needs** of small firms.",
+    "ko": "이 플랜은 소규모 회사의 **요구를 만족시킬** 것이다.",
+    "tw": "트친들 1인가구 **suit the needs** 한 전자레인지 추천해주세요",
+    "st": 5
+  },
+  "d27-e26": {
+    "en": "Submit your **expense report** by the 5th.",
+    "ko": "**지출 결의서**는 5일까지 제출하세요.",
+    "tw": "영수증 / 택시비 / 점심 / **expense report** 마감 오늘",
+    "st": 6
+  },
+  "d27-e27": {
+    "en": "Subscribers get **exclusive access** to the lounge.",
+    "ko": "구독자는 라운지에 대한 **독점적 이용 권한**을 갖는다.",
+    "tw": "상상: 팬클럽 **exclusive access** 로 선예매\n현실: 접속 대기 3천 번째",
+    "st": 7
+  },
+  "d27-e28": {
+    "en": "The guide has **easy-to-follow instructions**.",
+    "ko": "안내서에는 **따라 하기 쉬운 설명**이 있다.",
+    "tw": "**easy-to-follow instructions** 인 줄 알았는데 (덜덜) 나사 7개 남음",
+    "st": 8
+  },
+  "d27-e29": {
+    "en": "Please read the **associated materials** first.",
+    "ko": "먼저 **관련 자료**를 읽어 주세요.",
+    "tw": "**associated materials** 첨부했는데 보내고 나서 파일 누락 깨달음……",
+    "st": 9
+  },
+  "d27-e30": {
+    "en": "The bank keeps a **transaction record** for each client.",
+    "ko": "은행은 각 고객의 **거래 기록**을 보관한다.",
+    "tw": "와 **transaction record** 보니 이번 달 카페에 40만원 씀",
+    "st": 10
+  },
+  "d27-e31": {
+    "en": "Take the device to an **authorized service** center.",
+    "ko": "기기를 **공인 서비스** 센터로 가져가세요.",
+    "tw": "공식 맞아? / ㄴ **authorized service** 지정점임",
+    "st": 11
+  },
+  "d27-e32": {
+    "en": "A **replacement unit** will be sent to you.",
+    "ko": "**교체품**이 발송될 것입니다.",
+    "tw": "교환 신청하면 **replacement unit** 도착 날짜부터 확인 ✔️",
+    "st": 12
+  },
+  "d27-e33": {
+    "en": "The agent kept a **professional demeanor** throughout.",
+    "ko": "직원은 내내 **전문가다운 품행**을 유지했다.",
+    "tw": "면접 땐 **professional demeanor** 유지하려 손 깍지 끼고 앉음",
+    "st": 1
+  },
+  "d27-e34": {
+    "en": "We **sincerely apologize** for the delay.",
+    "ko": "지연에 대해 **진심으로 사과드립니다**.",
+    "tw": "메일끝에**sincerely apologize**라고쓰면서나도모르게허리숙임",
+    "st": 2
+  },
+  "d27-e35": {
+    "en": "Many customers **were dissatisfied with** the service.",
+    "ko": "많은 고객이 서비스**에 불만을 느꼈다**.",
+    "tw": "서비스 **be dissatisfied with** 인데(별점은 3점 줬음)",
+    "st": 3
+  },
+  "d27-e36": {
+    "en": "Please accept this coupon **as a token of appreciation**.",
+    "ko": "**감사의 표시로** 이 쿠폰을 받아 주세요.",
+    "tw": "**as a token of appreciation** 으로 선물 드렸더니 활짝 웃으셨어요!! ㅎㅎ",
+    "st": 4
+  },
+  "d27-e37": {
+    "en": "Teachers **play a pivotal role in** children's growth.",
+    "ko": "교사는 아이들의 성장**에서 중요한 역할을 한다**.",
+    "tw": "트친들 인턴이 **play a pivotal role in** 하려면 뭐부터 해야 할까요?",
+    "st": 5
+  },
+  "d27-e38": {
+    "en": "Please send your **curriculum vitae** by email.",
+    "ko": "**이력서**를 이메일로 보내 주세요.",
+    "tw": "**curriculum vitae(CV)** / 경력 / 학력 / 포트폴리오 링크",
+    "st": 6
+  },
+  "d27-e39": {
+    "en": "The job requires strong **technical qualifications**.",
+    "ko": "그 직무는 높은 **기술적 자격**을 요구한다.",
+    "tw": "상상: **technical qualification** 한 방에 합격\n현실: 3수 중임",
+    "st": 7
+  },
+  "d27-e40": {
+    "en": "The firm improved **employee retention** with bonuses.",
+    "ko": "회사는 보너스로 **직원 보유율**을 개선했다.",
+    "tw": "퇴사 얘기 나올 때마다 (덜덜) **employee retention** 면담 상상함",
+    "st": 8
+  },
+  "d27-e41": {
+    "en": "He decided to **relinquish the position** next month.",
+    "ko": "그는 다음 달 **직위를 포기하기로** 결정했다.",
+    "tw": "팀장 자리를 **relinquish the position** 하는 선배 보니 맘이 이상함……",
+    "st": 9
+  },
+  "d27-e42": {
+    "en": "Hotel guests must pay for **incidental expenses**.",
+    "ko": "호텔 투숙객은 **부대 비용**을 지불해야 한다.",
+    "tw": "헐 출장 **incidental expenses** 가 비행기값만큼 나옴",
+    "st": 10
+  },
+  "d27-e43": {
+    "en": "Ads can raise **brand awareness** quickly.",
+    "ko": "광고는 **브랜드 인지도**를 빠르게 높일 수 있다.",
+    "tw": "광고 효과 있어?\nㄴ **brand awareness** 는 올랐대",
+    "st": 11
+  },
+  "d27-e44": {
+    "en": "We received **scores of inquiries** after the launch.",
+    "ko": "출시 후 **수십 건의 문의**를 받았다.",
+    "tw": "하루 **scores of inquiries** 올 땐 FAQ 만들어두면 편함 ✔️",
+    "st": 12
+  },
+  "d27-e45": {
+    "en": "Online sales have **grown exponentially**.",
+    "ko": "온라인 매출이 **기하급수적으로 증가했다**.",
+    "tw": "월요일 메일이 **grow exponentially** 해서 30통에서 90통 됨",
+    "st": 1
+  },
+  "d27-e46": {
+    "en": "Our staff will **be of service to** you at all times.",
+    "ko": "직원들이 언제나 **도움이 되어** 드리겠습니다.",
+    "tw": "사장님이**be of service to**해드리겠다며웃어주셔서감동함",
+    "st": 2
+  },
+  "d27-e47": {
+    "en": "Small shops **face tough competition** from big chains.",
+    "ko": "작은 가게들은 대형 체인과의 **치열한 경쟁에 직면한다**.",
+    "tw": "취준생 **face tough competitions** 중(나도 그중 한 명임)",
+    "st": 3
+  },
+  "d27-e48": {
+    "en": "The company took **preventive measures** against fraud.",
+    "ko": "회사는 사기에 대한 **예방책**을 마련했다.",
+    "tw": "감기 **preventive measures** 로 비타민 챙겨 먹고 있어요!! 칭찬해주세요 ㅎㅎ",
+    "st": 4
+  },
+  "d27-e49": {
+    "en": "You can join an **alternative session** on Thursday.",
+    "ko": "목요일 **대체 세션**에 참여할 수 있습니다.",
+    "tw": "트친들 **alternative session** 으로 옮기면 출석 인정되나요?",
+    "st": 5
+  },
+  "d27-e50": {
+    "en": "We focus on improving **everyday operations**.",
+    "ko": "우리는 **일상 업무**를 개선하는 데 집중한다.",
+    "tw": "오전 메일 / 점심 / 회의 / **everyday operations** 은 이렇게 굴러감",
+    "st": 6
+  }
+}

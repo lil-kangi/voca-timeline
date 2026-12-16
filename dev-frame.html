@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#222;display:flex;justify-content:center;padding:20px}iframe{width:390px;height:844px;border:0;background:#000}</style></head>
+<body><iframe id="f" src="/"></iframe>
+<script type="module">
+import data from '/src/data/words.json'
+const K = 'voca-timeline-v1'
+const pad = n => String(n).padStart(2,'0')
+const d = new Date(); const T = `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`
+const add = (s,n) => { const [y,m,dd]=s.split('-').map(Number); const x=new Date(y,m-1,dd+n); return `${x.getFullYear()}-${pad(x.getMonth()+1)}-${pad(x.getDate())}` }
+const ids = day => data.words.filter(w=>w.day===day).map(w=>w.id)
+const base = () => ({ v:1, cards:{}, bookmarks:{}, memos:{}, days:{}, streak:{count:12,last:add(T,-1),best:15}, xp:4380, log:{}, wrong:[], boss:{best:0}, settings:{autoSpeak:false,rate:0.95,dateOffset:0,theme:'dark'} })
+function rich(s){
+  for(let day=1; day<=12; day++){
+    const dd = add(T, day-13)
+    s.days[day] = {phase:'done', liked:[], marked:[], startedOn:dd, doneOn:dd, quiz:{queue:[],total:100,graded:{},attempts:{},correct:88,combo:0,maxCombo:23}}
+    ids(day).forEach((id,i)=>{ const st = day<5 ? 4+(i%3) : day<10 ? 2+(i%3) : 1+(i%2); s.cards[id]={stage:st,due:add(T,1+(i%9)),lapses:i%17===0?3:0,reps:3,learnedOn:dd,last:dd} })
+  }
+  for(let i=13;i>=1;i--) s.log[add(T,-i)] = {rev: 60+((i*37)%140), ok: 50, nw: i<=12 ? 102 : 0}
+  ;['d01-c11','d01-c12','d02-c05','d03-c20','d05-e10','d07-c33'].forEach(id=>s.bookmarks[id]=true)
+  s.memos['d01-c11']='프롭 = 연극 소품 받침대 → 받치다'
+  return s
+}
+window.seed = (kind, extra={}) => {
+  localStorage.removeItem('dev-qtype')
+  let s = base()
+  const d1 = ids(1)
+  if (kind==='p1') { s.days[1]={phase:'p1',liked:[],marked:[],startedOn:T}; s.streak={count:0,best:0} }
+  if (kind==='p2') { s.days[1]={phase:'p2',liked:d1.filter((_,i)=>i%3==0),marked:['d01-c12','d01-c11'],startedOn:T} }
+  if (kind==='quiz' || kind==='spell') {
+    const q = ['d01-c07', ...d1.filter(x=>x!=='d01-c07')]
+    s.days[1]={phase:'quiz',liked:kind==='spell'?['d01-c12']:[],marked:[],startedOn:T,quiz:{queue:kind==='spell'?['d01-c12',...q]:q,total:101,graded:Object.fromEntries(d1.slice(60,96).map((x,i)=>[x,i%6!==0])),attempts:{},correct:30,combo:8,maxCombo:12}}
+    if (kind==='spell') localStorage.setItem('dev-qtype','spell')
+  }
+  if (kind==='review') { s = rich(s); s.days[13]={phase:'p2',liked:[],marked:[],startedOn:T}; ids(3).slice(0,140).forEach(id=>{ s.cards[id].due=T; s.cards[id].last=add(T,-3) }); ids(8).slice(0,44).forEach(id=>{ s.cards[id].due=T; s.cards[id].last=add(T,-7)}); localStorage.setItem('dev-qtype', extra.qtype||'listen') }
+  if (kind==='done') { s = rich(s); s.days[12].doneOn=T; s.streak={count:12,last:T,best:15} }
+  if (kind==='rich') { s = rich(s); s.days[13]={phase:'p2',liked:[],marked:[],startedOn:T} }
+  if (kind==='boss') { s = rich(s); s.days[13]={phase:'p2',liked:[],marked:[],startedOn:T}; const pool=[...ids(10),...ids(11),...ids(12)]; for(let i=0;i<23;i++) s.wrong.push({d:add(T,-(i%5)), id: pool[(i*7)%pool.length]}); s.boss={best:17} }
+  Object.assign(s.settings, extra.settings||{})
+  localStorage.setItem(K, JSON.stringify(s))
+  const f = document.getElementById('f')
+  f.src = '/?t=' + Date.now()
+  return new Promise(r => f.onload = () => { const st=f.contentDocument.createElement('style'); st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}'; f.contentDocument.head.appendChild(st); setTimeout(()=>r('ok'),900) })
+}
+window.ans = (word) => { const w = data.words.find(x=>x.word===word); return w.meaning.replace(/(^|\/\s*)(v|n|a|ad|adv|phr|prep|conj)\.\s*/g,'$1').trim().split(' / ')[0] }
+window.fw = () => document.getElementById('f').contentWindow
+window.fd = () => document.getElementById('f').contentDocument
+</script></body></html>

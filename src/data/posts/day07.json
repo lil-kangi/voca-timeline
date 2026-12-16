@@ -1,0 +1,671 @@
+{
+  "d07-c01": {
+    "en": "You need a **permit** to park in this area.",
+    "ko": "이 구역에 주차하려면 **허가증**이 필요하다.",
+    "tw": "공원 주차 **permit** 없어서 주차장 세 바퀴 돌고 결국 포기함",
+    "cf": "permit 허가 ↔ submit 제출하다",
+    "st": 1
+  },
+  "d07-c02": {
+    "en": "Over two hundred people will **attend** the seminar.",
+    "ko": "이백 명이 넘는 사람이 세미나에 **참석할** 것이다.",
+    "tw": "내일결혼식**attend**하려고연차냈는데일정을하루착각함",
+    "cf": "attend 참석하다 ↔ attend to ~를 처리하다",
+    "st": 2
+  },
+  "d07-c03": {
+    "en": "The contractor gave us an **estimate** for the repairs.",
+    "ko": "시공업자는 수리에 대한 **견적서**를 우리에게 줬다.",
+    "tw": "이사 **estimate** 받아봤는데 (생각보다 0이 하나 더 있음)",
+    "cf": "estimate 견적 ↔ evaluate 평가하다",
+    "st": 3
+  },
+  "d07-c04": {
+    "en": "The company offers **flexible** schedules for parents.",
+    "ko": "회사는 부모들에게 **유연한** 근무 일정을 제공한다.",
+    "tw": "팀장님이 출근 시간 **flexible** 하게 해주셨어요!! 10시에 와도 됩니당 🫶",
+    "cf": "flexible 유연한 ↔ fragile 깨지기 쉬운",
+    "st": 4
+  },
+  "d07-c05": {
+    "en": "Tickets for tonight's concert are **sold out**.",
+    "ko": "오늘 밤 콘서트 표는 **매진되었다**.",
+    "tw": "콘서트 표 다 **sold out** 이면 다들 취켓팅 언제 노려요?",
+    "st": 5
+  },
+  "d07-c06": {
+    "en": "There is a small **fee** for late registration.",
+    "ko": "늦은 등록에는 소정의 **수수료**가 있다.",
+    "tw": "이번 달 결제 / 구독 / 배달 / 연회비 **fee** / 통장 비명",
+    "cf": "fare 교통 요금",
+    "st": 6
+  },
+  "d07-c07": {
+    "en": "Economy tickets are not **refundable** after purchase.",
+    "ko": "이코노미 항공권은 구매 후에 **환불이 안 된다**.",
+    "tw": "상상: **refundable** 티켓이라 느긋 / 현실: 내 건 돈 한 푼도 못 돌려받음",
+    "cf": "refundable 환불 가능한 ↔ reimburse 변상하다",
+    "st": 7
+  },
+  "d07-c08": {
+    "en": "An **official** announcement will be made tomorrow.",
+    "ko": "**공식** 발표는 내일 있을 것이다.",
+    "tw": "회사 **official** 메일 도착해서 두근두근 열어보니 점심 메뉴 공지임",
+    "cf": "official 공식적인 ↔ officer 임원",
+    "st": 8
+  },
+  "d07-c09": {
+    "en": "Applications may be submitted **electronically**.",
+    "ko": "지원서는 **인터넷으로** 제출할 수 있다.",
+    "tw": "서류를 **electronically** 내면 되는데 종이로 뽑았다…… 종이 아깝다……",
+    "st": 9
+  },
+  "d07-c10": {
+    "en": "I will be back in **a couple of** minutes.",
+    "ko": "**몇** 분 안에 돌아올게요.",
+    "tw": "헐 냉장고에 **a couple of** 개 남은 계란이 유통기한 오늘임",
+    "st": 10
+  },
+  "d07-c11": {
+    "en": "Please make the **payment** by the end of the month.",
+    "ko": "월말까지 **결제**를 해 주세요.",
+    "tw": "**payment** 완료 문자 왔음?\nㄴ ㅇㅇ 방금 카드 승인됨",
+    "st": 11
+  },
+  "d07-c12": {
+    "en": "Social media can **influence** buying decisions.",
+    "ko": "소셜 미디어는 구매 결정에 **영향을 줄** 수 있다.",
+    "tw": "친구 추천이 소비에 **influence** 를 주니 장바구니는 하루 묵혀 결제하기 ✔️",
+    "cf": "affect 영향을 미치다",
+    "st": 12
+  },
+  "d07-c13": {
+    "en": "The event raised money for **charity**.",
+    "ko": "그 행사는 **자선**을 위한 기금을 모았다.",
+    "tw": "이번 달부터 월 만 원 **charity** 기부 시작함 커피 한 잔 값으로 뿌듯함",
+    "st": 1
+  },
+  "d07-c14": {
+    "en": "The agency manages rental **properties** downtown.",
+    "ko": "그 업체는 시내의 임대 **부동산**을 관리한다.",
+    "tw": "이사갈**property**알아보다가월세표만보고눈이튀어나옴",
+    "cf": "property 부동산 ↔ proper 적절한",
+    "st": 2
+  },
+  "d07-c15": {
+    "en": "A **leak** in the roof damaged the ceiling.",
+    "ko": "지붕의 **누수**가 천장을 손상시켰다.",
+    "tw": "천장에서 **leak** 생김(양동이 놓고 같이 사는 중)",
+    "cf": "leak 새다 ↔ leek 대파",
+    "st": 3
+  },
+  "d07-c16": {
+    "en": "**Management** has approved the new schedule.",
+    "ko": "**경영진**이 새 일정을 승인했다.",
+    "tw": "이번 **management** 회의에서 휴가 늘려주신대요!! 진짜일까용",
+    "st": 4
+  },
+  "d07-c17": {
+    "en": "Several people **applied** for the manager position.",
+    "ko": "여러 명이 매니저직에 **지원했다**.",
+    "tw": "인턴 **apply** 하려는데 자소서 첫 문장 어떻게 쓰세요? 막막함",
+    "cf": "apply 지원하다 ↔ supply 공급하다",
+    "st": 5
+  },
+  "d07-c18": {
+    "en": "There were many **last-minute** changes to the schedule.",
+    "ko": "일정에 **막판** 변경이 많았다.",
+    "tw": "**last-minute** 항공권 / 짐 싸는 데 5분 / 충전기는 안 챙김",
+    "st": 6
+  },
+  "d07-c19": {
+    "en": "The museum has a huge **collection** of old maps.",
+    "ko": "그 박물관은 옛 지도 **소장품**이 엄청나다.",
+    "tw": "상상: 우아한 책 **collection** 책장 / 현실: 포켓몬카드와 먼지",
+    "cf": "collection 수집 ↔ correction 수정",
+    "st": 7
+  },
+  "d07-c20": {
+    "en": "Regular **maintenance** keeps the machines running well.",
+    "ko": "정기적인 **정비**는 기계가 잘 돌아가게 한다.",
+    "tw": "서버 **maintenance** 중이라는데 게임을 못 하니 손이 덜덜 금단증상",
+    "cf": "maintain 유지하다",
+    "st": 8
+  },
+  "d07-c21": {
+    "en": "The meeting was **originally** scheduled for Monday.",
+    "ko": "회의는 **원래** 월요일로 예정되어 있었다.",
+    "tw": "**originally** 오늘 쉬는 날이었는데…… 호출 전화가 왔다……",
+    "cf": "original 원래의",
+    "st": 9
+  },
+  "d07-c22": {
+    "en": "The team is making good **progress** on the project.",
+    "ko": "팀은 프로젝트에서 좋은 **진전**을 보이고 있다.",
+    "tw": "와 한 달 운동했더니 체력 **progress** 가 눈에 보임",
+    "cf": "process 과정",
+    "st": 10
+  },
+  "d07-c23": {
+    "en": "It is hard to **keep up with** the changing trends.",
+    "ko": "변화하는 유행을 **따라가기** 어렵다.",
+    "tw": "새 업무 툴 **keep up with** 하고 있음?\nㄴ 아직 반쯤 (한 번 더 설명 ㅠㅠ)",
+    "cf": "catch up with 따라잡다",
+    "st": 11
+  },
+  "d07-c24": {
+    "en": "We had to **cancel** the picnic because of rain.",
+    "ko": "비 때문에 소풍을 **취소해야** 했다.",
+    "tw": "구독 **cancel** 은 결제일 전날까지 해야 그달 요금이 안 나감 ✔️",
+    "st": 12
+  },
+  "d07-c25": {
+    "en": "The company will **discontinue** the old model next year.",
+    "ko": "회사는 내년에 구형 모델을 **단종할** 것이다.",
+    "tw": "단골 과자 **discontinue** 됐다는 소식 들음 마지막 한 봉지 사둠",
+    "cf": "continue 계속하다 ↔ discontinue 중단하다",
+    "st": 1
+  },
+  "d07-c26": {
+    "en": "The annual **luncheon** will take place at noon.",
+    "ko": "연례 **오찬**은 정오에 열릴 것이다.",
+    "tw": "팀**luncheon**메뉴가한식인걸알고미리굶고감",
+    "cf": "lunch 점심",
+    "st": 2
+  },
+  "d07-c27": {
+    "en": "The meeting is **about to** begin.",
+    "ko": "회의가 **막 시작하려고** 한다.",
+    "tw": "지하철 문 **be about to** 닫히는 순간 뛰어 탔음(심장이 귀로 이사함)",
+    "st": 3
+  },
+  "d07-c28": {
+    "en": "The latest **edition** of the magazine comes out Monday.",
+    "ko": "잡지 최신 **판**은 월요일에 나온다.",
+    "tw": "한정 **edition** 굿즈 샀어요!! 포장 안 뜯고 모셔둘 거예용 ✨",
+    "cf": "edition 판 ↔ addition 추가",
+    "st": 4
+  },
+  "d07-c29": {
+    "en": "One page of the contract is **missing**.",
+    "ko": "계약서 한 장이 **빠져** 있다.",
+    "tw": "양말 한 짝이 계속 **missing** 인데 건조기 안에 외계인 있나요?",
+    "st": 5
+  },
+  "d07-c30": {
+    "en": "Please **deposit** the check before Friday.",
+    "ko": "금요일 전에 수표를 **예금해** 주세요.",
+    "tw": "전세 / **deposit** 걸고 / 계약서 서명 / 손 떨림 / 도장 쾅",
+    "cf": "deposit 예금 ↔ withdraw 인출하다",
+    "st": 6
+  },
+  "d07-c31": {
+    "en": "The lawyer will **draw up** the contract.",
+    "ko": "변호사가 계약서를 **작성할** 것이다.",
+    "tw": "상상: 계획표 멋지게 **draw up** / 현실: 첫 줄만 쓰고 유튜브",
+    "st": 7
+  },
+  "d07-c32": {
+    "en": "The architect changed the **layout** of the office.",
+    "ko": "건축가가 사무실의 **배치**를 바꿨다.",
+    "tw": "책상 **layout** 바꿨더니 모니터 뒤로 먼지 덩어리(덜덜) 정리 포기",
+    "st": 8
+  },
+  "d07-c33": {
+    "en": "The staff did a **terrific** job at the event.",
+    "ko": "직원들은 행사에서 **훌륭하게** 일을 해냈다.",
+    "tw": "월급날 밥이 **terrific** 했다…… 통장은 안 그랬지만……",
+    "cf": "terrific 훌륭한 ↔ terrible 끔찍한",
+    "st": 9
+  },
+  "d07-c34": {
+    "en": "Please give a **brief** summary of the report.",
+    "ko": "보고서의 **간단한** 요약을 해 주세요.",
+    "tw": "와 오늘 회의 **brief** 하게 끝남 아 깜짝아 5분 컷",
+    "cf": "brief 간단한 ↔ briefcase 서류가방",
+    "st": 10
+  },
+  "d07-c35": {
+    "en": "He asked for more **details** about the plan.",
+    "ko": "그는 계획에 대한 더 많은 **세부사항**을 요청했다.",
+    "tw": "계약서 **detail** 다 읽었어?\nㄴ 아니… 중요한 건 작은 글씨겠지",
+    "st": 11
+  },
+  "d07-c36": {
+    "en": "This is an **internal** memo and should not be shared.",
+    "ko": "이것은 **내부** 문서이므로 공유해서는 안 된다.",
+    "tw": "이직 전에 회사 **internal** 공고부터 확인하면 길이 보일 수 있음 ✔️",
+    "cf": "internal 내부의 ↔ external 외부의",
+    "st": 12
+  },
+  "d07-c37": {
+    "en": "A **mix-up** at the hotel gave us the wrong room.",
+    "ko": "호텔의 **착오**로 우리는 엉뚱한 방을 배정받았다.",
+    "tw": "택배 주소 **mix-up** 으로 옆집에 가 있었음 벨 눌러서 찾아옴",
+    "st": 1
+  },
+  "d07-c38": {
+    "en": "Please **shred** all confidential documents.",
+    "ko": "모든 기밀 문서는 **파쇄해** 주세요.",
+    "tw": "오늘종이**shred**하다가내명함까지넣어버림",
+    "st": 2
+  },
+  "d07-c39": {
+    "en": "The **catering** for the party was delicious.",
+    "ko": "파티의 **출장 요리**는 맛있었다.",
+    "tw": "행사 **catering** 남은 샌드위치랑 쿠키 챙겨 옴(내일 점심 해결)",
+    "st": 3
+  },
+  "d07-c40": {
+    "en": "A **malfunctioning** printer delayed the whole project.",
+    "ko": "**오작동하는** 프린터가 프로젝트 전체를 지연시켰다.",
+    "tw": "자판기가 **malfunctioning** 인지 콜라 대신 물이 나왔어요ㅠㅠ 억울해용",
+    "cf": "function 기능",
+    "st": 4
+  },
+  "d07-c41": {
+    "en": "The shop was accused of **overcharging** customers.",
+    "ko": "그 가게는 손님들에게 **과다 청구한** 혐의를 받았다.",
+    "tw": "영수증 보니 **overcharge** 된 것 같은데 직원분께 말씀드려도 될까요?",
+    "st": 5
+  },
+  "d07-c42": {
+    "en": "This is just a **routine** safety inspection.",
+    "ko": "이것은 그저 **정기** 안전 점검이다.",
+    "tw": "아침 **routine** / 알람 세 번 / 눈 감았다 뜸 / 지각",
+    "st": 6
+  },
+  "d07-c43": {
+    "en": "The school is building a new **athletic** field.",
+    "ko": "학교는 새로운 **운동**장을 짓고 있다.",
+    "tw": "상상: **athletic** 한 러너 / 현실: 100m 뛰고 벤치",
+    "cf": "athletic 운동의 ↔ ethic 윤리",
+    "st": 7
+  },
+  "d07-c44": {
+    "en": "The festival **attracts** thousands of tourists each year.",
+    "ko": "그 축제는 해마다 수천 명의 관광객을 **끌어 모은다**.",
+    "tw": "가게 새 간판이 손님 **attract** 하는지 두근두근 지켜보는 중",
+    "cf": "attract 끌어들이다 ↔ distract 산만하게 하다",
+    "st": 8
+  },
+  "d07-c45": {
+    "en": "The director is **out of town** on business.",
+    "ko": "이사는 출장으로 **타지에** 있다.",
+    "tw": "팀장님 **out of town** 이시라 오늘은 조용…… 하지만 내일은……",
+    "st": 9
+  },
+  "d07-c46": {
+    "en": "Guests must **register** at the front desk.",
+    "ko": "손님은 프런트 데스크에서 **등록해야** 한다.",
+    "tw": "헐 알바 첫날 **register** 가 안 열림 아 깜짝아 서랍 살려",
+    "cf": "resister 저항자",
+    "st": 10
+  },
+  "d07-c47": {
+    "en": "There is always a **rush** at the bank on Fridays.",
+    "ko": "금요일마다 은행은 항상 **붐빈다**.",
+    "tw": "퇴근길 **rush** 에 걸렸어?\nㄴ ㅇㅇ 택시 앱 대기 40분",
+    "st": 11
+  },
+  "d07-c48": {
+    "en": "The **manufacturer** offers a one-year warranty.",
+    "ko": "**제조업체**는 1년 보증을 제공한다.",
+    "tw": "제품 불량은 **manufacturer** 고객센터에 시리얼 번호와 함께 문의하면 빠름 ✔️",
+    "cf": "manufacture 제조하다",
+    "st": 12
+  },
+  "d07-c49": {
+    "en": "We will **negotiate** the price with the supplier.",
+    "ko": "우리는 공급업체와 가격을 **협상할** 것이다.",
+    "tw": "중고 거래에서 **negotiate** 해서 2천 원 깎음 이긴 기분임",
+    "cf": "negotiate 협상하다 ↔ navigate 항해하다",
+    "st": 1
+  },
+  "d07-c50": {
+    "en": "The **tenant** asked the landlord to fix the heater.",
+    "ko": "**세입자**는 집주인에게 난방기를 고쳐 달라고 요청했다.",
+    "tw": "새**tenant**가오기전에집청소하다허리끊어짐",
+    "cf": "tenant 세입자 ↔ landlord 집주인",
+    "st": 2
+  },
+  "d07-e01": {
+    "en": "The **yearly** company picnic is next Saturday.",
+    "ko": "**매년** 열리는 회사 소풍은 다음 토요일이다.",
+    "tw": "**yearly** 연말정산 서류 찾는 중(작년에도 이 시간에 울었음)",
+    "st": 3
+  },
+  "d07-e02": {
+    "en": "The **debate** between the two candidates was lively.",
+    "ko": "두 후보 간의 **토론**은 활기찼다.",
+    "tw": "가족 **debate** 주제는 치킨 양념 vs 후라이드래요!! 승부 궁금해용",
+    "st": 4
+  },
+  "d07-e03": {
+    "en": "The company made a **huge** profit this year.",
+    "ko": "회사는 올해 **엄청난** 이익을 냈다.",
+    "tw": "이 **huge** 한 피자 혼자 먹어도 될까요? 먹고 싶은데 눈치 보임",
+    "st": 5
+  },
+  "d07-e04": {
+    "en": "The annual **company outing** is at the beach.",
+    "ko": "연례 **회사 야유회**는 해변에서 열린다.",
+    "tw": "**company outing** / 버스 / 게임 / 족구 / 다음 날 근육통",
+    "st": 6
+  },
+  "d07-e05": {
+    "en": "Each **panelist** spoke for ten minutes.",
+    "ko": "각 **토론자**는 10분씩 발언했다.",
+    "tw": "상상: 우아한 **panelist** 되어 발표 / 현실: 마이크 앞에서 말 꼬임",
+    "st": 7
+  },
+  "d07-e06": {
+    "en": "He will speak at the business **forum** next week.",
+    "ko": "그는 다음 주 비즈니스 **포럼**에서 연설할 것이다.",
+    "tw": "처음 **forum** 에 글 올리고 댓글 기다리는 중 두근두근 새로고침",
+    "cf": "forum 포럼 ↔ form 양식",
+    "st": 8
+  },
+  "d07-e07": {
+    "en": "The room is equipped with **audiovisual equipment**.",
+    "ko": "그 방에는 **시청각 장비**가 갖춰져 있다.",
+    "tw": "발표 직전 **audiovisual equipment** 연결이 안 돼서…… 땀만 난다……",
+    "st": 9
+  },
+  "d07-e08": {
+    "en": "The event **coordinator** arranged all the speakers.",
+    "ko": "행사 **책임자**가 모든 연사를 조율했다.",
+    "tw": "헐 행사 **coordinator** 님 일정표 한 장에 전부 정리돼 있음 와",
+    "st": 10
+  },
+  "d07-e09": {
+    "en": "Seats for the workshop **fill up quickly**.",
+    "ko": "워크숍 자리는 **빨리 찬다**.",
+    "tw": "이 수업 신청 **fill up quickly** 하던데?\nㄴ 알림 맞추고 정각에 클릭",
+    "st": 11
+  },
+  "d07-e10": {
+    "en": "Several coworkers **carpool** to the office every day.",
+    "ko": "여러 동료들이 매일 사무실까지 **카풀한다**.",
+    "tw": "출퇴근 **carpool** 하면 주유비와 주차비를 나눠서 편함 ✔️",
+    "st": 12
+  },
+  "d07-e11": {
+    "en": "Visitors must display a **parking pass** on the dashboard.",
+    "ko": "방문객은 대시보드에 **주차권**을 비치해야 한다.",
+    "tw": "회사 **parking pass** 받음 이제 주차 때문에 일찍 출근 안 해도 됨",
+    "st": 1
+  },
+  "d07-e12": {
+    "en": "An anonymous **donor** gave one million dollars.",
+    "ko": "익명의 **기부자**가 백만 달러를 기부했다.",
+    "tw": "헌혈갔다가**donor**스티커받고하루종일뿌듯했음",
+    "st": 2
+  },
+  "d07-e13": {
+    "en": "My **mentor** gave me great career advice.",
+    "ko": "나의 **멘토**는 훌륭한 진로 조언을 해 줬다.",
+    "tw": "입사 때 **mentor** 가 붙었는데(알고 보니 나보다 열 배 바쁨)",
+    "cf": "mentor 멘토 ↔ mentee 멘티",
+    "st": 3
+  },
+  "d07-e14": {
+    "en": "Our firm offers **flexible working hours**.",
+    "ko": "우리 회사는 **탄력 근무제**를 제공한다.",
+    "tw": "우리 팀 **flexible working hours** 도입됐어요!! 10시 출근 가능해용",
+    "st": 4
+  },
+  "d07-e15": {
+    "en": "No one could **foresee** the sudden price increase.",
+    "ko": "아무도 갑작스러운 가격 인상을 **예견할** 수 없었다.",
+    "tw": "이번 휴가 비 올 걸 **foresee** 했으면 우산 챙겼겠죠? 저는 안 챙겼어요",
+    "st": 5
+  },
+  "d07-e16": {
+    "en": "The hotel agreed to **waive a fee** for the late checkout.",
+    "ko": "호텔은 늦은 퇴실에 대한 **수수료를 면제해** 주기로 했다.",
+    "tw": "카드 연회비 / 전화해서 / 한 번만 / **waive a fee** 부탁 / 성공",
+    "cf": "wave 손 흔들다 ↔ waive 면제하다",
+    "st": 6
+  },
+  "d07-e17": {
+    "en": "A **cancellation fee** applies within 24 hours.",
+    "ko": "24시간 이내에는 **취소 수수료**가 적용된다.",
+    "tw": "상상: 일정 바뀌어도 전액 돌려받음 / 현실: **cancellation fee** 40%",
+    "st": 7
+  },
+  "d07-e18": {
+    "en": "The restaurant serves **traditional** Korean food.",
+    "ko": "그 식당은 **전통** 한식을 제공한다.",
+    "tw": "설날 **traditional** 한복 입고 사진 찍는데 치마 밟을까 봐 덜덜",
+    "cf": "tradition 전통",
+    "st": 8
+  },
+  "d07-e19": {
+    "en": "The new **hire** starts on Monday.",
+    "ko": "**신입 사원**은 월요일에 출근한다.",
+    "tw": "우리 팀에 새 **hire** 오셨는데 나보다 일 잘하신다…… 나는 뭐지……",
+    "st": 9
+  },
+  "d07-e20": {
+    "en": "Let me **introduce** our new manager.",
+    "ko": "새로 오신 매니저님을 **소개해** 드리겠습니다.",
+    "tw": "헐 후배한테 팀원 **introduce** 하는데 이름이 안 떠오름 아 깜짝아",
+    "st": 10
+  },
+  "d07-e21": {
+    "en": "She has a warm and friendly **personality**.",
+    "ko": "그녀는 따뜻하고 친절한 **성격**을 가졌다.",
+    "tw": "새 룸메 **personality** 어때?\nㄴ 조용한 편 설거지 바로 함",
+    "cf": "personality 성격 ↔ personnel 직원들",
+    "st": 11
+  },
+  "d07-e22": {
+    "en": "Good **leadership** is important for a team's success.",
+    "ko": "훌륭한 **리더십**은 팀의 성공에 중요하다.",
+    "tw": "**leadership** 은 팀원 말 끝까지 듣기부터 시작한다고 함 ✔️",
+    "st": 12
+  },
+  "d07-e23": {
+    "en": "She is **devoted** to helping young entrepreneurs.",
+    "ko": "그녀는 젊은 기업가들을 돕는 일에 **헌신한다**.",
+    "tw": "우리 집 강아지는 간식 앞에서만 나에게 **devoted** 함",
+    "st": 1
+  },
+  "d07-e24": {
+    "en": "Please send your résumé to the **human resources department**.",
+    "ko": "이력서를 **인사부**로 보내 주세요.",
+    "tw": "**human resources department**에서연락오면괜히심장이덜컹함",
+    "st": 2
+  },
+  "d07-e25": {
+    "en": "The **publicity department** is planning a new campaign.",
+    "ko": "**홍보부**는 새 캠페인을 기획하고 있다.",
+    "tw": "**publicity department** 에서 사진 찍자는데 내 머리 안 감았음(숨고 싶음)",
+    "st": 3
+  },
+  "d07-e26": {
+    "en": "The **accounting department** checks all receipts.",
+    "ko": "**회계부**는 모든 영수증을 확인한다.",
+    "tw": "**accounting department** 분들 월말에 바쁘셔서 간식 보냈어요!! 😇",
+    "st": 4
+  },
+  "d07-e27": {
+    "en": "The **payroll department** pays staff on the 25th.",
+    "ko": "**경리부**는 25일에 직원들에게 급여를 지급한다.",
+    "tw": "**payroll department** 문의는 어느 층으로 가나요? 월급 확인하려고요",
+    "cf": "payroll 급여 대장",
+    "st": 5
+  },
+  "d07-e28": {
+    "en": "The **turnout** at the meeting was surprisingly high.",
+    "ko": "회의의 **참석자 수**가 놀랄 만큼 많았다.",
+    "tw": "오늘 행사 **turnout** / 예상 50명 / 실제 200명 / 의자 부족",
+    "st": 6
+  },
+  "d07-e29": {
+    "en": "The company holds **semiannual** performance reviews.",
+    "ko": "그 회사는 **연 2회** 성과 평가를 한다.",
+    "tw": "상상: **semiannual** 세일로 한 번에 득템 / 현실: 내 사이즈만 품절",
+    "cf": "semiannual 반년마다 ↔ biennial 2년마다",
+    "st": 7
+  },
+  "d07-e30": {
+    "en": "The outdoor concert **was rained out**.",
+    "ko": "야외 콘서트는 **비로 중단되었다**.",
+    "tw": "야구장 가는 날 **be rained out** 으로 취소(기대했는데 흐엉)",
+    "st": 8
+  },
+  "d07-e31": {
+    "en": "The **tuition** for the course is paid in advance.",
+    "ko": "그 강좌의 **수업료**는 선납이다.",
+    "tw": "이번 학기 **tuition** 고지서 봤다…… 숫자를 다시 세어봤다……",
+    "st": 9
+  },
+  "d07-e32": {
+    "en": "A local company is the main **sponsor** of the marathon.",
+    "ko": "지역 회사가 그 마라톤의 주요 **후원자**이다.",
+    "tw": "헐 유튜버가 우리 동네 가게를 **sponsor** 해줬대 아 깜짝아",
+    "st": 10
+  },
+  "d07-e33": {
+    "en": "It is nice to **socialize with** coworkers after work.",
+    "ko": "퇴근 후 동료들과 **어울리는** 것은 좋다.",
+    "tw": "회식 자리에서 **socialize with** 하기 힘들면?\nㄴ 물 마시며 듣기만 해도 됨",
+    "st": 11
+  },
+  "d07-e34": {
+    "en": "The **publicist** arranged an interview with the singer.",
+    "ko": "**홍보 담당자**가 가수와의 인터뷰를 마련했다.",
+    "tw": "**publicist** 는 행사 전에 보도자료부터 보내니 참고하면 좋음 ✔️",
+    "st": 12
+  },
+  "d07-e35": {
+    "en": "The call center operates **around the clock**.",
+    "ko": "콜센터는 **24시간 내내** 운영된다.",
+    "tw": "병원 응급실은 **around the clock** 열려 있어서 마음이 든든함",
+    "st": 1
+  },
+  "d07-e36": {
+    "en": "The committee will **reconvene** after lunch.",
+    "ko": "위원회는 점심 후에 **다시 모일** 것이다.",
+    "tw": "점심먹고**reconvene**하자고했는데다들졸려서침묵중",
+    "cf": "convene 소집하다",
+    "st": 2
+  },
+  "d07-e37": {
+    "en": "Please **wire** the money to our account today.",
+    "ko": "오늘 우리 계좌로 돈을 **송금해** 주세요.",
+    "tw": "월세를 **wire** 했는데(입금자명 실수로 다른 이름 적음)",
+    "st": 3
+  },
+  "d07-e38": {
+    "en": "The foundation is known for its **philanthropy**.",
+    "ko": "그 재단은 **자선 활동**으로 유명하다.",
+    "tw": "요즘 **philanthropy** 에 관심 생겼어요!! 작게 시작해볼까용",
+    "cf": "philanthropy 자선 ↔ philosophy 철학",
+    "st": 4
+  },
+  "d07-e39": {
+    "en": "We need to **secure funds** for the new library.",
+    "ko": "우리는 새 도서관을 위한 **자금을 확보해야** 한다.",
+    "tw": "창업 앞두고 **secure funds** 하는 팁 아시는 분 있나요? 은행 문이 높네요",
+    "st": 5
+  },
+  "d07-e40": {
+    "en": "Staff must follow the safety **protocol**.",
+    "ko": "직원은 안전 **규약**을 따라야 한다.",
+    "tw": "보안 **protocol** / 비번 변경 / 2단계 인증 / 매달 알림 / 귀찮음",
+    "cf": "protocol 규약 ↔ procedure 절차",
+    "st": 6
+  },
+  "d07-e41": {
+    "en": "The charity works for a worthy **cause**.",
+    "ko": "그 자선단체는 가치 있는 **대의**를 위해 일한다.",
+    "tw": "상상: 거창한 **cause** 위해 봉사 / 현실: 분리수거부터 제대로",
+    "cf": "cause 원인 / 대의",
+    "st": 7
+  },
+  "d07-e42": {
+    "en": "She tried to **convince** the board to approve the plan.",
+    "ko": "그녀는 이사회가 계획을 승인하도록 **설득하려** 했다.",
+    "tw": "엄마를 **convince** 해서 강아지 입양 허락받음 두근두근 심장 쿵",
+    "cf": "convince 납득시키다 ↔ persuade 설득하다",
+    "st": 8
+  },
+  "d07-e43": {
+    "en": "This ticket is not **transferable** to another person.",
+    "ko": "이 티켓은 다른 사람에게 **양도할 수 없다**.",
+    "tw": "이 티켓 **transferable** 이라 친구가 대신 가게 됐다…… 아쉽다……",
+    "st": 9
+  },
+  "d07-e44": {
+    "en": "Employees receive a travel **allowance** every month.",
+    "ko": "직원들은 매달 출장 **수당**을 받는다.",
+    "tw": "헐 이번 달 식비 **allowance** 가 십만 원 올랐음 와",
+    "cf": "allowance 수당 ↔ allocation 할당",
+    "st": 10
+  },
+  "d07-e45": {
+    "en": "She is in charge of **bookkeeping** for the firm.",
+    "ko": "그녀는 회사의 **장부 기장**을 맡고 있다.",
+    "tw": "**bookkeeping** 어렵지 않아?\nㄴ 처음엔 헷갈리는데 매일 쓰면 습관됨",
+    "st": 11
+  },
+  "d07-e46": {
+    "en": "The team gave a **stellar** performance this quarter.",
+    "ko": "팀은 이번 분기에 **뛰어난** 실적을 냈다.",
+    "tw": "발표는 첫 문장만 **stellar** 하게 외워도 절반은 성공임 ✔️",
+    "st": 12
+  },
+  "d07-e47": {
+    "en": "We hired a **seasoned** manager from a rival company.",
+    "ko": "우리는 경쟁사에서 **노련한** 매니저를 채용했다.",
+    "tw": "편의점 알바 3년차라 **seasoned** 됨 계산대 손이 알아서 움직임",
+    "st": 1
+  },
+  "d07-e48": {
+    "en": "The CEO **graciously** accepted the award.",
+    "ko": "CEO는 **고맙게도** 그 상을 받아들였다.",
+    "tw": "사장님이**graciously**서비스를주셔서감동받음",
+    "st": 2
+  },
+  "d07-e49": {
+    "en": "The new software expands our **capability** to handle orders.",
+    "ko": "새 소프트웨어는 주문을 처리하는 우리의 **역량**을 확대한다.",
+    "tw": "내 **capability** 는 딱 커피 두 잔 정도임(그 이상은 졸음)",
+    "cf": "capability 역량 ↔ capacity 수용력",
+    "st": 3
+  },
+  "d07-e50": {
+    "en": "The gift was a **tribute** to her years of service.",
+    "ko": "그 선물은 그녀의 오랜 근속에 대한 **감사의 표시**였다.",
+    "tw": "선생님께 **tribute** 로 손편지 썼어요!! 부끄럽지만 전했서요 💌",
+    "st": 4
+  },
+  "d07-e51": {
+    "en": "The **recruiter** called me about a new job.",
+    "ko": "**채용 담당자**가 새 일자리 때문에 나에게 전화했다.",
+    "tw": "**recruiter** 님한테 연락 오면 바로 답장할까요? 하루 기다려도 되나요?",
+    "st": 5
+  },
+  "d07-e52": {
+    "en": "Please attach your **CV** to the application.",
+    "ko": "지원서에 **이력서**를 첨부해 주세요.",
+    "tw": "**CV** / 경력 / 학력 / 자격증 / 파일명 최종_진짜최종",
+    "cf": "CV 이력서 ↔ résumé 이력서(미국식)",
+    "st": 6
+  },
+  "d07-e53": {
+    "en": "We have a large **pool** of qualified candidates.",
+    "ko": "우리는 자격을 갖춘 후보 **인력**이 풍부하다.",
+    "tw": "상상: 인재 **pool** 에서 선택받는 나 / 현실: 서류 탈락 메일",
+    "st": 7
+  },
+  "d07-e54": {
+    "en": "The **chief executive officer** will speak at noon.",
+    "ko": "**최고 경영자**가 정오에 연설할 것이다.",
+    "tw": "우리 **chief executive officer** 등장에 엘리베이터 분위기 덜덜 조용",
+    "st": 8
+  }
+}

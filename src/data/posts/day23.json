@@ -1,0 +1,744 @@
+{
+  "d23-c01": {
+    "en": "We need an **urgent** reply from the client.",
+    "ko": "고객으로부터 **긴급한** 회신이 필요하다.",
+    "tw": "팀장님 메시지에 **urgent** 떠서 심장 철렁 알고 보니 회식 장소 투표임",
+    "cf": "urgent 긴급한 ↔ urge 재촉하다",
+    "st": 1
+  },
+  "d23-c02": {
+    "en": "The **whole** team worked through the weekend.",
+    "ko": "**팀 전체**가 주말 내내 일했다.",
+    "tw": "치킨한마리를**whole**로혼자다먹었다반성은내일하겠다",
+    "cf": "whole 전체의 ↔ hole 구멍",
+    "st": 2
+  },
+  "d23-c03": {
+    "en": "The firm made a **substantial** profit this year.",
+    "ko": "그 회사는 올해 **상당한** 이익을 냈다.",
+    "tw": "이번 달 보너스 **substantial** 함(통장이 웃음) 월급보다 많음",
+    "cf": "substantial 상당한 ↔ substantive 실질적인",
+    "st": 3
+  },
+  "d23-c04": {
+    "en": "It is **necessary** to sign in at the front desk.",
+    "ko": "안내 데스크에서 서명하는 것이 **필요하다**.",
+    "tw": "저 이사 준비물 **necessary** 한 것만 샀어요!! 안 샀으면 못 살았을 것만이라 뿌듯해요 ✨",
+    "cf": "necessary 필요한 ↔ necessarily 반드시",
+    "st": 4
+  },
+  "d23-c05": {
+    "en": "It is **possible** to reschedule the meeting.",
+    "ko": "회의 일정을 변경하는 것이 **가능하다**.",
+    "tw": "트친들 퇴근 후 헬스랑 약속 둘 다 **possible** 한가요? 체력이 따라줄까요",
+    "cf": "possible 가능한 ↔ probable 있을 법한",
+    "st": 5
+  },
+  "d23-c06": {
+    "en": "Is there a **particular** reason for the delay?",
+    "ko": "지연에는 **특별한** 이유가 있나요?",
+    "tw": "내 입맛\n라면은 **particular** 한 브랜드만 (그 빨간 봉지)\n다른 건 안 땡김",
+    "cf": "particular 특정한 ↔ partial 부분적인",
+    "st": 6
+  },
+  "d23-c07": {
+    "en": "The cafeteria serves **healthful** meals.",
+    "ko": "구내식당은 **건강에 좋은** 식사를 제공한다.",
+    "tw": "상상: **healthful** 건강한 샐러드 도시락 / 현실: 소스가 반이고 치킨 올림",
+    "cf": "healthful 건강에 좋은 ↔ healthy 건강한",
+    "st": 7
+  },
+  "d23-c08": {
+    "en": "Water is **essential** for hotel guests' comfort.",
+    "ko": "온수는 호텔 투숙객의 편의에 **필수적이다**.",
+    "tw": "장마철엔 우산이 **essential** 인데 또 놓고 나옴 (털썩)",
+    "cf": "essential 필수적인 ↔ essence 본질",
+    "st": 8
+  },
+  "d23-c09": {
+    "en": "The guide offers **informative** tips for travelers.",
+    "ko": "그 안내서는 여행자에게 **유익한** 정보를 준다.",
+    "tw": "이 영상 **informative** 해서 메모하면서 봤는데…… 하나도 기억 안 남 하....",
+    "cf": "informative 유익한 ↔ informal 비공식의",
+    "st": 9
+  },
+  "d23-c10": {
+    "en": "We plan to upgrade the **existing** system.",
+    "ko": "우리는 **기존** 시스템을 업그레이드할 계획이다.",
+    "tw": "헐 **existing** 계정이 있다고 가입이 안 됨 (3년 전에 만든 거 까먹음)",
+    "cf": "exist 존재하다",
+    "st": 10
+  },
+  "d23-c11": {
+    "en": "She took a **temporary** job in sales.",
+    "ko": "그녀는 영업 분야의 **임시** 일을 얻었다.",
+    "tw": "이 자리 계속 앉는 거야?\nㄴ 아니 **temporary** 야 다음 주에 옮김",
+    "cf": "temporary 임시의 ↔ contemporary 현대의",
+    "st": 11
+  },
+  "d23-c12": {
+    "en": "Please read the **revised** guidelines carefully.",
+    "ko": "**개정된** 지침을 주의 깊게 읽으세요.",
+    "tw": "**revised** 계약서는 바뀐 곳 형광펜 표시해두면 편함 ✔️",
+    "cf": "revise 수정하다 ↔ review 검토하다",
+    "st": 12
+  },
+  "d23-c13": {
+    "en": "She is **capable** of managing a large team.",
+    "ko": "그녀는 큰 팀을 관리**할 수 있다**.",
+    "tw": "오늘 혼자 이삿짐 다 옮김 내가 **capable** 한 사람이었음 (할 수 있음)",
+    "cf": "capable 유능한 ↔ capacity 용량",
+    "st": 1
+  },
+  "d23-c14": {
+    "en": "Please provide a **detailed** report of expenses.",
+    "ko": "경비에 대한 **상세한** 보고서를 제출하세요.",
+    "tw": "여행일정을**detailed**하게짰는데첫날부터틀어짐",
+    "cf": "detail 세부사항",
+    "st": 2
+  },
+  "d23-c15": {
+    "en": "The delay was **unavoidable** due to the storm.",
+    "ko": "폭풍 때문에 지연은 **피할 수 없었다**.",
+    "tw": "월요일 출근은 **unavoidable** 함(도망칠 곳 없음 = 인생)",
+    "cf": "avoid 피하다",
+    "st": 3
+  },
+  "d23-c16": {
+    "en": "It is **improper** to use company funds for gifts.",
+    "ko": "회사 자금을 선물에 쓰는 것은 **부적절하다**.",
+    "tw": "저 회의 때 **improper** 한 발언 안 하고 잘 버텼어요!! 칭찬해주세요 ㅎㅎ",
+    "cf": "improper 부적절한 ↔ proper 적절한",
+    "st": 4
+  },
+  "d23-c17": {
+    "en": "We buy paper in **bulk** to save money.",
+    "ko": "우리는 비용 절약을 위해 종이를 **대량으로** 산다.",
+    "tw": "트친들 **bulk** 로 사는 편이세요? 휴지 100롤 샀는데 방이 좁아요",
+    "cf": "bulk 대량의 ↔ bulky 부피가 큰",
+    "st": 5
+  },
+  "d23-c18": {
+    "en": "The old painting is **worth** thousands of dollars.",
+    "ko": "그 오래된 그림은 수천 달러의 **가치가 있다**.",
+    "tw": "이번 달 쇼핑\n**worth** it 에어프라이어\n돈 아까운 마사지건",
+    "cf": "worth 가치 있는 ↔ worthy 훌륭한",
+    "st": 6
+  },
+  "d23-c19": {
+    "en": "She runs an **independent** consulting firm.",
+    "ko": "그녀는 **독립적인** 컨설팅 회사를 운영한다.",
+    "tw": "상상: **independent** 해서 자유 만끽 / 현실: 전기세 고지서 앞에서 무릎",
+    "cf": "independent 독립적인 ↔ dependent 의존적인",
+    "st": 7
+  },
+  "d23-c20": {
+    "en": "Please list all **related** expenses.",
+    "ko": "**관련된** 모든 비용을 나열하세요.",
+    "tw": "이 문제는 어제 에러와 **related** 관련 있는 것 같아서 (덜덜) 로그를 열었음",
+    "cf": "relative 친척",
+    "st": 8
+  },
+  "d23-c21": {
+    "en": "It is **advisable** to book hotels in advance.",
+    "ko": "호텔을 미리 예약하는 것이 **바람직하다**.",
+    "tw": "퇴근 전에 메일 정리하는 게 **advisable** 한 거 알지만…… 이미 가방 쌌음 하....",
+    "cf": "advisable 바람직한 ↔ advise 조언하다",
+    "st": 9
+  },
+  "d23-c22": {
+    "en": "She is an **accomplished** pianist and teacher.",
+    "ko": "그녀는 **뛰어난** 피아니스트이자 교사이다.",
+    "tw": "와 **accomplished** 한 선배 피아노 연주에 소름 (못 하는 악기가 없음)",
+    "cf": "accomplish 성취하다",
+    "st": 10
+  },
+  "d23-c23": {
+    "en": "We hired **skilled** workers for the renovation.",
+    "ko": "우리는 개조 공사를 위해 **숙련된** 일꾼들을 고용했다.",
+    "tw": "저 사람 일 잘해?\\nㄴ **skilled** 해서 5분 만에 끝냄",
+    "cf": "skilled 숙련된 ↔ skillful 능숙한",
+    "st": 11
+  },
+  "d23-c24": {
+    "en": "The support team is **responsive** to complaints.",
+    "ko": "지원팀은 불만에 **잘 반응한다**.",
+    "tw": "고객 문의는 **responsive** 하게 바로바로 답하면 신뢰가 쌓임 ✔️",
+    "cf": "responsive 반응하는 ↔ responsible 책임 있는",
+    "st": 12
+  },
+  "d23-c25": {
+    "en": "There was a **significant** rise in prices.",
+    "ko": "가격이 **상당히** 올랐다.",
+    "tw": "오늘 체중 **significant** 하게 늘어난 것 같음 어젯밤 야식 탓임",
+    "cf": "significant 중요한 ↔ signify 의미하다",
+    "st": 1
+  },
+  "d23-c26": {
+    "en": "She is taking an **advanced** accounting course.",
+    "ko": "그녀는 **고급** 회계 과정을 수강 중이다.",
+    "tw": "수영**advanced**반갔다가첫날에물먹고왔다상급자들사이에서",
+    "cf": "advanced 고급의 ↔ advance 선금",
+    "st": 2
+  },
+  "d23-c27": {
+    "en": "The road is too **narrow** for large trucks.",
+    "ko": "그 길은 큰 트럭이 다니기엔 너무 **좁다**.",
+    "tw": "주차 칸이 너무 **narrow** 해서(좁아서) 차 문을 못 엶",
+    "cf": "narrow 좁은 ↔ narrow down 좁히다",
+    "st": 3
+  },
+  "d23-c28": {
+    "en": "Be **cautious** when you open unknown emails.",
+    "ko": "모르는 이메일을 열 때는 **조심하세요**.",
+    "tw": "저 오늘 빙판길에서 **cautious** 하게 한 발씩 걸어서 안 넘어졌어요!! 🫶",
+    "cf": "cautious 신중한 ↔ caution 주의",
+    "st": 4
+  },
+  "d23-c29": {
+    "en": "The shop sells **native** crafts from the island.",
+    "ko": "그 가게는 섬의 **토산** 공예품을 판다.",
+    "tw": "트친들 제주 **native** 현지인 맛집은 어떻게 찾나요? 관광지 말고요",
+    "cf": "native 토박이의 ↔ naïve 순진한",
+    "st": 5
+  },
+  "d23-c30": {
+    "en": "The **economic** outlook is uncertain.",
+    "ko": "**경제** 전망이 불투명하다.",
+    "tw": "요즘 뉴스\n**economic** 얘기만 나오면\n내 통장이 먼저 한숨",
+    "cf": "economic 경제의 ↔ economical 절약하는",
+    "st": 6
+  },
+  "d23-c31": {
+    "en": "The trip was a **memorable** experience.",
+    "ko": "그 여행은 **기억에 남는** 경험이었다.",
+    "tw": "상상: **memorable** 한 여행 사진 / 현실: 내 얼굴만 흔들림",
+    "cf": "memorable 기억할 만한 ↔ memorial 기념의",
+    "st": 7
+  },
+  "d23-c32": {
+    "en": "Thank you for your **timely** response.",
+    "ko": "**시기적절한** 답변 감사합니다.",
+    "tw": "**timely** 때맞춰 온 버스에 폴짝 두근두근 지각 면했다",
+    "cf": "timely 시기적절한 ↔ timeless 영원한",
+    "st": 8
+  },
+  "d23-c33": {
+    "en": "Our **preferred** vendor offers discounts.",
+    "ko": "우리의 **선호하는** 업체는 할인을 제공한다.",
+    "tw": "**preferred** 선호하는 좌석은 늘 창가인데…… 오늘도 만석 하....",
+    "cf": "prefer 선호하다",
+    "st": 9
+  },
+  "d23-c34": {
+    "en": "The mayor gave an **outright** rejection of the plan.",
+    "ko": "시장은 그 계획을 **완전히** 거부했다.",
+    "tw": "헐 **outright** 새것 같은 중고 득템 흠집 하나도 없음",
+    "cf": "outright 완전한 ↔ upright 똑바른",
+    "st": 10
+  },
+  "d23-c35": {
+    "en": "It is an **established** firm with a long history.",
+    "ko": "그곳은 오랜 역사를 지닌 **확립된** 회사이다.",
+    "tw": "이 가게 오래됐어?\\nㄴ **established** 40년 된 노포임",
+    "cf": "establish 설립하다",
+    "st": 11
+  },
+  "d23-c36": {
+    "en": "He showed **unwavering** loyalty to the company.",
+    "ko": "그는 회사에 **변함없는** 충성심을 보였다.",
+    "tw": "시험 공부는 **unwavering** 루틴이 답 ✔️ 매일 같은 시간에 앉기",
+    "cf": "waver 흔들리다",
+    "st": 12
+  },
+  "d23-c37": {
+    "en": "The offer is **contingent** on board approval.",
+    "ko": "그 제안은 이사회 승인**을 조건으로 한다**.",
+    "tw": "휴가는 업무 일정에 **contingent** 임 일이 안 끝나면 못 감",
+    "cf": "contingent 조건부의 ↔ contingency 비상사태",
+    "st": 1
+  },
+  "d23-c38": {
+    "en": "The chef prepared an **exquisite** dinner.",
+    "ko": "요리사는 **절묘한** 저녁 식사를 준비했다.",
+    "tw": "이디저트**exquisite**해서한입먹고눈감았다장인의손길",
+    "cf": "exquisite 절묘한 ↔ exquisitely 절묘하게",
+    "st": 2
+  },
+  "d23-c39": {
+    "en": "Her English is **impeccable**.",
+    "ko": "그녀의 영어는 **흠잡을 데가 없다**.",
+    "tw": "면접관 정장이 **impeccable** 해서 주름 한 줄 없음 내 구두가 부끄러워짐",
+    "cf": "impeccable 흠 없는 ↔ impregnable 난공불락의",
+    "st": 3
+  },
+  "d23-c40": {
+    "en": "We did a **preliminary** survey of customers.",
+    "ko": "우리는 고객 **예비** 조사를 실시했다.",
+    "tw": "저 **preliminary** 면접 통과했어요!! 본 면접도 파이팅할게요 ✨",
+    "cf": "preliminary 예비의 ↔ primary 주요한",
+    "st": 4
+  },
+  "d23-c41": {
+    "en": "The bonus is **proportional** to your sales.",
+    "ko": "보너스는 매출에 **비례한다**.",
+    "tw": "트친들 월급이 오른 만큼 야근도 **proportional** 하게 늘면 좋겠죠? 아닌가요",
+    "cf": "proportion 비율",
+    "st": 5
+  },
+  "d23-c42": {
+    "en": "The **subsequent** meeting is on Friday.",
+    "ko": "**다음** 회의는 금요일이다.",
+    "tw": "오늘 일정\\n회의 / **subsequent** (그 뒤) 회의\\n그 다음은 퇴근",
+    "cf": "subsequent 그 뒤의 ↔ consequent 결과적인",
+    "st": 6
+  },
+  "d23-c43": {
+    "en": "The hotel is in a **picturesque** village.",
+    "ko": "그 호텔은 **그림 같은** 마을에 있다.",
+    "tw": "상상: **picturesque** 한 풍경 사진 / 현실: 전선이 풍경 한가운데",
+    "cf": "picture 사진",
+    "st": 7
+  },
+  "d23-c44": {
+    "en": "Sales fell for three **consecutive** months.",
+    "ko": "매출이 3개월 **연속** 하락했다.",
+    "tw": "**consecutive** 3일 야근에 눈이 파르르 떨림",
+    "cf": "consecutive 연속적인 ↔ successive 연이은",
+    "st": 8
+  },
+  "d23-c45": {
+    "en": "The company has **stringent** safety rules.",
+    "ko": "회사는 **엄격한** 안전 수칙을 갖고 있다.",
+    "tw": "보안 규정이 **stringent** 해서 USB 하나 못 꽂음…… 하....",
+    "cf": "stringent 엄격한 ↔ stingy 인색한",
+    "st": 9
+  },
+  "d23-c46": {
+    "en": "She is an **exemplary** employee.",
+    "ko": "그녀는 **모범적인** 직원이다.",
+    "tw": "헐 오늘 후배가 **exemplary** 해서 내가 반성함 (칼퇴해도 일 완벽)",
+    "cf": "exemplary 모범적인 ↔ example 예",
+    "st": 10
+  },
+  "d23-c47": {
+    "en": "The survey is **anonymous**.",
+    "ko": "설문 조사는 **익명이다**.",
+    "tw": "이 후기 누가 썼어?\nㄴ **anonymous** 라 아무도 모름",
+    "cf": "anonymous 익명의 ↔ unanimous 만장일치의",
+    "st": 11
+  },
+  "d23-c48": {
+    "en": "The new tax is highly **controversial**.",
+    "ko": "새 세금은 매우 **논란이 많다**.",
+    "tw": "**controversial** 한 주제는 회식 때 꺼내지 않기 ✔️ 싸움 남",
+    "cf": "controversy 논란",
+    "st": 12
+  },
+  "d23-c49": {
+    "en": "Is the plan **feasible** within the budget?",
+    "ko": "그 계획이 예산 내에서 **실현 가능한가**?",
+    "tw": "이번 주 안에 다 끝내는 게 **feasible** 한지 계산해보니 시간이 모자랐음",
+    "cf": "feasible 실현 가능한 ↔ possible 가능한",
+    "st": 1
+  },
+  "d23-c50": {
+    "en": "Mobile ads are the **predominant** form of marketing.",
+    "ko": "모바일 광고는 **지배적인** 마케팅 형태이다.",
+    "tw": "우리집냉장고는**predominant**하게김치(대부분)임",
+    "cf": "dominant 지배적인",
+    "st": 2
+  },
+  "d23-c51": {
+    "en": "What is your **current** address?",
+    "ko": "**현재** 주소가 어떻게 되시나요?",
+    "tw": "**current** 내 상태는 방전(배터리 5%)",
+    "cf": "current 현재의 ↔ currency 통화",
+    "st": 3
+  },
+  "d23-c52": {
+    "en": "Please include only information **pertinent** to the case.",
+    "ko": "사건과 **관련 있는** 정보만 포함하세요.",
+    "tw": "저 질문이 **pertinent** 하다고 칭찬받았어요!! 주제랑 딱 맞았대요 ㅎㅎ",
+    "cf": "pertinent 관련 있는 ↔ pertain 관련되다",
+    "st": 4
+  },
+  "d23-c53": {
+    "en": "These plants are **resistant** to drought.",
+    "ko": "이 식물들은 가뭄에 **내성이 있다**.",
+    "tw": "트친들 **resistant** 저항력 키우려면 뭐 먹어야 하나요? 환절기마다 감기예요",
+    "cf": "resistant 저항력 있는 ↔ resident 거주자",
+    "st": 5
+  },
+  "d23-c54": {
+    "en": "The **overall** cost came to ten thousand dollars.",
+    "ko": "**전체** 비용은 만 달러에 달했다.",
+    "tw": "올해 정산\n**overall** 괜찮았음\n가계부는 비밀",
+    "cf": "overall 전체의 ↔ overhaul 점검",
+    "st": 6
+  },
+  "d23-c55": {
+    "en": "The museum runs **educational** programs for kids.",
+    "ko": "박물관은 어린이를 위한 **교육** 프로그램을 운영한다.",
+    "tw": "상상: **educational** 다큐 시청 / 현실: 5분 만에 잠듦",
+    "cf": "educational 교육적인 ↔ education 교육",
+    "st": 7
+  },
+  "d23-c56": {
+    "en": "We are **satisfied** with the new supplier.",
+    "ko": "우리는 새 공급업체에 **만족한다**.",
+    "tw": "이 이어폰 **satisfied** 해서 두근두근 매일 끼고 다님",
+    "cf": "satisfied 만족한 ↔ satisfactory 만족스러운",
+    "st": 8
+  },
+  "d23-e01": {
+    "en": "The company owns a **vast** amount of land.",
+    "ko": "그 회사는 **방대한** 땅을 소유하고 있다.",
+    "tw": "**vast** 사막 사진을 보는데 내 걱정이 작아 보임…… 하....",
+    "cf": "vast 방대한 ↔ fast 빠른",
+    "st": 9
+  },
+  "d23-e02": {
+    "en": "He is a **faithful** customer of our shop.",
+    "ko": "그는 우리 가게의 **충실한** 단골이다.",
+    "tw": "헐 우리 강아지 **faithful** 해서 현관에서 매일 기다림",
+    "cf": "faithful 충실한 ↔ fateful 운명적인",
+    "st": 10
+  },
+  "d23-e03": {
+    "en": "The **former** manager now works at a bank.",
+    "ko": "**전** 매니저는 지금 은행에서 일한다.",
+    "tw": "이 사람 누구야?\\nㄴ **former** 전 직장 동료임",
+    "cf": "former 예전의 ↔ formal 격식 있는",
+    "st": 11
+  },
+  "d23-e04": {
+    "en": "The band was **unknown** until last year.",
+    "ko": "그 밴드는 작년까지 **무명**이었다.",
+    "tw": "처음 가는 길엔 **unknown** 길이라 지도 앱 필수 ✔️",
+    "cf": "unknown 알려지지 않은 ↔ known 알려진",
+    "st": 12
+  },
+  "d23-e05": {
+    "en": "She has **absolute** confidence in her team.",
+    "ko": "그녀는 팀에 대해 **완전한** 신뢰를 갖고 있다.",
+    "tw": "**absolute** 평화…… 집에 아무도 없음",
+    "cf": "absolute 절대적인 ↔ absolve 면제하다",
+    "st": 1
+  },
+  "d23-e06": {
+    "en": "The **entire** office was closed for the holiday.",
+    "ko": "**사무실 전체**가 휴일로 문을 닫았다.",
+    "tw": "주말을**entire**잠으로써서일요일저녁이사라졌다",
+    "cf": "entire 전체의 ↔ entirely 전적으로",
+    "st": 2
+  },
+  "d23-e07": {
+    "en": "Thank you for your **prompt** reply.",
+    "ko": "**신속한** 답변 감사합니다.",
+    "tw": "환불 답변이 **prompt** 하게 와서 놀람(24시간 안 걸림)",
+    "cf": "prompt 신속한 ↔ promote 승진시키다",
+    "st": 3
+  },
+  "d23-e08": {
+    "en": "She is an **energetic** sales representative.",
+    "ko": "그녀는 **활기 넘치는** 영업 사원이다.",
+    "tw": "저 오늘 출근길부터 **energetic** 해요!! 커피 두 잔 효과인가용 ✨",
+    "cf": "energetic 활기찬 ↔ energy 에너지",
+    "st": 4
+  },
+  "d23-e09": {
+    "en": "It is **unlikely** that the flight will be on time.",
+    "ko": "비행기가 제시간에 올 **가능성은 낮다**.",
+    "tw": "트친들 월요일에 칼퇴 **unlikely** 하겠죠? 가능성 0이죠?",
+    "cf": "unlikely 있을 것 같지 않은 ↔ likely 할 것 같은",
+    "st": 5
+  },
+  "d23-e10": {
+    "en": "This venue is **well-suited** for a large wedding.",
+    "ko": "이 장소는 대규모 결혼식에 **잘 어울린다**.",
+    "tw": "새 직무\\n내 성격과 **well-suited** (잘 어울림)\\n월급은 별개",
+    "cf": "suited 적합한",
+    "st": 6
+  },
+  "d23-e11": {
+    "en": "The **industrious** intern finished all the tasks.",
+    "ko": "**근면한** 인턴은 모든 업무를 끝냈다.",
+    "tw": "상상: **industrious** 한 직장인 / 현실: 점심 후 눈이 감김",
+    "cf": "industrious 근면한 ↔ industrial 산업의",
+    "st": 7
+  },
+  "d23-e12": {
+    "en": "He is a **trustworthy** accountant.",
+    "ko": "그는 **믿을 수 있는** 회계사이다.",
+    "tw": "**trustworthy** 한 친구에게 비밀 말하는 순간 심장 두근두근",
+    "cf": "trustworthy 믿을 만한 ↔ trusty 신뢰할 수 있는",
+    "st": 8
+  },
+  "d23-e13": {
+    "en": "The singer gave a **flawless** performance.",
+    "ko": "그 가수는 **흠 없는** 공연을 선보였다.",
+    "tw": "**flawless** 계획표를 짰는데…… 실행은 내일부터 하....",
+    "cf": "flawless 결점 없는 ↔ flaw 결함",
+    "st": 9
+  },
+  "d23-e14": {
+    "en": "She is an **influential** member of the board.",
+    "ko": "그녀는 이사회에서 **영향력 있는** 구성원이다.",
+    "tw": "헐 **influential** 작가 책 읽었더니 생각이 바뀜 (수백만 명이 읽었대)",
+    "cf": "influential 영향력 있는 ↔ influenza 독감",
+    "st": 10
+  },
+  "d23-e15": {
+    "en": "Please use **reusable** bags in the store.",
+    "ko": "매장에서 **재사용할 수 있는** 가방을 사용해 주세요.",
+    "tw": "이 컵 또 써도 돼?\\nㄴ **reusable** 이라 씻어서 계속 써",
+    "cf": "reusable 재사용 가능한 ↔ disposable 일회용의",
+    "st": 11
+  },
+  "d23-e16": {
+    "en": "The files are kept in an **orderly** way.",
+    "ko": "파일들은 **정돈된** 방식으로 보관된다.",
+    "tw": "책상은 **orderly** 하게 치우고 퇴근하면 아침이 편함 ✔️",
+    "cf": "orderly 정돈된 ↔ order 주문",
+    "st": 12
+  },
+  "d23-e17": {
+    "en": "The host gave an **amusing** toast.",
+    "ko": "사회자는 **재미있는** 건배사를 했다.",
+    "tw": "지하철에서 옆 아이 대화가 **amusing** 해서 웃음 참느라 힘들었음",
+    "cf": "amusing 재미있는 ↔ amazing 놀라운",
+    "st": 1
+  },
+  "d23-e18": {
+    "en": "All employees have **equal** rights.",
+    "ko": "모든 직원은 **동등한** 권리를 갖는다.",
+    "tw": "반으로나눴는데**equal**하지않아서고민하다내가더먹었다",
+    "cf": "equal 동등한 ↔ equally 동등하게",
+    "st": 2
+  },
+  "d23-e19": {
+    "en": "Is the water **safe** to drink?",
+    "ko": "이 물은 마셔도 **안전한가**?",
+    "tw": "밤길 귀가 중 **safe** 하게 도착함(집 앞 편의점 불빛 덕분)",
+    "cf": "safe 안전한 ↔ safety 안전",
+    "st": 3
+  },
+  "d23-e20": {
+    "en": "This is a **typical** day at the office.",
+    "ko": "이것은 사무실의 **전형적인** 하루이다.",
+    "tw": "**typical** 직장인 점심이에요!! 편의점 삼각김밥에 컵라면이죠 ㅎㅎ",
+    "cf": "typical 전형적인 ↔ topical 시사적인",
+    "st": 4
+  },
+  "d23-e21": {
+    "en": "The **official** announcement is due tomorrow.",
+    "ko": "**공식** 발표는 내일 있을 예정이다.",
+    "tw": "트친들 **official** 자료는 어디서 확인하나요? 블로그 정보가 다 달라요",
+    "cf": "official 공식적인 ↔ officer 직원",
+    "st": 5
+  },
+  "d23-e22": {
+    "en": "Please give us **specific** examples.",
+    "ko": "**구체적인** 예를 들어 주세요.",
+    "tw": "요청할 땐\n**specific** 하게\n기한 / 형식도 같이",
+    "cf": "specific 구체적인 ↔ special 특별한",
+    "st": 6
+  },
+  "d23-e23": {
+    "en": "The receptionist was very **polite** to guests.",
+    "ko": "접수원은 손님들에게 매우 **예의 발랐다**.",
+    "tw": "상상: **polite** 한 어른 / 현실: 엘리베이터에서 인사하다 목소리 갈라짐",
+    "cf": "polite 예의 바른 ↔ police 경찰",
+    "st": 7
+  },
+  "d23-e24": {
+    "en": "**Frequent** flyers receive free upgrades.",
+    "ko": "**자주** 비행기를 타는 승객은 무료 업그레이드를 받는다.",
+    "tw": "**frequent** 지각 때문에 식은땀 줄줄 시계만 봄",
+    "cf": "frequent 잦은 ↔ frequently 자주",
+    "st": 8
+  },
+  "d23-e25": {
+    "en": "He is a **respected** scientist in his field.",
+    "ko": "그는 자기 분야에서 **존경받는** 과학자다.",
+    "tw": "**respected** 선배처럼 되고 싶은데…… 나는 아직 막내 하....",
+    "cf": "respected 존경받는 ↔ respectful 공손한",
+    "st": 9
+  },
+  "d23-e26": {
+    "en": "The tax rules are **complex**.",
+    "ko": "세금 규정은 **복잡하다**.",
+    "tw": "헐 이 보드게임 **complex** 해서 설명서만 30분",
+    "cf": "complex 복잡한 ↔ complicated 복잡한",
+    "st": 10
+  },
+  "d23-e27": {
+    "en": "The report must be **factual** and accurate.",
+    "ko": "보고서는 **사실에 입각해야** 하고 정확해야 한다.",
+    "tw": "이 기사 믿어도 돼?\nㄴ **factual** 임 출처도 다 달려 있음",
+    "cf": "factual 사실의 ↔ fictional 허구의",
+    "st": 11
+  },
+  "d23-e28": {
+    "en": "Many small firms are **dependent** on one client.",
+    "ko": "많은 소기업이 한 고객에게 **의존하고** 있다.",
+    "tw": "커피에 **dependent** 라 오전 회의 전에 한 잔 필수 ✔️ 없으면 못 버팀",
+    "cf": "dependent 의존하는 ↔ independent 독립적인",
+    "st": 12
+  },
+  "d23-e29": {
+    "en": "She gave an **insightful** analysis of the market.",
+    "ko": "그녀는 시장에 대해 **통찰력 있는** 분석을 내놓았다.",
+    "tw": "선배 한마디가 **insightful** 해서 바로 메모함",
+    "cf": "insightful 통찰력 있는 ↔ insight 통찰",
+    "st": 1
+  },
+  "d23-e30": {
+    "en": "The spa offers a **restful** weekend retreat.",
+    "ko": "그 스파는 **평온한** 주말 휴양을 제공한다.",
+    "tw": "카페창가자리**restful**해서평안하게한시간멍때림",
+    "cf": "restful 평온한 ↔ restless 불안한",
+    "st": 2
+  },
+  "d23-e31": {
+    "en": "The steak was **tender** and juicy.",
+    "ko": "스테이크는 **부드럽고** 육즙이 많았다.",
+    "tw": "고기가 **tender** 해서(부드러움) 젓가락으로 찢김",
+    "cf": "tender 부드러운 ↔ tender 입찰",
+    "st": 3
+  },
+  "d23-e32": {
+    "en": "The **eventual** goal is to open ten stores.",
+    "ko": "**궁극적인** 목표는 열 개의 매장을 여는 것이다.",
+    "tw": "저 **eventual** 최종 목표는 세계 여행이에요!! 지금은 저금 3만원 ㅎㅎ",
+    "cf": "eventual 궁극적인 ↔ eventually 결국",
+    "st": 4
+  },
+  "d23-e33": {
+    "en": "He is **assertive** but never rude.",
+    "ko": "그는 **자기 주장이 강하지만** 무례하지 않다.",
+    "tw": "트친들 회의에서 **assertive** 하게 말하는 법 있나요? 목소리가 자꾸 작아져요",
+    "cf": "assertive 단호한 ↔ aggressive 공격적인",
+    "st": 5
+  },
+  "d23-e34": {
+    "en": "The ad made **exaggerated** claims about the product.",
+    "ko": "그 광고는 제품에 대해 **과장된** 주장을 했다.",
+    "tw": "후기 점검\n**exaggerated** 별점\n실제로는 보통",
+    "cf": "exaggerated 과장된 ↔ exaggerate 과장하다",
+    "st": 6
+  },
+  "d23-e35": {
+    "en": "It is the **dominant** brand in the market.",
+    "ko": "그것은 시장에서 **지배적인** 브랜드이다.",
+    "tw": "상상: **dominant** 한 팀의 에이스 / 현실: 첫 경기에서 넘어짐",
+    "cf": "dominant 지배적인 ↔ predominant 우세한",
+    "st": 7
+  },
+  "d23-e36": {
+    "en": "The hotel hosted a **lavish** wedding reception.",
+    "ko": "그 호텔은 **호화로운** 결혼식 피로연을 열었다.",
+    "tw": "**lavish** 한 뷔페 앞에서 눈이 반짝반짝 두근두근",
+    "cf": "lavish 호화로운 ↔ lavatory 화장실",
+    "st": 8
+  },
+  "d23-e37": {
+    "en": "The restaurant serves **exotic** fruit juices.",
+    "ko": "그 식당은 **이국적인** 과일 주스를 판다.",
+    "tw": "**exotic** 향신료 냄새…… 배는 고픈데 이름을 몰라서 하....",
+    "cf": "exotic 이국적인 ↔ erotic 선정적인",
+    "st": 9
+  },
+  "d23-e38": {
+    "en": "This is a **genuine** leather bag.",
+    "ko": "이것은 **진짜** 가죽 가방이다.",
+    "tw": "헐 이거 **genuine** 래 정품 인증서도 있음",
+    "cf": "genuine 진짜의 ↔ genius 천재",
+    "st": 10
+  },
+  "d23-e39": {
+    "en": "The magazine ran an **in-depth** article on retail.",
+    "ko": "그 잡지는 소매업에 대한 **심층** 기사를 실었다.",
+    "tw": "이 기사 길어?\nㄴ **in-depth** 분석이라 20분 걸림",
+    "cf": "depth 깊이",
+    "st": 11
+  },
+  "d23-e40": {
+    "en": "She was **instrumental** in closing the deal.",
+    "ko": "그녀는 계약 성사에 **큰 도움이 되었다**.",
+    "tw": "멘토의 조언이 **instrumental** (도움됨) 했으면 감사 인사 꼭 ✔️",
+    "cf": "instrument 도구",
+    "st": 12
+  },
+  "d23-e41": {
+    "en": "The brand has a **distinctive** logo.",
+    "ko": "그 브랜드는 **독특한** 로고를 갖고 있다.",
+    "tw": "친구 웃음소리가 **distinctive** 해서 사람 많은 곳에서도 찾음",
+    "cf": "distinctive 독특한 ↔ distinct 뚜렷한",
+    "st": 1
+  },
+  "d23-e42": {
+    "en": "Their service is **unrivaled** in the region.",
+    "ko": "그들의 서비스는 그 지역에서 **비길 데가 없다**.",
+    "tw": "우리엄마김치찌개는**unrivaled**다른집은명함도못내민다진심",
+    "cf": "rival 경쟁자",
+    "st": 2
+  },
+  "d23-e43": {
+    "en": "In the **succeeding** weeks, sales improved.",
+    "ko": "**이어진** 몇 주 동안 매출이 개선되었다.",
+    "tw": "**succeeding** 회의가 연달아 있음(점심 없음)",
+    "cf": "succeeding 이어지는 ↔ successful 성공적인",
+    "st": 3
+  },
+  "d23-e44": {
+    "en": "The company spent an **excessive** amount on ads.",
+    "ko": "회사는 광고에 **과도한** 금액을 썼다.",
+    "tw": "저 오늘 **excessive** 과식했어요!! 뷔페가 너무 맛있었어요 ㅎㅎ",
+    "cf": "excessive 과도한 ↔ exclusive 독점적인",
+    "st": 4
+  },
+  "d23-e45": {
+    "en": "The city has a **dense** population.",
+    "ko": "그 도시는 인구가 **밀집해** 있다.",
+    "tw": "트친들 **dense** 빽빽한 출근길 지하철 어떻게 버티세요?",
+    "cf": "dense 밀집한 ↔ dance 춤",
+    "st": 5
+  },
+  "d23-e46": {
+    "en": "Some delays are **inevitable** during construction.",
+    "ko": "공사 중에는 일부 지연이 **불가피하다**.",
+    "tw": "마감 전날\n**inevitable** 야근\n내일의 나 미안",
+    "cf": "inevitable 불가피한 ↔ avoidable 피할 수 있는",
+    "st": 6
+  },
+  "d23-e47": {
+    "en": "Training is an **integral** part of the job.",
+    "ko": "교육은 직무의 **필수적인** 부분이다.",
+    "tw": "상상: 내가 팀의 **integral** 멤버 / 현실: 휴가 가도 아무도 모름",
+    "cf": "integral 필수의 ↔ integrate 통합하다",
+    "st": 7
+  },
+  "d23-e48": {
+    "en": "The ticket is **transferable** to another person.",
+    "ko": "그 표는 다른 사람에게 **양도할 수 있다**.",
+    "tw": "**transferable** 티켓 사고 (두근) 판매자 믿고 입금함 내 이름으로 바꿔준대",
+    "cf": "transfer 이동하다",
+    "st": 8
+  },
+  "d23-e49": {
+    "en": "He is a **prominent** lawyer in the city.",
+    "ko": "그는 그 도시의 **저명한** 변호사이다.",
+    "tw": "이 간판 **prominent** 눈에 띄는데도 못 찾고 세 바퀴 돎…… 하....",
+    "cf": "prominent 저명한 ↔ permanent 영구적인",
+    "st": 9
+  },
+  "d23-e50": {
+    "en": "Please see the **supplementary** materials attached.",
+    "ko": "첨부된 **보충** 자료를 참고하세요.",
+    "tw": "헐 **supplementary** 자료 20장 더 있대",
+    "cf": "supplement 보충",
+    "st": 10
+  }
+}
