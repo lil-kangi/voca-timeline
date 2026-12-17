@@ -14,6 +14,8 @@ days = [int(a) for a in sys.argv[1:] if a.isdigit()] or sorted({w["day"] for w i
 BANNED = re.compile(
     r"씨발|시발|ㅅㅂ|ㅆㅂ|존나|ㅈㄴ|병신|ㅂㅅ|새끼|지랄|꺼져|닥쳐|좆|엿먹|등신|븅신|찐따|한심|노답|멍청|패드립|느금|애미|애비"
 )
+# 자주 틀리는 맞춤법 (됐 -> 됫/됬)
+TYPO = re.compile(r"됫|됬")
 STYLE = "--style" in sys.argv  # 말투 유형(st) 배정까지 검사
 days = [d for d in days]
 bad = 0
@@ -61,6 +63,10 @@ for day in days:
         m = BANNED.search(tw)
         if m:
             errs.append(f"{i}: 금지어 '{m.group(0)}' -> {tw}")
+        for key in ("tw", "ko"):
+            t = TYPO.search(p.get(key, ""))
+            if t:
+                errs.append(f"{i}: 맞춤법 '{t.group(0)}' -> '됐' ({key}) -> {p.get(key)}")
         if STYLE:
             want = ids.index(i) % 12 + 1
             if p.get("st") != want:
