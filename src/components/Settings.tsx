@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
-import { finishSync, useSync } from '../lib/sync'
+import { allowShrink, finishSync, useSync } from '../lib/sync'
 import { resendVerification, signOut as accountSignOut, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
 import { speak } from '../lib/tts'
@@ -42,6 +42,7 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
   const doImport = async (f: File) => {
     if (!confirm('지금 이 기기의 진도를 파일 내용으로 덮어쓸까요?')) return
     try {
+      allowShrink()
       importJson(await f.text())
       toast('진도를 불러왔어요')
     } catch (e) {
@@ -182,6 +183,7 @@ function ResetSheet({ signedIn, onClose }: { signedIn: boolean; onClose: () => v
             className="btn lg block danger"
             disabled={!ok}
             onClick={() => {
+              allowShrink()
               resetAll()
               onClose()
               toast('초기화했어요')

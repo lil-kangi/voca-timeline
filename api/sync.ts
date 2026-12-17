@@ -84,7 +84,7 @@ export async function PUT(req: Request) {
   await migrate(who)
   const text = await req.text()
   if (text.length > MAX_BYTES) return json({ error: 'too large' }, 413)
-  let body: { updatedAt?: number; state?: { v?: number } }
+  let body: { updatedAt?: number; state?: { v?: number }; allowShrink?: boolean }
   try {
     body = JSON.parse(text)
   } catch {
@@ -96,6 +96,8 @@ export async function PUT(req: Request) {
   // 서버에 더 최근 기록이 있으면 덮어쓰지 않고 그걸 돌려준다
   const cur = await db().get<Saved>(who.key)
   if (cur && cur.updatedAt > updatedAt) return json(cur, 409)
+  // 안전장치: 학습량(Day·카드)은 평소엔 줄지 않는다. 진도 초기화·가져오기로 일부러 줄이는 게 아니면 덮어쓰지 않고 서버 진도를 돌려준다.
+  if (cur && !body.allowShrink && amount({ updatedAt, state }) < amount(cur)) return json(cur, 409)
 
   await db().set(who.key, { updatedAt, state } satisfies Saved)
   return json({ ok: true, updatedAt })

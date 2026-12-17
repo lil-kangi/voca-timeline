@@ -20,6 +20,13 @@ let checkTimer: ReturnType<typeof setTimeout> | undefined
 let pushing: Promise<void> | null = null
 let lastPull = 0
 let listening = false
+/** 로그인 후 서버 진도를 한 번 확인하기 전에는 아무것도 올리지 않는다 (새 기기의 빈 진도가 계정 진도를 덮는 사고 방지) */
+let checked = false
+/** 진도 초기화·가져오기처럼 학습량이 줄어드는 저장을 일부러 할 때만 켠다 (서버가 그 외의 감소는 거절) */
+let allowShrinkOnce = false
+export function allowShrink() {
+  allowShrinkOnce = true
+}
 let status: SyncStatus = { syncedAt: 0, busy: false, error: false }
 const subs = new Set<() => void>()
 
@@ -85,6 +92,7 @@ async function push(): Promise<void> {
     await pushing
     if (!meta || meta.changedAt <= meta.pushedAt) return
   }
+  if (!checked) return
   // 한 번도 올린 적 없는 빈 진도는 올리지 않는다 (초기화는 올려서 서버도 비운다)
   if (!meta || meta.changedAt <= meta.pushedAt || (!hasProgress() && meta.pushedAt === 0)) return
   const m = meta
@@ -92,12 +100,14 @@ async function push(): Promise<void> {
   pushing = (async () => {
     setStatus({ busy: true })
     try {
-      const body = JSON.stringify({ updatedAt, state: getState() })
+      const shrink = allowShrinkOnce
+      const body = JSON.stringify({ updatedAt, state: getState(), ...(shrink ? { allowShrink: true } : {}) })
       const res = await authed({ method: 'PUT', headers: { 'content-type': 'application/json' }, body, keepalive: body.length < 60_000 })
       if (!res) return
       if (meta !== m) return // 그 사이 로그아웃
       if (res.status === 409) adopt(await res.json())
       else if (res.ok) {
+        if (shrink) allowShrinkOnce = false
         m.pushedAt = Math.max(m.pushedAt, updatedAt)
         saveMeta()
         setStatus({ syncedAt: Date.now(), error: false })
@@ -123,6 +133,7 @@ async function pull(force = false) {
     const res = await authed()
     if (!res) return
     if (res.status === 404) {
+      checked = true
       // 계정에 저장된 진도가 없다: 이 기기의 진도를 계정의 첫 진도로 올린다
       if (meta.pushedAt === 0 && meta.changedAt === 0 && hasProgress()) {
         meta.changedAt = Date.now()
@@ -133,7 +144,10 @@ async function pull(force = false) {
     else if (!res.ok) setStatus({ error: true })
     else {
       const saved: Saved = await res.json()
-      if (saved.updatedAt > meta.changedAt) adopt(saved)
+      const first = !checked && meta.pushedAt === 0
+      checked = true
+      // 이 계정으로 처음 맞추는 기기는 무조건 계정 진도를 받는다 (기기에서 방금 생긴 새 진도가 더 '최근'이어도)
+      if (first || saved.updatedAt > meta.changedAt) adopt(saved)
       else {
         setStatus({ syncedAt: Date.now(), error: false })
         await push()
@@ -182,6 +196,7 @@ export function startSync(userId: string) {
   meta ??= { userId, changedAt: 0, pushedAt: 0 }
   saveMeta()
   lastJson = JSON.stringify(getState())
+  checked = false
   listen()
   void pull(true)
 }
@@ -191,6 +206,7 @@ export async function finishSync() {
   if (checkTimer) checkChange()
   await push().catch(() => {})
   meta = null
+  checked = false
   saveMeta()
   resetAll()
   setStatus({ syncedAt: 0, error: false })
