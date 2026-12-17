@@ -1,6 +1,7 @@
 import { initializeApp } from 'firebase/app'
 import {
   browserLocalPersistence,
+  browserPopupRedirectResolver,
   createUserWithEmailAndPassword,
   getRedirectResult,
   GoogleAuthProvider,
@@ -34,7 +35,8 @@ if (AUTH_ENABLED) {
     // 로그인 창(/__/auth)을 우리 주소로 프록시한다(vercel.json). 사파리 등에서 리디렉트 로그인이 막히지 않게.
     authDomain: location.host,
   })
-  auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence] })
+  // popupRedirectResolver가 없으면 구글 로그인(리디렉트)이 바로 실패한다
+  auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence], popupRedirectResolver: browserPopupRedirectResolver })
   auth.languageCode = 'ko'
 }
 
