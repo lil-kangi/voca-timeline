@@ -28,7 +28,7 @@ export function Profile({ onBack, onSettings }: { onBack?: () => void; onSetting
       <div className="banner" />
       <div className="prof-top">
         <div className="pav">🐣</div>
-        <div style={{ display: 'flex', gap: 8, marginBottom: 4 }}>
+        <div className="acts-top">
           {acc.enabled && acc.loaded && !acc.signedIn && (
             <button className="btn" onClick={openLogin}>
               로그인

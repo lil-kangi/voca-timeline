@@ -80,7 +80,7 @@ async function scene(name, kind, act) {
     localStorage.setItem('voca-timeline-v1', JSON.stringify(st))
     if (qt) localStorage.setItem('dev-qtype', qt)
   }, s, qtype)
-  await page.goto(`${BASE}/`, { waitUntil: 'networkidle0' })
+  await page.goto(`${BASE}/`, { waitUntil: 'networkidle2' })
   await sleep(700)
   if (act) await act(page)
   await page.mouse.move(-10, -10)
