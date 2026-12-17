@@ -1,5 +1,5 @@
 import { memo, useState } from 'react'
-import { plainMeaning, posLabel, type Post, type Word } from '../lib/data'
+import { plainMeaning, type Post, type Word } from '../lib/data'
 import { fakeMeta, personaFor, TOEIC_BOT, xnum } from '../lib/personas'
 import { speak } from '../lib/tts'
 import { openWord } from '../lib/wordSheet'
@@ -60,7 +60,7 @@ export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLi
               <span className="hn">@{TOEIC_BOT.handle}</span>
             </div>
             <div className="tx">
-              <b>{word.word}</b> <span className="hn">({posLabel(word)})</span>
+              <b>{word.word}</b>
               {example && (
                 <>
                   {'\n'}

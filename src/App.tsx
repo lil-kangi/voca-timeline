@@ -10,7 +10,7 @@ import { Profile } from './components/Profile'
 import { Search } from './components/Search'
 import { Settings } from './components/Settings'
 import { Toast } from './components/ui'
-import { WORD, plainMeaning, posLabel } from './lib/data'
+import { WORD, plainMeaning } from './lib/data'
 import { reviewRemaining, useStore } from './lib/store'
 import { toast, useToast } from './lib/toast'
 import { speak } from './lib/tts'
@@ -121,7 +121,7 @@ function WordSheet() {
           </button>
         </div>
         <div className="hn" style={{ marginTop: 4 }}>
-          {posLabel(w)} · Day {w.day}
+          Day {w.day}
         </div>
         <div className="m">{plainMeaning(w.meaning)}</div>
         <button className="btn block lg" style={{ marginTop: 20 }} onClick={() => openWord(null)}>
