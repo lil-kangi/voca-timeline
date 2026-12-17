@@ -1,5 +1,6 @@
 import { AuthenticateWithRedirectCallback, ClerkProvider, useAuth } from '@clerk/react'
 import { koKR } from '@clerk/localizations'
+import { Analytics } from '@vercel/analytics/react'
 import { StrictMode, useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { registerSW } from 'virtual:pwa-register'
@@ -50,6 +51,7 @@ createRoot(document.getElementById('root')!).render(
         // 키가 없는 로컬 개발: 로그인 없이 이 기기에만 저장
         <App />
       )}
+      <Analytics />
     </ErrorBoundary>
   </StrictMode>,
 )
