@@ -1,7 +1,7 @@
-import { memo, useState } from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 import { plainMeaning, type Post, type Word } from '../lib/data'
 import { fakeMeta, personaFor, TOEIC_BOT, xnum } from '../lib/personas'
-import { speakSentence, speakWord } from '../lib/tts'
+import { speakSentence, speakWord, warmWhenNear } from '../lib/tts'
 import { openWord } from '../lib/wordSheet'
 import { Icon } from './icons'
 import { Avatar, Bold, NameLine, Rich } from './ui'
@@ -32,8 +32,10 @@ export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLi
   const [showTr, setShowTr] = useState(false)
   const translated = !hide || showTr
   const example = post && post.en && post.en !== `**${word.word}**` ? post : undefined
+  const ref = useRef<HTMLElement>(null)
+  useEffect(() => warmWhenNear(ref.current, [example ? `s/${word.id}` : `w/${word.id}`]), [word.id, example])
   return (
-    <article data-id={word.id}>
+    <article ref={ref} data-id={word.id}>
       {context && (
         <div className="ctx">
           <span className="ci">

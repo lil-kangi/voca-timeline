@@ -2,6 +2,8 @@
 사용: python -I scripts/gen_audio.py <shard> <shards>   (이미 있는 파일은 건너뜀)"""
 import sys, os, re, json, glob, io
 import numpy as np, soundfile as sf, torch
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from audio_trim import trim, encode
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 shard, shards = int(sys.argv[1]), int(sys.argv[2])
@@ -34,9 +36,7 @@ for kind, id_, text in jobs:
         continue
     os.makedirs(os.path.dirname(out), exist_ok=True)
     audio = np.concatenate([a.numpy() for _, _, a in pipe(text, voice='af_heart', speed=1.0)])
-    buf = io.BytesIO()
-    sf.write(buf, audio, 24000, format='MP3', bitrate_mode='VARIABLE', compression_level=0.7)
-    open(out + '.tmp', 'wb').write(buf.getvalue())
+    open(out + '.tmp', 'wb').write(encode(trim(audio, 24000), 24000))
     os.replace(out + '.tmp', out)
     done += 1
     if done % 200 == 0:

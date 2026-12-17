@@ -3,7 +3,7 @@ import { plainMeaning, type Post } from '../lib/data'
 import { BOT, fakePoll, fakeVotes, personaFor, xnum } from '../lib/personas'
 import { checkSpell, type Question } from '../lib/quiz'
 import { hash } from '../lib/rand'
-import { speakWord } from '../lib/tts'
+import { speakWord, warm } from '../lib/tts'
 import { Icon } from './icons'
 import { Avatar, Bold, NameLine, Rich } from './ui'
 
@@ -75,6 +75,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   const votes = fakeVotes(q.id)
   const text = pick(T[q.type], q.id).replace('{w}', q.word.word).replace('{m}', meaning)
 
+  useEffect(() => warm(`w/${q.word.id}`), [q.word.id])
   useEffect(() => {
     if (q.type === 'listen' || (autoSpeak && q.type === 'meaning')) {
       const t = setTimeout(() => speakWord(q.word, rate), 200)

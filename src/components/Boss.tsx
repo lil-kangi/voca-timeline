@@ -3,7 +3,7 @@ import { WORD, plainMeaning } from '../lib/data'
 import { makeQuestion } from '../lib/quiz'
 import { shuffle } from '../lib/rand'
 import { finishBoss, getState, useStore, weekWrong } from '../lib/store'
-import { speakWord } from '../lib/tts'
+import { speakWord, warm } from '../lib/tts'
 import { Icon } from './icons'
 import { BackBar, Confetti } from './ui'
 
@@ -41,6 +41,8 @@ export function Boss({ onBack }: { onBack: () => void }) {
   const hp = ids.length - killed.length
   const id = queue[0]
   const q = useMemo(() => (id ? makeQuestion(id, 'meaning') : null), [id, n]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => warm(...queue.slice(0, 3).map((x) => `w/${x}`)), [queue])
 
   const missedRef = useRef<string[]>([])
   missedRef.current = missed
