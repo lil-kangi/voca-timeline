@@ -19,7 +19,7 @@
   "d03-c04": {
     "en": "The technician will **repair** the copier today.",
     "ko": "기술자가 오늘 복사기를 **수리할** 것이다.",
-    "tw": "노트북 **repair** 맡겼더니 맡긴 비용이 새로 사는 값임 이왜진",
+    "tw": "노트북 **repair** 맡겼더니 견적이 새로 사는 값임 이왜진",
     "cf": "repair 수리하다 ↔ prepare 준비하다"
   },
   "d03-c05": {
@@ -73,7 +73,7 @@
   "d03-c13": {
     "en": "Can I **borrow** your stapler?",
     "ko": "스테이플러 좀 **빌려도** 될까요?",
-    "tw": "친구한테 우산 **borrow** 했다가 잃어버림.. 손절 각인가요 나",
+    "tw": "친구한테 우산 **borrow** 했다가 잃어버림.. 새로 사서 돌려줘야겠지",
     "cf": "borrow 빌리다 ↔ lend 빌려주다"
   },
   "d03-c14": {
@@ -109,7 +109,7 @@
   "d03-c19": {
     "en": "Please sign this **document**.",
     "ko": "이 **문서**에 서명해 주세요.",
-    "tw": "중요 **document** 인줄 알고 저장 안했다가 날림 컴퓨터 부수고싶음",
+    "tw": "중요한 **document** 작성하다 저장 안했는데 컴퓨터 꺼짐 다 날림 컴퓨터 부수고싶음",
     "cf": "document 문서 ↔ documentary 다큐"
   },
   "d03-c20": {
@@ -138,7 +138,7 @@
   "d03-c24": {
     "en": "My **colleague** will help you.",
     "ko": "제 **동료**가 도와드릴 겁니다.",
-    "tw": "옆자리 **colleague** 가 점심 메뉴 맨날 똑같음 나 이제 맞출수있음ㅋㅋ",
+    "tw": "옆자리 **colleague** 점심 메뉴 고르는 패턴 파악 완료 이제 내가 먼저 맞힘",
     "cf": "colleague 동료 ↔ college 대학"
   },
   "d03-c25": {
@@ -178,7 +178,7 @@
   "d03-c31": {
     "en": "We handed out **flyers** at the station.",
     "ko": "우리는 역에서 **전단**을 나눠 주었다.",
-    "tw": "지하철역 앞에서 **flyer** 받아주는게 은근 마음 아파서 다 받음ㅋㅋ"
+    "tw": "지하철역 앞에서 **flyer** 안받고 지나치면 마음 아파서 결국 다 받음.."
   },
   "d03-c32": {
     "en": "The **deadline** is next Friday.",
@@ -228,7 +228,7 @@
   "d03-c40": {
     "en": "We are running out of office **supplies**.",
     "ko": "우리는 **비품**이 떨어져 가고 있다.",
-    "tw": "사무실 **supply** 함에 볼펜이 없음 오늘도 내 볼펜 돌려받기 실패ㅋㅋ",
+    "tw": "사무실 **supply** 칸에 볼펜이 하나도 없음 다들 가져가고 안 돌려놓는듯;;",
     "cf": "supply 비품/공급 ↔ supplement 보충"
   },
   "d03-c41": {
@@ -354,7 +354,7 @@
   "d03-e14": {
     "en": "An **electrician** will fix the wiring.",
     "ko": "**전기 기사**가 배선을 고칠 것이다.",
-    "tw": "**electrician** 아저씨 오셔서 5분만에 해결해주심 내 3시간은 뭐였냐 뭐임?"
+    "tw": "**electrician** 아저씨 오셔서 5분만에 해결해주심 내 3시간은 뭐였냐"
   },
   "d03-e15": {
     "en": "The samples are tested in the **laboratory**.",
@@ -370,13 +370,13 @@
   "d03-e17": {
     "en": "A large **banner** hangs over the entrance.",
     "ko": "입구 위에 큰 **현수막**이 걸려 있다.",
-    "tw": "결혼식장 앞에 **banner** 가 내 이름 오타남ㅋㅋ 내 결혼식도 아닌데",
+    "tw": "결혼식장 앞 **banner** 에 신랑 이름 오타남 친구 결혼식인데 내가 식은땀 ㅜㅜ",
     "cf": "banner 현수막 ↔ manner 태도"
   },
   "d03-e18": {
     "en": "The **attorney** reviewed the contract.",
     "ko": "**변호사**가 계약서를 검토했다.",
-    "tw": "드라마 보고 **attorney** 되고싶다 했는데 수학도 못하는 나 현타옴",
+    "tw": "법정 드라마 보고 **attorney** 되고싶다 했는데 법전 두께 보고 바로 포기함",
     "cf": "attorney 변호사 ↔ lawyer 법률가"
   },
   "d03-e19": {
@@ -412,7 +412,7 @@
   "d03-e25": {
     "en": "The seminar was **well attended**.",
     "ko": "그 세미나는 **참석률이 좋았다**.",
-    "tw": "동아리 행사 **well attended** 였음 ㄹㅇ 사람 많이옴 보람찼다 진심"
+    "tw": "동아리 행사 **well attended** 였음 준비한 의자가 모자랐음 보람찼다 진심"
   },
   "d03-e26": {
     "en": "A **sales associate** will help you.",
@@ -432,7 +432,7 @@
   "d03-e29": {
     "en": "The company **outsources** its customer service.",
     "ko": "그 회사는 고객 서비스를 **외부에 위탁한다**.",
-    "tw": "우리 팀 일을 외주로 **outsource** 한다는데 내 일자리는 안녕이냐…"
+    "tw": "우리 팀 일을 다른 회사에 **outsource** 한다는데 내 일자리는 안녕이냐…"
   },
   "d03-e30": {
     "en": "Join our **webinar** on Friday.",
@@ -442,12 +442,12 @@
   "d03-e31": {
     "en": "Please **itemize** the expenses.",
     "ko": "지출을 **항목별로 적어** 주세요.",
-    "tw": "영수증 **itemize** 하다가 내가 이렇게 시킨거 알고 충격받음 ㅠㅠ"
+    "tw": "배달 영수증 **itemize** 해보니까 내가 이만큼 시킨거였음 충격.."
   },
   "d03-e32": {
     "en": "The **company retreat** will be in May.",
     "ko": "**회사 야유회**는 5월에 있을 것이다.",
-    "tw": "**company retreat** 가서도 결국 업무얘기만 함 이게 쉬는건가요 이게 맞나"
+    "tw": "**company retreat** 가서도 결국 업무얘기만 함 이게 쉬는거 맞나요"
   },
   "d03-e33": {
     "en": "She has all the necessary **credentials**.",
@@ -510,7 +510,7 @@
   "d03-e44": {
     "en": "The department is **short-staffed**.",
     "ko": "그 부서는 **직원이 부족하다**.",
-    "tw": "오늘 팀이 **short-staffed** 라서 나 점심 12시 40분에 먹음 배고파"
+    "tw": "오늘 팀이 **short-staffed** 라서 나 점심 오후 3시에 먹음 배고파 죽는줄"
   },
   "d03-e45": {
     "en": "The directors met in the **boardroom**.",
@@ -542,7 +542,7 @@
   "d03-e50": {
     "en": "**Quality control** checks every product.",
     "ko": "**품질 관리**는 모든 제품을 검사한다.",
-    "tw": "우리 공장 **quality control** 엄격해서 포장 삐뚤어진것도 반품함 진심"
+    "tw": "우리 공장 **quality control** 엄격해서 포장 삐뚤어진것도 불량 처리함 진심"
   },
   "d03-e51": {
     "en": "She works in a **cubicle** on the third floor.",

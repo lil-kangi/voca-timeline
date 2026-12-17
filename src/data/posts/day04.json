@@ -109,7 +109,7 @@
   "d04-c19": {
     "en": "We conducted a customer **survey**.",
     "ko": "우리는 고객 **설문조사**를 실시했다.",
-    "tw": "길에서 **survey** 해달라는데 선물준대서 받았더니 20분 붙잡힘…",
+    "tw": "길에서 **survey** 해달라는데 선물 준대서 해줬더니 20분 붙잡힘…",
     "cf": "survey 설문조사 ↔ surf 서핑하다"
   },
   "d04-c20": {
@@ -126,7 +126,7 @@
   "d04-c22": {
     "en": "This file **belongs to** the sales team.",
     "ko": "이 파일은 영업팀 **소속이다**.",
-    "tw": "이 칫솔 누구꺼냐 **belong to** 한 사람 나와봐 욕실 청소 시작한다"
+    "tw": "이 칫솔 누구한테 **belong to** 하는거임 주인 나와봐 욕실 청소 시작한다"
   },
   "d04-c23": {
     "en": "Please **make sure** the door is locked.",
@@ -177,7 +177,7 @@
   "d04-c31": {
     "en": "I made a large **purchase** yesterday.",
     "ko": "나는 어제 큰 **구매**를 했다.",
-    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅠㅠ 알티 부탁",
+    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅜㅜ",
     "cf": "purchase 구매 ↔ purchasing 구매 업무"
   },
   "d04-c32": {
@@ -228,7 +228,7 @@
   "d04-c40": {
     "en": "Please **renew** your membership.",
     "ko": "회원권을 **갱신해** 주세요.",
-    "tw": "헬스 회원권 **renew** 하는거 까먹어서 3달 공짜로 운동한척 했음 ㅎㅎ",
+    "tw": "헬스 회원권 **renew** 하는거 까먹었는데 3달째 몰랐음 그동안 한번도 안갔다는 뜻임",
     "cf": "renew 갱신하다 ↔ review 검토"
   },
   "d04-c41": {
@@ -250,7 +250,7 @@
   "d04-c44": {
     "en": "She is a **certified** public accountant.",
     "ko": "그녀는 **공인** 회계사이다.",
-    "tw": "**certified** 자격증 따니 연봉이 안오름 이게 맞나…",
+    "tw": "**certified** 자격증 땄는데 연봉은 그대로임 이게 맞나…",
     "cf": "certified 공인된 ↔ certificate 증명서"
   },
   "d04-c45": {
@@ -262,7 +262,7 @@
   "d04-c46": {
     "en": "She **deserves** a promotion.",
     "ko": "그녀는 승진을 **받을 만하다**.",
-    "tw": "오늘 야근 고생한 나 치킨 먹을만 하다 **deserve** 함 ㄹㅇ 인정?",
+    "tw": "오늘 야근 고생한 나 치킨 **deserve** 함 ㄹㅇ 인정?",
     "cf": "deserve 받을 만하다 ↔ reserve 예약하다"
   },
   "d04-c47": {
@@ -274,7 +274,7 @@
   "d04-c48": {
     "en": "I **wonder** if he got my email.",
     "ko": "그가 내 이메일을 받았는지 **궁금하다**.",
-    "tw": "이 사람 나한테 왜 연락했을까 **wonder** 하다 밤샘 읽씹은 아닌거같은데…",
+    "tw": "이 사람 나한테 왜 연락했을까 **wonder** 하다 밤샘 답장 뭐라고 하지…",
     "cf": "wonder 궁금해하다 ↔ wander 방황하다"
   },
   "d04-c49": {
@@ -329,7 +329,7 @@
   "d04-e09": {
     "en": "You can park here **as long as** you pay.",
     "ko": "돈을 **내는 한** 여기에 주차할 수 있다.",
-    "tw": "맛있기만 **as long as** 하면 줄 서도 괜찮음 오늘 웨이팅 1시간 감"
+    "tw": "**as long as** 맛있기만 하면 줄 서도 괜찮음 오늘 웨이팅 1시간 함"
   },
   "d04-e10": {
     "en": "The manager's office is **upstairs**.",
@@ -355,7 +355,7 @@
   "d04-e14": {
     "en": "The **initial** cost was very low.",
     "ko": "**초기** 비용은 매우 낮았다.",
-    "tw": "**initial** 계획은 일찍 자기였는데 새벽 3시임 알티 부탁",
+    "tw": "**initial** 계획은 일찍 자기였는데 지금 새벽 3시임..",
     "cf": "initial 처음의 ↔ initiate 시작하다"
   },
   "d04-e15": {
@@ -458,7 +458,7 @@
   "d04-e33": {
     "en": "These gloves are **heat-resistant**.",
     "ko": "이 장갑은 **내열성이 있다**.",
-    "tw": "**heat-resistant** 컵이라더니 뜨거운거 부으니까 손이 못견딤 거짓말…"
+    "tw": "**heat-resistant** 컵이라더니 뜨거운 물 붓자마자 금 감 거짓말쟁이.."
   },
   "d04-e34": {
     "en": "The **currency exchange** is at the airport.",
@@ -515,7 +515,7 @@
   "d04-e44": {
     "en": "He works at a **hardware store**.",
     "ko": "그는 **철물점**에서 일한다.",
-    "tw": "**hardware store** 구경하다 필요도 없는 공구세트 사옴 남자 성향임?"
+    "tw": "**hardware store** 구경하다 필요도 없는 공구세트 사옴 쓸 일 1도 없음"
   },
   "d04-e45": {
     "en": "The **choir** will sing at the ceremony.",

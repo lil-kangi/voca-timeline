@@ -95,7 +95,7 @@
   "d02-c17": {
     "en": "Shoppers are **browsing** in a bookstore.",
     "ko": "쇼핑객들이 서점에서 **둘러보고** 있다.",
-    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 알티 부탁",
+    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 결제 누를까 말까",
     "cf": "browse 둘러보다 ↔ brow 눈썹"
   },
   "d02-c18": {
@@ -215,7 +215,7 @@
   "d02-c38": {
     "en": "A truck is **pulling** a trailer.",
     "ko": "트럭이 트레일러를 **끌고** 있다.",
-    "tw": "트럭이 고장난 차를 **pull** 해가는거 보는데 내 월요일 같음…",
+    "tw": "트럭이 고장난 차를 **pull** 해가는거 보는데 월요일에 출근하는 내 모습 같음…",
     "cf": "pull 당기다 ↔ push 밀다"
   },
   "d02-c39": {
@@ -255,7 +255,7 @@
   "d02-c45": {
     "en": "The tree **casts** a shadow on the lawn.",
     "ko": "나무가 잔디밭에 그림자를 **드리운다**.",
-    "tw": "가로수가 그림자를 **cast** 해서 벤치 시원한데 나는 퇴사각임"
+    "tw": "가로수가 그림자를 **cast** 해서 벤치가 딱 시원함 여기서 퇴근시간까지 버티고싶다"
   },
   "d02-c46": {
     "en": "Notices are **posted** on the bulletin board.",
@@ -310,7 +310,7 @@
   "d02-e08": {
     "en": "A sailor is tying a **rope**.",
     "ko": "선원이 **밧줄**을 묶고 있다.",
-    "tw": "줄넘기용 **rope** 샀는데 3일만에 방구석 장식됨 알티 부탁"
+    "tw": "줄넘기용 **rope** 샀는데 3일만에 방구석 장식됨 다이어트는 다음달부터"
   },
   "d02-e09": {
     "en": "Workers are **digging** a hole.",
@@ -349,12 +349,12 @@
   "d02-e15": {
     "en": "Workers are wearing **hard hats**.",
     "ko": "인부들이 **안전모**를 쓰고 있다.",
-    "tw": "공사장 **hard hat** 쓴 아저씨 보니까 내 월요일 출근룩도 필요함"
+    "tw": "공사장 옆 지나가는데 다들 **hard hat** 쓰고 있고 나만 맨머리라 괜히 머리 감싸고 뛰어감"
   },
   "d02-e16": {
     "en": "Cars are stopped at the **traffic light**.",
     "ko": "차들이 **신호등**에서 멈춰 있다.",
-    "tw": "**traffic light** 만 바뀌면 출발하려고 대기탔는데 뒤에서 빵빵ㅋㅋ"
+    "tw": "**traffic light** 초록불 된지 1초만에 뒤에서 빵빵거림 숨 좀 쉬자"
   },
   "d02-e17": {
     "en": "A **cyclist** is riding along the road.",
@@ -400,7 +400,7 @@
   "d02-e25": {
     "en": "A **lamppost** stands beside the walkway.",
     "ko": "**가로등**이 보도 옆에 서 있다.",
-    "tw": "**lamppost** 에 붙은 전단지 보다가 알바 구함 글 보고 지원각"
+    "tw": "**lamppost** 에 붙은 알바 구함 전단지 보고 바로 전화함 시급 괜찮음"
   },
   "d02-e26": {
     "en": "A plane is landing on the **runway**.",
@@ -431,7 +431,7 @@
   "d02-e31": {
     "en": "People are sitting on the **deck**.",
     "ko": "사람들이 **갑판**에 앉아 있다.",
-    "tw": "카페 **deck** 자리 자리싸움 치열함.. 햇빛 쬐는게 이렇게 어렵다니"
+    "tw": "카페 **deck** 자리싸움 치열함.. 햇빛 쬐는게 이렇게 어렵다니"
   },
   "d02-e32": {
     "en": "Tables are set up on the **patio**.",
@@ -441,7 +441,7 @@
   "d02-e33": {
     "en": "Ducks are swimming in the **pond**.",
     "ko": "오리들이 **연못**에서 헤엄치고 있다.",
-    "tw": "공원 **pond** 잉어가 빵 던져주니까 떼로 몰려옴 내 출근길 같음",
+    "tw": "공원 **pond** 잉어한테 빵 던져주니까 떼로 몰려옴 내 출근길 지하철 같음",
     "cf": "pond 연못 ↔ pound 파운드"
   },
   "d02-e34": {
@@ -558,6 +558,6 @@
   "d02-e54": {
     "en": "A **flattened box** is leaning against the wall.",
     "ko": "**납작하게 접은 상자**가 벽에 기대어 있다.",
-    "tw": "택배 박스 **flattened box** 로 접어서 버리는데 내가 장인된 느낌임"
+    "tw": "다 쓴 택배 **flattened box** 로 만들어서 내놓음 이제 접기 장인임"
   }
 }
