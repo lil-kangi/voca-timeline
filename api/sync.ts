@@ -46,7 +46,16 @@ async function userOf(req: Request): Promise<Who | null> {
   }
 }
 
-/** 예전(Clerk) 계정 진도가 있으면 새 계정으로 옮긴다. 인증된 이메일일 때만, 한 번만. 둘 다 있으면 더 최근 것을 남긴다. */
+/** 학습량(본 Day 수 + 복습 카드 수) */
+const amount = (s: Saved | null) => {
+  const st = (s?.state ?? {}) as { days?: object; cards?: object }
+  return Object.keys(st.days ?? {}).length + Object.keys(st.cards ?? {}).length
+}
+
+/**
+ * 예전(Clerk) 계정 진도가 있으면 새 계정으로 옮긴다. 인증된 이메일일 때만, 한 번만.
+ * 새 계정 진도보다 학습량이 많으면 예전 진도를 '지금' 시각으로 올려서, 기기에 남은 새 진도에 덮이지 않게 한다.
+ */
 async function migrate(who: Who) {
   if (!who.email || !who.verified) return
   const mkey = `voca:migrate:${who.email}`
@@ -55,7 +64,7 @@ async function migrate(who: Who) {
   const old = await db().get<Saved>(`voca:user:${oldId}`)
   if (old) {
     const cur = await db().get<Saved>(who.key)
-    if (!cur || old.updatedAt > cur.updatedAt) await db().set(who.key, old)
+    if (!cur || amount(old) > amount(cur)) await db().set(who.key, { updatedAt: Math.max(Date.now(), (cur?.updatedAt ?? 0) + 1), state: old.state } satisfies Saved)
   }
   await db().del(mkey)
 }

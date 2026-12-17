@@ -122,7 +122,14 @@ async function pull(force = false) {
   try {
     const res = await authed()
     if (!res) return
-    if (res.status === 404) await push()
+    if (res.status === 404) {
+      // 계정에 저장된 진도가 없다: 이 기기의 진도를 계정의 첫 진도로 올린다
+      if (meta.pushedAt === 0 && meta.changedAt === 0 && hasProgress()) {
+        meta.changedAt = Date.now()
+        saveMeta()
+      }
+      await push()
+    }
     else if (!res.ok) setStatus({ error: true })
     else {
       const saved: Saved = await res.json()
@@ -171,8 +178,8 @@ export function startSync(userId: string) {
     meta = null
     resetAll()
   }
-  // 처음 로그인하는 기기: 지금까지 한 진도를 그대로 올린다
-  meta ??= { userId, changedAt: hasProgress() ? Date.now() : 0, pushedAt: 0 }
+  // 처음 로그인하는 기기: 계정에 진도가 있으면 그걸 받고, 계정이 비어 있을 때만 이 기기의 진도를 올린다 (pull의 404 처리)
+  meta ??= { userId, changedAt: 0, pushedAt: 0 }
   saveMeta()
   lastJson = JSON.stringify(getState())
   listen()
