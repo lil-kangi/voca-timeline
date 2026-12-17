@@ -79,6 +79,8 @@ async function scene(name, kind, act) {
     localStorage.clear()
     localStorage.setItem('voca-timeline-v1', JSON.stringify(st))
     if (qt) localStorage.setItem('dev-qtype', qt)
+    // 로그인 안내 시트가 캡처를 가리지 않게 '이미 물어봄'으로 표시
+    localStorage.setItem('voca-timeline-login-asked-v2', JSON.stringify(Array.from({ length: 30 }, (_, i) => ['act', 'r1', 'done'].map((k) => `${i + 1}-${k}`)).flat()))
   }, s, qtype)
   await page.goto(`${BASE}/`, { waitUntil: 'networkidle2' })
   await sleep(700)
@@ -143,6 +145,12 @@ await scene('08-오늘끝-트렌드', 'done')
 await scene('09-프로필', 'rich', async (p) => {
   await navTo(p, 4)
   await sleep(600)
+})
+await scene('09b-프로필-아래', 'rich', async (p) => {
+  await navTo(p, 4)
+  await sleep(600)
+  await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await sleep(400)
 })
 await scene('10-북마크', 'rich', async (p) => {
   await navTo(p, 3)
