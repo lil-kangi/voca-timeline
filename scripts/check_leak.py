@@ -1,4 +1,5 @@
 """트윗(tw)에 단어 뜻이 그대로 적혀 있는지(=2·3회차에서 정답 노출) 찾는다.
+뜻이 동사·형용사(~다)면 활용형도 잡는다: 뿌리다 → 뿌렸는데/뿌린/뿌려, 바르다 → 발라 등.
 사용법: python -I scripts/check_leak.py [day ...]   (--list 로 전체 목록 출력)
 """
 import json, os, re, sys
@@ -10,17 +11,53 @@ days = [int(a) for a in args] or sorted({w["day"] for w in words})
 SUFFIX = re.compile(r"(하다|되다|시키다|해지다|하는|하게|적인|적으로|스럽다|롭다|히|한|의|이다|다)$")
 STOP = {"것", "수", "등", "일", "사람", "하다", "되다", "있다", "없다", "~", ""}
 
+# 한글 음절 분해/조립
+def split(ch):
+    c = ord(ch) - 0xAC00
+    return c // 588, (c % 588) // 28, c % 28
+def join(i, v, f=0):
+    return chr(0xAC00 + i * 588 + v * 28 + f)
+# 모음 축약: ㅣ→ㅕ, ㅗ→ㅘ, ㅜ→ㅝ, ㅡ→ㅓ/ㅏ, ㅚ→ㅙ, ㅟ→ㅝ
+CONTRACT = {20: [6], 8: [9], 13: [14], 18: [4, 0], 11: [10], 16: [14]}
+RIEUL = 8  # 받침 ㄹ
+LIEUL_INIT = 5  # 초성 ㄹ
+
+def verb_patterns(stem):
+    """동사 어간(예: '뿌리')의 활용형을 잡는 정규식 조각들."""
+    last = stem[-1]
+    if not ("가" <= last <= "힣"):
+        return [re.escape(stem)]
+    i, v, f = split(last)
+    head = re.escape(stem[:-1])
+    pats = [re.escape(stem)]
+    if f == 0:
+        # 받침 붙는 활용: 뿌린/뿌릴/뿌림/뿌렸 등 (같은 초성·모음, 아무 받침)
+        vs = [v] + CONTRACT.get(v, [])
+        chars = "".join(join(i, vv, ff) for vv in vs for ff in range(28))
+        pats.append(head + "[" + chars + "]")
+        # 르 불규칙: 바르다 → 발라/발랐
+        if i == LIEUL_INIT and v == 18 and len(stem) >= 2 and "가" <= stem[-2] <= "힣":
+            pi, pv, pf = split(stem[-2])
+            if pf == 0:
+                pats.append(re.escape(stem[:-2] + join(pi, pv, RIEUL)) + "[라랐러렀]")
+    return pats
+
 def stems(meaning):
     m = re.sub(r"(^|/\s*)(v|n|a|ad|adv|phr|prep|conj)\.\s*", " ", meaning)
     m = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", m)
-    out = set()
+    out = {}
     for tok in re.split(r"[,/·;~\s]+", m):
         tok = tok.strip(" .")
         if not re.search(r"[가-힣]", tok):
             continue
         s = SUFFIX.sub("", tok)
-        if len(s) >= 2 and s not in STOP:
-            out.add(s)
+        if len(s) < 2 or s in STOP:
+            continue
+        # 순수 '~다' 동사/형용사(하다·되다 등 접미 제외)면 활용형까지
+        if tok.endswith("다") and tok[:-1] == s:
+            out[s] = verb_patterns(s)
+        else:
+            out[s] = [re.escape(s)]
     return out
 
 total = 0
@@ -33,10 +70,17 @@ for d in days:
             continue
         total += 1
         tw = re.sub(r"\*\*[^*]+\*\*", " ", p["tw"])
-        found = [s for s in stems(w["meaning"]) if s in tw]
+        found = []
+        for s, pats in stems(w["meaning"]).items():
+            for pat in pats:
+                mt = re.search(pat, tw)
+                if mt:
+                    found.append(mt.group(0))
+                    break
         if found:
             hits.append((w["id"], w["word"], w["meaning"], found, p["tw"]))
 print(f"검사 {total}개 중 뜻 노출 의심 {len(hits)}개")
 if "--list" in sys.argv:
     for h in hits:
-        print(" ", h[0], h[1], "|", h[3], "|", h[4].replace(chr(10), " / "))
+        print(" ", h[0], h[1], "|", h[2], "|", h[3], "|", h[4].replace(chr(10), " / "))
+sys.exit(1 if hits else 0)
