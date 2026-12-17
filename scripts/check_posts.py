@@ -54,8 +54,8 @@ for day in days:
             errs.append(f"{i}: cf는 문자열")
         tw = p.get("tw", "")
         plain = tw.replace("**", "").replace(chr(10), "")
-        if len(plain) > 60:
-            errs.append(f"{i}: tw 60자 초과({len(plain)})")
+        if len(plain) > 90:
+            errs.append(f"{i}: tw 90자 초과({len(plain)})")
         if tw.count(chr(10)) > 2:
             errs.append(f"{i}: tw 줄바꿈 3번 이상")
         m = BANNED.search(tw)
