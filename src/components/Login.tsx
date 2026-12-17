@@ -1,15 +1,68 @@
-import { useClerk } from '@clerk/react'
-import { useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
+import { useAccount } from '../lib/account'
+import { useStore } from '../lib/store'
 import { Logo } from './icons'
 
-/** X 모바일 앱의 첫 화면(로그인 전)과 같은 구성 */
-export function Login() {
-  const clerk = useClerk()
+// 로그인은 강제하지 않는다. Day를 끝낸 직후(Duolingo처럼) 아래 시트로 권하고, '나중에'로 닫을 수 있다.
+
+const ASKED_KEY = 'voca-timeline-login-asked' // 마지막으로 물어본 Day
+
+let manual = false
+const subs = new Set<() => void>()
+/** 프로필의 '로그인' 버튼 등에서 직접 열기 */
+export function openLogin() {
+  manual = true
+  subs.forEach((f) => f())
+}
+function closeManual() {
+  manual = false
+  subs.forEach((f) => f())
+}
+
+/** 앱 전체에 하나: 조건이 되면 로그인 시트를 띄운다 */
+export function LoginPrompt() {
+  const { enabled, loaded, signedIn } = useAccount()
+  const maxDone = useStore((s) => Math.max(0, ...Object.entries(s.days).filter(([, r]) => r.phase === 'done').map(([d]) => Number(d))))
+  const isManual = useSyncExternalStore(
+    (cb) => {
+      subs.add(cb)
+      return () => subs.delete(cb)
+    },
+    () => manual,
+  )
+  const [asked, setAsked] = useState(() => Number(localStorage.getItem(ASKED_KEY) ?? 0))
+  const [ready, setReady] = useState(false)
+
+  const due = enabled && loaded && !signedIn && maxDone > asked
+  // 완주 축하 화면을 잠깐 본 뒤에 올라오게
+  useEffect(() => {
+    if (!due) {
+      setReady(false)
+      return
+    }
+    const t = setTimeout(() => setReady(true), 1500)
+    return () => clearTimeout(t)
+  }, [due])
+
+  if (!enabled || signedIn) return null
+  if (!isManual && !(due && ready)) return null
+  const later = () => {
+    if (isManual) closeManual()
+    if (maxDone > asked) {
+      localStorage.setItem(ASKED_KEY, String(maxDone))
+      setAsked(maxDone)
+    }
+  }
+  return <LoginSheet onLater={later} />
+}
+
+function LoginSheet({ onLater }: { onLater: () => void }) {
+  const { clerk } = useAccount()
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState('')
 
   const google = async () => {
-    const signIn = clerk.client?.signIn
+    const signIn = clerk?.client?.signIn
     if (!signIn) return
     setBusy(true)
     setErr('')
@@ -23,40 +76,35 @@ export function Login() {
   }
 
   return (
-    <div className="login">
-      <div className="login-logo">
-        <Logo size={34} />
-      </div>
-      <div className="login-body">
-        <h1>지금 탐라에 올라오는 토익 단어를 확인하세요.</h1>
+    <div className="sheet-bg" onClick={onLater}>
+      <div className="sheet login-sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="grab" />
+        <div className="login-logo">
+          <Logo size={30} />
+        </div>
+        <h2>진도가 날아가지 않게 로그인하세요</h2>
         <div className="login-actions">
-          <button className="btn lg block login-google" onClick={google} disabled={busy || !clerk.loaded}>
+          <button className="btn lg block login-google" onClick={google} disabled={busy || !clerk?.loaded}>
             <GoogleG />
             Google 계정으로 계속하기
           </button>
-          <div className="login-or">
-            <span>또는</span>
-          </div>
-          <button className="btn lg block" onClick={() => clerk.openSignUp({})} disabled={!clerk.loaded}>
-            계정 만들기
+          <button className="btn lg block line" onClick={() => clerk?.openSignIn({})} disabled={!clerk?.loaded}>
+            이메일로 계속하기
           </button>
-          {err && <p className="login-legal" style={{ color: 'var(--like)' }}>{err}</p>}
+          {err && <p className="login-err">{err}</p>}
+          <button className="login-later" onClick={onLater}>
+            나중에
+          </button>
         </div>
       </div>
-      <p className="login-foot">
-        이미 계정이 있나요?{' '}
-        <button onClick={() => clerk.openSignIn({})} disabled={!clerk.loaded}>
-          로그인
-        </button>
-      </p>
     </div>
   )
 }
 
-/** 로그인 확인 중 화면 (X처럼 로고만) */
+/** Google 로그인에서 돌아오는 동안 (X처럼 로고만) */
 export function Splash() {
   return (
-    <div className="login" style={{ justifyContent: 'center', alignItems: 'center' }}>
+    <div style={{ minHeight: '100dvh', display: 'grid', placeItems: 'center' }}>
       <Logo size={60} />
     </div>
   )

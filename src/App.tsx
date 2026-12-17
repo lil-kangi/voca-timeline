@@ -3,6 +3,7 @@ import { Bookmarks } from './components/Bookmarks'
 import { Boss } from './components/Boss'
 import { DayView } from './components/DayView'
 import { Home } from './components/Home'
+import { LoginPrompt } from './components/Login'
 import { Icon } from './components/icons'
 import { Notifications } from './components/Notifications'
 import { Profile } from './components/Profile'
@@ -86,6 +87,7 @@ export default function App() {
         <NavBtn icon="user" on={tab === 'me' && !overlay} onClick={() => go('me')} label="프로필" />
       </nav>
       <WordSheet />
+      <LoginPrompt />
       {msg && <Toast msg={msg} onDone={() => toast(null)} />}
     </div>
   )

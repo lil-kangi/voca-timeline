@@ -32,9 +32,6 @@ function readMeta(): Meta | null {
   }
 }
 
-/** 이 기기에서 전에 로그인한 적이 있는지 (오프라인일 때 로그인 화면 없이 바로 열기 위해) */
-export const knownUser = () => meta?.userId ?? null
-
 function setStatus(p: Partial<SyncStatus>) {
   status = { ...status, ...p }
   subs.forEach((f) => f())

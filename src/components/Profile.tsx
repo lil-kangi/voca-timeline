@@ -3,12 +3,15 @@ import { DAYS, TOTAL } from '../lib/data'
 import { addDays } from '../lib/date'
 import { GRADUATED, isMastered } from '../lib/srs'
 import { currentDay, level, streakAlive, today, useStore } from '../lib/store'
+import { useAccount } from '../lib/account'
 import { Icon } from './icons'
+import { openLogin } from './Login'
 import { BackBar, Tabs } from './ui'
 
 export function Profile({ onBack, onSettings }: { onBack?: () => void; onSettings: () => void }) {
   const s = useStore((x) => x)
   const [tab, setTab] = useState<'map' | 'log'>('map')
+  const acc = useAccount()
   const cards = Object.values(s.cards)
   const learned = cards.length
   const mastered = cards.filter(isMastered).length
@@ -25,9 +28,16 @@ export function Profile({ onBack, onSettings }: { onBack?: () => void; onSetting
       <div className="banner" />
       <div className="prof-top">
         <div className="pav">🐣</div>
-        <button className="btn line" style={{ marginBottom: 4 }} onClick={onSettings}>
-          설정
-        </button>
+        <div style={{ display: 'flex', gap: 8, marginBottom: 4 }}>
+          {acc.enabled && acc.loaded && !acc.signedIn && (
+            <button className="btn" onClick={openLogin}>
+              로그인
+            </button>
+          )}
+          <button className="btn line" onClick={onSettings}>
+            설정
+          </button>
+        </div>
       </div>
       <div className="prof">
         <div className="n">토익 900 가즈아</div>

@@ -5,9 +5,9 @@ import { createRoot } from 'react-dom/client'
 import { registerSW } from 'virtual:pwa-register'
 import App from './App'
 import { ErrorBoundary } from './components/ErrorBoundary'
-import { Login, Splash } from './components/Login'
+import { Splash } from './components/Login'
 import { CLERK_KEY } from './lib/account'
-import { knownUser, startSync } from './lib/sync'
+import { startSync } from './lib/sync'
 import './styles.css'
 
 registerSW({ immediate: true })
@@ -22,9 +22,9 @@ const localization = {
 // 저장 공간이 부족하거나 오래 안 열었을 때 브라우저가 진도(localStorage)를 지우지 않도록 요청
 navigator.storage?.persist?.().catch(() => {})
 
-/** 로그인 확인 → 앱. 전에 로그인했던 기기는 오프라인이어도 바로 연다. */
+/** 로그인은 선택: 로그인돼 있으면 서버 동기화를 켠다. 앱은 항상 바로 연다. */
 function Gate() {
-  const { isLoaded, isSignedIn, userId } = useAuth()
+  const { isSignedIn, userId } = useAuth()
   useEffect(() => {
     if (isSignedIn && userId) startSync(userId)
   }, [isSignedIn, userId])
@@ -36,8 +36,7 @@ function Gate() {
         <AuthenticateWithRedirectCallback signInFallbackRedirectUrl="/" signUpFallbackRedirectUrl="/" />
       </>
     )
-  if (isLoaded) return isSignedIn ? <App /> : <Login />
-  return knownUser() ? <App /> : <Splash />
+  return <App />
 }
 
 createRoot(document.getElementById('root')!).render(
