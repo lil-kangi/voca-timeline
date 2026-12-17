@@ -281,3 +281,16 @@ button.audio { color: inherit; text-align: left; font: inherit; }
 .shake { animation: shake .3s ease; }
 .fadein { animation: fade .3s ease; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* 로그인 전 첫 화면 (X 모바일 앱과 같은 구성) */
+.login { min-height: 100dvh; display: flex; flex-direction: column; padding: 0 32px; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); max-width: 600px; margin: 0 auto; }
+.login-logo { display: flex; justify-content: center; padding: 12px 0; }
+.login-body { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.login h1 { font-size: 30px; line-height: 36px; font-weight: 800; letter-spacing: -0.5px; margin: 0 0 40px; word-break: keep-all; }
+.login-actions { display: flex; flex-direction: column; gap: 12px; }
+.login-google { background: #fff; color: #0f1419; border: 1px solid var(--line2); gap: 10px; font-size: 16px; }
+.login-or { display: flex; align-items: center; gap: 8px; color: var(--sub); font-size: 15px; }
+.login-or::before, .login-or::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+.login-legal { color: var(--sub); font-size: 13px; line-height: 16px; margin: 4px 0 0; word-break: keep-all; }
+.login-foot { color: var(--sub); font-size: 15px; padding: 24px 0 40px; margin: 0; }
+.login-foot button { color: var(--accent); font-size: 15px; }

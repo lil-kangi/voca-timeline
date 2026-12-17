@@ -1,5 +1,7 @@
 import { useRef } from 'react'
 import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
+import { finishSync, useSync } from '../lib/sync'
+import { useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
 import { speak } from '../lib/tts'
 import { BackBar } from './ui'
@@ -10,6 +12,14 @@ export function Settings({ onBack }: { onBack: () => void }) {
   const st = useStore((s) => s.settings)
   const t = useStore((s) => today(s))
   const fileRef = useRef<HTMLInputElement>(null)
+  const sync = useSync()
+  const { email, clerk } = useAccount()
+
+  const signOut = async () => {
+    if (!confirm('로그아웃할까요? 진도는 계정에 저장돼 있어서 다시 로그인하면 돌아와요.')) return
+    await finishSync()
+    await clerk?.signOut()
+  }
 
   const doExport = () => {
     const blob = new Blob([exportJson()], { type: 'application/json' })
@@ -78,6 +88,15 @@ export function Settings({ onBack }: { onBack: () => void }) {
           ))}
         </div>
       </div>
+      {email !== undefined && (
+        <div className="field">
+          <div>
+            <div>계정</div>
+            <div className="s">{email}</div>
+          </div>
+          <div className="s" style={{ flex: 'none' }}>{sync.busy ? '저장 중…' : sync.error ? '연결 안 됨' : sync.syncedAt ? '서버에 저장됨' : ''}</div>
+        </div>
+      )}
       <button className="field" style={{ width: '100%', textAlign: 'left' }} onClick={doExport}>
         <div>
           <div>진도 내보내기</div>
@@ -113,6 +132,11 @@ export function Settings({ onBack }: { onBack: () => void }) {
       >
         진도 초기화
       </button>
+      {email !== undefined && (
+        <button className="field" style={{ width: '100%', textAlign: 'left', color: 'var(--like)' }} onClick={signOut}>
+          로그아웃
+        </button>
+      )}
       {DEV && (
         <div className="field">
           <div>

@@ -467,6 +467,19 @@ export function importJson(text: string) {
   flush()
 }
 
+/** 상태 변경 구독 (서버 동기화용, React 밖에서) */
+export const onStateChange = subscribe
+
+/** 서버에서 받은 진도로 통째로 교체 (형식이 이상하면 예외) */
+export function replaceState(raw: unknown) {
+  const s = raw as Partial<State> | null
+  if (!s || s.v !== 1 || typeof s.cards !== 'object' || typeof s.days !== 'object') throw new Error('진도 형식이 올바르지 않아요')
+  const base = fresh()
+  // 개발용 날짜 이동은 기기마다 따로
+  setState((cur) => sanitize({ ...base, ...s, settings: { ...base.settings, ...s.settings, dateOffset: cur.settings.dateOffset } } as State))
+  flush()
+}
+
 export function resetAll() {
   for (const k of Object.keys(scrollMap)) delete scrollMap[k]
   if (typeof localStorage !== 'undefined') localStorage.removeItem(SCROLL_KEY)
