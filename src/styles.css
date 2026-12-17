@@ -11,6 +11,7 @@
   --accent: #1d9bf0;
   --accent-hover: #1a8cd8;
   --like: #f91880;
+  --danger: #f4212e;
   --rt: #00ba7c;
   --poll: #333639;
   --poll-win: #1d9bf0;
@@ -185,6 +186,7 @@ a { color: var(--accent); text-decoration: none; }
 .btn:disabled { opacity: .5; cursor: default; }
 .btn.lg { height: 52px; font-size: 17px; }
 .btn.blue { background: var(--accent); color: #fff; }
+.btn.danger { background: var(--danger); color: #fff; }
 .btn.line { background: transparent; color: var(--ink); border: 1px solid var(--line2); }
 .btn.block { display: flex; width: 100%; }
 
@@ -295,4 +297,5 @@ button.audio { color: inherit; text-align: left; font: inherit; }
 .login-input:focus { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .login-switch { color: var(--sub); font-size: 15px; margin: 8px 0 0; }
 .login-switch button { color: var(--accent); font-size: 15px; }
+.reset-desc { color: var(--sub); font-size: 15px; line-height: 20px; margin: 0 0 20px; text-align: center; word-break: keep-all; }
 .login-later { color: var(--ink); font-weight: 700; font-size: 15px; padding: 8px 0 0; }

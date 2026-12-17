@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
 import { finishSync, useSync } from '../lib/sync'
 import { resendVerification, signOut as accountSignOut, useAccount } from '../lib/account'
@@ -13,6 +13,7 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
   const t = useStore((s) => today(s))
   const fileRef = useRef<HTMLInputElement>(null)
   const sync = useSync()
+  const [resetOpen, setResetOpen] = useState(false)
   const { email, emailVerified } = useAccount()
 
   const signOut = async () => {
@@ -108,6 +109,11 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
           <div className="s" style={{ flex: 'none' }}>{sync.busy ? '저장 중…' : sync.error ? '연결 안 됨' : sync.syncedAt ? '서버에 저장됨' : ''}</div>
         </div>
       )}
+      {email !== undefined && (
+        <button className="field" style={{ width: '100%', textAlign: 'left', color: 'var(--danger)' }} onClick={signOut}>
+          로그아웃
+        </button>
+      )}
       <button className="field" style={{ width: '100%', textAlign: 'left' }} onClick={doExport}>
         <div>
           <div>진도 내보내기</div>
@@ -131,23 +137,15 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
           <div className="s">아이폰: Safari 공유 버튼 → 홈 화면에 추가 · 안드로이드: 크롬 메뉴 → 앱 설치</div>
         </div>
       </div>
-      <button
-        className="field"
-        style={{ width: '100%', textAlign: 'left', color: 'var(--like)' }}
-        onClick={() => {
-          if (confirm('모든 진도를 지울까요? 되돌릴 수 없어요.')) {
-            resetAll()
-            toast('초기화했어요')
-          }
-        }}
-      >
-        진도 초기화
+      {/* 지우는 기능은 다른 버튼들과 떨어뜨리고, 다음 화면에서 한 번 더 확인한다 */}
+      <div style={{ height: 40, borderBottom: '1px solid var(--line)' }} />
+      <button className="field" style={{ width: '100%', textAlign: 'left' }} onClick={() => setResetOpen(true)}>
+        <div>
+          <div style={{ color: 'var(--danger)' }}>진도 초기화</div>
+          <div className="s">모든 기록을 지워요 · 다음 화면에서 한 번 더 확인해요</div>
+        </div>
       </button>
-      {email !== undefined && (
-        <button className="field" style={{ width: '100%', textAlign: 'left', color: 'var(--like)' }} onClick={signOut}>
-          로그아웃
-        </button>
-      )}
+      {resetOpen && <ResetSheet signedIn={email !== undefined} onClose={() => setResetOpen(false)} />}
       {DEV && (
         <div className="field">
           <div>
@@ -162,5 +160,40 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
         </div>
       )}
     </>
+  )
+}
+
+/** 진도 초기화 확인: '초기화'를 직접 입력해야 버튼이 켜진다 */
+function ResetSheet({ signedIn, onClose }: { signedIn: boolean; onClose: () => void }) {
+  const [typed, setTyped] = useState('')
+  const ok = typed.trim() === '초기화'
+  return (
+    <div className="sheet-bg" onClick={onClose}>
+      <div className="sheet login-sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="grab" />
+        <h2 style={{ marginBottom: 12 }}>진도를 초기화할까요?</h2>
+        <p className="reset-desc">
+          Day 진행, 복습 카드, 북마크, 연속 기록이 모두 지워져요.
+          {signedIn ? ' 계정에 저장된 진도도 함께 지워져서 다른 기기에서도 사라지고, 되돌릴 수 없어요.' : ' 되돌릴 수 없어요.'}
+        </p>
+        <div className="login-actions">
+          <input className="login-input" placeholder="확인하려면 '초기화'라고 입력" value={typed} onChange={(e) => setTyped(e.target.value)} />
+          <button
+            className="btn lg block danger"
+            disabled={!ok}
+            onClick={() => {
+              resetAll()
+              onClose()
+              toast('초기화했어요')
+            }}
+          >
+            진도 초기화
+          </button>
+          <button className="btn lg block line" onClick={onClose}>
+            취소
+          </button>
+        </div>
+      </div>
+    </div>
   )
 }
