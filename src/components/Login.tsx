@@ -1,10 +1,21 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { useAccount } from '../lib/account'
+import { useStore } from '../lib/store'
 import { Logo } from './icons'
 
-// 로그인은 강제하지 않는다. 1회차 탐라를 끝까지 내리면 아래 시트로 권하고, '나중에'로 닫을 수 있다.
+// 로그인은 강제하지 않는다. Day마다 두 번 아래 시트로 권하고, '나중에'로 닫을 수 있다.
+// ① 1회차 탐라를 끝까지 내렸을 때  ② 그 Day의 퀴즈까지 끝냈을 때
 
-const ASKED_KEY = 'voca-timeline-login-asked' // 마지막으로 물어본 Day
+const ASKED_KEY = 'voca-timeline-login-asked-v2' // 이미 물어본 시점들 (예: "3-r1", "3-done")
+
+function readAsked(): string[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(ASKED_KEY) ?? '[]')
+    return Array.isArray(v) ? v : []
+  } catch {
+    return []
+  }
+}
 
 let manual = false
 let reached = 0 // 1회차 탐라를 끝까지 내린 Day
@@ -34,27 +45,31 @@ export function LoginPrompt() {
   }
   const isManual = useSyncExternalStore(sub, () => manual)
   const reachedDay = useSyncExternalStore(sub, () => reached)
-  const [asked, setAsked] = useState(() => Number(localStorage.getItem(ASKED_KEY) ?? 0))
+  const doneDay = useStore((s) => Math.max(0, ...Object.entries(s.days).filter(([, r]) => r.phase === 'done').map(([d]) => Number(d))))
+  const [asked, setAsked] = useState(readAsked)
   const [ready, setReady] = useState(false)
 
-  const due = enabled && loaded && !signedIn && reachedDay > asked
-  // 맨 아래 '2회차 보기' 버튼이 먼저 보이고 나서 올라오게
+  // 퀴즈 완주가 1회차보다 나중 일이므로 먼저 본다
+  const pending = [doneDay && `${doneDay}-done`, reachedDay && `${reachedDay}-r1`].find((k): k is string => !!k && !asked.includes(k))
+  const due = enabled && loaded && !signedIn && !!pending
+  // 1회차: 맨 아래 '2회차 보기' 버튼이 먼저 보이게 / 퀴즈: 완주 축하 화면을 잠깐 본 뒤에
   useEffect(() => {
     if (!due) {
       setReady(false)
       return
     }
-    const t = setTimeout(() => setReady(true), 700)
+    const t = setTimeout(() => setReady(true), pending?.endsWith('-done') ? 1500 : 700)
     return () => clearTimeout(t)
-  }, [due])
+  }, [due, pending])
 
   if (!enabled || signedIn) return null
   if (!isManual && !(due && ready)) return null
   const later = () => {
     if (isManual) closeManual()
-    if (reachedDay > asked) {
-      localStorage.setItem(ASKED_KEY, String(reachedDay))
-      setAsked(reachedDay)
+    if (pending) {
+      const next = [...asked, pending].slice(-60)
+      localStorage.setItem(ASKED_KEY, JSON.stringify(next))
+      setAsked(next)
     }
   }
   return <LoginSheet onLater={later} />
