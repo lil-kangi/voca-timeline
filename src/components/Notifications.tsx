@@ -123,7 +123,7 @@ function WeakList({ ids }: { ids: string[] }) {
     <>
       {ids.map((id) => {
         const w = WORD.get(id)!
-        const p = personaFor(id, w.day)
+        const p = personaFor(id)
         return (
           <div className="post" key={id}>
             <Avatar p={p} />

@@ -20,7 +20,7 @@ type Props = {
 
 /** 단어 하나 = X 게시물 하나. 본문(트친 트윗) + 토익기출봇 인용 + 번역 */
 export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLike, onMark, rate, context }: Props) {
-  const p = personaFor(word.id, word.day)
+  const p = personaFor(word.id, post?.p)
   const meta = fakeMeta(word.id)
   const [showTr, setShowTr] = useState(false)
   const translated = !hide || showTr

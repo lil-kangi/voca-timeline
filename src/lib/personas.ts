@@ -36,11 +36,30 @@ const POOL: Persona[] = [
   P('홈카페 사장님☕', 'home_cafe', '🫖', '#efebe9'),
   P('러닝 크루 막내🏃', 'run_crew', '🏃', '#e0f7fa'),
   P('다이어리 꾸미는 사람✨', 'deco_diary', '✨', '#f3e5f5'),
+  P('재수생 (수능 D-300)', 'retry_exam', '📚', '#e8eaf6'),
+  P('공시생 (9급 준비중)', 'civil_exam', '📖', '#eceff1'),
+  P('간호사 3교대', 'nurse_shift', '🩺', '#e0f7fa'),
+  P('프리랜서 (마감 노예)', 'freelance_dl', '💻', '#ede7f6'),
+  P('워홀 중 (시드니)', 'working_holiday', '🦘', '#fff3e0'),
+  P('게임하다 새벽 3시', 'gamer_3am', '🎮', '#e3f2fd'),
+  P('대학 새내기', 'freshman_26', '🎒', '#fffde7'),
+  P('아이돌 덕질 5년차', 'fan_5yrs', '💜', '#f3e5f5'),
+  P('동네 카페 사장님', 'shop_owner', '🧁', '#fff0e0'),
+  P('배달 라이더', 'delivery_rider', '🛵', '#e8f5e9'),
+  P('조카 바보 이모', 'aunt_fool', '👶', '#fce4ec'),
+  P('베이킹 초보', 'baking_newbie', '🍪', '#fff8e1'),
+  P('캠핑 다니는 사람⛺', 'camping_go', '⛺', '#f1f8e9'),
+  P('자전거 출근러🚲', 'bike_commute', '🚲', '#e0f2f1'),
+  P('중고거래 고수', 'used_market', '📦', '#efebe9'),
+  P('이사 준비중', 'moving_soon', '🚚', '#e1f5fe'),
 ]
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export function personaFor(id: string, _day?: number): Persona {
-  return POOL[hash(id) % POOL.length]
+const BY_HANDLE = new Map(POOL.map((p) => [p.handle, p]))
+export const PERSONAS = POOL
+
+/** 멘트에 지정된 닉네임(handle)이 있으면 그 계정, 없으면 id로 고르게 배정 */
+export function personaFor(id: string, handle?: string): Persona {
+  return (handle && BY_HANDLE.get(handle)) || POOL[hash(id) % POOL.length]
 }
 
 export const BOT: Persona = { name: '보카봇', handle: 'vocabot', emoji: 'V', bg: '#1d9bf0', verified: true }

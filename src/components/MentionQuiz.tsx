@@ -64,7 +64,7 @@ type Props = {
 }
 
 export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: Props) {
-  const p = personaFor(q.id + '#q' + q.type, q.word.day)
+  const p = personaFor(q.id + '#q' + q.type)
   const [picked, setPicked] = useState<number | null>(null)
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
@@ -229,8 +229,8 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
             {post && (
               <div className="qt">
                 <div className="ph">
-                  <Avatar p={personaFor(q.word.id, q.word.day)} small />
-                  <span className="nm">{personaFor(q.word.id, q.word.day).name}</span>
+                  <Avatar p={personaFor(q.word.id, post.p)} small />
+                  <span className="nm">{personaFor(q.word.id, post.p).name}</span>
                 </div>
                 <div className="tx">
                   <Rich text={post.tw} />
