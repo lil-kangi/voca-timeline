@@ -8,7 +8,7 @@ import { BackBar } from './ui'
 
 const DEV = typeof location !== 'undefined' && new URLSearchParams(location.search).has('dev')
 
-export function Settings({ onBack }: { onBack: () => void }) {
+export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSignedOut: () => void }) {
   const st = useStore((s) => s.settings)
   const t = useStore((s) => today(s))
   const fileRef = useRef<HTMLInputElement>(null)
@@ -19,6 +19,8 @@ export function Settings({ onBack }: { onBack: () => void }) {
     if (!confirm('로그아웃할까요? 진도는 계정에 저장돼 있어서 다시 로그인하면 돌아와요.')) return
     await finishSync()
     await accountSignOut()
+    // X처럼 로그아웃하면 설정에 남지 않고 첫 화면(홈)으로
+    onSignedOut()
   }
 
   const doExport = () => {

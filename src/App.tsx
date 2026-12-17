@@ -68,7 +68,7 @@ export default function App() {
 
   let page
   if (overlay?.kind === 'day') page = <DayView day={overlay.day} onBack={back} />
-  else if (overlay?.kind === 'settings') page = <Settings onBack={back} />
+  else if (overlay?.kind === 'settings') page = <Settings onBack={back} onSignedOut={() => go('home')} />
   else if (overlay?.kind === 'boss') page = <Boss onBack={back} />
   else if (tab === 'home') page = <Home goTab={() => go('noti')} onProfile={toProfile} onBoss={() => setOverlay({ kind: 'boss' })} />
   else if (tab === 'search') page = <Search onOpenDay={(d) => setOverlay({ kind: 'day', day: d })} onProfile={toProfile} />
