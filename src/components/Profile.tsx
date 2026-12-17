@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { DAYS, TOTAL } from '../lib/data'
+import { DAYS } from '../lib/data'
 import { addDays } from '../lib/date'
 import { GRADUATED, isMastered } from '../lib/srs'
 import { currentDay, level, streakAlive, today, useStore } from '../lib/store'
@@ -75,18 +75,13 @@ export function Profile({ onBack, onSettings }: { onBack?: () => void; onSetting
         onChange={setTab}
       />
       {tab === 'map' ? (
-        <>
-          <div className="grid30">
-            {DAYS.map((d) => (
-              <div key={d.day} className={s.days[d.day]?.phase === 'done' ? 'done' : d.day === cur ? 'now' : ''}>
-                {d.day}
-              </div>
-            ))}
-          </div>
-          <div className="trd" style={{ padding: '0 16px 24px', marginTop: 0 }}>
-            파란 칸 = 완주 · 테두리 = 오늘 · 팔로워 = 학습한 단어 ({learned.toLocaleString()} / {TOTAL.toLocaleString()})
-          </div>
-        </>
+        <div className="grid30">
+          {DAYS.map((d) => (
+            <div key={d.day} className={s.days[d.day]?.phase === 'done' ? 'done' : d.day === cur ? 'now' : ''}>
+              {d.day}
+            </div>
+          ))}
+        </div>
       ) : (
         <div style={{ padding: '16px 0 24px' }}>
           <div className="chart">
