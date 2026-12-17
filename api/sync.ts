@@ -1,8 +1,9 @@
-import { verifyToken } from '@clerk/backend'
+import { createRemoteJWKSet, jwtVerify } from 'jose'
 import { Redis } from '@upstash/redis'
 
 // 로그인한 계정별 진도(JSON) 저장/불러오기
-// 저장 형태: voca:user:<Clerk userId> → { updatedAt, state }
+// 저장 형태: voca:user:fb:<Firebase uid> → { updatedAt, state }
+// Clerk에서 옮겨 온 사용자: voca:migrate:<이메일> → 예전 Clerk userId (voca:user:<Clerk userId>에 예전 진도)
 
 declare const process: { env: Record<string, string | undefined> }
 
@@ -22,31 +23,56 @@ function db() {
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } })
 
-/** Authorization: Bearer <Clerk 세션 토큰> → userId (실패하면 null) */
-async function userOf(req: Request): Promise<string | null> {
+// Firebase 로그인 토큰 검증 (구글 공개 키로 서명 확인, 서비스 계정 키 필요 없음)
+const PROJECT_ID = process.env.FIREBASE_PROJECT_ID ?? process.env.VITE_FIREBASE_PROJECT_ID
+const JWKS = createRemoteJWKSet(new URL('https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com'))
+
+type Who = { key: string; email?: string; verified: boolean }
+
+/** Authorization: Bearer <Firebase ID 토큰> → 저장 키 (실패하면 null) */
+async function userOf(req: Request): Promise<Who | null> {
   const token = req.headers.get('authorization')?.replace(/^Bearer\s+/i, '')
-  if (!token) return null
+  if (!token || !PROJECT_ID) return null
   try {
-    const payload = await verifyToken(token, { secretKey: process.env.CLERK_SECRET_KEY })
-    return typeof payload.sub === 'string' ? payload.sub : null
+    const { payload } = await jwtVerify(token, JWKS, { issuer: `https://securetoken.google.com/${PROJECT_ID}`, audience: PROJECT_ID })
+    if (typeof payload.sub !== 'string' || !payload.sub) return null
+    return {
+      key: `voca:user:fb:${payload.sub}`,
+      email: typeof payload.email === 'string' ? payload.email.toLowerCase() : undefined,
+      verified: payload.email_verified === true,
+    }
   } catch {
     return null
   }
 }
 
-const key = (userId: string) => `voca:user:${userId}`
+/** 예전(Clerk) 계정 진도가 있으면 새 계정으로 옮긴다. 인증된 이메일일 때만, 한 번만. 둘 다 있으면 더 최근 것을 남긴다. */
+async function migrate(who: Who) {
+  if (!who.email || !who.verified) return
+  const mkey = `voca:migrate:${who.email}`
+  const oldId = await db().get<string>(mkey)
+  if (!oldId) return
+  const old = await db().get<Saved>(`voca:user:${oldId}`)
+  if (old) {
+    const cur = await db().get<Saved>(who.key)
+    if (!cur || old.updatedAt > cur.updatedAt) await db().set(who.key, old)
+  }
+  await db().del(mkey)
+}
 
 export async function GET(req: Request) {
-  const userId = await userOf(req)
-  if (!userId) return json({ error: 'unauthorized' }, 401)
-  const saved = await db().get<Saved>(key(userId))
+  const who = await userOf(req)
+  if (!who) return json({ error: 'unauthorized' }, 401)
+  await migrate(who)
+  const saved = await db().get<Saved>(who.key)
   if (!saved) return json({ error: 'not found' }, 404)
   return json(saved)
 }
 
 export async function PUT(req: Request) {
-  const userId = await userOf(req)
-  if (!userId) return json({ error: 'unauthorized' }, 401)
+  const who = await userOf(req)
+  if (!who) return json({ error: 'unauthorized' }, 401)
+  await migrate(who)
   const text = await req.text()
   if (text.length > MAX_BYTES) return json({ error: 'too large' }, 413)
   let body: { updatedAt?: number; state?: { v?: number } }
@@ -59,9 +85,9 @@ export async function PUT(req: Request) {
   if (typeof updatedAt !== 'number' || !state || state.v !== 1) return json({ error: 'bad request' }, 400)
 
   // 서버에 더 최근 기록이 있으면 덮어쓰지 않고 그걸 돌려준다
-  const cur = await db().get<Saved>(key(userId))
+  const cur = await db().get<Saved>(who.key)
   if (cur && cur.updatedAt > updatedAt) return json(cur, 409)
 
-  await db().set(key(userId), { updatedAt, state } satisfies Saved)
+  await db().set(who.key, { updatedAt, state } satisfies Saved)
   return json({ ok: true, updatedAt })
 }

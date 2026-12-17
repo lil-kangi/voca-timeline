@@ -1,5 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
-import { useAccount } from '../lib/account'
+import { authErrorText, clearAuthError, resetPassword, signInEmail, signInGoogle, signUpEmail, useAccount } from '../lib/account'
+import { toast } from '../lib/toast'
 import { useStore } from '../lib/store'
 import { Logo } from './icons'
 
@@ -38,7 +39,7 @@ function closeManual() {
 
 /** 앱 전체에 하나: 조건이 되면 로그인 시트를 띄운다 */
 export function LoginPrompt() {
-  const { enabled, loaded, signedIn } = useAccount()
+  const { enabled, loaded, signedIn, error } = useAccount()
   const sub = (cb: () => void) => {
     subs.add(cb)
     return () => subs.delete(cb)
@@ -67,8 +68,9 @@ export function LoginPrompt() {
   }, [due, pending])
 
   if (!enabled || signedIn) return null
-  if (!isManual && !(due && ready)) return null
+  if (!isManual && !error && !(due && ready)) return null
   const later = () => {
+    clearAuthError()
     if (isManual) closeManual()
     if (met.length) {
       const next = [...asked, ...met].slice(-90)
@@ -80,22 +82,36 @@ export function LoginPrompt() {
 }
 
 function LoginSheet({ onLater }: { onLater: () => void }) {
-  const { clerk } = useAccount()
+  const { loaded, error } = useAccount()
+  const [mode, setMode] = useState<'start' | 'signin' | 'signup'>('start')
   const [busy, setBusy] = useState(false)
-  const [err, setErr] = useState('')
+  const [err, setErr] = useState(error)
+  const [email, setEmail] = useState('')
+  const [pw, setPw] = useState('')
 
-  const google = async () => {
-    const signIn = clerk?.client?.signIn
-    if (!signIn) return
+  const run = async (f: () => Promise<void>) => {
     setBusy(true)
     setErr('')
     try {
-      // 새 계정이면 Clerk가 알아서 가입으로 넘겨 준다
-      await signIn.authenticateWithRedirect({ strategy: 'oauth_google', redirectUrl: '/?sso-callback', redirectUrlComplete: '/' })
-    } catch {
+      await f()
+    } catch (e) {
+      setErr(authErrorText((e as { code?: string })?.code) || '로그인하지 못했어요. 잠시 뒤 다시 해 주세요.')
+    } finally {
       setBusy(false)
-      setErr('Google 로그인을 시작하지 못했어요. 잠시 뒤 다시 해 주세요.')
     }
+  }
+  // 새 계정이면 구글 로그인이 알아서 가입까지 해 준다
+  const google = () => run(signInGoogle)
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault()
+    void run(() => (mode === 'signup' ? signUpEmail(email, pw) : signInEmail(email, pw)))
+  }
+  const forgot = () => {
+    if (!email.trim()) return setErr('이메일을 먼저 입력해 주세요.')
+    void run(async () => {
+      await resetPassword(email)
+      toast('비밀번호 재설정 메일을 보냈어요.')
+    })
   }
 
   return (
@@ -105,30 +121,59 @@ function LoginSheet({ onLater }: { onLater: () => void }) {
         <div className="login-logo">
           <Logo size={30} />
         </div>
-        <h2>진도가 날아가지 않게 로그인하세요</h2>
-        <div className="login-actions">
-          <button className="btn lg block login-google" onClick={google} disabled={busy || !clerk?.loaded}>
-            <GoogleG />
-            Google 계정으로 계속하기
-          </button>
-          <button className="btn lg block line" onClick={() => clerk?.openSignIn({})} disabled={!clerk?.loaded}>
-            이메일로 계속하기
-          </button>
-          {err && <p className="login-err">{err}</p>}
-          <button className="login-later" onClick={onLater}>
-            나중에
-          </button>
-        </div>
+        {mode === 'start' ? (
+          <>
+            <h2>진도가 날아가지 않게 로그인하세요</h2>
+            <div className="login-actions">
+              <button className="btn lg block login-google" onClick={google} disabled={busy || !loaded}>
+                <GoogleG />
+                Google 계정으로 계속하기
+              </button>
+              <button className="btn lg block line" onClick={() => setMode('signin')} disabled={!loaded}>
+                이메일로 계속하기
+              </button>
+              {err && <p className="login-err">{err}</p>}
+              <button className="login-later" onClick={onLater}>
+                나중에
+              </button>
+            </div>
+          </>
+        ) : (
+          <form className="login-actions" onSubmit={submit}>
+            <h2 style={{ marginBottom: 12 }}>{mode === 'signup' ? '계정 만들기' : '이메일로 로그인'}</h2>
+            <input className="login-input" type="email" inputMode="email" autoComplete="email" placeholder="이메일" value={email} onChange={(e) => setEmail(e.target.value)} />
+            <input
+              className="login-input"
+              type="password"
+              autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
+              placeholder={mode === 'signup' ? '비밀번호 (6자 이상)' : '비밀번호'}
+              value={pw}
+              onChange={(e) => setPw(e.target.value)}
+            />
+            {err && <p className="login-err">{err}</p>}
+            <button className="btn lg block" type="submit" disabled={busy || !email || !pw}>
+              {mode === 'signup' ? '가입하기' : '로그인'}
+            </button>
+            {mode === 'signin' && (
+              <button type="button" className="btn lg block line" onClick={forgot} disabled={busy}>
+                비밀번호를 잊으셨나요?
+              </button>
+            )}
+            <p className="login-switch">
+              {mode === 'signup' ? '이미 계정이 있나요? ' : '계정이 없나요? '}
+              <button
+                type="button"
+                onClick={() => {
+                  setErr('')
+                  setMode(mode === 'signup' ? 'signin' : 'signup')
+                }}
+              >
+                {mode === 'signup' ? '로그인' : '가입하기'}
+              </button>
+            </p>
+          </form>
+        )}
       </div>
-    </div>
-  )
-}
-
-/** Google 로그인에서 돌아오는 동안 (X처럼 로고만) */
-export function Splash() {
-  return (
-    <div style={{ minHeight: '100dvh', display: 'grid', placeItems: 'center' }}>
-      <Logo size={60} />
     </div>
   )
 }

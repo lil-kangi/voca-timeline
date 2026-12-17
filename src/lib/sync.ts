@@ -1,5 +1,5 @@
-import { getToken } from '@clerk/react'
 import { useSyncExternalStore } from 'react'
+import { getIdToken } from './account'
 import { getState, onStateChange, replaceState, resetAll } from './store'
 
 // 로그인한 계정 기준 서버 동기화
@@ -48,7 +48,7 @@ function hasProgress() {
 }
 
 async function authed(init: RequestInit = {}): Promise<Response | null> {
-  const token = await getToken().catch(() => null)
+  const token = await getIdToken().catch(() => null)
   if (!token) return null
   return fetch(API, { ...init, cache: 'no-store', headers: { ...init.headers, authorization: `Bearer ${token}` } })
 }
@@ -160,6 +160,12 @@ function listen() {
 /** 로그인 확인 후 호출 */
 export function startSync(userId: string) {
   if (meta?.userId === userId && listening) return
+  // Clerk → Firebase 이전: 예전 Clerk 계정(user_…)의 진도는 같은 사람 것이므로 지우지 않고 새 계정으로 넘긴다.
+  // 서버도 이메일로 예전 진도를 찾아 붙여 주고, 둘 중 더 최근 것이 남는다.
+  if (meta && meta.userId.startsWith('user_') && !userId.startsWith('user_')) {
+    meta.userId = userId
+    meta.pushedAt = 0
+  }
   if (meta && meta.userId !== userId) {
     // 다른 계정의 진도가 남아 있으면 섞이지 않게 비운다
     meta = null

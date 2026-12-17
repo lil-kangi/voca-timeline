@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
 import { finishSync, useSync } from '../lib/sync'
-import { useAccount } from '../lib/account'
+import { resendVerification, signOut as accountSignOut, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
 import { speak } from '../lib/tts'
 import { BackBar } from './ui'
@@ -13,12 +13,12 @@ export function Settings({ onBack }: { onBack: () => void }) {
   const t = useStore((s) => today(s))
   const fileRef = useRef<HTMLInputElement>(null)
   const sync = useSync()
-  const { email, clerk } = useAccount()
+  const { email, emailVerified } = useAccount()
 
   const signOut = async () => {
     if (!confirm('로그아웃할까요? 진도는 계정에 저장돼 있어서 다시 로그인하면 돌아와요.')) return
     await finishSync()
-    await clerk?.signOut()
+    await accountSignOut()
   }
 
   const doExport = () => {
@@ -93,6 +93,15 @@ export function Settings({ onBack }: { onBack: () => void }) {
           <div>
             <div>계정</div>
             <div className="s">{email}</div>
+            {!emailVerified && (
+              <button
+                className="s"
+                style={{ color: 'var(--accent)', padding: 0 }}
+                onClick={() => resendVerification().then(() => toast('인증 메일을 보냈어요. 메일의 링크를 누른 뒤 앱으로 돌아오세요.'), () => toast('잠시 뒤 다시 해 주세요.'))}
+              >
+                이메일 인증하기
+              </button>
+            )}
           </div>
           <div className="s" style={{ flex: 'none' }}>{sync.busy ? '저장 중…' : sync.error ? '연결 안 됨' : sync.syncedAt ? '서버에 저장됨' : ''}</div>
         </div>

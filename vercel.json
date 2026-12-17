@@ -1,4 +1,8 @@
 {
+  "rewrites": [
+    { "source": "/__/auth/:path*", "destination": "https://voca-timeline.firebaseapp.com/__/auth/:path*" },
+    { "source": "/__/firebase/:path*", "destination": "https://voca-timeline.firebaseapp.com/__/firebase/:path*" }
+  ],
   "headers": [
     {
       "source": "/audio/(.*)",

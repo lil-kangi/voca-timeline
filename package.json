@@ -11,11 +11,10 @@
     "check:data": "python -I scripts/check_posts.py"
   },
   "dependencies": {
-    "@clerk/backend": "^3.39.1",
-    "@clerk/localizations": "^4.29.6",
-    "@clerk/react": "^6.22.2",
     "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
+    "firebase": "^13.5.1",
+    "jose": "^6.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
