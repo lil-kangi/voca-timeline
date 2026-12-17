@@ -1,17 +1,23 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { useAccount } from '../lib/account'
-import { useStore } from '../lib/store'
 import { Logo } from './icons'
 
-// 로그인은 강제하지 않는다. Day를 끝낸 직후(Duolingo처럼) 아래 시트로 권하고, '나중에'로 닫을 수 있다.
+// 로그인은 강제하지 않는다. 1회차 탐라를 끝까지 내리면 아래 시트로 권하고, '나중에'로 닫을 수 있다.
 
 const ASKED_KEY = 'voca-timeline-login-asked' // 마지막으로 물어본 Day
 
 let manual = false
+let reached = 0 // 1회차 탐라를 끝까지 내린 Day
 const subs = new Set<() => void>()
 /** 프로필의 '로그인' 버튼 등에서 직접 열기 */
 export function openLogin() {
   manual = true
+  subs.forEach((f) => f())
+}
+/** 1회차 탐라 맨 아래에 닿았을 때 호출 */
+export function round1Finished(day: number) {
+  if (day <= reached) return
+  reached = day
   subs.forEach((f) => f())
 }
 function closeManual() {
@@ -22,25 +28,23 @@ function closeManual() {
 /** 앱 전체에 하나: 조건이 되면 로그인 시트를 띄운다 */
 export function LoginPrompt() {
   const { enabled, loaded, signedIn } = useAccount()
-  const maxDone = useStore((s) => Math.max(0, ...Object.entries(s.days).filter(([, r]) => r.phase === 'done').map(([d]) => Number(d))))
-  const isManual = useSyncExternalStore(
-    (cb) => {
-      subs.add(cb)
-      return () => subs.delete(cb)
-    },
-    () => manual,
-  )
+  const sub = (cb: () => void) => {
+    subs.add(cb)
+    return () => subs.delete(cb)
+  }
+  const isManual = useSyncExternalStore(sub, () => manual)
+  const reachedDay = useSyncExternalStore(sub, () => reached)
   const [asked, setAsked] = useState(() => Number(localStorage.getItem(ASKED_KEY) ?? 0))
   const [ready, setReady] = useState(false)
 
-  const due = enabled && loaded && !signedIn && maxDone > asked
-  // 완주 축하 화면을 잠깐 본 뒤에 올라오게
+  const due = enabled && loaded && !signedIn && reachedDay > asked
+  // 맨 아래 '2회차 보기' 버튼이 먼저 보이고 나서 올라오게
   useEffect(() => {
     if (!due) {
       setReady(false)
       return
     }
-    const t = setTimeout(() => setReady(true), 1500)
+    const t = setTimeout(() => setReady(true), 700)
     return () => clearTimeout(t)
   }, [due])
 
@@ -48,9 +52,9 @@ export function LoginPrompt() {
   if (!isManual && !(due && ready)) return null
   const later = () => {
     if (isManual) closeManual()
-    if (maxDone > asked) {
-      localStorage.setItem(ASKED_KEY, String(maxDone))
-      setAsked(maxDone)
+    if (reachedDay > asked) {
+      localStorage.setItem(ASKED_KEY, String(reachedDay))
+      setAsked(reachedDay)
     }
   }
   return <LoginSheet onLater={later} />

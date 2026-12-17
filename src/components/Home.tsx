@@ -24,6 +24,7 @@ import {
 import { usePosts } from '../lib/usePosts'
 import { BossSpaceCard } from './Boss'
 import { Feed } from './Feed'
+import { round1Finished } from './Login'
 import { Icon } from './icons'
 import { MentionQuiz } from './MentionQuiz'
 import { Confetti, NameLine, Tabs, TopBar } from './ui'
@@ -125,7 +126,10 @@ function DayFeed({ day, phase, goTab, onBoss }: { day: number; phase: Phase; goT
   const [ids] = useState(() => feedOrder(day, phase, run))
   const [atEnd, setAtEnd] = useState(false)
   const onPosition = useCallback((i: number) => saveScroll(day, phase, i), [day, phase])
-  const onEnd = useCallback(() => setAtEnd(true), [])
+  const onEnd = useCallback(() => {
+    setAtEnd(true)
+    if (phase === 'p1') round1Finished(day) // 1회차를 끝까지 내리면 로그인 권유
+  }, [day, phase])
   const nextCount = phase === 'p2' ? feedOrder(day, 'p3', run).length : 0
   const nextLabel = phase === 'p1' ? `2회차 게시물 ${ids.length}개 보기` : phase === 'p2' && nextCount ? `3회차 게시물 ${nextCount}개 보기` : '퀴즈 열기'
   const info = dayInfo(day)
