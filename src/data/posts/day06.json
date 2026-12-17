@@ -500,7 +500,7 @@
   "d06-e47": {
     "en": "Please dial **extension** 305 for the sales department.",
     "ko": "영업부는 **내선 번호** 305번으로 걸어 주세요.",
-    "tw": "전화 **extension** 몰라서 대표번호로 20분 돌림 이거 번호 어디서 앎??",
+    "tw": "전화 **extension** 몰라서 대표전화로 20분 돌림 이거 어디서 앎??",
     "cf": "extension 내선 / 연장"
   },
   "d06-e48": {
@@ -537,7 +537,7 @@
   "d06-e54": {
     "en": "The **computation** of the tax took a long time.",
     "ko": "세금의 **계산**은 시간이 오래 걸렸다.",
-    "tw": "수학 시험인데 **computation** 실수로 점수 깎임 내 두뇌 계산기가 고장남ㅋㅋ",
+    "tw": "수학 시험인데 **computation** 실수로 점수 깎임 내 두뇌가 고장남ㅋㅋ",
     "cf": "calculation 계산"
   }
 }

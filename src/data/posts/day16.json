@@ -8,7 +8,7 @@
   "d16-c02": {
     "en": "The first item on the **agenda** is the budget.",
     "ko": "**안건**의 첫 번째 항목은 예산이다.",
-    "tw": "회의 **agenda** 에 점심이 없음 나는 안건 추가 신청함ㅋㅋ"
+    "tw": "회의 **agenda** 에 점심이 없음 나는 점심 추가 신청함ㅋㅋ"
   },
   "d16-c03": {
     "en": "**Production** will double after the new line opens.",
@@ -30,7 +30,7 @@
   "d16-c06": {
     "en": "Please use the side **entrance** after six p.m.",
     "ko": "오후 6시 이후에는 옆 **입구**를 이용해 주세요.",
-    "tw": "극장 **entrance** 에서 표 잃어버려서 한참 헤맴 ㅠㅠ 입구 앞에서 거지됨"
+    "tw": "극장 **entrance** 에서 표 잃어버려서 한참 헤맴 ㅠㅠ 문 앞에서 거지됨"
   },
   "d16-c07": {
     "en": "Employees will receive a **notice** about the schedule change.",
@@ -58,7 +58,7 @@
   "d16-c11": {
     "en": "Sales rose sharply in the fourth **quarter**.",
     "ko": "4**분기**에 매출이 급격히 올랐다.",
-    "tw": "다음 **quarter** 에는 진짜 실적 올릴게요 (지난 분기도 이랬음)",
+    "tw": "다음 **quarter** 에는 진짜 실적 올릴게요 (지난번에도 이랬음)",
     "cf": "quarter 분기 ↔ quarterly 분기별의"
   },
   "d16-c12": {
@@ -237,7 +237,7 @@
   "d16-c43": {
     "en": "An outside firm will **audit** our accounts.",
     "ko": "외부 업체가 우리 회계를 **감사할** 것이다.",
-    "tw": "회계 **audit** 가 다음주래 서류 정리 안 돼서 멘붕중 ㅠㅠ",
+    "tw": "장부 **audit** 가 다음주래 서류 정리 안 돼서 멘붕중 ㅠㅠ",
     "cf": "audit 감사 ↔ audition 오디션"
   },
   "d16-c44": {
@@ -254,12 +254,12 @@
   "d16-c46": {
     "en": "Three contractors submitted a **bid** for the project.",
     "ko": "세 곳의 시공사가 그 사업에 **입찰**했다.",
-    "tw": "입찰 **bid** 에 참여했다 결과 기다리는 중 심장 쿵쿵 ㅠㅠ"
+    "tw": "나라 사업 **bid** 에 참여했다 결과 기다리는 중 심장 쿵쿵 ㅠㅠ"
   },
   "d16-c47": {
     "en": "Sales reps earn a **commission** on every contract.",
     "ko": "영업 사원은 계약마다 **수수료**를 받는다.",
-    "tw": "중고거래 **commission** 이 수수료 10%라니 이럴거면 안팔아..",
+    "tw": "중고거래 **commission** 이 10%라니 이럴거면 안팔아..",
     "cf": "commission 수수료 ↔ committee 위원회"
   },
   "d16-c48": {
@@ -388,7 +388,7 @@
   "d16-e21": {
     "en": "The CEO's **portrait** hangs in the lobby.",
     "ko": "CEO의 **초상화**가 로비에 걸려 있다.",
-    "tw": "**portrait** 사진 찍으러 스튜디오 갔는데 보정 심해서 낯섦 ㅋㅋ"
+    "tw": "**portrait** 찍으러 스튜디오 갔는데 보정 심해서 낯섦 ㅋㅋ"
   },
   "d16-e22": {
     "en": "Our **lawyer** reviewed the contract carefully.",

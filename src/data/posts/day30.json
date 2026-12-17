@@ -161,7 +161,7 @@
   "d30-c30": {
     "en": "The city plans to close the **landfill**.",
     "ko": "시는 쓰레기 **매립지**를 폐쇄할 계획이다.",
-    "tw": "쓰레기 **landfill** 이 꽉 찼다는 뉴스 보고 텀블러 챙기기 시작함 작심삼일 방지 알티 부탁"
+    "tw": "**landfill** 이 꽉 찼다는 뉴스 보고 텀블러 챙기기 시작함 작심삼일 방지 알티 부탁"
   },
   "d30-c31": {
     "en": "The tour explores the Alaskan **wilderness**.",
@@ -283,7 +283,7 @@
   "d30-c53": {
     "en": "Guests are invited to a film **preview**.",
     "ko": "손님들은 영화 **시사회**에 초대된다.",
-    "tw": "친구 영화 **preview** 시사회 당첨됨 개부럽다 알티 부탁 나도 초대해줘 ㅠㅠ",
+    "tw": "친구 영화 **preview** 당첨됨 개부럽다 알티 부탁 나도 초대해줘 ㅠㅠ",
     "cf": "preview 시사회 ↔ review 평론"
   },
   "d30-c54": {
@@ -363,7 +363,7 @@
   "d30-c67": {
     "en": "You are **cordially** invited to our opening.",
     "ko": "개막식에 **정중히** 초대합니다.",
-    "tw": "결혼식 **cordially** 초대 받음 근데 축의금 생각하면 마음이 정중하지 않음 ㅠㅠ"
+    "tw": "결혼식 **cordially** 초대 받음 근데 축의금 생각하면 마음이 불편함 ㅠㅠ"
   },
   "d30-c68": {
     "en": "A famous **celebrity** attended the gala.",
@@ -374,7 +374,7 @@
   "d30-c69": {
     "en": "The fair benefits a **non-profit** group.",
     "ko": "박람회는 **비영리** 단체에 도움이 된다.",
-    "tw": "**non-profit** 단체에서 알바하는데 월급도 비영리임 ㅠㅠ 마음은 따뜻함"
+    "tw": "**non-profit** 단체에서 알바하는데 월급도 쥐꼬리임 ㅠㅠ 마음은 따뜻함"
   },
   "d30-c70": {
     "en": "The gallery will **showcase** local artists.",
@@ -429,7 +429,7 @@
   "d30-e10": {
     "en": "Please confirm the **estimated date** of arrival.",
     "ko": "도착 **추정 날짜**를 확인해 주세요.",
-    "tw": "택배 **estimated date** 가 3일 지났는데 도착 안했음 추정이 이렇게 틀려도 되나 ㅠㅠ"
+    "tw": "택배 **estimated date** 가 3일 지났는데 도착 안했음 계산이 이렇게 틀려도 되나 ㅠㅠ"
   },
   "d30-e11": {
     "en": "The building uses **solar energy** for heating.",
@@ -469,7 +469,7 @@
   "d30-e18": {
     "en": "**Frequent flyers** get free lounge access.",
     "ko": "**자주 여행하는 고객**은 라운지를 무료로 이용한다.",
-    "tw": "**frequent flyer** 인 척 하려고 마일리지 확인해봄 0원임 ㅋㅋ 아직 아기 여행러"
+    "tw": "**frequent flyer** 인 척 하려고 마일리지 확인해봄 0원임 ㅋㅋ 아직 아기임"
   },
   "d30-e19": {
     "en": "Paris has many **tourist attractions**.",
@@ -504,7 +504,7 @@
   "d30-e25": {
     "en": "The **parking attendant** will guide you.",
     "ko": "**주차 요원**이 안내해 줄 것이다.",
-    "tw": "**parking attendant** 아저씨가 주차 칼각으로 해주심 내 운전실력 반성 ㅠㅠ"
+    "tw": "**parking attendant** 아저씨가 칼각으로 해주심 내 운전실력 반성 ㅠㅠ"
   },
   "d30-e26": {
     "en": "The charity accepts **monetary donations**.",
@@ -591,13 +591,13 @@
   "d30-e41": {
     "en": "The **criteria** for selection are clear.",
     "ko": "선정 **기준**은 명확하다.",
-    "tw": "면접 **criteria** 가 뭔지 몰라서 그냥 웃음만 지음 합격 기준이 미소였나? ㅠㅠ",
+    "tw": "면접 **criteria** 가 뭔지 몰라서 그냥 웃음만 지음 합격 조건이 미소였나? ㅠㅠ",
     "cf": "criteria 기준(복수) ↔ criterion 기준(단수)"
   },
   "d30-e42": {
     "en": "The panda is an **endangered species**.",
     "ko": "판다는 **멸종 위기종**이다.",
-    "tw": "**endangered species** 인 퇴근 시간 칼퇴가 멸종위기종임 보호 해주세요 ㅋㅋ"
+    "tw": "**endangered species** 인 퇴근 시간 칼퇴가 천연기념물임 보호 해주세요 ㅋㅋ"
   },
   "d30-e43": {
     "en": "**Contamination** of the river worried residents.",
