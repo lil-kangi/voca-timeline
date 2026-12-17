@@ -75,6 +75,25 @@ function adopt(saved: Saved) {
 }
 
 /** 로컬 상태가 진짜 바뀌었는지 확인 (날짜 갱신처럼 내용이 같은 알림은 무시) */
+// 서버 저장은 모아서 한다: 바뀐 뒤 최대 30초 안에 한 번, 앱을 닫거나 다른 앱으로 넘어갈 때는 바로.
+// (바뀔 때마다 올리면 퀴즈 한 번에 100번 넘게 저장돼서 서버 한도를 빨리 쓴다)
+const PUSH_EVERY = 30_000
+let pushTimer: ReturnType<typeof setTimeout> | undefined
+function schedulePush() {
+  if (pushTimer) return
+  pushTimer = setTimeout(() => {
+    pushTimer = undefined
+    void push()
+  }, PUSH_EVERY)
+}
+/** 미뤄 둔 변경을 지금 바로 올린다 */
+function flush(): Promise<void> {
+  if (checkTimer) checkChange()
+  clearTimeout(pushTimer)
+  pushTimer = undefined
+  return push()
+}
+
 function checkChange() {
   clearTimeout(checkTimer)
   checkTimer = undefined
@@ -84,7 +103,7 @@ function checkChange() {
   lastJson = json
   meta.changedAt = Date.now()
   saveMeta()
-  void push()
+  schedulePush()
 }
 
 async function push(): Promise<void> {
@@ -169,11 +188,10 @@ function listen() {
     checkTimer = setTimeout(checkChange, 1500)
   })
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') {
-      if (checkTimer) checkChange()
-      else void push()
-    } else void pull()
+    if (document.visibilityState === 'hidden') void flush()
+    else void pull()
   })
+  window.addEventListener('pagehide', () => void flush())
   window.addEventListener('focus', () => void pull())
   window.addEventListener('online', () => void pull(true))
 }
@@ -203,8 +221,7 @@ export function startSync(userId: string) {
 
 /** 로그아웃: 마지막 변경을 올리고, 이 기기의 진도를 지운다 */
 export async function finishSync() {
-  if (checkTimer) checkChange()
-  await push().catch(() => {})
+  await flush().catch(() => {})
   meta = null
   checked = false
   saveMeta()

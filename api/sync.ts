@@ -81,7 +81,7 @@ export async function GET(req: Request) {
 export async function PUT(req: Request) {
   const who = await userOf(req)
   if (!who) return json({ error: 'unauthorized' }, 401)
-  await migrate(who)
+  // 예전 계정 진도 이전은 불러올 때(GET)만 확인한다. 앱은 항상 먼저 불러온 뒤에 저장하므로 저장 때마다 물을 필요가 없다.
   const text = await req.text()
   if (text.length > MAX_BYTES) return json({ error: 'too large' }, 413)
   let body: { updatedAt?: number; state?: { v?: number }; allowShrink?: boolean }
