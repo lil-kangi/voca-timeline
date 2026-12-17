@@ -114,7 +114,7 @@
   "d06-c21": {
     "en": "Staff worked **overtime** to meet the deadline.",
     "ko": "직원들은 마감을 맞추려고 **초과 근무**를 했다.",
-    "tw": "오늘도 **overtime** 3시간.. 집가면 자고 일어나서 출근하는 삶임 진심"
+    "tw": "오늘도 **overtime** 3번째.. 집가면 자고 일어나서 출근하는 삶임 진심"
   },
   "d06-c22": {
     "en": "I think I **misplaced** my access card somewhere.",
@@ -169,12 +169,12 @@
   "d06-c31": {
     "en": "I'll **see if** the manager is available.",
     "ko": "매니저가 시간이 되는지 **알아볼게요**.",
-    "tw": "이 가게 쉬는날인지 **see if** 전화해봤더니 이미 문앞인데 닫음 ㅠㅠ"
+    "tw": "이 가게 쉬는날일까 **see if** 전화해봤더니 이미 문앞인데 닫음 ㅠㅠ"
   },
   "d06-c32": {
     "en": "The company will **release** its new phone in May.",
     "ko": "회사는 5월에 신형 휴대폰을 **출시할** 것이다.",
-    "tw": "신작 게임 **release** 날 서버터짐ㅋㅋ 출시 기념으로 대기 2시간 ㅠㅠ",
+    "tw": "신작 게임 **release** 날 서버터짐ㅋㅋ 오픈 기념으로 대기 2시간 ㅠㅠ",
     "cf": "relief 안도"
   },
   "d06-c33": {
@@ -403,7 +403,7 @@
   "d06-e28": {
     "en": "Use your **tracking number** to check the package status.",
     "ko": "**배송 조회 번호**로 소포 상태를 확인하세요.",
-    "tw": "**tracking number** 로 조회했더니 3일째 같은 자리임 택배가 가출한듯"
+    "tw": "**tracking number** 넣어봤더니 3일째 같은 자리임 택배가 가출한듯"
   },
   "d06-e29": {
     "en": "The flight was **overbooked**, so some passengers waited.",
@@ -434,12 +434,12 @@
   "d06-e34": {
     "en": "The restaurant is known for its **top-notch** service.",
     "ko": "그 식당은 **최고의** 서비스로 유명하다.",
-    "tw": "어제 간 오마카세 **top-notch** 이었음 근데 계산서도 최고급이라 눈물남"
+    "tw": "어제 간 오마카세 **top-notch** 이었음 근데 계산서도 어마어마해서 눈물남"
   },
   "d06-e35": {
     "en": "The **order-fulfillment** team ships items within a day.",
     "ko": "**주문 처리**팀은 하루 안에 물품을 발송한다.",
-    "tw": "쇼핑몰 **order-fulfillment** 가 너무 느려서 주문한지 일주일째 준비중ㅋㅋ"
+    "tw": "쇼핑몰 **order-fulfillment** 가 너무 느려서 시킨지 일주일째 준비중ㅋㅋ"
   },
   "d06-e36": {
     "en": "An **interpreter** helped us talk with the foreign client.",
@@ -500,7 +500,7 @@
   "d06-e47": {
     "en": "Please dial **extension** 305 for the sales department.",
     "ko": "영업부는 **내선 번호** 305번으로 걸어 주세요.",
-    "tw": "전화 **extension** 몰라서 대표번호로 20분 돌림 이거 내선번호 어디서 앎??",
+    "tw": "전화 **extension** 몰라서 대표번호로 20분 돌림 이거 번호 어디서 앎??",
     "cf": "extension 내선 / 연장"
   },
   "d06-e48": {
@@ -516,7 +516,7 @@
   "d06-e50": {
     "en": "Please **circulate** the memo to all department heads.",
     "ko": "모든 부서장에게 회람을 **돌려** 주세요.",
-    "tw": "공지문 **circulate** 하라는데 이걸 왜 메일로 안보내고 직접 돌리냐 ㅠㅠ"
+    "tw": "공지문 **circulate** 하라는데 이걸 왜 메일로 안보내고 직접 손으로 하냐 ㅠㅠ"
   },
   "d06-e51": {
     "en": "Send me the report **by the end of the day**.",

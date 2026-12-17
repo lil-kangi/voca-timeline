@@ -65,7 +65,7 @@
   "d05-c12": {
     "en": "Please **confirm** your reservation by phone.",
     "ko": "전화로 예약을 **확인해** 주세요.",
-    "tw": "호텔 예약 **confirm** 메일 안와서 3번 확인 불안병 도짐 ㅋㅋ",
+    "tw": "호텔 예약 **confirm** 메일 안와서 3번 새로고침 불안병 도짐 ㅋㅋ",
     "cf": "confirm 확인하다 ↔ conform 따르다"
   },
   "d05-c13": {
@@ -113,7 +113,7 @@
   "d05-c20": {
     "en": "Please check the project **timeline**.",
     "ko": "프로젝트 **일정**을 확인해 주세요.",
-    "tw": "프로젝트 **timeline** 보니까 내 휴가가 안보임 일정표에서 사라짐 ㅠㅠ"
+    "tw": "프로젝트 **timeline** 보니까 내 휴가가 안보임 표에서 사라짐 ㅠㅠ"
   },
   "d05-c21": {
     "en": "The firm will **publish** the report next week.",
@@ -148,7 +148,7 @@
   "d05-c26": {
     "en": "There is an **extra** charge for delivery.",
     "ko": "배달에는 **추가** 요금이 있다.",
-    "tw": "떡볶이 **extra** 치즈 추가했더니 개맛있음 이 맛에 월급 쓰는거임",
+    "tw": "떡볶이 **extra** 치즈 더 얹었더니 개맛있음 이 맛에 월급 쓰는거임",
     "cf": "extra 추가의 ↔ extract 추출하다"
   },
   "d05-c27": {
@@ -176,7 +176,7 @@
   "d05-c31": {
     "en": "I'd like to make a **reservation** for two.",
     "ko": "두 명으로 **예약**하고 싶어요.",
-    "tw": "핫플 식당 **reservation** 3주 전에 했는데 오늘 예약 안되어 있다함 ㅠㅠ",
+    "tw": "핫플 식당 **reservation** 3주 전에 했는데 오늘 내 이름 없다함 ㅠㅠ",
     "cf": "reservation 예약 ↔ preservation 보존"
   },
   "d05-c32": {
@@ -187,13 +187,13 @@
   "d05-c33": {
     "en": "She has ten years of **experience**.",
     "ko": "그녀는 10년의 **경력**이 있다.",
-    "tw": "신입인데 **experience** 3년 이상 구함 이거 ㄹㅇ 경력직 신입 아님?",
+    "tw": "신입인데 **experience** 3년 이상 구함 이거 ㄹㅇ 신입 아니지 않음?",
     "cf": "experience 경험 ↔ experiment 실험"
   },
   "d05-c34": {
     "en": "The new **facility** opens next month.",
     "ko": "새 **시설**이 다음 달에 문을 연다.",
-    "tw": "새로 지은 **facility** 헬스장 시설 짱 좋은데 나는 등록만 하고 안감",
+    "tw": "새로 지은 **facility** 헬스장 짱 좋은데 나는 등록만 하고 안감",
     "cf": "facility 시설 ↔ faculty 교수진"
   },
   "d05-c35": {
@@ -274,7 +274,7 @@
   "d05-e01": {
     "en": "It is a **revolutionary** new product.",
     "ko": "그것은 **혁신적인** 신제품이다.",
-    "tw": "**revolutionary** 신제품이라더니 그냥 색만 바꿈 혁신은 개뿔 ㅋㅋ"
+    "tw": "**revolutionary** 신제품이라더니 그냥 색만 바꿈 세상 바꾼다며 ㅋㅋ"
   },
   "d05-e02": {
     "en": "The elevator is **out of order**.",
@@ -289,7 +289,7 @@
   "d05-e04": {
     "en": "The tour is a **combination** of walking and biking.",
     "ko": "그 투어는 도보와 자전거의 **조합**이다.",
-    "tw": "치킨이랑 맥주 **combination** 은 ㄹㅇ 신이 내린 조합임 인정?"
+    "tw": "치킨이랑 맥주 **combination** 은 ㄹㅇ 신이 내린 짝꿍임 인정?"
   },
   "d05-e05": {
     "en": "The **waitstaff** wears black uniforms.",
@@ -366,7 +366,7 @@
   "d05-e18": {
     "en": "The bag is **lightweight** and durable.",
     "ko": "그 가방은 **가볍고** 튼튼하다.",
-    "tw": "**lightweight** 패딩 샀는데 가벼운만큼 안따뜻함 추위에 떠는중 ㅠㅠ"
+    "tw": "**lightweight** 패딩 샀는데 무게만큼 안따뜻함 추위에 떠는중 ㅠㅠ"
   },
   "d05-e19": {
     "en": "The **remodeling** will take two months.",
@@ -402,7 +402,7 @@
   "d05-e25": {
     "en": "The **flooring** needs to be replaced.",
     "ko": "**바닥재**를 교체해야 한다.",
-    "tw": "새집 **flooring** 바닥재 보러 갔다가 가격에 놀라 장판으로 타협함ㅋㅋ"
+    "tw": "새집 **flooring** 보러 갔다가 가격에 놀라 장판으로 타협함ㅋㅋ"
   },
   "d05-e26": {
     "en": "A bronze **statue** stands in the park.",
@@ -435,7 +435,7 @@
   "d05-e31": {
     "en": "You can pay **in installments**.",
     "ko": "**할부로** 결제할 수 있다.",
-    "tw": "아이폰 **in installments** 24개월 할부로 샀는데 폰 수명이 먼저 끝날듯"
+    "tw": "아이폰 **in installments** 24개월 나눠서 샀는데 폰 수명이 먼저 끝날듯"
   },
   "d05-e32": {
     "en": "We need to **determine the cause** of the delay.",
@@ -478,7 +478,7 @@
   "d05-e39": {
     "en": "A software **glitch** delayed the flight.",
     "ko": "소프트웨어 **결함**이 비행을 지연시켰다.",
-    "tw": "앱에 작은 **glitch** 생겨서 쿠폰 두번 쓰임 이거 신고해야함? 이득임?",
+    "tw": "앱에 **glitch** 생겨서 쿠폰 두번 쓰임 이거 신고해야함? 이득임?",
     "cf": "glitch 결함 ↔ glitter 반짝임"
   },
   "d05-e40": {
@@ -490,7 +490,7 @@
   "d05-e41": {
     "en": "The company imports **lumber** from Canada.",
     "ko": "그 회사는 캐나다에서 **목재**를 수입한다.",
-    "tw": "**lumber** 옮기는 알바 하다가 허리 나감 목재가 이렇게 무거웠나 ㅠㅠ"
+    "tw": "**lumber** 옮기는 알바 하다가 허리 나감 이게 이렇게 무거웠나 ㅠㅠ"
   },
   "d05-e42": {
     "en": "The **upholstery** on this sofa is torn.",

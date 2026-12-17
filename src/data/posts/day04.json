@@ -240,7 +240,7 @@
   "d04-c42": {
     "en": "Submit it **no later than** noon.",
     "ko": "**늦어도** 정오까지는 제출하세요.",
-    "tw": "**no later than** 오늘 6시까지 제출이라는데 지금 5시 59분이다 도와줘"
+    "tw": "**no later than** 오늘 6시 넘기면 안된다는데 지금 5시 59분이다 도와줘"
   },
   "d04-c43": {
     "en": "I don't like **either** of them.",
@@ -250,13 +250,13 @@
   "d04-c44": {
     "en": "She is a **certified** public accountant.",
     "ko": "그녀는 **공인** 회계사이다.",
-    "tw": "**certified** 자격증 따니 연봉이 안오름 이게 인증이냐 인증샷이냐 ㅠㅠ",
+    "tw": "**certified** 자격증 따니 연봉이 안오름 이게 맞나 ㅠㅠ",
     "cf": "certified 공인된 ↔ certificate 증명서"
   },
   "d04-c45": {
     "en": "He owns a **local** bakery.",
     "ko": "그는 **지역** 제과점을 운영한다.",
-    "tw": "**local** 맛집은 현지인한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음",
+    "tw": "**local** 맛집은 동네 사람한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음",
     "cf": "local 지역의 ↔ locale 현장"
   },
   "d04-c46": {
@@ -307,7 +307,7 @@
   "d04-e05": {
     "en": "The library has a large **fiction** section.",
     "ko": "도서관에는 큰 **소설** 코너가 있다.",
-    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 소설이 훨씬 재밌음 ㄹㅇ",
+    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 책 속 세상이 훨씬 재밌음 ㄹㅇ",
     "cf": "fiction 소설 ↔ fixture 비품"
   },
   "d04-e06": {
@@ -419,7 +419,7 @@
   "d04-e26": {
     "en": "The apartment **complex** has a pool.",
     "ko": "그 아파트 **단지**에는 수영장이 있다.",
-    "tw": "우리 아파트 **complex** 단지가 너무 넓어서 내 동 못찾음 이왜진",
+    "tw": "우리 아파트 **complex** 가 너무 넓어서 내 동 못찾음 이왜진",
     "cf": "complex 복합 단지/복잡한 ↔ complicated 복잡한"
   },
   "d04-e27": {
@@ -468,7 +468,7 @@
   "d04-e35": {
     "en": "I have a **prior engagement** that evening.",
     "ko": "그날 저녁엔 **선약**이 있다.",
-    "tw": "**prior engagement** 있다고 회식 빠졌음 선약은 집에서 누워있기 ㅎㅎ"
+    "tw": "**prior engagement** 있다고 회식 빠졌음 약속은 집에서 누워있기 ㅎㅎ"
   },
   "d04-e36": {
     "en": "There is a **scheduling conflict** on Friday.",
@@ -531,7 +531,7 @@
   "d04-e47": {
     "en": "The **caterer** will bring the food.",
     "ko": "**음식 조달 업체**가 음식을 가져올 것이다.",
-    "tw": "**caterer** 부른 파티 음식 남아서 일주일 먹음 이정도면 흑자임ㅋㅋ"
+    "tw": "**caterer** 부른 파티 먹을게 남아서 일주일 먹음 이정도면 흑자임ㅋㅋ"
   },
   "d04-e48": {
     "en": "The kitchen **faucet** is leaking.",
