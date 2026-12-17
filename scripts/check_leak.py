@@ -9,6 +9,9 @@ words = json.load(open(os.path.join(ROOT, "words.json"), encoding="utf-8"))["wor
 args = [a for a in sys.argv[1:] if a.isdigit()]
 days = [int(a) for a in args] or sorted({w["day"] for w in words})
 SUFFIX = re.compile(r"(하다|되다|시키다|해지다|하는|하게|적인|적으로|스럽다|롭다|히|한|의|이다|다)$")
+# 굵은 단어 뒤에 붙어도 뜻을 드러내지 않는 조사·어미
+PARTICLE = {"에", "로", "으로", "가", "이", "을", "를", "은", "는", "의", "된", "되는", "인", "한", "할",
+            "하면", "까지", "용", "적", "게", "히"}
 STOP = {"것", "수", "등", "일", "사람", "하다", "되다", "있다", "없다", "~", ""}
 
 # 한글 음절 분해/조립
@@ -77,6 +80,13 @@ for d in days:
                 if mt:
                     found.append(mt.group(0))
                     break
+        # 굵은 단어 바로 뒤에 뜻의 끝부분이 붙은 경우: **shovel** 질 → 삽질
+        for s in stems(w["meaning"]):
+            for k in range(1, len(s)):
+                if s[k:] in PARTICLE:
+                    continue
+                if re.search(r"\*\*\s?" + re.escape(s[k:]) + r"(?![가-힣])|\*\*\s?" + re.escape(s[k:]) + r"(했|하|해|한|할|함)", p["tw"]):
+                    found.append("**단어** " + s[k:])
         if found:
             hits.append((w["id"], w["word"], w["meaning"], found, p["tw"]))
 print(f"검사 {total}개 중 뜻 노출 의심 {len(hits)}개")
