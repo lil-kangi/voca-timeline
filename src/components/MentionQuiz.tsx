@@ -73,6 +73,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   const correctIdx = q.options.indexOf(q.answer)
   const pcts = useMemo(() => fakePoll(q.id, Math.max(q.options.length, 2), correctIdx), [q.id, q.options.length, correctIdx])
   const votes = fakeVotes(q.id)
+  const hoursLeft = (hash(q.id + '#left') % 23) + 1 // X 투표처럼 '남은 시간' (문제마다 1~23시간)
   const text = pick(T[q.type], q.id).replace('{w}', q.word.word).replace('{m}', meaning)
 
   useEffect(() => warm(`w/${q.word.id}`), [q.word.id])
@@ -184,7 +185,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           </div>
         )}
         <div className="pmeta">
-          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result === null ? '투표하면 결과가 보여요' : '최종 결과'}`}
+          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result === null ? `${hoursLeft}시간 남음` : '최종 결과'}`}
           {q.type !== 'listen' && (
             <button className="lk" style={{ marginLeft: 8 }} onClick={() => speakWord(q.word, rate)}>
               🔊 발음
