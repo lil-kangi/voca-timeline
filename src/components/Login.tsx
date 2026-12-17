@@ -40,7 +40,6 @@ export function Login() {
           <button className="btn lg block" onClick={() => clerk.openSignUp({})} disabled={!clerk.loaded}>
             계정 만들기
           </button>
-          <p className="login-legal">로그인하면 진도가 계정에 저장돼서, 폰을 바꾸거나 다른 브라우저로 열어도 이어서 할 수 있어요.</p>
           {err && <p className="login-legal" style={{ color: 'var(--like)' }}>{err}</p>}
         </div>
       </div>
