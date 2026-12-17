@@ -27,16 +27,38 @@ const BASE_RATE = 0.95
 const AUDIO_VERSION = 2
 const url = (clip: string) => `/audio/${clip}.mp3?v=${AUDIO_VERSION}`
 
-let current: HTMLAudioElement | null = null
-/** 한 번 튼 단어는 오디오 객체를 재사용해 다시 누를 때 바로 나오게 */
-const players = new Map<string, HTMLAudioElement>()
+// 오디오는 하나만 만들어 계속 재사용한다.
+// 아이폰 사파리는 '사용자가 누른 순간'에 한 번 재생된 오디오만 나중에 자동 재생(퀴즈 다음 문제 등)을 허락하므로,
+// 첫 터치 때 무음을 한 번 틀어 잠금을 풀어 두고 이후 발음은 모두 이 오디오의 주소만 바꿔 튼다.
+const SILENT = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YSADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='
+let player: HTMLAudioElement | null = null
+let playToken = 0
 const warmed = new Set<string>()
 
-function stop() {
-  if (current) {
-    current.pause()
-    current = null
+function getPlayer() {
+  if (!player) {
+    player = new Audio()
+    player.preload = 'auto'
   }
+  return player
+}
+
+if (typeof window !== 'undefined' && typeof Audio !== 'undefined') {
+  const unlock = () => {
+    window.removeEventListener('touchend', unlock, true)
+    window.removeEventListener('click', unlock, true)
+    const a = getPlayer()
+    if (a.src) return // 이미 발음을 틀었으면 그걸로 풀렸다
+    a.src = SILENT
+    a.play().catch(() => {})
+  }
+  window.addEventListener('touchend', unlock, true)
+  window.addEventListener('click', unlock, true)
+}
+
+function stop() {
+  playToken++
+  player?.pause()
   if (typeof speechSynthesis !== 'undefined' && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel()
 }
 
@@ -101,25 +123,17 @@ function synth(text: string, rate: number) {
 export function speak(text: string, rate = BASE_RATE, clip?: string) {
   stop()
   if (!clip || typeof Audio === 'undefined') return synth(text, rate)
-  let a = players.get(clip)
-  if (!a) {
-    a = new Audio(url(clip))
-    a.preload = 'auto'
-    if (players.size > 300) players.delete(players.keys().next().value!)
-    players.set(clip, a)
-  } else a.currentTime = 0
-  a.playbackRate = rate / BASE_RATE
-  current = a
-  const playing = a
+  const my = playToken
+  const a = getPlayer()
   let fellBack = false
   const fallback = () => {
-    if (fellBack || current !== playing) return // 다른 발음이 이미 시작됐으면 무시
+    if (fellBack || my !== playToken) return // 다른 발음이 이미 시작됐으면 무시
     fellBack = true
-    current = null
-    players.delete(clip)
     synth(text, rate)
   }
   a.onerror = fallback
+  a.src = url(clip)
+  a.defaultPlaybackRate = a.playbackRate = rate / BASE_RATE // 주소를 바꾸면 배속이 기본값으로 돌아가서 둘 다 지정
   a.play().catch((e: unknown) => {
     if ((e as Error)?.name !== 'AbortError') fallback()
   })
