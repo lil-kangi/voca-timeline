@@ -3,121 +3,116 @@
     "en": "It is **critical** that we back up the data today.",
     "ko": "오늘 데이터를 백업하는 것이 **매우 중요하다**.",
     "tw": "백업 안 하고 노트북 터짐ㅋㅋ **critical** 한 실수였음 ㅠㅠ 내 과제...",
-    "cf": "critical 중요한 ↔ critic 비평가"
+    "tip": "짝꿍: be critical to ~에 매우 중요하다"
   },
   "d22-c02": {
     "en": "The company makes **durable** luggage for frequent travelers.",
     "ko": "그 회사는 출장이 잦은 사람을 위한 **튼튼한** 가방을 만든다.",
     "tw": "이 보조배터리 떨궈도 멀쩡함 ㄹㄹㅇ **durable** 하다 3년째 씀",
-    "cf": "durable 내구성 있는 ↔ duration 지속 기간"
+    "tip": "품사: durability 내구성"
   },
   "d22-c03": {
     "en": "The startup has a **promising** future.",
     "ko": "그 신생 기업은 **유망한** 미래를 가졌다.",
     "tw": "신입 개발자 **promising** 하다고 팀장님이 칭찬함 근데 나임ㅋㅋ 눈물",
-    "cf": "promise 약속"
+    "tip": "짝꿍: promising candidate 유망한 후보"
   },
   "d22-c04": {
     "en": "He is **accustomed** to working late.",
     "ko": "그는 늦게까지 일하는 데 **익숙하다**.",
     "tw": "퇴사 3개월차인데 이제 새벽 기상 **accustomed** 해짐.. 슬프다",
-    "cf": "customer 고객"
+    "tip": "짝꿍: be accustomed to -ing ~에 익숙하다"
   },
   "d22-c05": {
     "en": "Please be **aware** of the new safety rules.",
     "ko": "새 안전 수칙을 **알고** 계세요.",
     "tw": "월급 루팡인거 팀장님도 **aware** 하신듯 요즘 눈빛이 싸함",
-    "cf": "aware 알고 있는 ↔ beware 조심하다"
+    "tip": "짝꿍: be aware of ~을 알다"
   },
   "d22-c06": {
     "en": "Her experience is **valuable** to our team.",
     "ko": "그녀의 경험은 우리 팀에 **값지다**.",
     "tw": "할머니가 주신 반지 진짜 **valuable** 함 잃어버리면 나 죽음",
-    "cf": "valuable 귀중한 ↔ invaluable 매우 귀중한"
+    "tip": "헷갈림: invaluable 매우 귀중한"
   },
   "d22-c07": {
     "en": "The job is boring and **repetitive**.",
     "ko": "그 일은 지루하고 **반복적이다**.",
-    "tw": "하루종일 엑셀 복붙만 **repetitive** 한 업무에 영혼이 가출함",
-    "cf": "repeated 반복된"
+    "tw": "하루종일 엑셀 복붙만 **repetitive** 한 업무에 영혼이 가출함"
   },
   "d22-c08": {
     "en": "The item is currently **unavailable** in our store.",
     "ko": "그 상품은 현재 매장에서 **구할 수 없다**.",
-    "tw": "덕질 굿즈 품절ㅠㅠ **unavailable** 이라 뜨는데 어디서 구하냐 트친들 도와줘",
-    "cf": "available 이용 가능한"
+    "tw": "덕질 굿즈 품절ㅠㅠ **unavailable** 이라 뜨는데 어디서 구하냐 트친들 도와줘"
   },
   "d22-c09": {
     "en": "Our **fiscal** year ends in March.",
     "ko": "우리 **회계** 연도는 3월에 끝난다.",
     "tw": "회사 **fiscal** year 마감이라 야근각... 내 연말은 어디감?",
-    "cf": "fiscal 재정의 ↔ physical 신체의"
+    "tip": "짝꿍: fiscal year 회계 연도"
   },
   "d22-c10": {
     "en": "The new policy is **effective** from January 1.",
     "ko": "새 정책은 1월 1일부터 **효력이 발생한다**.",
     "tw": "다이어트 앱 깔았는데 **effective** 한건 삭제 버튼뿐ㅋㅋㅋ",
-    "cf": "effective 효과적인 ↔ efficient 효율적인"
+    "tip": "헷갈림: efficient 효율적인"
   },
   "d22-c11": {
     "en": "It is **probable** that prices will rise next year.",
     "ko": "내년에 가격이 오를 **가능성이 높다**.",
-    "tw": "오늘 비올 **probable** 이라는데 우산 두고 나옴 ㅇㅈ? ㅇㅇ ㅇㅈ",
-    "cf": "probable 있을 법한 ↔ possible 가능한"
+    "tw": "오늘 비올 **probable** 이라는데 우산 두고 나옴 ㅇㅈ? ㅇㅇ ㅇㅈ"
   },
   "d22-c12": {
     "en": "We **alternate** shifts every week.",
     "ko": "우리는 매주 근무조를 **교대로 바꾼다**.",
     "tw": "월수금 **alternate** 로 재택하는데 월요일마다 출근길이 낯설다ㅋㅋ",
-    "cf": "alternative 대안"
+    "tip": "헷갈림: alternative 대안"
   },
   "d22-c13": {
     "en": "The hotel offers **affordable** rooms for students.",
     "ko": "그 호텔은 학생들에게 **저렴한** 객실을 제공한다.",
     "tw": "자취방 **affordable** 한 곳 찾는데 없음 서울 월세 이왜진",
-    "cf": "afford 여유가 있다"
+    "tip": "짝꿍: affordable price 적당한 가격"
   },
   "d22-c14": {
     "en": "**Contrary** to expectations, sales rose in winter.",
     "ko": "예상과 **반대로** 겨울에 매출이 올랐다.",
     "tw": "내 예상이랑 **contrary** 로 시험 쉬웠음 공부한거 억울함ㅋㅋㅋ",
-    "cf": "contrary 반대의 ↔ contract 계약"
+    "tip": "짝꿍: on the contrary 반대로"
   },
   "d22-c15": {
     "en": "The museum is **accessible** by subway.",
     "ko": "박물관은 지하철로 **접근할 수 있다**.",
     "tw": "우리 집 지하철역 **accessible** 해서 좋은데 사람 너무 많아 개피곤",
-    "cf": "access 접근"
+    "tip": "짝꿍: be accessible to ~가 이용할 수 있다"
   },
   "d22-c16": {
     "en": "The dress code is **informal** on Fridays.",
     "ko": "금요일에는 복장이 **격식을 차리지 않는다**.",
-    "tw": "팀장님이 회식에서 **informal** 하게 말놓자는데 절대 못놓음ㅋㅋㅋ",
-    "cf": "informal 비공식의 ↔ informative 유익한"
+    "tw": "팀장님이 회식에서 **informal** 하게 말놓자는데 절대 못놓음ㅋㅋㅋ"
   },
   "d22-c17": {
     "en": "She took an **intensive** course in accounting.",
     "ko": "그녀는 회계 **집중** 과정을 수강했다.",
     "tw": "시험 2주전이라 **intensive** 코스 들어감 트친들 응원 좀 ㅠㅠ",
-    "cf": "intense 강렬한"
+    "tip": "짝꿍: intensive training 집중 교육"
   },
   "d22-c18": {
     "en": "The factory is in a **remote** area.",
     "ko": "공장은 **외진** 지역에 있다.",
-    "tw": "제주 **remote** 한 마을 숙소왔는데 와이파이 없음 힐링인지 고문인지",
-    "cf": "remote 외딴 ↔ remote control 리모컨"
+    "tw": "제주 **remote** 한 마을 숙소왔는데 와이파이 없음 힐링인지 고문인지"
   },
   "d22-c19": {
     "en": "He is **able** to handle multiple clients at once.",
     "ko": "그는 한꺼번에 여러 고객을 **처리할 수 있다**.",
     "tw": "나 이거 **able** 한 사람인데 왜 면접에서만 말이 안나오냐",
-    "cf": "ability 능력"
+    "tip": "짝꿍: be able to ~할 수 있다"
   },
   "d22-c20": {
     "en": "She made a **notable** contribution to the project.",
     "ko": "그녀는 프로젝트에 **주목할 만한** 기여를 했다.",
     "tw": "이번 컴백 무대 **notable** 하게 좋았음 직캠 100번 봄 ㄹㅇ",
-    "cf": "noticeable 눈에 띄는"
+    "tip": "짝꿍: be notable for ~로 유명하다"
   },
   "d22-c21": {
     "en": "We hire extra staff for the **seasonal** rush.",
@@ -128,133 +123,129 @@
     "en": "The town became a **prosperous** trade center.",
     "ko": "그 마을은 **번창하는** 무역 중심지가 되었다.",
     "tw": "우리 동네 가게 **prosperous** 해짐 대박나서 줄서야함ㅋㅋ 웨이팅 개김",
-    "cf": "prosper 번영하다"
+    "tip": "품사: prosperity 번영"
   },
   "d22-c23": {
     "en": "Please download the **updated** version of the file.",
     "ko": "파일의 **최신** 버전을 내려받으세요.",
-    "tw": "**updated** 버전 깔았더니 앱이 더 느려짐 이왜진?? 롤백 가능?",
-    "cf": "update 갱신하다"
+    "tw": "**updated** 버전 깔았더니 앱이 더 느려짐 이왜진?? 롤백 가능?"
   },
   "d22-c24": {
     "en": "She is **suitable** for the sales manager position.",
     "ko": "그녀는 영업 관리자직에 **적합하다**.",
     "tw": "면접 복장 **suitable** 한거 맞음? 청바지 입고 갈뻔햇다",
-    "cf": "suitable 적합한 ↔ suitcase 여행가방"
+    "tip": "짝꿍: be suitable for ~에 적합하다"
   },
   "d22-c25": {
     "en": "We are **delighted** to welcome you to our team.",
     "ko": "우리 팀에 오신 것을 **기쁘게** 환영합니다.",
     "tw": "로또 5등 당첨됨 **delighted** 해서 편의점에서 소리지름ㅋㅋㅋ",
-    "cf": "delightful 즐거운"
+    "tip": "짝꿍: be delighted to ~하게 되어 기쁘다"
   },
   "d22-c26": {
     "en": "It is a **leading** manufacturer of electronics.",
     "ko": "그곳은 전자제품 **일류** 제조업체이다.",
     "tw": "우리 팀이 업계 **leading** 이라는데 월급은 왜 그대로임?",
-    "cf": "lead 이끌다"
+    "tip": "짝꿍: leading provider 선도 업체"
   },
   "d22-c27": {
     "en": "Please keep this **confidential** until the announcement.",
     "ko": "발표 때까지 이것을 **기밀**로 해 주세요.",
     "tw": "**confidential** 문서를 단톡방에 잘못 올림.. 지금 손이 떨림 ㅠ",
-    "cf": "confident 자신 있는"
+    "tip": "헷갈림: confident 자신 있는"
   },
   "d22-c28": {
     "en": "Attendance at the safety seminar is **mandatory**.",
     "ko": "안전 세미나 참석은 **의무적이다**.",
-    "tw": "회식 참석 **mandatory** 래... 자율이라며 이게 자율이야?",
-    "cf": "mandatory 의무적인 ↔ voluntary 자발적인"
+    "tw": "회식 참석 **mandatory** 래... 자율이라며 이게 자율이야?"
   },
   "d22-c29": {
     "en": "Customers returned the **defective** products.",
     "ko": "고객들이 **결함이 있는** 제품을 반품했다.",
     "tw": "새로 산 이어폰 한쪽만 소리나옴 **defective** 임 교환하러감ㅠㅠ",
-    "cf": "defective 결함 있는 ↔ effective 효과적인"
+    "tip": "품사: defect 결함"
   },
   "d22-c30": {
     "en": "The refund process is too **complicated**.",
     "ko": "환불 절차가 너무 **복잡하다**.",
-    "tw": "환승 3번 **complicated** 한 길 구글맵도 포기한듯ㅋㅋ",
-    "cf": "complicated 복잡한 ↔ complimented 칭찬 받은"
+    "tw": "환승 3번 **complicated** 한 길 구글맵도 포기한듯ㅋㅋ"
   },
   "d22-c31": {
     "en": "The team launched an **aggressive** marketing campaign.",
     "ko": "팀은 **적극적인** 마케팅 캠페인을 시작했다.",
     "tw": "내 친구 소개팅에서 너무 **aggressive** 해서 상대가 도망감ㅋㅋㅋ",
-    "cf": "aggressive 공격적인"
+    "tip": "짝꿍: aggressive marketing 공격적인 마케팅"
   },
   "d22-c32": {
     "en": "The firm is facing **financial** difficulties.",
     "ko": "그 회사는 **재정적** 어려움에 직면해 있다.",
     "tw": "이번달 **financial** 상황 보고 카드값에 놀람 통장이 비명지름",
-    "cf": "fiscal 회계의"
+    "tip": "짝꿍: financial statement 재무제표"
   },
   "d22-c33": {
     "en": "Only full-time staff are **eligible** for the bonus.",
     "ko": "정규직 직원만 보너스를 받을 **자격이 있다**.",
     "tw": "청년 지원금 **eligible** 인지 확인중인데 서류가 너무 많음ㅠ",
-    "cf": "eligible 자격 있는 ↔ illegible 읽기 힘든"
+    "tip": "짝꿍: be eligible for ~할 자격이 있다"
   },
   "d22-c34": {
     "en": "I am **convinced** that this plan will work.",
     "ko": "나는 이 계획이 성공할 것이라고 **확신한다**.",
     "tw": "이번엔 합격 **convinced** 함 근데 왜 불안하지... 알티좀",
-    "cf": "convince 설득하다"
+    "tip": "짝꿍: be convinced that ~라고 확신하다"
   },
   "d22-c35": {
     "en": "The two offices have a **similar** layout.",
     "ko": "두 사무실은 **유사한** 배치를 갖고 있다.",
     "tw": "나랑 똑같은 옷 입은 사람 **similar** 한 정도가 아니라 걍 쌍둥이임ㅋㅋ",
-    "cf": "similar 유사한 ↔ familiar 익숙한"
+    "tip": "짝꿍: be similar to ~와 비슷하다"
   },
   "d22-c36": {
     "en": "Park only in the **designated** areas.",
     "ko": "**지정된** 구역에만 주차하세요.",
     "tw": "**designated** 흡연구역 아닌데 담배피는 사람 있음 진심 짜증",
-    "cf": "designate 지정하다"
+    "tip": "짝꿍: designated area 지정 구역"
   },
   "d22-c37": {
     "en": "We met with a **prospective** client yesterday.",
     "ko": "우리는 어제 **장래의** 고객을 만났다.",
     "tw": "**prospective** 신입 면접보는데 내가 더 떨림ㅋㅋ 면접관인데",
-    "cf": "prospect 전망"
+    "tip": "헷갈림: perspective 관점"
   },
   "d22-c38": {
     "en": "The company aims for **sustainable** growth.",
     "ko": "회사는 **지속 가능한** 성장을 목표로 한다.",
     "tw": "텀블러 쓰기 시작함 **sustainable** 하게 살고싶음 3일째임",
-    "cf": "sustain 유지하다"
+    "tip": "품사: sustainability 지속 가능성"
   },
   "d22-c39": {
     "en": "**Unauthorized** persons may not enter the lab.",
     "ko": "**권한이 없는** 사람은 실험실에 들어갈 수 없다.",
     "tw": "내 인스타 **unauthorized** 로그인 알림 뜸 심장 쿵 ㅠㅠ",
-    "cf": "authorized 승인된"
+    "tip": "짝꿍: unauthorized access 무단 접근"
   },
   "d22-c40": {
     "en": "Please send only **relevant** documents.",
     "ko": "**관련된** 문서만 보내 주세요.",
     "tw": "**relevant** 없는 얘기만 하는 회의 한시간째 이게 머임",
-    "cf": "relevant 관련된 ↔ irrelevant 무관한"
+    "tip": "짝꿍: be relevant to ~와 관련 있다"
   },
   "d22-c41": {
     "en": "The economy remained **stagnant** last year.",
     "ko": "경제는 작년에 **침체된** 상태를 유지했다.",
-    "tw": "요즘 경기 **stagnant** 하다던데 내 통장도 같이 침체중ㅋㅋ",
-    "cf": "stagnant 침체된 ↔ stagger 비틀거리다"
+    "tw": "요즘 경기 **stagnant** 하다던데 내 통장도 같이 침체중ㅋㅋ"
   },
   "d22-c42": {
     "en": "The café uses **disposable** cups for takeout.",
     "ko": "그 카페는 포장 주문에 **일회용** 컵을 쓴다.",
     "tw": "**disposable** 컵 쓰다가 죄책감듦 텀블러 챙기자 내일부터",
-    "cf": "disposal 처분"
+    "tip": "짝꿍: disposable income 가처분 소득"
   },
   "d22-c43": {
     "en": "The drop in sales is **indicative** of a bigger problem.",
     "ko": "매출 하락은 더 큰 문제를 **암시한다**.",
     "tw": "얼굴 빨개진게 **indicative** 임 걔 나 좋아하는거 맞음?",
-    "cf": "indicate 나타내다"
+    "tip": "짝꿍: be indicative of ~을 나타내다"
   },
   "d22-c44": {
     "en": "The company uses **sophisticated** tracking software.",
@@ -264,44 +255,40 @@
   "d22-c45": {
     "en": "The application process is **straightforward**.",
     "ko": "신청 절차는 **간단하다**.",
-    "tw": "팀장님 **straightforward** 하게 말하시는거 좋은데 상처받음 ㅠ",
-    "cf": "straight 곧은"
+    "tw": "팀장님 **straightforward** 하게 말하시는거 좋은데 상처받음 ㅠ"
   },
   "d22-c46": {
     "en": "They took **appropriated** measures to cut costs.",
     "ko": "그들은 비용 절감을 위해 **적절한** 조치를 취했다.",
-    "tw": "면접 복장 **appropriated** 하게 입었다 믿었는데 후드티였네",
-    "cf": "appropriate 적절한"
+    "tw": "면접 복장 **appropriated** 하게 입었다 믿었는데 후드티였네"
   },
   "d22-c47": {
     "en": "The agency issued a **provisional** license.",
     "ko": "기관은 **임시** 면허를 발급했다.",
-    "tw": "**provisional** 합격이래 정식 아니면 뭔가 불안함 ㅋㅋ",
-    "cf": "provision 준비"
+    "tw": "**provisional** 합격이래 정식 아니면 뭔가 불안함 ㅋㅋ"
   },
   "d22-c48": {
     "en": "You have a **delinquent** account that needs payment.",
     "ko": "납부가 필요한 **연체된** 계좌가 있습니다.",
     "tw": "카드값 **delinquent** 문자 옴 월급날 3일 남았는데 ㅠㅠ",
-    "cf": "delinquent 연체된 ↔ delicate 섬세한"
+    "tip": "짝꿍: delinquent account 연체 계좌"
   },
   "d22-c49": {
     "en": "Prices are **subject** to change without notice.",
     "ko": "가격은 예고 없이 변경**될 수 있다**.",
     "tw": "가격은 변동될수 있음 **subject** to change래 사기 아님?",
-    "cf": "subject 주제 ↔ object 물건"
+    "tip": "짝꿍: be subject to change 변경될 수 있다"
   },
   "d22-c50": {
     "en": "He is **optimistic** about the company's future.",
     "ko": "그는 회사의 미래에 대해 **낙관적이다**.",
     "tw": "시험 망했는데도 **optimistic** 한 나 자신 대단함ㅋㅋ 낙천적",
-    "cf": "optimistic 낙관적 ↔ pessimistic 비관적"
+    "tip": "짝꿍: be optimistic about ~에 낙관적이다"
   },
   "d22-c51": {
     "en": "The market was **vibrant** and full of tourists.",
     "ko": "시장은 **활기차고** 관광객으로 가득했다.",
-    "tw": "홍대 **vibrant** 한 분위기 좋아서 퇴근하고 또 놀러감",
-    "cf": "vibrant 활기찬 ↔ vibrate 진동하다"
+    "tw": "홍대 **vibrant** 한 분위기 좋아서 퇴근하고 또 놀러감"
   },
   "d22-c52": {
     "en": "The lab uses **cutting-edge** technology.",
@@ -311,128 +298,109 @@
   "d22-c53": {
     "en": "She is an **ambitious** young manager.",
     "ko": "그녀는 **야심 있는** 젊은 매니저다.",
-    "tw": "신입인데 **ambitious** 한 척 하는중 사실 칼퇴가 꿈임",
-    "cf": "ambitious 야심 있는 ↔ ambiguous 모호한"
+    "tw": "신입인데 **ambitious** 한 척 하는중 사실 칼퇴가 꿈임"
   },
   "d22-c54": {
     "en": "The hotel is in an **upscale** neighborhood.",
     "ko": "그 호텔은 **부유층** 동네에 있다.",
-    "tw": "**upscale** 레스토랑 가봤는데 메뉴판에 가격이 없음 무섭다",
-    "cf": "upscale 고급의 ↔ downscale 저가의"
+    "tw": "**upscale** 레스토랑 가봤는데 메뉴판에 가격이 없음 무섭다"
   },
   "d22-c55": {
     "en": "It was a **major** decision for the company.",
     "ko": "그것은 회사에 **중대한** 결정이었다.",
-    "tw": "**major** 문제 터졌다 금요일 6시에 ㅠㅠ 집가고싶다",
-    "cf": "major 주요한 ↔ minor 사소한"
+    "tw": "**major** 문제 터졌다 금요일 6시에 ㅠㅠ 집가고싶다"
   },
   "d22-e01": {
     "en": "We were **fortunate** to get the last room.",
     "ko": "우리는 마지막 객실을 얻어서 **운이 좋았다**.",
-    "tw": "운 좋게 소개팅 상대가 이상형임 **fortunate** 하다 ㄹㅇ",
-    "cf": "fortunate 운 좋은 ↔ fortune 행운"
+    "tw": "운 좋게 소개팅 상대가 이상형임 **fortunate** 하다 ㄹㅇ"
   },
   "d22-e02": {
     "en": "She is taking an **intermediate** Spanish class.",
     "ko": "그녀는 **중급** 스페인어 수업을 듣고 있다.",
-    "tw": "영어 **intermediate** 반 갔는데 첫날부터 못알아들음ㅋㅋㅋ",
-    "cf": "intermediate 중급 ↔ immediate 즉각적인"
+    "tw": "영어 **intermediate** 반 갔는데 첫날부터 못알아들음ㅋㅋㅋ"
   },
   "d22-e03": {
     "en": "Fresh produce is **plentiful** this season.",
     "ko": "이번 시즌에는 신선한 농산물이 **풍부하다**.",
-    "tw": "냉장고에 간식 **plentiful** 해서 야식 걱정 없음 ㅇㅇ",
-    "cf": "plenty 풍부"
+    "tw": "냉장고에 간식 **plentiful** 해서 야식 걱정 없음 ㅇㅇ"
   },
   "d22-e04": {
     "en": "The evidence was not **conclusive**.",
     "ko": "증거는 **결정적이지** 않았다.",
-    "tw": "**conclusive** 증거 나왔음 내 룸메가 내 푸딩 먹음 ㅋㅋㅋ",
-    "cf": "conclude 결론짓다"
+    "tw": "**conclusive** 증거 나왔음 내 룸메가 내 푸딩 먹음 ㅋㅋㅋ"
   },
   "d22-e05": {
     "en": "The **surrounding** area has many cafés.",
     "ko": "**주변** 지역에는 카페가 많다.",
-    "tw": "**surrounding** 이 다 카페라서 오늘도 커피 3잔 마심",
-    "cf": "surround 둘러싸다"
+    "tw": "**surrounding** 이 다 카페라서 오늘도 커피 3잔 마심"
   },
   "d22-e06": {
     "en": "**Several** employees have asked for a day off.",
     "ko": "**여러** 직원이 휴가를 요청했다.",
-    "tw": "**several** 번 불렀는데 대답없는 룸메 자는중임 ㅋㅋ",
-    "cf": "several 몇몇의 ↔ severe 심한"
+    "tw": "**several** 번 불렀는데 대답없는 룸메 자는중임 ㅋㅋ"
   },
   "d22-e07": {
     "en": "The guide gave a **vivid** description of the old town.",
     "ko": "가이드는 구시가지를 **생생하게** 묘사했다.",
-    "tw": "어제 꿈이 **vivid** 해서 아직도 기억남 내가 연예인이었음",
-    "cf": "vivid 생생한 ↔ livid 격노한"
+    "tw": "어제 꿈이 **vivid** 해서 아직도 기억남 내가 연예인이었음"
   },
   "d22-e08": {
     "en": "New members are always **welcome** at our club.",
     "ko": "신입 회원은 언제나 우리 동호회에 **환영받는다**.",
     "tw": "신입 **welcome** 회식에서 정작 나만 박수 못받음ㅋㅋ",
-    "cf": "welcome 환영하다"
+    "tip": "짝꿍: be welcome to ~해도 좋다"
   },
   "d22-e09": {
     "en": "The crowd grew **restless** during the long delay.",
     "ko": "긴 지연 동안 군중은 **초조해졌다**.",
-    "tw": "새벽 3시 **restless** 해서 잠 못잠 폰만 하는중 ㅠㅠ",
-    "cf": "restless 불안한 ↔ rest 휴식"
+    "tw": "새벽 3시 **restless** 해서 잠 못잠 폰만 하는중 ㅠㅠ"
   },
   "d22-e10": {
     "en": "An **unforeseen** problem delayed the opening.",
     "ko": "**예기치 못한** 문제가 개업을 지연시켰다.",
     "tw": "**unforeseen** 사고로 약속 취소됨 사실 집에 있고싶었음 ㅋㅋ",
-    "cf": "foresee 예견하다"
+    "tip": "짝꿍: unforeseen circumstances 예기치 못한 상황"
   },
   "d22-e11": {
     "en": "The company's success is **undeniable**.",
     "ko": "그 회사의 성공은 **부인할 수 없다**.",
-    "tw": "이 라면 존맛인건 **undeniable** 이다 인정 안하면 알티",
-    "cf": "deny 부인하다"
+    "tw": "이 라면 존맛인건 **undeniable** 이다 인정 안하면 알티"
   },
   "d22-e12": {
     "en": "He made an **educated** guess about the budget.",
     "ko": "그는 예산에 대해 **교육받은** 추측을 했다.",
-    "tw": "**educated** 척 하려고 책 샀는데 침대 밑에 쌓이는중ㅋㅋ",
-    "cf": "educated 교육받은 ↔ educational 교육적인"
+    "tw": "**educated** 척 하려고 책 샀는데 침대 밑에 쌓이는중ㅋㅋ"
   },
   "d22-e13": {
     "en": "She is **adaptable** to new environments.",
     "ko": "그녀는 새 환경에 **적응할 수 있다**.",
-    "tw": "나 **adaptable** 한 사람임 근데 새 환경은 3개월 걸림",
-    "cf": "adapt 적응하다 ↔ adopt 채택하다"
+    "tw": "나 **adaptable** 한 사람임 근데 새 환경은 3개월 걸림"
   },
   "d22-e14": {
     "en": "The figures in the report seem **questionable**.",
     "ko": "보고서의 수치는 **의심스러워** 보인다.",
-    "tw": "인터넷 후기 **questionable** 해서 믿어도 되나 싶음 이거 광고임?",
-    "cf": "question 질문"
+    "tw": "인터넷 후기 **questionable** 해서 믿어도 되나 싶음 이거 광고임?"
   },
   "d22-e15": {
     "en": "He sent a **numerical** summary of the results.",
     "ko": "그는 결과를 **숫자로 나타낸** 요약을 보냈다.",
-    "tw": "**numerical** 데이터 보기싫다 숫자만 보면 머리 아픔 ㅠ",
-    "cf": "numeral 숫자"
+    "tw": "**numerical** 데이터 보기싫다 숫자만 보면 머리 아픔 ㅠ"
   },
   "d22-e16": {
     "en": "Remote work has become **commonplace**.",
     "ko": "원격 근무는 **평범한** 일이 되었다.",
-    "tw": "길거리 카페 **commonplace** 한 컨셉이라 질림 신선한거 없나",
-    "cf": "common 흔한"
+    "tw": "길거리 카페 **commonplace** 한 컨셉이라 질림 신선한거 없나"
   },
   "d22-e17": {
     "en": "The clinic cares for **elderly** patients.",
     "ko": "그 병원은 **나이 든** 환자들을 돌본다.",
-    "tw": "**elderly** 분께 자리 양보했는데 나보다 젊어보이셨음...",
-    "cf": "elderly 나이 든 ↔ elder 연장자"
+    "tw": "**elderly** 분께 자리 양보했는데 나보다 젊어보이셨음..."
   },
   "d22-e18": {
     "en": "Please accept our **hearty** thanks.",
     "ko": "우리의 **진심 어린** 감사를 받아 주세요.",
-    "tw": "**hearty** 한 환영 받았음 엄마가 갈비찜 해놓으심 ㅠㅠ 눈물",
-    "cf": "hearty 마음에서 우러난 ↔ heart 심장"
+    "tw": "**hearty** 한 환영 받았음 엄마가 갈비찜 해놓으심 ㅠㅠ 눈물"
   },
   "d22-e19": {
     "en": "The speaker was **well-prepared** for tough questions.",
@@ -442,187 +410,160 @@
   "d22-e20": {
     "en": "I bought a **secondhand** laptop for work.",
     "ko": "나는 업무용으로 **중고** 노트북을 샀다.",
-    "tw": "**secondhand** 책 샀는데 전주인 필기가 더 알찼음ㅋㅋㅋ",
-    "cf": "secondhand 중고의"
+    "tw": "**secondhand** 책 샀는데 전주인 필기가 더 알찼음ㅋㅋㅋ"
   },
   "d22-e21": {
     "en": "The loud construction was **disturbing** our meeting.",
     "ko": "시끄러운 공사가 회의를 **방해하고** 있었다.",
-    "tw": "옆집 공사소리 **disturbing** 해서 일요일 아침부터 개피곤",
-    "cf": "disturb 방해하다"
+    "tw": "옆집 공사소리 **disturbing** 해서 일요일 아침부터 개피곤"
   },
   "d22-e22": {
     "en": "She felt **anxious** before the interview.",
     "ko": "그녀는 면접 전에 **불안했다**.",
     "tw": "결과 발표 앞두고 **anxious** 해서 손톱 다 뜯음 ㅠㅠ",
-    "cf": "anxious 걱정하는 ↔ eager 열망하는"
+    "tip": "짝꿍: be anxious about ~을 걱정하다"
   },
   "d22-e23": {
     "en": "The patient was **immobile** after the surgery.",
     "ko": "환자는 수술 후 **움직일 수 없었다**.",
-    "tw": "허리 삐끗해서 **immobile** 상태 침대와 한몸 됨ㅋㅋ",
-    "cf": "mobile 움직이는"
+    "tw": "허리 삐끗해서 **immobile** 상태 침대와 한몸 됨ㅋㅋ"
   },
   "d22-e24": {
     "en": "The concert will be a **live** broadcast.",
     "ko": "그 콘서트는 **생**방송으로 진행될 것이다.",
-    "tw": "**live** 로 보는데 내 최애가 화면 너머로 나 쳐다본듯 ㅠㅠㅠ 기절",
-    "cf": "live 살아있는 ↔ life 삶"
+    "tw": "**live** 로 보는데 내 최애가 화면 너머로 나 쳐다본듯 ㅠㅠㅠ 기절"
   },
   "d22-e25": {
     "en": "The museum has **ancient** Roman coins.",
     "ko": "박물관에는 **고대** 로마 동전이 있다.",
-    "tw": "**ancient** 유물 같은 내 폰 아직도 쓰는중 배터리 2시간",
-    "cf": "ancient 고대의 ↔ anxious 불안한"
+    "tw": "**ancient** 유물 같은 내 폰 아직도 쓰는중 배터리 2시간"
   },
   "d22-e26": {
     "en": "The manager made an **arbitrary** decision.",
     "ko": "매니저는 **독단적인** 결정을 내렸다.",
-    "tw": "**arbitrary** 하게 좌석 정해주는데 나만 맨 뒷자리임ㅋㅋ",
-    "cf": "arbitrary 임의의 ↔ arbitrate 중재하다"
+    "tw": "**arbitrary** 하게 좌석 정해주는데 나만 맨 뒷자리임ㅋㅋ"
   },
   "d22-e27": {
     "en": "The merger will create **immense** profits.",
     "ko": "합병은 **막대한** 수익을 낼 것이다.",
-    "tw": "월급보다 **immense** 한 카드값 어떻게 갚음 알려줄 트친",
-    "cf": "immense 거대한 ↔ immerse 몰두시키다"
+    "tw": "월급보다 **immense** 한 카드값 어떻게 갚음 알려줄 트친"
   },
   "d22-e28": {
     "en": "The negotiation took place in a **hostile** atmosphere.",
     "ko": "협상은 **적대적인** 분위기에서 이루어졌다.",
-    "tw": "같은 팀인데 **hostile** 한 눈빛 쏘는 동기 무서워 ㅠ",
-    "cf": "hostile 적대적인 ↔ hostel 호스텔"
+    "tw": "같은 팀인데 **hostile** 한 눈빛 쏘는 동기 무서워 ㅠ"
   },
   "d22-e29": {
     "en": "The volunteers showed **commendable** dedication.",
     "ko": "자원봉사자들은 **칭찬할 만한** 헌신을 보였다.",
-    "tw": "**commendable** 한 일 했는데 칭찬 한마디도 없음ㅋㅋ",
-    "cf": "commend 칭찬하다 ↔ recommend 추천하다"
+    "tw": "**commendable** 한 일 했는데 칭찬 한마디도 없음ㅋㅋ"
   },
   "d22-e30": {
     "en": "The material is **resilient** and returns to its shape.",
     "ko": "그 소재는 **탄력이 있어** 원래 모양으로 돌아온다.",
-    "tw": "내 멘탈 **resilient** 해서 또 출근함 매일 부활중임",
-    "cf": "resilient 탄력 있는 ↔ resident 거주자"
+    "tw": "내 멘탈 **resilient** 해서 또 출근함 매일 부활중임"
   },
   "d22-e31": {
     "en": "Water is **scarce** in the region.",
     "ko": "그 지역은 물이 **부족하다**.",
-    "tw": "퇴근 후 내 체력 **scarce** 하다 방전 상태 ㅠㅠ",
-    "cf": "scarce 부족한 ↔ scare 겁주다"
+    "tw": "퇴근 후 내 체력 **scarce** 하다 방전 상태 ㅠㅠ"
   },
   "d22-e32": {
     "en": "There were **sporadic** delays on the train line.",
     "ko": "그 노선에서 **산발적인** 지연이 있었다.",
-    "tw": "**sporadic** 하게 비 와서 우산 폈다 접었다 개귀찮",
-    "cf": "sporadic 산발적인 ↔ periodic 주기적인"
+    "tw": "**sporadic** 하게 비 와서 우산 폈다 접었다 개귀찮"
   },
   "d22-e33": {
     "en": "She is a tech-**savvy** marketer.",
     "ko": "그녀는 기술에 **밝은** 마케터이다.",
-    "tw": "**savvy** 한 친구가 주식 알려줬는데 나 물렸음ㅋㅋㅋ",
-    "cf": "savvy 박식한 ↔ saving 절약"
+    "tw": "**savvy** 한 친구가 주식 알려줬는데 나 물렸음ㅋㅋㅋ"
   },
   "d22-e34": {
     "en": "The tension in the room was **palpable**.",
     "ko": "방안의 긴장감은 **느낄 수 있을** 정도였다.",
-    "tw": "회의실 분위기 **palpable** 하게 싸함 누가 말 좀 해봐",
-    "cf": "palpable 감지할 수 있는 ↔ capable 유능한"
+    "tw": "회의실 분위기 **palpable** 하게 싸함 누가 말 좀 해봐"
   },
   "d22-e35": {
     "en": "The farm had a **bountiful** harvest this year.",
     "ko": "농장은 올해 **풍성한** 수확을 거두었다.",
-    "tw": "이번 추석 음식 **bountiful** 해서 배터짐 살 어떡하지",
-    "cf": "bountiful 풍부한 ↔ beautiful 아름다운"
+    "tw": "이번 추석 음식 **bountiful** 해서 배터짐 살 어떡하지"
   },
   "d22-e36": {
     "en": "Our prices are **unbeatable**.",
     "ko": "우리 가격은 **타의 추종을 불허한다**.",
     "tw": "우리 팀 점심 메뉴 선정 **unbeatable** 김치찜이 최고임",
-    "cf": "beat 이기다"
+    "tip": "짝꿍: unbeatable price 최고의 가격"
   },
   "d22-e37": {
     "en": "The company has **rigid** rules about dress.",
     "ko": "그 회사는 복장에 대해 **엄격한** 규칙이 있다.",
-    "tw": "**rigid** 한 회사 규칙 때문에 머리색도 못 바꿈 ㅠ",
-    "cf": "rigid 엄격한 ↔ rigorous 철저한"
+    "tw": "**rigid** 한 회사 규칙 때문에 머리색도 못 바꿈 ㅠ"
   },
   "d22-e38": {
     "en": "She remained **steadfast** in her decision.",
     "ko": "그녀는 결정을 **굳게** 지켰다.",
-    "tw": "**steadfast** 하게 칼퇴하는 우리 팀장님 존경스러움ㅋㅋ",
-    "cf": "steadfast 확고한 ↔ steady 꾸준한"
+    "tw": "**steadfast** 하게 칼퇴하는 우리 팀장님 존경스러움ㅋㅋ"
   },
   "d22-e39": {
     "en": "He gave a **candid** opinion of the plan.",
     "ko": "그는 계획에 대해 **솔직한** 의견을 냈다.",
-    "tw": "**candid** 하게 말해서 미안한데 그 옷 별로임 ㅋㅋ",
-    "cf": "candid 솔직한 ↔ candidate 후보자"
+    "tw": "**candid** 하게 말해서 미안한데 그 옷 별로임 ㅋㅋ"
   },
   "d22-e40": {
     "en": "**Mounting** debts forced the firm to close.",
     "ko": "**늘어나는** 빚 때문에 회사는 문을 닫아야 했다.",
     "tw": "**mounting** 하는 설거지 보면서 한숨만 나옴 자취의 맛",
-    "cf": "mount 오르다"
+    "tip": "짝꿍: mounting pressure 커지는 압박"
   },
   "d22-e41": {
     "en": "His **neglectful** attitude caused the error.",
     "ko": "그의 **태만한** 태도가 오류를 일으켰다.",
-    "tw": "**neglectful** 했나 화분 다 죽음 식물 킬러 인정 ㅠㅠ",
-    "cf": "neglect 소홀히 하다"
+    "tw": "**neglectful** 했나 화분 다 죽음 식물 킬러 인정 ㅠㅠ"
   },
   "d22-e42": {
     "en": "The ticket system was **bewildering** to new users.",
     "ko": "발권 시스템은 신규 사용자에게 **당혹스러웠다**.",
-    "tw": "**bewildering** 한 지하철 환승 구조 길 잃고 지각함",
-    "cf": "bewilder 당황시키다"
+    "tw": "**bewildering** 한 지하철 환승 구조 길 잃고 지각함"
   },
   "d22-e43": {
     "en": "He became **complacent** after the early success.",
     "ko": "그는 초기 성공 후 **현실에 안주하게** 되었다.",
-    "tw": "**complacent** 해지면 안되는데 월급 들어오면 놀게됨ㅋㅋ",
-    "cf": "complacent 안주하는 ↔ complaisant 상냥한"
+    "tw": "**complacent** 해지면 안되는데 월급 들어오면 놀게됨ㅋㅋ"
   },
   "d22-e44": {
     "en": "The goals are **attainable** with teamwork.",
     "ko": "그 목표는 협업으로 **달성할 수 있다**.",
-    "tw": "이번 목표 **attainable** 한가? 일단 해보는거지 뭐",
-    "cf": "attain 달성하다"
+    "tw": "이번 목표 **attainable** 한가? 일단 해보는거지 뭐"
   },
   "d22-e45": {
     "en": "Investors are **wary** of risky stocks.",
     "ko": "투자자들은 위험한 주식을 **경계한다**.",
     "tw": "낯선 사람이 말 걸어서 **wary** 하게 대답함 사기인줄ㅋㅋ",
-    "cf": "wary 신중한 ↔ weary 지친"
+    "tip": "짝꿍: be wary of ~을 경계하다"
   },
   "d22-e46": {
     "en": "There is a **subtle** difference between the two designs.",
     "ko": "두 디자인에는 **미묘한** 차이가 있다.",
-    "tw": "**subtle** 하게 눈치 줬는데 눈치 못챔 직접 말해야 하나?",
-    "cf": "subtle 미묘한 ↔ subtitle 자막"
+    "tw": "**subtle** 하게 눈치 줬는데 눈치 못챔 직접 말해야 하나?"
   },
   "d22-e47": {
     "en": "They enjoyed a **leisurely** lunch by the river.",
     "ko": "그들은 강가에서 **느긋한** 점심을 즐겼다.",
-    "tw": "주말 아침 **leisurely** 한 브런치 이게 삶이다 ㅠㅠ",
-    "cf": "leisure 여가"
+    "tw": "주말 아침 **leisurely** 한 브런치 이게 삶이다 ㅠㅠ"
   },
   "d22-e48": {
     "en": "The rules on attendance are too **lax**.",
     "ko": "출석에 관한 규정이 너무 **느슨하다**.",
-    "tw": "마감 **lax** 한 팀이라 매번 연장됨 개꿀 근데 불안",
-    "cf": "lax 느슨한 ↔ relax 쉬다"
+    "tw": "마감 **lax** 한 팀이라 매번 연장됨 개꿀 근데 불안"
   },
   "d22-e49": {
     "en": "She has a **lingering** cough from the cold.",
     "ko": "그녀는 감기 때문에 **오래가는** 기침을 한다.",
-    "tw": "감기가 **lingering** 중 2주째임 낫기는 하는거 맞음?",
-    "cf": "linger 오래 머물다"
+    "tw": "감기가 **lingering** 중 2주째임 낫기는 하는거 맞음?"
   },
   "d22-e50": {
     "en": "Mushrooms are **edible**, but check them first.",
     "ko": "버섯은 **먹을 수 있지만** 먼저 확인하세요.",
-    "tw": "이 버섯 **edible** 한거 맞음? 검색해도 모르겠음 ㅋㅋ",
-    "cf": "edible 먹을 수 있는 ↔ eligible 자격 있는"
+    "tw": "이 버섯 **edible** 한거 맞음? 검색해도 모르겠음 ㅋㅋ"
   }
 }

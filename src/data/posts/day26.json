@@ -2,42 +2,50 @@
   "d26-c01": {
     "en": "The files are stored **under** the reception desk.",
     "ko": "파일들은 접수 데스크 **아래에** 보관되어 있다.",
-    "tw": "침대 **under** 에 양말 3년치 발견함 자취방의 미스터리ㅋㅋ"
+    "tw": "침대 **under** 에 양말 3년치 발견함 자취방의 미스터리ㅋㅋ",
+    "tip": "짝꿍: under construction 공사 중인"
   },
   "d26-c02": {
     "en": "Our stores are located **across** the country.",
     "ko": "우리 매장은 전국 **곳곳에** 있다.",
-    "tw": "한강 다리 **across** 걸어서 출근하는 중 힐링인데 다리가 아픔 ㅠㅠ"
+    "tw": "한강 다리 **across** 걸어서 출근하는 중 힐링인데 다리가 아픔 ㅠㅠ",
+    "tip": "짝꿍: across the street 길 건너편에"
   },
   "d26-c03": {
     "en": "The sale will continue **throughout** the month of May.",
     "ko": "세일은 5월 **내내** 계속될 것이다.",
-    "tw": "**throughout** 회의 시간 동안 졸았음 눈은 떴는데 영혼은 가출 ㅋㅋ"
+    "tw": "**throughout** 회의 시간 동안 졸았음 눈은 떴는데 영혼은 가출 ㅋㅋ",
+    "tip": "짝꿍: throughout the year 일 년 내내"
   },
   "d26-c04": {
     "en": "Please reply **within** two days.",
     "ko": "이틀 **이내에** 회신해 주십시오.",
-    "tw": "월급 들어오고 **within** 3일에 다 사라짐 이게 머임 진심"
+    "tw": "월급 들어오고 **within** 3일에 다 사라짐 이게 머임 진심",
+    "tip": "짝꿍: within walking distance 걸어갈 수 있는 거리에"
   },
   "d26-c05": {
     "en": "The meeting will end **toward** five o'clock.",
     "ko": "회의는 5시 **경에** 끝날 것이다.",
-    "tw": "퇴근 **toward** 6시쯤 되면 시계만 보는중 시간 왜 이리 안감?"
+    "tw": "퇴근 **toward** 6시쯤 되면 시계만 보는중 시간 왜 이리 안감?",
+    "tip": "짝꿍: toward the end of ~의 끝 무렵에"
   },
   "d26-c06": {
     "en": "**Given** the budget limits, we must cut costs.",
     "ko": "예산 한계를 **고려해 볼 때** 비용을 줄여야 한다.",
-    "tw": "**given** 현재 내 통장 상황 치킨은 사치임 ㅠㅠ 라면 먹자"
+    "tw": "**given** 현재 내 통장 상황 치킨은 사치임 ㅠㅠ 라면 먹자",
+    "tip": "짝꿍: given that ~을 고려하면"
   },
   "d26-c07": {
     "en": "**As of** July 1, parking fees will increase.",
     "ko": "7월 1일 **부터** 주차 요금이 오른다.",
-    "tw": "**as of** 오늘 다이어트 선언함 내일은 모르겠음 ㅋㅋㅋ"
+    "tw": "**as of** 오늘 다이어트 선언함 내일은 모르겠음 ㅋㅋㅋ",
+    "tip": "짝꿍: as of today 오늘부로"
   },
   "d26-c08": {
     "en": "**Contrary to** expectations, sales rose sharply.",
     "ko": "예상**과 달리** 매출이 급증했다.",
-    "tw": "**contrary to** 예보와 비 안옴 우산 챙긴 나만 바보 됨 ㅠ"
+    "tw": "**contrary to** 예보와 비 안옴 우산 챙긴 나만 바보 됨 ㅠ",
+    "tip": "짝꿍: contrary to expectations 예상과 달리"
   },
   "d26-c09": {
     "en": "We have worked together **since** 2015.",
@@ -67,17 +75,20 @@
   "d26-c14": {
     "en": "The contract is **between** Ms. Lee and the vendor.",
     "ko": "계약은 이 씨와 업체 **사이에** 체결된다.",
-    "tw": "**between** 야근이냐 퇴사냐로 고민중 둘 다 하고싶음 ㅋㅋ"
+    "tw": "**between** 야근이냐 퇴사냐로 고민중 둘 다 하고싶음 ㅋㅋ",
+    "tip": "헷갈림: between 둘 사이 ↔ among 셋 이상 사이"
   },
   "d26-c15": {
     "en": "Prices are set **based on** order volume.",
     "ko": "가격은 주문량**에 근거하여** 정해진다.",
-    "tw": "**based on** 후기 믿고 간 맛집 후기가 다 거짓말이었음 ㅠㅠ"
+    "tw": "**based on** 후기 믿고 간 맛집 후기가 다 거짓말이었음 ㅠㅠ",
+    "tip": "헷갈림: based in ~에 본사를 둔"
   },
   "d26-c16": {
     "en": "The firm is **in the process of** moving offices.",
     "ko": "그 회사는 사무실 이전 **과정에 있다**.",
-    "tw": "이사 **in the process of** 중인데 박스만 50개 정리는 언제? ㅠㅠ"
+    "tw": "이사 **in the process of** 중인데 박스만 50개 정리는 언제? ㅠㅠ",
+    "tip": "짝꿍: be in the process of -ing ~하는 중이다"
   },
   "d26-c17": {
     "en": "Our hotel is **in the heart of** downtown.",
@@ -112,7 +123,8 @@
   "d26-c23": {
     "en": "**Besides** the manual, a USB cable is included.",
     "ko": "설명서 **외에** USB 케이블이 포함된다.",
-    "tw": "피자 시켰는데 **besides** 콜라도 줌 이게 서비스지 ㅠㅠ 최고"
+    "tw": "피자 시켰는데 **besides** 콜라도 줌 이게 서비스지 ㅠㅠ 최고",
+    "tip": "헷갈림: beside ~의 옆에"
   },
   "d26-c24": {
     "en": "The party is **as part of** our anniversary events.",
@@ -122,12 +134,14 @@
   "d26-c25": {
     "en": "The shipment arrived **ahead of** schedule.",
     "ko": "배송품이 예정**보다 빨리** 도착했다.",
-    "tw": "**ahead of** 시험 일찍 가서 줄섬 긴장해서 화장실만 3번 ㅠㅠ"
+    "tw": "**ahead of** 시험 일찍 가서 줄섬 긴장해서 화장실만 3번 ㅠㅠ",
+    "tip": "짝꿍: ahead of schedule 예정보다 빨리"
   },
   "d26-c26": {
     "en": "Please keep quiet **during** the presentation.",
     "ko": "발표 **동안** 조용히 해 주세요.",
-    "tw": "**during** 수업 폰만 봤더니 필기 하나도 없음 ㅠㅠ 망함"
+    "tw": "**during** 수업 폰만 봤더니 필기 하나도 없음 ㅠㅠ 망함",
+    "tip": "헷갈림: while ~하는 동안"
   },
   "d26-c27": {
     "en": "The flight was delayed **due to** heavy fog.",
@@ -157,7 +171,8 @@
   "d26-c32": {
     "en": "**According to** the report, profits increased by 8%.",
     "ko": "보고서**에 따르면** 이익이 8% 증가했다.",
-    "tw": "**according to** 일기예보 오늘 맑음인데 비 쏟아짐 기상청 뭐함 ㅋㅋ"
+    "tw": "**according to** 일기예보 오늘 맑음인데 비 쏟아짐 기상청 뭐함 ㅋㅋ",
+    "tip": "헷갈림: accordingly 그에 따라"
   },
   "d26-c33": {
     "en": "The uniforms are **in keeping with** company policy.",
@@ -177,22 +192,26 @@
   "d26-c36": {
     "en": "The store is open **until** nine p.m.",
     "ko": "매장은 밤 9시 **까지** 연다.",
-    "tw": "**until** 월급날 3일 남음 라면으로 버텨야함 ㅠㅠ 응원 좀"
+    "tw": "**until** 월급날 3일 남음 라면으로 버텨야함 ㅠㅠ 응원 좀",
+    "tip": "헷갈림: by ~까지 완료 ↔ until ~까지 계속"
   },
   "d26-c37": {
     "en": "The event was canceled **because of** the storm.",
     "ko": "행사는 폭풍 **때문에** 취소되었다.",
-    "tw": "**because of** 너 땜에 내 주말 망함 약속 취소 ㅠㅠ 진심 서운함"
+    "tw": "**because of** 너 땜에 내 주말 망함 약속 취소 ㅠㅠ 진심 서운함",
+    "tip": "헷갈림: because ~이기 때문에"
   },
   "d26-c38": {
     "en": "The results went **beyond** our expectations.",
     "ko": "결과는 우리 기대**를 넘어섰다**.",
-    "tw": "**beyond** 내 능력 밖 업무 맡김 팀장님 나 신입인데요 ㅠㅠ"
+    "tw": "**beyond** 내 능력 밖 업무 맡김 팀장님 나 신입인데요 ㅠㅠ",
+    "tip": "짝꿍: beyond repair 수리할 수 없는"
   },
   "d26-c39": {
     "en": "**Despite** the rain, the concert went ahead.",
     "ko": "비**에도 불구하고** 콘서트는 열렸다.",
-    "tw": "**despite** 비가 와도 출근은 해야함 직장인의 비애 ㅠㅠ 우산 어디감"
+    "tw": "**despite** 비가 와도 출근은 해야함 직장인의 비애 ㅠㅠ 우산 어디감",
+    "tip": "헷갈림: although ~이지만"
   },
   "d26-c40": {
     "en": "The manager **as well as** her staff attended the seminar.",

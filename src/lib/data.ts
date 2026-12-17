@@ -10,7 +10,7 @@ export type Word = {
   meaning: string
 }
 export type DayInfo = { day: number; title: string; count: number }
-export type Post = { en: string; ko: string; tw: string; cf?: string; p?: string }
+export type Post = { en: string; ko: string; tw: string; cf?: string; tip?: string; p?: string }
 
 export const DAYS = (raw.days as DayInfo[]).map((d) => ({ day: d.day, title: d.title, count: d.count }))
 export const WORDS = raw.words as Word[]

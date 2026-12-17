@@ -7,20 +7,19 @@
   "d28-c02": {
     "en": "The company decided to **pause** the project.",
     "ko": "회사는 프로젝트를 **중지하기로** 결정했다.",
-    "tw": "보던 드라마 **pause** 눌렀는데 엄마가 들어옴ㅋㅋ 화면이 하필 키스신",
-    "cf": "pause 멈추다 ↔ paws 발"
+    "tw": "보던 드라마 **pause** 눌렀는데 엄마가 들어옴ㅋㅋ 화면이 하필 키스신"
   },
   "d28-c03": {
     "en": "The staff will **attempt** to fix the server today.",
     "ko": "직원들이 오늘 서버를 고치려고 **시도할** 것이다.",
     "tw": "오늘도 새벽기상 **attempt** 해봄 결과는 알람 5번 끄고 지각ㅠㅠ",
-    "cf": "attempt 시도하다 ↔ tempt 유혹하다"
+    "tip": "짝꿍: in an attempt to ~하려는 시도로"
   },
   "d28-c04": {
     "en": "The plan will be **realized** by next spring.",
     "ko": "그 계획은 내년 봄까지 **실현될** 것이다.",
     "tw": "올해 목표 다이어트 **realize** 하려고 헬스 끊음 가기는 안감 ㅋㅋ",
-    "cf": "realize 실현하다 (깨닫다 의미도 있음)"
+    "tip": "짝꿍: realize a goal 목표를 실현하다"
   },
   "d28-c05": {
     "en": "A **power outage** shut down the office.",
@@ -30,24 +29,25 @@
   "d28-c06": {
     "en": "Please **disconnect** the device before cleaning.",
     "ko": "청소 전에 기기의 **연결을 끊어** 주세요.",
-    "tw": "와이파이 **disconnect** 되는 순간 화상회의 중이엇음 나만 사라짐ㅋㅋㅋ",
-    "cf": "disconnect 연결 끊다 ↔ connect 연결하다"
+    "tw": "와이파이 **disconnect** 되는 순간 화상회의 중이엇음 나만 사라짐ㅋㅋㅋ"
   },
   "d28-c07": {
     "en": "The noise from the street was **distracting**.",
     "ko": "거리의 소음이 **방해가 되었다**.",
-    "tw": "옆자리 껌씹는 소리가 너무 **distracting** 해서 집중 못함 진심 미칠듯"
+    "tw": "옆자리 껌씹는 소리가 너무 **distracting** 해서 집중 못함 진심 미칠듯",
+    "tip": "품사: distraction 방해 요소"
   },
   "d28-c08": {
     "en": "Thank you for your **patience** during the repairs.",
     "ko": "수리 동안 보여주신 **양해**에 감사드립니다.",
     "tw": "은행 대기번호 98번.. **patience** 가 필요한 하루임 ㅠㅠ 내 앞에 90명",
-    "cf": "patience 인내 ↔ patient 환자"
+    "tip": "짝꿍: thank you for your patience 기다려 줘서 고맙다"
   },
   "d28-c09": {
     "en": "The mayor announced his **intention** to run again.",
     "ko": "시장은 재출마할 **의사**를 밝혔다.",
-    "tw": "나 사실 운동 갈 **intention** 은 있엇음 침대가 안놔줘서 못감ㅋㅋ"
+    "tw": "나 사실 운동 갈 **intention** 은 있엇음 침대가 안놔줘서 못감ㅋㅋ",
+    "tip": "짝꿍: have no intention of ~할 생각이 없다"
   },
   "d28-c10": {
     "en": "Contact the event **coordinator** for details.",
@@ -58,12 +58,13 @@
     "en": "The rise in sales does not **warrant** more staff.",
     "ko": "매출 증가가 인력 증원을 **정당화하지는** 않는다.",
     "tw": "이 가격에 이 맛이면 줄 서도 **warrant** 됨 성수 맛집 인정 ㄹㅇ",
-    "cf": "warrant 정당화하다 ↔ warranty 보증"
+    "tip": "품사: warranty 품질 보증서"
   },
   "d28-c12": {
     "en": "Officials **urge** residents to save water.",
     "ko": "관계자들은 주민들에게 물 절약을 **촉구한다**.",
-    "tw": "친구가 계속 퇴사하라고 **urge** 함ㅋㅋ 근데 내 월세는 누가 내줌?"
+    "tw": "친구가 계속 퇴사하라고 **urge** 함ㅋㅋ 근데 내 월세는 누가 내줌?",
+    "tip": "짝꿍: urge A to do A에게 ~하라고 촉구하다"
   },
   "d28-c13": {
     "en": "An **impending** storm forced the airport to close.",
@@ -73,12 +74,14 @@
   "d28-c14": {
     "en": "Each intern received a different **assignment**.",
     "ko": "각 인턴은 서로 다른 **과제**를 받았다.",
-    "tw": "**assignment** 마감 10분전인데 아직 제목만 씀 손이 안멈추는중임"
+    "tw": "**assignment** 마감 10분전인데 아직 제목만 씀 손이 안멈추는중임",
+    "tip": "품사: assign 배정하다"
   },
   "d28-c15": {
     "en": "The new safety rules are now **in effect**.",
     "ko": "새 안전 규정이 지금 **시행 중이다**.",
-    "tw": "새 육아휴직 제도 **in effect** 래서 사무실 분위기 확 바뀜 좋은 변화임"
+    "tw": "새 육아휴직 제도 **in effect** 래서 사무실 분위기 확 바뀜 좋은 변화임",
+    "tip": "짝꿍: go into effect 시행되다"
   },
   "d28-c16": {
     "en": "Staff may **telecommute** two days a week.",
@@ -94,7 +97,7 @@
     "en": "The firm will **adopt** a new payroll system.",
     "ko": "회사는 새 급여 시스템을 **도입할** 것이다.",
     "tw": "우리 회사 드디어 새 메신저 **adopt** 함 근데 다들 카톡으로 말함 ㅋㅋ",
-    "cf": "adopt 채택하다 ↔ adapt 적응하다"
+    "tip": "헷갈림: adapt 적응하다"
   },
   "d28-c19": {
     "en": "Employees must read the **revised policy**.",
@@ -109,18 +112,20 @@
   "d28-c21": {
     "en": "The **switch** to digital billing saves paper.",
     "ko": "디지털 청구서로의 **전환**은 종이를 절약한다.",
-    "tw": "아이폰에서 갤럭시로 **switch** 했는데 카톡 대화 다 날림 ㅠㅠ 현타"
+    "tw": "아이폰에서 갤럭시로 **switch** 했는데 카톡 대화 다 날림 ㅠㅠ 현타",
+    "tip": "짝꿍: switch to ~로 바꾸다"
   },
   "d28-c22": {
     "en": "The upgrade is an **enhancement** to the old model.",
     "ko": "그 업그레이드는 구형 모델의 **개선**이다.",
-    "tw": "새 폰 카메라 **enhancement** 대박임 내 얼굴만 그대로 아쉬움ㅋㅋ"
+    "tw": "새 폰 카메라 **enhancement** 대박임 내 얼굴만 그대로 아쉬움ㅋㅋ",
+    "tip": "품사: enhance 향상시키다"
   },
   "d28-c23": {
     "en": "Please **familiarize** yourself with the safety rules.",
     "ko": "안전 수칙을 **숙지하시기** 바랍니다.",
     "tw": "신입이라 사내 시스템 **familiarize** 중인데 비밀번호부터 틀림 ㅠㅠ",
-    "cf": "familiarize 익숙하게 하다 ↔ familiar 익숙한"
+    "tip": "짝꿍: familiarize oneself with ~에 익숙해지다"
   },
   "d28-c24": {
     "en": "The company's **dress code** bans sandals.",
@@ -146,12 +151,13 @@
     "en": "The new method **proved** more efficient.",
     "ko": "새로운 방법이 더 효율적**임이 드러났다**.",
     "tw": "열심히 만든 계획이 **prove** 하는건 결국 내일 아침 지각임ㅋㅋ",
-    "cf": "prove 판명되다 ↔ proof 증거"
+    "tip": "짝꿍: prove to be ~로 판명되다"
   },
   "d28-c29": {
     "en": "The hotel is closed for **refurbishment**.",
     "ko": "그 호텔은 **재단장**으로 문을 닫았다.",
-    "tw": "**refurbishment** 끝난 편의점 새 단장하고 나니까 같은 컵라면도 더 맛있음"
+    "tw": "**refurbishment** 끝난 편의점 새 단장하고 나니까 같은 컵라면도 더 맛있음",
+    "tip": "품사: refurbish 개조하다"
   },
   "d28-c30": {
     "en": "We will run a **pilot test** next week.",
@@ -171,17 +177,20 @@
   "d28-c33": {
     "en": "Please check the **contents** of the package.",
     "ko": "소포의 **내용물**을 확인해 주세요.",
-    "tw": "택배 **content** 확인하는데 시키지도 않은 사은품이 가득 신남ㅋㅋ"
+    "tw": "택배 **content** 확인하는데 시키지도 않은 사은품이 가득 신남ㅋㅋ",
+    "tip": "짝꿍: be content with ~에 만족하다"
   },
   "d28-c34": {
     "en": "The board reached a **unanimous** decision.",
     "ko": "이사회는 **만장일치**로 결정했다.",
-    "tw": "점심 메뉴 **unanimous** 로 치킨 결정 이런 일 1년에 한번 있음 진짜 기적임"
+    "tw": "점심 메뉴 **unanimous** 로 치킨 결정 이런 일 1년에 한번 있음 진짜 기적임",
+    "tip": "품사: unanimously 만장일치로"
   },
   "d28-c35": {
     "en": "The city **council** voted to build a new park.",
     "ko": "시 **의회**는 새 공원 건설을 의결했다.",
-    "tw": "아파트 입주민 **council** 회의 갔다가 층간소음 얘기만 두시간 들음 ㅋㅋ"
+    "tw": "아파트 입주민 **council** 회의 갔다가 층간소음 얘기만 두시간 들음 ㅋㅋ",
+    "tip": "헷갈림: counsel 조언하다"
   },
   "d28-c36": {
     "en": "The **municipal** office will close early on Friday.",
@@ -191,13 +200,14 @@
   "d28-c37": {
     "en": "Many residents **voiced** concerns about the noise.",
     "ko": "많은 주민이 소음에 대한 우려를 **표했다**.",
-    "tw": "회의에서 불만 **voice** 하고 싶은데 눈치보다 입 못열고 끝남ㅠㅠ"
+    "tw": "회의에서 불만 **voice** 하고 싶은데 눈치보다 입 못열고 끝남ㅠㅠ",
+    "tip": "짝꿍: voice concerns 우려를 표하다"
   },
   "d28-c38": {
     "en": "She is a long-time **advocate** for clean energy.",
     "ko": "그녀는 청정 에너지의 오랜 **지지자**이다.",
     "tw": "난 주 4일제 **advocate** 임 알티 부탁 퇴근이 인권이다",
-    "cf": "advocate 지지자 ↔ avocado 아보카도(ㅋ)"
+    "tip": "짝꿍: advocate for ~을 옹호하다"
   },
   "d28-c39": {
     "en": "The old **structure** will be torn down.",
@@ -207,12 +217,14 @@
   "d28-c40": {
     "en": "A new shopping **complex** opens next month.",
     "ko": "새 쇼핑 **단지**가 다음 달 문을 연다.",
-    "tw": "아파트 **complex** 안에 카페 생김 이사 오길 잘했다 진심"
+    "tw": "아파트 **complex** 안에 카페 생김 이사 오길 잘했다 진심",
+    "tip": "짝꿍: apartment complex 아파트 단지"
   },
   "d28-c41": {
     "en": "The **restoration** of the bridge took two years.",
     "ko": "다리의 **복구**에 2년이 걸렸다.",
-    "tw": "옛날 사진 **restoration** 맡겼는데 우리 할머니 젊은 얼굴 돌아옴 눈물난다ㅠㅠ"
+    "tw": "옛날 사진 **restoration** 맡겼는데 우리 할머니 젊은 얼굴 돌아옴 눈물난다ㅠㅠ",
+    "tip": "품사: restore 복원하다"
   },
   "d28-c42": {
     "en": "The city plans to invest in **infrastructure**.",
@@ -227,18 +239,20 @@
   "d28-c44": {
     "en": "Downtown streets are **congested** at rush hour.",
     "ko": "시내 도로는 출퇴근 시간에 **혼잡하다**.",
-    "tw": "오늘 지하철 **congested** 해서 발이 땅에 안닿고 이동함 ㄹㅇ 공중부양"
+    "tw": "오늘 지하철 **congested** 해서 발이 땅에 안닿고 이동함 ㄹㅇ 공중부양",
+    "tip": "품사: congestion 혼잡"
   },
   "d28-c45": {
     "en": "Police will **divert** traffic away from the bridge.",
     "ko": "경찰은 교통을 다리에서 **우회시킬** 것이다.",
     "tw": "공사로 **divert** 된 버스 탔다가 완전 다른 동네 도착함ㅋㅋㅋ 여긴 어디",
-    "cf": "divert 우회시키다 ↔ diverse 다양한"
+    "tip": "짝꿍: divert traffic 교통을 우회시키다"
   },
   "d28-c46": {
     "en": "A **feasibility** study was done before the project.",
     "ko": "프로젝트 전에 **실행 가능성** 조사가 이루어졌다.",
-    "tw": "부업 **feasibility** 따져보니 시급이 커피값도 안됨 접자 ㅠㅠ"
+    "tw": "부업 **feasibility** 따져보니 시급이 커피값도 안됨 접자 ㅠㅠ",
+    "tip": "짝꿍: feasibility study 타당성 조사"
   },
   "d28-c47": {
     "en": "The new website is **up and running**.",
@@ -263,7 +277,8 @@
   "d28-c51": {
     "en": "The road will be ready **in time for** the festival.",
     "ko": "도로는 축제 **시기에 맞춰** 준비될 것이다.",
-    "tw": "크리스마스 **in time for** 케이크 예약함 이거 안하면 큰일남"
+    "tw": "크리스마스 **in time for** 케이크 예약함 이거 안하면 큰일남",
+    "tip": "헷갈림: on time 정각에 ↔ in time 늦지 않게"
   },
   "d28-c52": {
     "en": "The city is full of **festivities** this week.",
@@ -274,7 +289,7 @@
     "en": "The **founder** of the firm retired last year.",
     "ko": "그 회사의 **창립자**는 작년에 은퇴했다.",
     "tw": "이 가게 **founder** 인터뷰 봤는데 월세 걱정이 똑같더라 동질감 느낌ㅋㅋ",
-    "cf": "founder 창립자 ↔ flounder 허우적대다"
+    "tip": "품사: found 설립하다"
   },
   "d28-c54": {
     "en": "The **operator** of the hotel is based in Seoul.",
@@ -284,8 +299,7 @@
   "d28-c55": {
     "en": "The **distributor** delivers goods to 200 stores.",
     "ko": "**유통업체**는 200개 매장에 물품을 배송한다.",
-    "tw": "**distributor** 직거래하면 싸다던데 박스로 사야돼서 결국 친구랑 나눔함",
-    "cf": "distributor 유통업자 ↔ contributor 기부자"
+    "tw": "**distributor** 직거래하면 싸다던데 박스로 사야돼서 결국 친구랑 나눔함"
   },
   "d28-c56": {
     "en": "The **provider** supplies fresh fruit to cafes.",
@@ -295,25 +309,23 @@
   "d28-c57": {
     "en": "The firm raised **capital** through a stock sale.",
     "ko": "회사는 주식 매각으로 **자본금**을 조달했다.",
-    "tw": "사업 **capital** 모으려고 자린고비 모드 중임 오늘 점심은 삼각김밥",
-    "cf": "capital 자본 ↔ capitol 국회의사당"
+    "tw": "사업 **capital** 모으려고 자린고비 모드 중임 오늘 점심은 삼각김밥"
   },
   "d28-c58": {
     "en": "Chambers of **commerce** support local firms.",
     "ko": "**상공**회의소는 지역 기업을 지원한다.",
-    "tw": "**commerce** 쪽으로 취업하고 싶은데 스펙이 안맞음 이왜진 ㅠㅠ"
+    "tw": "**commerce** 쪽으로 취업하고 싶은데 스펙이 안맞음 이왜진 ㅠㅠ",
+    "tip": "품사: commercial 상업의"
   },
   "d28-c59": {
     "en": "Chip **exports** grew sharply last quarter.",
     "ko": "반도체 **수출**이 지난 분기에 급증했다.",
-    "tw": "우리나라 **export** 대박이라던데 내 월급은 왜 안 늘어나냐 ㅋㅋ",
-    "cf": "export 수출 ↔ import 수입"
+    "tw": "우리나라 **export** 대박이라던데 내 월급은 왜 안 늘어나냐 ㅋㅋ"
   },
   "d28-c60": {
     "en": "A large **portion** of the profit goes to R&D.",
     "ko": "이익의 큰 **부분**이 연구개발에 쓰인다.",
-    "tw": "케이크 **portion** 하나가 너무 작은데 가격은 크다 눈물 ㅠㅠ",
-    "cf": "portion 부분 ↔ proportion 비율"
+    "tw": "케이크 **portion** 하나가 너무 작은데 가격은 크다 눈물 ㅠㅠ"
   },
   "d28-c61": {
     "en": "The shop is expanding its **customer base**.",
@@ -323,12 +335,14 @@
   "d28-c62": {
     "en": "The firm adopted a **strategic** plan for growth.",
     "ko": "회사는 성장을 위한 **전략적** 계획을 채택했다.",
-    "tw": "오늘 점심은 **strategic** 하게 줄 짧은 곳 골랏음 개꿀팁 인정?"
+    "tw": "오늘 점심은 **strategic** 하게 줄 짧은 곳 골랏음 개꿀팁 인정?",
+    "tip": "품사: strategy 전략"
   },
   "d28-c63": {
     "en": "The two firms launched a **joint** venture.",
     "ko": "두 회사는 **공동** 사업을 시작했다.",
-    "tw": "**joint** 프로젝트라 해서 반반 하는줄 알았는데 나 혼자 다하는중ㅋㅋ"
+    "tw": "**joint** 프로젝트라 해서 반반 하는줄 알았는데 나 혼자 다하는중ㅋㅋ",
+    "tip": "짝꿍: joint venture 합작 투자"
   },
   "d28-c64": {
     "en": "The new model improved the **profit margin**.",
@@ -338,7 +352,8 @@
   "d28-c65": {
     "en": "The company hopes to **reap** the benefits soon.",
     "ko": "회사는 곧 혜택을 **거두기를** 희망한다.",
-    "tw": "꾸준히 한 덕질이 **reap** 되는 순간 콘서트 앞자리 당첨ㅠㅠ 나 울어"
+    "tw": "꾸준히 한 덕질이 **reap** 되는 순간 콘서트 앞자리 당첨ㅠㅠ 나 울어",
+    "tip": "짝꿍: reap the benefits 혜택을 누리다"
   },
   "d28-c66": {
     "en": "The firm wants to **strengthen** its brand.",
@@ -363,13 +378,13 @@
   "d28-c70": {
     "en": "The chairman will **step down** in December.",
     "ko": "회장은 12월에 **퇴임할** 것이다.",
-    "tw": "사장님이 다음달에 **step down** 한대 우리 가게 어떡하지 불안함 ㅠㅠ"
+    "tw": "사장님이 다음달에 **step down** 한대 우리 가게 어떡하지 불안함 ㅠㅠ",
+    "tip": "짝꿍: step down as ~직에서 물러나다"
   },
   "d28-c71": {
     "en": "A film **critic** praised the new movie.",
     "ko": "영화 **평론가**가 신작을 극찬했다.",
-    "tw": "영화 **critic** 평점이랑 내 평점 왜이렇게 다름? 나만 재밌게 봤음?",
-    "cf": "critic 비평가 ↔ critique 비평"
+    "tw": "영화 **critic** 평점이랑 내 평점 왜이렇게 다름? 나만 재밌게 봤음?"
   },
   "d28-c72": {
     "en": "Speed is a key **characteristic** of this model.",
@@ -384,17 +399,20 @@
   "d28-c74": {
     "en": "The **acclaimed** director released a new film.",
     "ko": "**호평 받는** 감독이 신작을 공개했다.",
-    "tw": "**acclaimed** 영화라 보러갔는데 졸아서 중간부터 모름 평점은 9점대던데?"
+    "tw": "**acclaimed** 영화라 보러갔는데 졸아서 중간부터 모름 평점은 9점대던데?",
+    "tip": "짝꿍: critically acclaimed 비평가들의 호평을 받은"
   },
   "d28-c75": {
     "en": "The theater **dates** back to 1920.",
     "ko": "그 극장은 1920년으로 **거슬러 올라간다**.",
-    "tw": "이 가게 20년 전부터 **date** 한 맛집이라 줄이 끝도 없음 ㅠㅠ"
+    "tw": "이 가게 20년 전부터 **date** 한 맛집이라 줄이 끝도 없음 ㅠㅠ",
+    "tip": "짝꿍: date back to ~로 거슬러 올라가다"
   },
   "d28-c76": {
     "en": "Staff **rotate** shifts every week.",
     "ko": "직원들은 매주 근무조를 **교대한다**.",
-    "tw": "우리 팀 청소 당번 **rotate** 하는데 내 차례만 유독 자주 오는듯?? 이왜진"
+    "tw": "우리 팀 청소 당번 **rotate** 하는데 내 차례만 유독 자주 오는듯?? 이왜진",
+    "tip": "품사: rotation 교대"
   },
   "d28-c77": {
     "en": "The **award-winning** chef opened a new cafe.",
@@ -404,14 +422,12 @@
   "d28-c78": {
     "en": "He is well known in the local music **scene**.",
     "ko": "그는 지역 음악 **계**에서 잘 알려져 있다.",
-    "tw": "요즘 아이돌 **scene** 은 진짜 빨리 바뀜 덕질도 체력전임 ㅠㅠ",
-    "cf": "scene 분야 ↔ seen 본 (see의 p.p.)"
+    "tw": "요즘 아이돌 **scene** 은 진짜 빨리 바뀜 덕질도 체력전임 ㅠㅠ"
   },
   "d28-c79": {
     "en": "Critics **praised** the performance highly.",
     "ko": "평론가들은 공연을 높이 **칭찬했다**.",
-    "tw": "엄마가 처음으로 **praise** 해줌 나 오늘 잘 살앗나봄 울컥했음",
-    "cf": "praise 칭찬하다 ↔ prize 상"
+    "tw": "엄마가 처음으로 **praise** 해줌 나 오늘 잘 살앗나봄 울컥했음"
   },
   "d28-c80": {
     "en": "The festival features **emerging** artists.",
@@ -422,7 +438,7 @@
     "en": "The novel was **adapted** into a movie.",
     "ko": "그 소설은 영화로 **각색되었다**.",
     "tw": "웹툰 **adapt** 한 드라마 보는데 원작이 더 낫다 주인공 왜 저럼 ㅋㅋ",
-    "cf": "adapt 각색하다 ↔ adopt 채택하다"
+    "tip": "헷갈림: adopt 채택하다"
   },
   "d28-c82": {
     "en": "The **playwright** wrote several award-winning plays.",
@@ -443,7 +459,7 @@
     "en": "The book is **entitled** \"A Year in Seoul.\"",
     "ko": "그 책은 '서울에서의 1년'이라는 **제목이 붙었다**.",
     "tw": "내 보고서 **entitle** 하는데 한시간 걸림 제목이 본문보다 어려움 ㅠㅠ",
-    "cf": "entitle 제목을 붙이다 ↔ title 제목"
+    "tip": "짝꿍: be entitled to ~할 자격이 있다"
   },
   "d28-c86": {
     "en": "She teaches modern **literature** at a university.",
@@ -468,8 +484,7 @@
   "d28-e02": {
     "en": "The city will **tear down** the old stadium.",
     "ko": "시는 낡은 경기장을 **철거할** 것이다.",
-    "tw": "동네 낡은 건물 **tear down** 한다는데 거기 붕어빵 가게는 어디로 가나요 ㅠㅠ",
-    "cf": "tear down 철거하다 ↔ tear apart 갈기갈기 찢다"
+    "tw": "동네 낡은 건물 **tear down** 한다는데 거기 붕어빵 가게는 어디로 가나요 ㅠㅠ"
   },
   "d28-e03": {
     "en": "All staff must follow **company policy**.",
@@ -504,7 +519,8 @@
   "d28-e09": {
     "en": "The project began to **fall behind** schedule.",
     "ko": "프로젝트가 일정에 **뒤처지기** 시작했다.",
-    "tw": "드라마 **fall behind** 해서 스포 피하느라 SNS 못켜는중ㅠㅠ 트친들 스포금지"
+    "tw": "드라마 **fall behind** 해서 스포 피하느라 SNS 못켜는중ㅠㅠ 트친들 스포금지",
+    "tip": "짝꿍: fall behind schedule 일정이 늦어지다"
   },
   "d28-e10": {
     "en": "The new law will **take effect** in March.",
@@ -649,8 +665,7 @@
   "d28-e38": {
     "en": "The sale **coincides with** the holiday weekend.",
     "ko": "세일은 연휴 주말**과 일치한다**.",
-    "tw": "내 월급날이랑 카드값 **coincide with** 해서 월급이 통장 스쳐감 ㅋㅋㅋ",
-    "cf": "coincide 일치하다 ↔ coincidence 우연"
+    "tw": "내 월급날이랑 카드값 **coincide with** 해서 월급이 통장 스쳐감 ㅋㅋㅋ"
   },
   "d28-e39": {
     "en": "The machine is **fully functional** again.",
@@ -696,13 +711,12 @@
     "en": "The drug has an **adverse effect** on sleep.",
     "ko": "그 약은 수면에 **부작용**이 있다.",
     "tw": "새 다이어트약 **adverse effect** 로 계속 졸림 낮에도 눈이 안떠짐 ㅋㅋ",
-    "cf": "adverse 해로운 ↔ averse 싫어하는"
+    "tip": "헷갈림: averse 싫어하는"
   },
   "d28-e48": {
     "en": "Interest will **accrue** monthly.",
     "ko": "이자는 매월 **쌓인다**.",
-    "tw": "적금 **accrue** 되는 이자 확인하면서 뿌듯해 하는중 하루 12원 ㅋㅋ 소소함",
-    "cf": "accrue 쌓이다 ↔ accuse 고발하다"
+    "tw": "적금 **accrue** 되는 이자 확인하면서 뿌듯해 하는중 하루 12원 ㅋㅋ 소소함"
   },
   "d28-e49": {
     "en": "She **pioneered** a new teaching method.",

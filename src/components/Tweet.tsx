@@ -18,6 +18,13 @@ type Props = {
   context?: string // 위쪽 회색 한 줄 (예: "Day 1에서")
 }
 
+/** 한 줄 팁 (데이터: '헷갈림: …' / '짝꿍: …' / '품사: …'). 종류마다 이모지 + 이름을 붙인다 */
+function tipText(tip: string) {
+  const body = tip.slice(tip.indexOf(':') + 1).trim()
+  const label = tip.startsWith('헷갈림') ? '⚠️ 헷갈림 주의' : tip.startsWith('짝꿍') ? '🔗 짝꿍 표현' : '🔁 품사 변신'
+  return `${label} · ${body}`
+}
+
 /** 단어 하나 = X 게시물 하나. 본문(트친 트윗) + 토익기출봇 인용 + 번역 */
 export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLike, onMark, rate, context }: Props) {
   const p = personaFor(word.id, post?.p)
@@ -76,7 +83,7 @@ export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLi
                     <Bold text={example.ko} />
                   </div>
                 )}
-                {post?.cf && <div className="cf">⚠️ 헷갈림 주의 · {post.cf}</div>}
+                {post?.tip && <div className="cf">{tipText(post.tip)}</div>}
               </div>
             ) : (
               <span className="trlink">번역 보기</span>

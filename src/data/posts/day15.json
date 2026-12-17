@@ -3,469 +3,413 @@
     "en": "Each **applicant** must submit a résumé and a cover letter.",
     "ko": "각 **지원자**는 이력서와 자기소개서를 제출해야 한다.",
     "tw": "면접 대기실에 **applicant** 가 50명.. 내 자신감은 문 앞에서 증발함",
-    "cf": "applicant 지원자 ↔ appliance 가전제품"
+    "tip": "헷갈림: applicant 지원자 ↔ application 지원서"
   },
   "d15-c02": {
     "en": "This job offers a great **opportunity** for growth.",
     "ko": "이 직무는 성장할 수 있는 좋은 **기회**를 제공한다.",
-    "tw": "이직 **opportunity** 왔는데 연봉이 똑같아서 고민중 ㅠㅠ",
-    "cf": "opportunity 기회 ↔ opportunism 기회주의"
+    "tw": "이직 **opportunity** 왔는데 연봉이 똑같아서 고민중 ㅠㅠ"
   },
   "d15-c03": {
     "en": "The **shipment** will arrive at the port on Monday.",
     "ko": "**선적물**은 월요일에 항구에 도착할 것이다.",
-    "tw": "택배 **shipment** 가 3일째 터미널에 있음 어디 계세요 내 물건?",
-    "cf": "shipment 배송 ↔ shipping 배송업"
+    "tw": "택배 **shipment** 가 3일째 터미널에 있음 어디 계세요 내 물건?"
   },
   "d15-c04": {
     "en": "Follow the safety **procedure** when using the machine.",
     "ko": "기계를 사용할 때는 안전 **절차**를 따르세요.",
-    "tw": "환불 **procedure** 가 왜이렇게 복잡함? 서류 3개에 전화 2번 ㅠㅠ",
-    "cf": "procedure 절차 ↔ proceeding 진행"
+    "tw": "환불 **procedure** 가 왜이렇게 복잡함? 서류 3개에 전화 2번 ㅠㅠ"
   },
   "d15-c05": {
     "en": "The used car is in excellent **condition**.",
     "ko": "그 중고차는 **상태**가 아주 좋다.",
     "tw": "중고 노트북 **condition** 이 \"상\" 이라더니 키보드가 반 없음ㅋㅋ",
-    "cf": "condition 상태 ↔ conditioner 조절기"
+    "tip": "짝꿍: in good condition 상태가 좋은"
   },
   "d15-c06": {
     "en": "Her **performance** this quarter was outstanding.",
     "ko": "이번 분기 그녀의 **성과**는 뛰어났다.",
     "tw": "이번 분기 **performance** 가 최악임 팀장님 눈 못마주침 ㅠㅠ",
-    "cf": "performance 성과 ↔ performer 연주자"
+    "tip": "짝꿍: performance review 인사 고과"
   },
   "d15-c07": {
     "en": "The building is one of the firm's biggest **assets**.",
     "ko": "그 건물은 회사의 가장 큰 **자산** 중 하나다.",
-    "tw": "내 **asset** 은 편의점 포인트 300원뿐임 부자되고싶다",
-    "cf": "asset 자산 ↔ assess 평가하다"
+    "tw": "내 **asset** 은 편의점 포인트 300원뿐임 부자되고싶다"
   },
   "d15-c08": {
     "en": "The restaurant earned a high **rating** from critics.",
     "ko": "그 식당은 평론가들에게 높은 **평가**를 받았다.",
-    "tw": "맛집 앱 **rating** 4.9 믿고 갔다가 웨이팅 2시간 ㅠㅠ 맛은 평범",
-    "cf": "rating 평가 ↔ ratio 비율"
+    "tw": "맛집 앱 **rating** 4.9 믿고 갔다가 웨이팅 2시간 ㅠㅠ 맛은 평범"
   },
   "d15-c09": {
     "en": "The factory bought new **equipment** last year.",
     "ko": "공장은 작년에 새 **장비**를 구입했다.",
-    "tw": "헬스장 **equipment** 가 다 사용중.. 러닝머신 대기 줄이 더 길음",
-    "cf": "equipment 장비 ↔ equip 갖추다"
+    "tw": "헬스장 **equipment** 가 다 사용중.. 러닝머신 대기 줄이 더 길음"
   },
   "d15-c10": {
     "en": "Budget **restraint** is necessary this year.",
     "ko": "올해는 예산 **억제**가 필요하다.",
-    "tw": "월급 받고 지름신을 **restraint** 할 방법 아는 트친 있음?",
-    "cf": "restraint 억제 ↔ restrain 억누르다"
+    "tw": "월급 받고 지름신을 **restraint** 할 방법 아는 트친 있음?"
   },
   "d15-c11": {
     "en": "The two firms are in a **dispute** over the contract.",
     "ko": "두 회사는 계약을 둘러싸고 **분쟁** 중이다.",
-    "tw": "단톡방에서 짜장 vs 짬뽕 **dispute** 터짐 분위기 싸해짐ㅋㅋ",
-    "cf": "dispute 분쟁 ↔ dispatch 발송하다"
+    "tw": "단톡방에서 짜장 vs 짬뽕 **dispute** 터짐 분위기 싸해짐ㅋㅋ"
   },
   "d15-c12": {
     "en": "Her monthly **income** is higher than average.",
     "ko": "그녀의 월 **소득**은 평균보다 높다.",
-    "tw": "알바 **income** 이 월세에 다 들어감 남는건 라면뿐 ㅠㅠ",
-    "cf": "income 소득 ↔ outcome 결과"
+    "tw": "알바 **income** 이 월세에 다 들어감 남는건 라면뿐 ㅠㅠ"
   },
   "d15-c13": {
     "en": "Workers received **compensation** for the injuries.",
     "ko": "근로자들은 부상에 대해 **보상금**을 받았다.",
-    "tw": "비행기 연착 **compensation** 으로 5천원 쿠폰 받음 이게 최선??",
-    "cf": "compensation 보상 ↔ competition 경쟁"
+    "tw": "비행기 연착 **compensation** 으로 5천원 쿠폰 받음 이게 최선??"
   },
   "d15-c14": {
     "en": "There is no **evidence** that the product is unsafe.",
     "ko": "그 제품이 안전하지 않다는 **증거**는 없다.",
-    "tw": "CCTV에 찍혀서 **evidence** 가 확실한데 아니라고 우기는 중ㅋㅋ",
-    "cf": "evidence 증거 ↔ evident 명백한"
+    "tw": "CCTV에 찍혀서 **evidence** 가 확실한데 아니라고 우기는 중ㅋㅋ"
   },
   "d15-c15": {
     "en": "It is your **duty** to report any accidents.",
     "ko": "사고를 보고하는 것은 당신의 **의무**다.",
     "tw": "주말 근무가 내 **duty** 라니 계약서에 이런 말 없었잖아요 ㅠㅠ",
-    "cf": "duty 의무 ↔ dairy 유제품"
+    "tip": "짝꿍: on duty 근무 중인"
   },
   "d15-c16": {
     "en": "The **renewal** of the lease is due in March.",
     "ko": "임대 **갱신**은 3월이 기한이다.",
-    "tw": "계약 **renewal** 문자 왔는데 연봉 동결이래 눈물남",
-    "cf": "renewal 갱신 ↔ removal 제거"
+    "tw": "계약 **renewal** 문자 왔는데 연봉 동결이래 눈물남"
   },
   "d15-c17": {
     "en": "The firm reported a **gain** of five percent.",
     "ko": "회사는 5퍼센트의 **수익**을 보고했다.",
-    "tw": "헬스 3개월 했더니 **gain** 은 체중뿐 근육 어디갔냐",
-    "cf": "gain 수익 ↔ gaze 응시하다"
+    "tw": "헬스 3개월 했더니 **gain** 은 체중뿐 근육 어디갔냐"
   },
   "d15-c18": {
     "en": "**Participation** in the training is mandatory.",
     "ko": "교육 **참가**는 의무다.",
     "tw": "회식 **participation** 은 자율이라더니 안가면 눈치 줌 이왜진",
-    "cf": "participation 참가 ↔ participant 참가자"
+    "tip": "짝꿍: participation in ~에의 참여"
   },
   "d15-c19": {
     "en": "New staff work under close **supervision**.",
     "ko": "신입 직원은 면밀한 **감독** 아래 일한다.",
     "tw": "신입이라 **supervision** 받으며 일하는데 어깨너머로 계속 보심ㅋㅋ",
-    "cf": "supervision 감독 ↔ supervisor 감독관"
+    "tip": "짝꿍: under the supervision of ~의 감독하에"
   },
   "d15-c20": {
     "en": "You can get a full **refund** within seven days.",
     "ko": "7일 이내에 전액 **환불**을 받을 수 있다.",
     "tw": "옷 샀는데 안맞아서 **refund** 신청햇다 택배비 내가 낸대 ㅠㅠ",
-    "cf": "refund 환불 ↔ refill 다시 채우다"
+    "tip": "짝꿍: full refund 전액 환불"
   },
   "d15-c21": {
     "en": "Our **views** differ on the new policy.",
     "ko": "새 정책에 대한 우리의 **견해**는 다르다.",
-    "tw": "창문 **view** 가 한강뷰라 월세 비싼데 맨날 커튼 쳐놓음 ㅋㅋ",
-    "cf": "view 견해 ↔ review 검토"
+    "tw": "창문 **view** 가 한강뷰라 월세 비싼데 맨날 커튼 쳐놓음 ㅋㅋ"
   },
   "d15-c22": {
     "en": "You need written **consent** to use the photo.",
     "ko": "그 사진을 사용하려면 서면 **동의**가 필요하다.",
     "tw": "공연 사진 올려도 되냐고 **consent** 구하는 중 안 올리면 몰라도 됨",
-    "cf": "consent 동의 ↔ consensus 합의"
+    "tip": "짝꿍: consent to ~에 동의하다"
   },
   "d15-c23": {
     "en": "The hotel's **location** is perfect for tourists.",
     "ko": "그 호텔의 **위치**는 관광객에게 완벽하다.",
-    "tw": "신상 맛집 **location** 이 골목 끝 지하 2층.. 찾다가 배고파 쓰러짐",
-    "cf": "location 위치 ↔ allocation 할당"
+    "tw": "신상 맛집 **location** 이 골목 끝 지하 2층.. 찾다가 배고파 쓰러짐"
   },
   "d15-c24": {
     "en": "She has great **expertise** in financial planning.",
     "ko": "그녀는 재무 설계에 뛰어난 **전문 지식**이 있다.",
     "tw": "엑셀 **expertise** 가 전혀 없는데 팀에서 엑셀 담당으로 임명됨 ㅠㅠ",
-    "cf": "expertise 전문성 ↔ expert 전문가"
+    "tip": "짝꿍: expertise in ~에 대한 전문 지식"
   },
   "d15-c25": {
     "en": "The **majority** of staff voted for the plan.",
     "ko": "직원 **대다수**가 그 계획에 찬성했다.",
     "tw": "투표했더니 **majority** 가 치킨이래 근데 나 다이어트중... 먹음",
-    "cf": "majority 대다수 ↔ minority 소수"
+    "tip": "짝꿍: the majority of ~의 대부분"
   },
   "d15-c26": {
     "en": "The inspector found a serious **flaw** in the design.",
     "ko": "검사관은 설계에서 심각한 **결함**을 발견했다.",
-    "tw": "새로 산 폰에 **flaw** 발견함 화면에 선이 있음 ㅠㅠ 교환 신청",
-    "cf": "flaw 결함 ↔ floor 바닥"
+    "tw": "새로 산 폰에 **flaw** 발견함 화면에 선이 있음 ㅠㅠ 교환 신청"
   },
   "d15-c27": {
     "en": "Please attach a letter of **recommendation**.",
     "ko": "**추천서**를 첨부해 주세요.",
     "tw": "교수님이 **recommendation** 써주신다는데 내 성적 아시나요 ㅠㅠ",
-    "cf": "recommendation 추천 ↔ recommend 추천하다"
+    "tip": "짝꿍: letter of recommendation 추천서"
   },
   "d15-c28": {
     "en": "We received an **inquiry** about our new product.",
     "ko": "우리는 신제품에 대한 **문의**를 받았다.",
     "tw": "고객센터에 **inquiry** 남겼는데 답변이 3일째 없음 지금 읽씹 중?",
-    "cf": "inquiry 문의 ↔ injury 부상"
+    "tip": "짝꿍: inquiry about ~에 대한 문의"
   },
   "d15-c29": {
     "en": "Customer **satisfaction** is our top priority.",
     "ko": "고객 **만족**이 우리의 최우선 과제다.",
     "tw": "오늘 점심 **satisfaction** 100점 제육볶음 대박임 월급날 보상 ㅋㅋ",
-    "cf": "satisfaction 만족 ↔ satisfactory 만족스러운"
+    "tip": "짝꿍: customer satisfaction 고객 만족"
   },
   "d15-c30": {
     "en": "Air **pollution** has become a serious problem.",
     "ko": "대기 **오염**은 심각한 문제가 되었다.",
-    "tw": "미세먼지 **pollution** 때문에 오늘 마스크 2겹 껴도 목 칼칼 ㅠㅠ",
-    "cf": "pollution 오염 ↔ solution 해결책"
+    "tw": "미세먼지 **pollution** 때문에 오늘 마스크 2겹 껴도 목 칼칼 ㅠㅠ"
   },
   "d15-c31": {
     "en": "An **inspection** will be held next Monday.",
     "ko": "다음 월요일에 **점검**이 있을 것이다.",
     "tw": "소방 **inspection** 오는 날 책상 위 과자 싹 치우는 중 ㅋㅋ",
-    "cf": "inspection 점검 ↔ introspection 내성"
+    "tip": "짝꿍: safety inspection 안전 점검"
   },
   "d15-c32": {
     "en": "The **aim** of the campaign is to raise awareness.",
     "ko": "캠페인의 **목표**는 인지도를 높이는 것이다.",
-    "tw": "올해 **aim** 은 월급 루팡 탈출 (이미 포기)",
-    "cf": "aim 목표 ↔ claim 주장"
+    "tw": "올해 **aim** 은 월급 루팡 탈출 (이미 포기)"
   },
   "d15-c33": {
     "en": "Time **constraints** forced us to cut the agenda.",
     "ko": "시간 **제약** 때문에 안건을 줄여야 했다.",
-    "tw": "예산 **constraint** 때문에 회식 장소가 분식집으로 결정됨 ㅠㅠ",
-    "cf": "constraint 제약 ↔ constrain 강요하다"
+    "tw": "예산 **constraint** 때문에 회식 장소가 분식집으로 결정됨 ㅠㅠ"
   },
   "d15-c34": {
     "en": "Please bring all training **materials** to the meeting.",
     "ko": "모든 교육 **자료**를 회의에 가져오세요.",
-    "tw": "발표 **material** 모으다 하루가 끝났다 이제 시작인데 ㅠㅠ",
-    "cf": "material 자료 ↔ matter 문제"
+    "tw": "발표 **material** 모으다 하루가 끝났다 이제 시작인데 ㅠㅠ"
   },
   "d15-c35": {
     "en": "The group works on wildlife **conservation**.",
     "ko": "그 단체는 야생 동물 **보호** 활동을 한다.",
-    "tw": "해안 **conservation** 봉사활동 갔다가 쓰레기만 한 트럭 주움",
-    "cf": "conservation 보호 ↔ conversation 대화"
+    "tw": "해안 **conservation** 봉사활동 갔다가 쓰레기만 한 트럭 주움"
   },
   "d15-c36": {
     "en": "The company's **headquarters** is in Seoul.",
     "ko": "회사의 **본사**는 서울에 있다.",
-    "tw": "우리 회사 **headquarters** 가 서울인데 나는 대구 지사임 ㅋㅋ",
-    "cf": "headquarters 본사 ↔ quarters 숙소"
+    "tw": "우리 회사 **headquarters** 가 서울인데 나는 대구 지사임 ㅋㅋ"
   },
   "d15-c37": {
     "en": "A **vendor** sells fresh fruit at the market.",
     "ko": "**판매자**가 시장에서 신선한 과일을 판다.",
-    "tw": "시장 **vendor** 할머니 덤으로 귤 한봉지 주심 감동 ㅠㅠ",
-    "cf": "vendor 판매자 ↔ vendetta 앙갚음"
+    "tw": "시장 **vendor** 할머니 덤으로 귤 한봉지 주심 감동 ㅠㅠ"
   },
   "d15-c38": {
     "en": "The **analysis** shows a decline in sales.",
     "ko": "**분석** 결과 매출이 감소했다.",
-    "tw": "자료 **analysis** 하다 눈 빠질듯 결론은 \"상관없음\" 이었음ㅋㅋ",
-    "cf": "analysis 분석 ↔ analyst 분석가"
+    "tw": "자료 **analysis** 하다 눈 빠질듯 결론은 \"상관없음\" 이었음ㅋㅋ"
   },
   "d15-c39": {
     "en": "The tailor made an **alteration** to the suit.",
     "ko": "재단사는 정장을 **수선했다**.",
-    "tw": "청바지 **alteration** 맡겼는데 아저씨가 너무 줄여서 안들어감 ㅠㅠ",
-    "cf": "alteration 변경 ↔ alternation 교대"
+    "tw": "청바지 **alteration** 맡겼는데 아저씨가 너무 줄여서 안들어감 ㅠㅠ"
   },
   "d15-c40": {
     "en": "Business **attire** is required at the conference.",
     "ko": "컨퍼런스에서는 비즈니스 **복장**이 요구된다.",
     "tw": "면접 **attire** 로 정장 입었는데 다들 후드티 입음 이왜진",
-    "cf": "attire 복장 ↔ attain 달성하다"
+    "tip": "짝꿍: business attire 비즈니스 정장"
   },
   "d15-c41": {
     "en": "Every **transaction** is recorded in the system.",
     "ko": "모든 **거래**는 시스템에 기록된다.",
-    "tw": "카드 **transaction** 내역 보고 놀람 내가 이걸 다 썼다고?",
-    "cf": "transaction 거래 ↔ transition 전환"
+    "tw": "카드 **transaction** 내역 보고 놀람 내가 이걸 다 썼다고?"
   },
   "d15-c42": {
     "en": "A **substitute** will cover her shift tomorrow.",
     "ko": "**대체** 인력이 내일 그녀의 근무를 맡을 것이다.",
     "tw": "팀장님 **substitute** 로 회의 들어갔는데 아무도 말안해서 식은땀",
-    "cf": "substitute 대체 ↔ constitute 구성하다"
+    "tip": "짝꿍: substitute for ~의 대체물"
   },
   "d15-c43": {
     "en": "His **insight** into the market was impressive.",
     "ko": "시장에 대한 그의 **통찰력**은 인상적이었다.",
-    "tw": "선배의 **insight** 가 번쩍이는 회의 오늘 많이 배움 ㄹㅇ",
-    "cf": "insight 통찰 ↔ incite 선동하다"
+    "tw": "선배의 **insight** 가 번쩍이는 회의 오늘 많이 배움 ㄹㅇ"
   },
   "d15-c44": {
     "en": "She showed great **proficiency** in English.",
     "ko": "그녀는 영어에서 뛰어난 **숙달**을 보였다.",
     "tw": "영어 **proficiency** 레벨 테스트 봤는데 초급 나옴 ㅠㅠ",
-    "cf": "proficiency 숙달 ↔ efficiency 효율"
+    "tip": "짝꿍: proficiency in ~에 능숙함"
   },
   "d15-c45": {
     "en": "Each country sent a **delegate** to the summit.",
     "ko": "각국은 정상회담에 **대표**를 보냈다.",
     "tw": "이번 학회에 우리 학교 **delegate** 로 뽑힘 영광인데 떨려",
-    "cf": "delegate 대표/위임하다 ↔ relegate 강등하다"
+    "tip": "품사: delegation 대표단"
   },
   "d15-c46": {
     "en": "The company had a **succession** of good years.",
     "ko": "회사는 **연속해서** 좋은 해를 보냈다.",
     "tw": "**succession** 으로 오는 야근에 내 영혼이 가출했음 ㅠㅠ",
-    "cf": "succession 연속 ↔ success 성공"
+    "tip": "짝꿍: in succession 연속해서"
   },
   "d15-c47": {
     "en": "Currency **fluctuation** affects our profits.",
     "ko": "환율 **변동**은 우리의 수익에 영향을 미친다.",
-    "tw": "비트코인 가격 **fluctuation** 때문에 심장이 널뛰기 중 진심",
-    "cf": "fluctuation 변동 ↔ flotation 부양"
+    "tw": "비트코인 가격 **fluctuation** 때문에 심장이 널뛰기 중 진심"
   },
   "d15-c48": {
     "en": "Goods were damaged in **transit**.",
     "ko": "상품이 **수송** 중에 파손되었다.",
     "tw": "서울 **transit** 은 1호선만 타면 되는줄 알았는데 지옥 ㅠㅠ",
-    "cf": "transit 수송 ↔ transient 일시적인"
+    "tip": "짝꿍: in transit 수송 중에"
   },
   "d15-c49": {
     "en": "The **amendment** to the contract was signed yesterday.",
     "ko": "계약서 **수정**안은 어제 서명되었다.",
-    "tw": "계약서 **amendment** 가 3장이라 읽다 잠듦 ㅋㅋ",
-    "cf": "amendment 수정 ↔ amends 보상"
+    "tw": "계약서 **amendment** 가 3장이라 읽다 잠듦 ㅋㅋ"
   },
   "d15-c50": {
     "en": "The firm is a **subsidiary** of a larger group.",
     "ko": "그 회사는 더 큰 그룹의 **자회사**다.",
-    "tw": "우리 회사 **subsidiary** 에서 일하다 보니 본사 직원 부러움",
-    "cf": "subsidiary 자회사 ↔ subsidy 보조금"
+    "tw": "우리 회사 **subsidiary** 에서 일하다 보니 본사 직원 부러움"
   },
   "d15-c51": {
     "en": "The **exposition** attracted thousands of visitors.",
     "ko": "**박람회**에는 수천 명의 방문객이 몰렸다.",
-    "tw": "코엑스 **exposition** 갔다가 무료 샘플만 한 가방 받아옴ㅋㅋ",
-    "cf": "exposition 박람회 ↔ exposure 노출"
+    "tw": "코엑스 **exposition** 갔다가 무료 샘플만 한 가방 받아옴ㅋㅋ"
   },
   "d15-c52": {
     "en": "This color is a perfect **match** for the logo.",
     "ko": "이 색은 로고와 완벽하게 **어울린다**.",
-    "tw": "소개팅에서 완벽한 **match** 만났다 근데 상대는 노잼이래 ㅠㅠ",
-    "cf": "match 어울리는 것 ↔ mash 으깨다"
+    "tw": "소개팅에서 완벽한 **match** 만났다 근데 상대는 노잼이래 ㅠㅠ"
   },
   "d15-c53": {
     "en": "The tower is a famous **landmark** of the city.",
     "ko": "그 탑은 도시의 유명한 **랜드마크**다.",
-    "tw": "여행가면 **landmark** 앞에서 인증샷 100장 찍는 중 폰 용량 없음",
-    "cf": "landmark 랜드마크 ↔ benchmark 기준점"
+    "tw": "여행가면 **landmark** 앞에서 인증샷 100장 찍는 중 폰 용량 없음"
   },
   "d15-c54": {
     "en": "The report needs one more **revision**.",
     "ko": "보고서는 한 번 더 **수정**이 필요하다.",
-    "tw": "이력서 **revision** 만 20번째 이제 내 이름도 헷갈림",
-    "cf": "revision 수정 ↔ revenue 수익"
+    "tw": "이력서 **revision** 만 20번째 이제 내 이름도 헷갈림"
   },
   "d15-c55": {
     "en": "We must consider every **aspect** of the plan.",
     "ko": "우리는 계획의 모든 **측면**을 고려해야 한다.",
-    "tw": "이 문제의 다른 **aspect** 를 보니 내가 틀렸음 ㅠㅠ 사과함",
-    "cf": "aspect 면 ↔ respect 존중"
+    "tw": "이 문제의 다른 **aspect** 를 보니 내가 틀렸음 ㅠㅠ 사과함"
   },
   "d15-c56": {
     "en": "She received **recognition** for her hard work.",
     "ko": "그녀는 노력에 대해 **인정**을 받았다.",
     "tw": "올해 우수사원 **recognition** 받았다!! 상품권 3만원 ㅋㅋ",
-    "cf": "recognition 인정 ↔ recognize 인식하다"
+    "tip": "짝꿍: in recognition of ~을 인정하여"
   },
   "d15-e01": {
     "en": "The country sent financial **aid** to the flood victims.",
     "ko": "그 나라는 홍수 피해자에게 재정 **지원**을 보냈다.",
-    "tw": "취준생에게 **aid** 해주는 돈 신청함 제발 승인돼라",
-    "cf": "aid 지원 ↔ aide 보좌관"
+    "tw": "취준생에게 **aid** 해주는 돈 신청함 제발 승인돼라"
   },
   "d15-e02": {
     "en": "The board expressed **disapproval** of the plan.",
     "ko": "이사회는 그 계획에 **반대**를 표했다.",
-    "tw": "부모님이 내 퇴사에 **disapproval** 하셔서 눈치 보이는중 ㅠㅠ",
-    "cf": "disapproval 반대 ↔ approval 승인"
+    "tw": "부모님이 내 퇴사에 **disapproval** 하셔서 눈치 보이는중 ㅠㅠ"
   },
   "d15-e03": {
     "en": "The **graduation** ceremony starts at ten.",
     "ko": "**졸업**식은 10시에 시작한다.",
-    "tw": "**graduation** 사진 찍는데 학사모 너무 커서 얼굴 안보임ㅋㅋ",
-    "cf": "graduation 졸업 ↔ gradation 단계적 변화"
+    "tw": "**graduation** 사진 찍는데 학사모 너무 커서 얼굴 안보임ㅋㅋ"
   },
   "d15-e04": {
     "en": "The painting sold at an **auction** for a record price.",
     "ko": "그 그림은 **경매**에서 최고가에 팔렸다.",
-    "tw": "온라인 **auction** 에서 굿즈 낙찰받음 지갑이 비명을 지름 ㅠㅠ",
-    "cf": "auction 경매 ↔ action 행동"
+    "tw": "온라인 **auction** 에서 굿즈 낙찰받음 지갑이 비명을 지름 ㅠㅠ"
   },
   "d15-e05": {
     "en": "Please schedule a **checkup** for the company vehicles.",
     "ko": "회사 차량 **점검**을 예약해 주세요.",
-    "tw": "건강 **checkup** 결과 나왔는데 콜레스테롤 높음 치킨 끊어야하나",
-    "cf": "checkup 점검 ↔ check-in 체크인"
+    "tw": "건강 **checkup** 결과 나왔는데 콜레스테롤 높음 치킨 끊어야하나"
   },
   "d15-e06": {
     "en": "Follow the safety **guidelines** at all times.",
     "ko": "항상 안전 **지침**을 따르세요.",
-    "tw": "새 회사 **guidelines** 가 100페이지 읽다 포기함 ㅋㅋㅋ",
-    "cf": "guidelines 지침 ↔ guidance 안내"
+    "tw": "새 회사 **guidelines** 가 100페이지 읽다 포기함 ㅋㅋㅋ"
   },
   "d15-e07": {
     "en": "The manager would not tolerate rude **behavior**.",
     "ko": "매니저는 무례한 **행동**을 용납하지 않았다.",
-    "tw": "우리 고양이 **behavior** 가 이상함 밥은 먹는데 눈 안마주침",
-    "cf": "behavior 행동 ↔ behave 행동하다"
+    "tw": "우리 고양이 **behavior** 가 이상함 밥은 먹는데 눈 안마주침"
   },
   "d15-e08": {
     "en": "Please check the **contents** of the box carefully.",
     "ko": "상자의 **내용물**을 주의 깊게 확인해 주세요.",
-    "tw": "택배 상자 **contents** 가 박스보다 작음 환경파괴 ㅠㅠ",
-    "cf": "contents 내용물 ↔ content 만족한"
+    "tw": "택배 상자 **contents** 가 박스보다 작음 환경파괴 ㅠㅠ"
   },
   "d15-e09": {
     "en": "The **society** holds its annual meeting in May.",
     "ko": "그 **협회**는 5월에 연례 회의를 연다.",
-    "tw": "지금 **society** 에서 주 4일 근무 좀 해줘요 진심",
-    "cf": "society 사회/협회 ↔ sobriety 절제"
+    "tw": "지금 **society** 에서 주 4일 근무 좀 해줘요 진심"
   },
   "d15-e10": {
     "en": "The **invention** changed the way we work.",
     "ko": "그 **발명품**은 우리의 일하는 방식을 바꿨다.",
-    "tw": "이 **invention** 은 노벨상감임 누가 이불 안에서 먹는 식탁 좀",
-    "cf": "invention 발명 ↔ intention 의도"
+    "tw": "이 **invention** 은 노벨상감임 누가 이불 안에서 먹는 식탁 좀"
   },
   "d15-e11": {
     "en": "The **government** will announce new tax rules.",
     "ko": "**정부**는 새로운 세금 규정을 발표할 것이다.",
-    "tw": "**government** 지원금 신청했는데 서류만 10장 ㅠㅠ 시간 내놔",
-    "cf": "government 정부 ↔ governor 주지사"
+    "tw": "**government** 지원금 신청했는데 서류만 10장 ㅠㅠ 시간 내놔"
   },
   "d15-e12": {
     "en": "Honesty is the **principle** of our company.",
     "ko": "정직은 우리 회사의 **원칙**이다.",
     "tw": "내 **principle** 은 '월요일엔 일 안한다' 실천 못함 ㅠㅠ",
-    "cf": "principle 원칙 ↔ principal 교장/주요한"
+    "tip": "헷갈림: principal 주된·교장"
   },
   "d15-e13": {
     "en": "Price is a key **factor** in buying decisions.",
     "ko": "가격은 구매 결정의 핵심 **요인**이다.",
-    "tw": "승진 못한 **factor** 는 아마 내 지각 습관 ㅋㅋ 인정",
-    "cf": "factor 요인 ↔ factory 공장"
+    "tw": "승진 못한 **factor** 는 아마 내 지각 습관 ㅋㅋ 인정"
   },
   "d15-e14": {
     "en": "The company suffered a heavy **loss** last year.",
     "ko": "회사는 작년에 큰 **손실**을 입었다.",
-    "tw": "오늘 주식 **loss** 보고 말을 잃음.. 치킨 세마리값 사라짐",
-    "cf": "loss 손실 ↔ lose 잃다"
+    "tw": "오늘 주식 **loss** 보고 말을 잃음.. 치킨 세마리값 사라짐"
   },
   "d15-e15": {
     "en": "Check the **listing** for open positions.",
     "ko": "공석 **목록**을 확인하세요.",
-    "tw": "합격자 **listing** 에서 내 이름 찾는 중 심장 쿵쾅 ㅠㅠ",
-    "cf": "listing 목록 ↔ lasting 지속적인"
+    "tw": "합격자 **listing** 에서 내 이름 찾는 중 심장 쿵쾅 ㅠㅠ"
   },
   "d15-e16": {
     "en": "The firm has grown rapidly over the past **decade**.",
     "ko": "회사는 지난 **10년** 동안 빠르게 성장했다.",
-    "tw": "이 회사에서 **decade** 일했는데 직급은 그대로임 ㅋㅋ 이왜진",
-    "cf": "decade 10년 ↔ decay 부패"
+    "tw": "이 회사에서 **decade** 일했는데 직급은 그대로임 ㅋㅋ 이왜진"
   },
   "d15-e17": {
     "en": "Teaching is a respected **profession**.",
     "ko": "교직은 존경받는 **직업**이다.",
-    "tw": "내 **profession** 은 디자이너인데 하는 일은 엑셀 정리임",
-    "cf": "profession 직업 ↔ professor 교수"
+    "tw": "내 **profession** 은 디자이너인데 하는 일은 엑셀 정리임"
   },
   "d15-e18": {
     "en": "Drug **abuse** is a serious social problem.",
     "ko": "약물 **남용**은 심각한 사회 문제다.",
-    "tw": "직장 내 괴롭힘 **abuse** 신고하려는데 증거 모으는 중 ㅠㅠ",
-    "cf": "abuse 남용 ↔ amuse 즐겁게 하다"
+    "tw": "직장 내 괴롭힘 **abuse** 신고하려는데 증거 모으는 중 ㅠㅠ"
   },
   "d15-e19": {
     "en": "He filed a **lawsuit** against his former employer.",
     "ko": "그는 전 고용주를 상대로 **소송**을 제기했다.",
-    "tw": "친구가 **lawsuit** 걸겠다고 협박 (밥값 3만원 때문에) 진심 ㅋㅋ",
-    "cf": "lawsuit 소송 ↔ law 법"
+    "tw": "친구가 **lawsuit** 걸겠다고 협박 (밥값 3만원 때문에) 진심 ㅋㅋ"
   },
   "d15-e20": {
     "en": "A **journalist** interviewed the CEO yesterday.",
     "ko": "**기자**가 어제 CEO를 인터뷰했다.",
-    "tw": "**journalist** 가 되고싶었는데 현실은 인스타 마케터 ㅠㅠ",
-    "cf": "journalist 기자 ↔ journal 일지"
+    "tw": "**journalist** 가 되고싶었는데 현실은 인스타 마케터 ㅠㅠ"
   },
   "d15-e21": {
     "en": "The **pharmacy** is open until midnight.",
     "ko": "**약국**은 자정까지 문을 연다.",
-    "tw": "밤에 열 나서 **pharmacy** 찾는데 다 닫음 24시 하는 데 어디?",
-    "cf": "pharmacy 약국 ↔ pharmacist 약사"
+    "tw": "밤에 열 나서 **pharmacy** 찾는데 다 닫음 24시 하는 데 어디?"
   },
   "d15-e22": {
     "en": "Our **mission** is to provide clean water.",
     "ko": "우리의 **임무**는 깨끗한 물을 공급하는 것이다.",
-    "tw": "오늘 **mission** 은 월급날까지 생존하기 ㅋㅋ",
-    "cf": "mission 임무 ↔ omission 누락"
+    "tw": "오늘 **mission** 은 월급날까지 생존하기 ㅋㅋ"
   },
   "d15-e23": {
     "en": "Offices are closed on every **public holiday**.",
@@ -475,170 +419,144 @@
   "d15-e24": {
     "en": "The **administrator** manages the office budget.",
     "ko": "**행정관**이 사무실 예산을 관리한다.",
-    "tw": "**administrator** 가 휴가 중이라 결재가 다 밀림 ㅠㅠ",
-    "cf": "administrator 행정관 ↔ administer 관리하다"
+    "tw": "**administrator** 가 휴가 중이라 결재가 다 밀림 ㅠㅠ"
   },
   "d15-e25": {
     "en": "The economic **outlook** for next year is positive.",
     "ko": "내년 경제 **전망**은 긍정적이다.",
-    "tw": "올해 경제 **outlook** 이 어둡대 내 통장 앞날은 이미 캄캄",
-    "cf": "outlook 전망 ↔ lookout 망보기"
+    "tw": "올해 경제 **outlook** 이 어둡대 내 통장 앞날은 이미 캄캄"
   },
   "d15-e26": {
     "en": "She earned a **diploma** in business management.",
     "ko": "그녀는 경영학 **졸업장**을 받았다.",
-    "tw": "대학 **diploma** 받았지만 취업은 아직ㅋㅋ 이왜진 액자용임",
-    "cf": "diploma 졸업장 ↔ diplomat 외교관"
+    "tw": "대학 **diploma** 받았지만 취업은 아직ㅋㅋ 이왜진 액자용임"
   },
   "d15-e27": {
     "en": "Experience is a **prerequisite** for this position.",
     "ko": "경력은 이 직책의 **필수 조건**이다.",
-    "tw": "이 직무는 영어가 **prerequisite** 인데 나 영어 못함 ㅠㅠ",
-    "cf": "prerequisite 필수조건 ↔ requisite 필요조건"
+    "tw": "이 직무는 영어가 **prerequisite** 인데 나 영어 못함 ㅠㅠ"
   },
   "d15-e28": {
     "en": "He has an **aptitude** for sales.",
     "ko": "그는 영업에 **소질**이 있다.",
-    "tw": "나는 요리 **aptitude** 가 없음 계란후라이도 태움 진심",
-    "cf": "aptitude 소질 ↔ attitude 태도"
+    "tw": "나는 요리 **aptitude** 가 없음 계란후라이도 태움 진심"
   },
   "d15-e29": {
     "en": "A simple **oversight** caused the billing error.",
     "ko": "단순한 **실수**가 청구 오류를 일으켰다.",
-    "tw": "계약서 한 줄 **oversight** 때문에 손해봄.. 꼼꼼히 읽으세요 트친들",
-    "cf": "oversight 실수/감독 ↔ overlook 간과하다"
+    "tw": "계약서 한 줄 **oversight** 때문에 손해봄.. 꼼꼼히 읽으세요 트친들"
   },
   "d15-e30": {
     "en": "Phones are a major **distraction** at work.",
     "ko": "휴대폰은 일할 때 큰 **방해물**이다.",
-    "tw": "공부하려는데 폰이 **distraction** 임 폰을 사물함에 넣음ㅋㅋ",
-    "cf": "distraction 방해 ↔ attraction 매력"
+    "tw": "공부하려는데 폰이 **distraction** 임 폰을 사물함에 넣음ㅋㅋ"
   },
   "d15-e31": {
     "en": "She has an excellent **command** of Spanish.",
     "ko": "그녀는 스페인어를 훌륭하게 **구사한다**.",
     "tw": "영어 **command** 가 안돼서 해외 출장 때 몸짓으로 소통함",
-    "cf": "command 명령/구사력 ↔ commend 칭찬하다"
+    "tip": "짝꿍: have a good command of ~을 잘 구사하다"
   },
   "d15-e32": {
     "en": "The main **drawback** of the plan is its cost.",
     "ko": "그 계획의 가장 큰 **결점**은 비용이다.",
-    "tw": "이 폰의 **drawback** 은 배터리 하루도 못감 ㅠㅠ 충전기 필수",
-    "cf": "drawback 결점 ↔ setback 차질"
+    "tw": "이 폰의 **drawback** 은 배터리 하루도 못감 ㅠㅠ 충전기 필수"
   },
   "d15-e33": {
     "en": "The **probationer** will be reviewed after three months.",
     "ko": "**수습 직원**은 3개월 후 평가를 받는다.",
-    "tw": "**probationer** 인 나 눈치 보며 퇴근 5분 전부터 가방 쌈 ㅋㅋ",
-    "cf": "probationer 수습직원 ↔ probation 수습 기간"
+    "tw": "**probationer** 인 나 눈치 보며 퇴근 5분 전부터 가방 쌈 ㅋㅋ"
   },
   "d15-e34": {
     "en": "Labor **strife** hurt the company's productivity.",
     "ko": "노사 **갈등**이 회사의 생산성을 해쳤다.",
-    "tw": "가족 단톡방 **strife** 로 명절 분위기 얼음 ㅠㅠ 누가 중재 좀",
-    "cf": "strife 갈등 ↔ strike 파업"
+    "tw": "가족 단톡방 **strife** 로 명절 분위기 얼음 ㅠㅠ 누가 중재 좀"
   },
   "d15-e35": {
     "en": "The company was sued for patent **infringement**.",
     "ko": "그 회사는 특허 **침해**로 고소당했다.",
-    "tw": "저작권 **infringement** 걸릴까봐 짤 쓸때마다 쫄림 ㅋㅋ",
-    "cf": "infringement 침해 ↔ infringe 침해하다"
+    "tw": "저작권 **infringement** 걸릴까봐 짤 쓸때마다 쫄림 ㅋㅋ"
   },
   "d15-e36": {
     "en": "Her **gross income** was higher than expected.",
     "ko": "그녀의 **총소득**은 예상보다 높았다.",
-    "tw": "**gross income** 은 3000인데 세금 떼면 통장엔 2300 ㅠㅠ",
-    "cf": "gross income 총소득 ↔ net income 순소득"
+    "tw": "**gross income** 은 3000인데 세금 떼면 통장엔 2300 ㅠㅠ"
   },
   "d15-e37": {
     "en": "Any **deviation** from the plan must be approved.",
     "ko": "계획에서의 어떠한 **이탈**도 승인을 받아야 한다.",
-    "tw": "정해진 퇴근 시간에서 **deviation** 이 심함 (매일 2시간 야근)",
-    "cf": "deviation 이탈 ↔ deviant 일탈자"
+    "tw": "정해진 퇴근 시간에서 **deviation** 이 심함 (매일 2시간 야근)"
   },
   "d15-e38": {
     "en": "Employees received a salary **increment** in April.",
     "ko": "직원들은 4월에 급여 **인상**을 받았다.",
-    "tw": "이번에 월급 **increment** 가 100원이래 편의점 껌값임 ㅋㅋ",
-    "cf": "increment 증가 ↔ excrement 배설물"
+    "tw": "이번에 월급 **increment** 가 100원이래 편의점 껌값임 ㅋㅋ"
   },
   "d15-e39": {
     "en": "The shop sells a **replica** of the famous statue.",
     "ko": "그 가게는 유명한 조각상의 **복제품**을 판다.",
-    "tw": "에르메스 **replica** 가방 들고 다니는 중 (비밀이야 트친들)",
-    "cf": "replica 복제품 ↔ replicate 복제하다"
+    "tw": "에르메스 **replica** 가방 들고 다니는 중 (비밀이야 트친들)"
   },
   "d15-e40": {
     "en": "She is a strong **proponent** of remote work.",
     "ko": "그녀는 재택근무의 강력한 **옹호자**다.",
-    "tw": "주 4일제 **proponent** 임 대표님 제발 읽어주세요 ㅠㅠ",
-    "cf": "proponent 옹호자 ↔ opponent 반대자"
+    "tw": "주 4일제 **proponent** 임 대표님 제발 읽어주세요 ㅠㅠ"
   },
   "d15-e41": {
     "en": "The CEO made a **declaration** of new goals.",
     "ko": "CEO는 새로운 목표를 **선언했다**.",
-    "tw": "이번 달 내 **declaration**: 야식 끊는다 (3일 지속)",
-    "cf": "declaration 선언 ↔ declination 기울기"
+    "tw": "이번 달 내 **declaration**: 야식 끊는다 (3일 지속)"
   },
   "d15-e42": {
     "en": "The novel's **depiction** of office life was accurate.",
     "ko": "그 소설의 직장 생활 **묘사**는 정확했다.",
-    "tw": "소설의 풍경 **depiction** 이 너무 아름다워서 밑줄 침 ㄹㅇ",
-    "cf": "depiction 묘사 ↔ depict 묘사하다"
+    "tw": "소설의 풍경 **depiction** 이 너무 아름다워서 밑줄 침 ㄹㅇ"
   },
   "d15-e43": {
     "en": "Each member cast a **ballot** in the election.",
     "ko": "각 회원은 선거에서 **투표용지**를 던졌다.",
-    "tw": "반장 선거 **ballot** 들고 고민중 내 한표가 인생을 바꾼다 ㅋㅋ",
-    "cf": "ballot 투표 ↔ ballet 발레"
+    "tw": "반장 선거 **ballot** 들고 고민중 내 한표가 인생을 바꾼다 ㅋㅋ"
   },
   "d15-e44": {
     "en": "Remove any **residue** before painting the wall.",
     "ko": "벽을 칠하기 전에 **잔여물**을 모두 제거하세요.",
-    "tw": "라면 먹고 남은 국물 **residue** 가 냄비에 눌러붙음 ㅠㅠ 설거지 언제함",
-    "cf": "residue 잔여물 ↔ reside 거주하다"
+    "tw": "라면 먹고 남은 국물 **residue** 가 냄비에 눌러붙음 ㅠㅠ 설거지 언제함"
   },
   "d15-e45": {
     "en": "The company issued a **bond** to raise money.",
     "ko": "회사는 자금 조달을 위해 **채권**을 발행했다.",
-    "tw": "친구랑 **bond** 가 깊어진 계기는 같이 야근한 거임 ㅋㅋ",
-    "cf": "bond 유대/채권 ↔ band 밴드"
+    "tw": "친구랑 **bond** 가 깊어진 계기는 같이 야근한 거임 ㅋㅋ"
   },
   "d15-e46": {
     "en": "The telegraph was a **forerunner** of the telephone.",
     "ko": "전신은 전화의 **선구자**였다.",
-    "tw": "이 앱은 AI 서비스의 **forerunner** 같다 진심 신기함 ㅠㅠ",
-    "cf": "forerunner 선구자 ↔ foreword 머리말"
+    "tw": "이 앱은 AI 서비스의 **forerunner** 같다 진심 신기함 ㅠㅠ"
   },
   "d15-e47": {
     "en": "Act in **accordance** with company rules.",
     "ko": "회사 규정에 **따라서** 행동하세요.",
     "tw": "규정 **accordance** 하게 퇴근했더니 팀장님이 빤히 봄 ㅋㅋ",
-    "cf": "accordance 일치 ↔ accord 합의"
+    "tip": "짝꿍: in accordance with ~에 따라"
   },
   "d15-e48": {
     "en": "**Ridership** increased after the fare was cut.",
     "ko": "요금 인하 후 **이용자 수**가 늘었다.",
-    "tw": "출퇴근 시간 지하철 **ridership** 폭발 나 팔 올리고 40분 ㅠㅠ",
-    "cf": "ridership 이용자수 ↔ ownership 소유권"
+    "tw": "출퇴근 시간 지하철 **ridership** 폭발 나 팔 올리고 40분 ㅠㅠ"
   },
   "d15-e49": {
     "en": "The restaurant has a warm, friendly **ambiance**.",
     "ko": "그 식당은 따뜻하고 친근한 **분위기**를 가지고 있다.",
-    "tw": "이 카페 **ambiance** 미쳤음 조명 음악 다 좋아서 3시간 앉아있음",
-    "cf": "ambiance 분위기 ↔ ambulance 구급차"
+    "tw": "이 카페 **ambiance** 미쳤음 조명 음악 다 좋아서 3시간 앉아있음"
   },
   "d15-e50": {
     "en": "There is a **discrepancy** between the two reports.",
     "ko": "두 보고서 사이에는 **불일치**가 있다.",
-    "tw": "영수증이랑 장부에 **discrepancy** 발견함 퇴근 못함 ㅠㅠ",
-    "cf": "discrepancy 불일치 ↔ discretion 신중함"
+    "tw": "영수증이랑 장부에 **discrepancy** 발견함 퇴근 못함 ㅠㅠ"
   },
   "d15-e51": {
     "en": "His **aspiration** is to become a CEO.",
     "ko": "그의 **포부**는 CEO가 되는 것이다.",
-    "tw": "내 **aspiration** 은 건물주인데 현실은 월세 세입자 ㅠㅠ",
-    "cf": "aspiration 포부 ↔ inspiration 영감"
+    "tw": "내 **aspiration** 은 건물주인데 현실은 월세 세입자 ㅠㅠ"
   },
   "d15-e52": {
     "en": "The **labor dispute** lasted for three weeks.",

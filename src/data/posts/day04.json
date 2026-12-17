@@ -3,120 +3,115 @@
     "en": "I'll **schedule** a meeting for next week.",
     "ko": "다음 주로 회의 일정을 **잡을게요**.",
     "tw": "친구랑 약속 **schedule** 잡는데 서로 바쁜척 하다 3개월 뒤로 밀림ㅋㅋ",
-    "cf": "schedule 일정 ↔ shed 헛간"
+    "tip": "짝꿍: be scheduled to ~할 예정이다"
   },
   "d04-c02": {
     "en": "It takes a week to **process** the refund.",
     "ko": "환불을 **처리하는** 데 일주일이 걸린다.",
     "tw": "동사무소 서류 **process** 하는데 창구만 5군데 돌았음 ㅠㅠ 뺑뺑이",
-    "cf": "process 처리하다 ↔ proceed 진행하다"
+    "tip": "짝꿍: process an order 주문을 처리하다"
   },
   "d04-c03": {
     "en": "The **reception** will begin at six.",
     "ko": "**환영회**는 6시에 시작될 것이다.",
-    "tw": "호텔 **reception** 직원이 체크인 안된다고 함 예약 날짜 내가 틀림ㅋㅋ",
-    "cf": "reception 환영회/접수처 ↔ receipt 영수증"
+    "tw": "호텔 **reception** 직원이 체크인 안된다고 함 예약 날짜 내가 틀림ㅋㅋ"
   },
   "d04-c04": {
     "en": "You should **consult** your supervisor first.",
     "ko": "먼저 상사와 **상의해야** 한다.",
     "tw": "선배한테 **consult** 했더니 퇴사하래.. 상담이 이런거 아니잖아요",
-    "cf": "consult 상의하다 ↔ consume 소비하다"
+    "tip": "품사: consultant 상담가"
   },
   "d04-c05": {
     "en": "The company will **reimburse** your travel costs.",
     "ko": "회사가 출장 경비를 **환급해** 줄 것이다.",
     "tw": "출장비 **reimburse** 신청했는데 영수증 한장 잃어버려서 내 돈 날림…",
-    "cf": "reimburse 환급하다 ↔ refund 환불하다"
+    "tip": "품사: reimbursement 환급"
   },
   "d04-c06": {
     "en": "It was a **challenging** project.",
     "ko": "그것은 **힘든** 프로젝트였다.",
-    "tw": "토익 파트7 진짜 **challenging** 함 지문 읽다가 점심시간 됨ㅋㅋ",
-    "cf": "challenging 도전적인 ↔ challenged 도전받은"
+    "tw": "토익 파트7 진짜 **challenging** 함 지문 읽다가 점심시간 됨ㅋㅋ"
   },
   "d04-c07": {
     "en": "We have **run out of** paper again.",
     "ko": "우리는 또 종이가 **다 떨어졌다**.",
     "tw": "화장지가 **run out** 됐는데 화장실 안에서 깨달음.. 어떡해…",
-    "cf": "run out 다 쓰다 ↔ run off 도망치다"
+    "tip": "짝꿍: run out of ~이 다 떨어지다"
   },
   "d04-c08": {
     "en": "She was **transferred** to the Seoul office.",
     "ko": "그녀는 서울 지사로 **전근 갔다**.",
     "tw": "지방으로 **transfer** 발령났다 이사비 얼마 줄지 팀장님 대답 안함",
-    "cf": "transfer 전근/이동 ↔ transport 운반하다"
+    "tip": "짝꿍: transfer to ~로 전근 가다"
   },
   "d04-c09": {
     "en": "Please send me the **invoice** by Friday.",
     "ko": "금요일까지 **청구서**를 보내 주세요.",
-    "tw": "프리랜서 **invoice** 보냈는데 입금 2달째 안됨 나 이러다 굶겠음",
-    "cf": "invoice 청구서 ↔ voice 목소리"
+    "tw": "프리랜서 **invoice** 보냈는데 입금 2달째 안됨 나 이러다 굶겠음"
   },
   "d04-c10": {
     "en": "We **celebrated** the company's 20th anniversary.",
     "ko": "우리는 회사 20주년을 **기념했다**.",
     "tw": "생일 **celebrate** 하려고 케이크 샀는데 혼자 다 먹음 괜찮아 ㅎㅎ",
-    "cf": "celebrate 축하하다 ↔ celebrity 유명인"
+    "tip": "품사: celebration 축하 행사"
   },
   "d04-c11": {
     "en": "Mr. Lee often travels **abroad** for work.",
     "ko": "이 씨는 업무로 자주 **해외로** 출장 간다.",
     "tw": "**abroad** 나가서 살고싶다는 말 매일 하는데 비행기표 검색만 함",
-    "cf": "abroad 해외에 ↔ aboard 탑승한"
+    "tip": "짝꿍: study abroad 유학하다"
   },
   "d04-c12": {
     "en": "Please **label** each box clearly.",
     "ko": "각 상자에 **라벨을 붙여** 주세요.",
-    "tw": "냉동실 반찬 **label** 안붙였더니 뭐가 뭔지 모름 미스터리 박스 오픈",
-    "cf": "label 라벨 ↔ level 수준"
+    "tw": "냉동실 반찬 **label** 안붙였더니 뭐가 뭔지 모름 미스터리 박스 오픈"
   },
   "d04-c13": {
     "en": "My **supervisor** is on a business trip.",
     "ko": "내 **상사**는 출장 중이다.",
     "tw": "**supervisor** 가 퇴근 5분전에 일 던지심 이거 ㄹㅇ 타이밍 장인임",
-    "cf": "supervisor 상사 ↔ supervision 감독"
+    "tip": "품사: supervise 감독하다"
   },
   "d04-c14": {
     "en": "Read the **manual** before use.",
     "ko": "사용 전에 **설명서**를 읽어 보세요.",
-    "tw": "가구 조립 **manual** 안보고 했다가 서랍이 거꾸로 달림ㅋㅋ 다시 분해",
-    "cf": "manual 설명서/수동의 ↔ annual 연례의"
+    "tw": "가구 조립 **manual** 안보고 했다가 서랍이 거꾸로 달림ㅋㅋ 다시 분해"
   },
   "d04-c15": {
     "en": "This road **leads** to the airport.",
     "ko": "이 길은 공항으로 **이어진다**.",
     "tw": "조별과제 내가 **lead** 하는데 조원들 단톡방 읽씹함 진심 팀장 힘들다",
-    "cf": "lead 이끌다 ↔ read 읽다"
+    "tip": "짝꿍: lead to ~로 이어지다"
   },
   "d04-c16": {
     "en": "The **monitor** on my desk is broken.",
     "ko": "내 책상의 **모니터**가 고장 났다.",
-    "tw": "**monitor** 하나 더 샀더니 일이 두배로 보임 이게 맞나…",
-    "cf": "monitor 모니터/감시하다 ↔ mentor 멘토"
+    "tw": "**monitor** 하나 더 샀더니 일이 두배로 보임 이게 맞나…"
   },
   "d04-c17": {
     "en": "We do an **inventory** check every month.",
     "ko": "우리는 매달 **재고 조사**를 한다.",
-    "tw": "편의점 야간 **inventory** 하는데 컵라면만 300개 셈 눈이 돌아감"
+    "tw": "편의점 야간 **inventory** 하는데 컵라면만 300개 셈 눈이 돌아감",
+    "tip": "짝꿍: take inventory 재고 조사를 하다"
   },
   "d04-c18": {
     "en": "Please show your **identification** at the door.",
     "ko": "입구에서 **신분증**을 보여 주세요.",
     "tw": "**identification** 없이 술집 갔다가 내 얼굴 믿어달라 했는데 입장 거부",
-    "cf": "identification 신분증 ↔ identity 정체성"
+    "tip": "짝꿍: photo identification 사진이 있는 신분증"
   },
   "d04-c19": {
     "en": "We conducted a customer **survey**.",
     "ko": "우리는 고객 **설문조사**를 실시했다.",
     "tw": "길에서 **survey** 해달라는데 선물 준대서 해줬더니 20분 붙잡힘…",
-    "cf": "survey 설문조사 ↔ surf 서핑하다"
+    "tip": "짝꿍: conduct a survey 설문조사를 하다"
   },
   "d04-c20": {
     "en": "I **suggest** that we start earlier.",
     "ko": "우리가 더 일찍 시작할 것을 **제안합니다**.",
     "tw": "친구가 저녁 메뉴 **suggest** 했는데 다 거절하고 결국 치킨 먹음",
-    "cf": "suggest 제안하다 ↔ suggestion 제안"
+    "tip": "품사: suggestion 제안"
   },
   "d04-c21": {
     "en": "**Go ahead** and start the presentation.",
@@ -137,25 +132,24 @@
     "en": "The firm **donated** books to the library.",
     "ko": "그 회사는 도서관에 책을 **기부했다**.",
     "tw": "안입는 옷 **donate** 했는데 정리하니 옷장이 숨쉬는 느낌임 개상쾌",
-    "cf": "donate 기부하다 ↔ donor 기부자"
+    "tip": "품사: donation 기부"
   },
   "d04-c25": {
     "en": "The store **lowered** its prices.",
     "ko": "가게는 가격을 **낮췄다**.",
-    "tw": "에어컨 온도 **lower** 하자마자 옆자리 분이 춥다고 다시 올림…",
-    "cf": "lower 낮추다 ↔ lover 연인"
+    "tw": "에어컨 온도 **lower** 하자마자 옆자리 분이 춥다고 다시 올림…"
   },
   "d04-c26": {
     "en": "The **branch** will open next month.",
     "ko": "**지점**은 다음 달에 문을 연다.",
     "tw": "은행 **branch** 가 우리집 앞에서 문닫음 이제 버스타고 가야함 개귀찮",
-    "cf": "branch 지점 ↔ brunch 브런치"
+    "tip": "짝꿍: branch office 지점"
   },
   "d04-c27": {
     "en": "She **manages** a small hotel.",
     "ko": "그녀는 작은 호텔을 **경영한다**.",
     "tw": "자취방 월세랑 식비 **manage** 하는데 매달 마이너스임 이거 가능함?",
-    "cf": "manage 경영하다 ↔ manager 관리자"
+    "tip": "짝꿍: manage to ~을 해내다"
   },
   "d04-c28": {
     "en": "You should **ask for** a receipt.",
@@ -166,24 +160,24 @@
     "en": "The package was **delivered** this morning.",
     "ko": "소포는 오늘 아침 **배달되었다**.",
     "tw": "쿠팡 기사님이 새벽에 **deliver** 해주심 오늘도 감사합니다 진심 ㅠㅠ",
-    "cf": "deliver 배달하다 ↔ deliberate 신중한"
+    "tip": "품사: delivery 배달"
   },
   "d04-c30": {
     "en": "I **recommend** the fish today.",
     "ko": "오늘은 생선을 **추천합니다**.",
     "tw": "트친들 요즘 볼만한 드라마 **recommend** 해줘 주말에 정주행할거임",
-    "cf": "recommend 추천하다 ↔ reckon 생각하다"
+    "tip": "품사: recommendation 추천"
   },
   "d04-c31": {
     "en": "I made a large **purchase** yesterday.",
     "ko": "나는 어제 큰 **구매**를 했다.",
-    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅜㅜ",
-    "cf": "purchase 구매 ↔ purchasing 구매 업무"
+    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅜㅜ"
   },
   "d04-c32": {
     "en": "She **heads** the marketing department.",
     "ko": "그녀는 마케팅 부서를 **책임진다**.",
-    "tw": "이번 프로젝트 **head** 맡았는데 책임만 있고 권한은 없음 실화임?"
+    "tw": "이번 프로젝트 **head** 맡았는데 책임만 있고 권한은 없음 실화임?",
+    "tip": "짝꿍: head to ~로 향하다"
   },
   "d04-c33": {
     "en": "Do you **know if** the store is open?",
@@ -194,25 +188,24 @@
     "en": "Could you **lend** me your pen?",
     "ko": "펜 좀 **빌려주시겠어요**?",
     "tw": "친구한테 만원 **lend** 해줬는데 3년째 안갚음.. 이자까지 받아야겠음",
-    "cf": "lend 빌려주다 ↔ borrow 빌리다"
+    "tip": "헷갈림: borrow 빌리다 ↔ lend 빌려주다"
   },
   "d04-c35": {
     "en": "Please contact **Personnel** about the benefits.",
     "ko": "복리후생은 **인사과**에 문의하세요.",
     "tw": "**personnel** 팀에서 면담 호출옴.. 심장이 쿵 내려앉음 나 짤리나…",
-    "cf": "personnel 인사과 ↔ personal 개인의"
+    "tip": "헷갈림: personal 개인적인"
   },
   "d04-c36": {
     "en": "We cannot **accept** credit cards.",
     "ko": "저희는 신용카드를 **받을** 수 없습니다.",
     "tw": "썸남 고백 **accept** 할까 고민중 일단 치킨부터 먹고 생각함ㅋㅋ",
-    "cf": "accept 수락하다 ↔ except ~을 제외하고"
+    "tip": "헷갈림: except ~을 제외하고"
   },
   "d04-c37": {
     "en": "Sales have **improved** this quarter.",
     "ko": "이번 분기 매출이 **개선되었다**.",
-    "tw": "토익 점수 **improve** 하려고 단어장 샀는데 표지만 닳음 진심 ㅠㅠ",
-    "cf": "improve 개선하다 ↔ approve 승인하다"
+    "tw": "토익 점수 **improve** 하려고 단어장 샀는데 표지만 닳음 진심 ㅠㅠ"
   },
   "d04-c38": {
     "en": "The office is located **downtown**.",
@@ -223,19 +216,18 @@
     "en": "This job **requires** two years of experience.",
     "ko": "이 일은 2년의 경력을 **요구한다**.",
     "tw": "이 업무는 야근이 **require** 된다는데 근로계약서엔 그런말 없었음",
-    "cf": "require 요구하다 ↔ acquire 얻다"
+    "tip": "품사: requirement 필요조건"
   },
   "d04-c40": {
     "en": "Please **renew** your membership.",
     "ko": "회원권을 **갱신해** 주세요.",
     "tw": "헬스 회원권 **renew** 하는거 까먹었는데 3달째 몰랐음 그동안 한번도 안갔다는 뜻임",
-    "cf": "renew 갱신하다 ↔ review 검토"
+    "tip": "품사: renewal 갱신"
   },
   "d04-c41": {
     "en": "Check the **directory** for his extension number.",
     "ko": "그의 내선 번호는 **안내 책자**에서 확인하세요.",
-    "tw": "사내 **directory** 에서 담당자 찾는데 퇴사자 이름만 나옴 이게 뭐임",
-    "cf": "directory 안내 책자 ↔ director 감독/이사"
+    "tw": "사내 **directory** 에서 담당자 찾는데 퇴사자 이름만 나옴 이게 뭐임"
   },
   "d04-c42": {
     "en": "Submit it **no later than** noon.",
@@ -245,37 +237,36 @@
   "d04-c43": {
     "en": "I don't like **either** of them.",
     "ko": "나는 둘 중 **어느 것도** 좋아하지 않는다.",
-    "tw": "친구가 안땡긴대서 나도 안땡겨 **either** 했는데 사실 환장함;;"
+    "tw": "친구가 안땡긴대서 나도 안땡겨 **either** 했는데 사실 환장함;;",
+    "tip": "짝꿍: either A or B A 또는 B"
   },
   "d04-c44": {
     "en": "She is a **certified** public accountant.",
     "ko": "그녀는 **공인** 회계사이다.",
     "tw": "**certified** 자격증 땄는데 연봉은 그대로임 이게 맞나…",
-    "cf": "certified 공인된 ↔ certificate 증명서"
+    "tip": "품사: certificate 증명서"
   },
   "d04-c45": {
     "en": "He owns a **local** bakery.",
     "ko": "그는 **지역** 제과점을 운영한다.",
-    "tw": "**local** 맛집은 동네 사람한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음",
-    "cf": "local 지역의 ↔ locale 현장"
+    "tw": "**local** 맛집은 동네 사람한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음"
   },
   "d04-c46": {
     "en": "She **deserves** a promotion.",
     "ko": "그녀는 승진을 **받을 만하다**.",
-    "tw": "오늘 야근 고생한 나 치킨 **deserve** 함 ㄹㅇ 인정?",
-    "cf": "deserve 받을 만하다 ↔ reserve 예약하다"
+    "tw": "오늘 야근 고생한 나 치킨 **deserve** 함 ㄹㅇ 인정?"
   },
   "d04-c47": {
     "en": "The city **council** approved the plan.",
     "ko": "시 **의회**가 계획을 승인했다.",
     "tw": "시 **council** 회의 생중계 봤는데 졸다가 끝남 정치 어렵다 진짜",
-    "cf": "council 의회 ↔ counsel 조언"
+    "tip": "헷갈림: counsel 조언하다"
   },
   "d04-c48": {
     "en": "I **wonder** if he got my email.",
     "ko": "그가 내 이메일을 받았는지 **궁금하다**.",
     "tw": "이 사람 나한테 왜 연락했을까 **wonder** 하다 밤샘 답장 뭐라고 하지…",
-    "cf": "wonder 궁금해하다 ↔ wander 방황하다"
+    "tip": "짝꿍: I was wondering if ~해 주실 수 있을까요"
   },
   "d04-c49": {
     "en": "You are **supposed to** wear a uniform.",
@@ -290,8 +281,7 @@
   "d04-e02": {
     "en": "Take this **medication** twice a day.",
     "ko": "이 **약**을 하루 두 번 복용하세요.",
-    "tw": "**medication** 먹고 졸려서 출근길 지하철에서 두 정거장 지나침ㅋㅋ",
-    "cf": "medication 약 ↔ meditation 명상"
+    "tw": "**medication** 먹고 졸려서 출근길 지하철에서 두 정거장 지나침ㅋㅋ"
   },
   "d04-e03": {
     "en": "His desk is always **messy**.",
@@ -301,14 +291,12 @@
   "d04-e04": {
     "en": "She is taking an **advanced** English course.",
     "ko": "그녀는 **고급** 영어 과정을 듣고 있다.",
-    "tw": "**advanced** 반 갔다가 첫날부터 영어로 자기소개 시켜서 도망감 ㅠㅠ",
-    "cf": "advanced 고급의 ↔ advance 발전"
+    "tw": "**advanced** 반 갔다가 첫날부터 영어로 자기소개 시켜서 도망감 ㅠㅠ"
   },
   "d04-e05": {
     "en": "The library has a large **fiction** section.",
     "ko": "도서관에는 큰 **소설** 코너가 있다.",
-    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 책 속 세상이 훨씬 재밌음 ㄹㅇ",
-    "cf": "fiction 소설 ↔ fixture 비품"
+    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 책 속 세상이 훨씬 재밌음 ㄹㅇ"
   },
   "d04-e06": {
     "en": "She works at a hair **salon**.",
@@ -323,8 +311,7 @@
   "d04-e08": {
     "en": "The **cashier** gave me the receipt.",
     "ko": "**계산원**이 영수증을 주었다.",
-    "tw": "마트 **cashier** 알바 첫날 바코드 안찍혀서 식은땀 줄줄 뒤에 줄 길어짐",
-    "cf": "cashier 계산원 ↔ cash 현금"
+    "tw": "마트 **cashier** 알바 첫날 바코드 안찍혀서 식은땀 줄줄 뒤에 줄 길어짐"
   },
   "d04-e09": {
     "en": "You can park here **as long as** you pay.",
@@ -334,8 +321,7 @@
   "d04-e10": {
     "en": "The manager's office is **upstairs**.",
     "ko": "매니저 사무실은 **위층에** 있다.",
-    "tw": "**upstairs** 집 새벽마다 쿵쿵쿵 뭐하시는거에요 나 잠좀 자자…",
-    "cf": "upstairs 위층 ↔ downstairs 아래층"
+    "tw": "**upstairs** 집 새벽마다 쿵쿵쿵 뭐하시는거에요 나 잠좀 자자…"
   },
   "d04-e11": {
     "en": "The **librarian** helped me find the book.",
@@ -355,8 +341,7 @@
   "d04-e14": {
     "en": "The **initial** cost was very low.",
     "ko": "**초기** 비용은 매우 낮았다.",
-    "tw": "**initial** 계획은 일찍 자기였는데 지금 새벽 3시임..",
-    "cf": "initial 처음의 ↔ initiate 시작하다"
+    "tw": "**initial** 계획은 일찍 자기였는데 지금 새벽 3시임.."
   },
   "d04-e15": {
     "en": "I received a **gift certificate** for my birthday.",
@@ -366,8 +351,7 @@
   "d04-e16": {
     "en": "Put the letter in an **envelope**.",
     "ko": "편지를 **봉투**에 넣으세요.",
-    "tw": "월급날이라 **envelope** 에 용돈 담아 부모님께 드림 효도한 날 뿌듯해",
-    "cf": "envelope 봉투 ↔ develop 개발하다"
+    "tw": "월급날이라 **envelope** 에 용돈 담아 부모님께 드림 효도한 날 뿌듯해"
   },
   "d04-e17": {
     "en": "The wedding was held at **city hall**.",
@@ -377,8 +361,7 @@
   "d04-e18": {
     "en": "The dress code is **casual** on Fridays.",
     "ko": "금요일은 **편한** 복장이다.",
-    "tw": "**casual** 하게 입으래서 후드티 입었는데 다들 정장임 말좀 해줘",
-    "cf": "casual 격식 없는 ↔ causal 인과의"
+    "tw": "**casual** 하게 입으래서 후드티 입었는데 다들 정장임 말좀 해줘"
   },
   "d04-e19": {
     "en": "The office is closed on **national holidays**.",
@@ -394,7 +377,7 @@
     "en": "The store sells **stationery** and gifts.",
     "ko": "그 가게는 **문구류**와 선물을 판다.",
     "tw": "**stationery** 가게만 들어가면 필요없는걸 사게됨 펜 12자루 보유중",
-    "cf": "stationery 문구 ↔ stationary 정지된"
+    "tip": "헷갈림: stationary 정지된"
   },
   "d04-e22": {
     "en": "This jacket is **waterproof**.",
@@ -419,14 +402,12 @@
   "d04-e26": {
     "en": "The apartment **complex** has a pool.",
     "ko": "그 아파트 **단지**에는 수영장이 있다.",
-    "tw": "우리 아파트 **complex** 가 너무 넓어서 내 동 못찾음 뭐임?",
-    "cf": "complex 복합 단지/복잡한 ↔ complicated 복잡한"
+    "tw": "우리 아파트 **complex** 가 너무 넓어서 내 동 못찾음 뭐임?"
   },
   "d04-e27": {
     "en": "Coffee is available in **instant** form.",
     "ko": "커피는 **즉석** 형태로도 구할 수 있다.",
-    "tw": "**instant** 라면 3분 기다리는것도 길게 느껴짐 이게 현대인임;;",
-    "cf": "instant 즉각적인 ↔ instance 사례"
+    "tw": "**instant** 라면 3분 기다리는것도 길게 느껴짐 이게 현대인임;;"
   },
   "d04-e28": {
     "en": "The **screening** starts at eight.",
@@ -436,14 +417,12 @@
   "d04-e29": {
     "en": "She works for the **editorial** department.",
     "ko": "그녀는 **편집** 부서에서 일한다.",
-    "tw": "**editorial** 팀 야근중 오타 하나 때문에 인쇄 다시 돌림 심장 철렁",
-    "cf": "editorial 편집의 ↔ editor 편집자"
+    "tw": "**editorial** 팀 야근중 오타 하나 때문에 인쇄 다시 돌림 심장 철렁"
   },
   "d04-e30": {
     "en": "Water **drains** through this pipe.",
     "ko": "물은 이 파이프를 통해 **빠진다**.",
-    "tw": "샤워 후 **drain** 이 막혀서 물 차오르는 중 머리카락 범인 나임…",
-    "cf": "drain 배수 ↔ drawn 그려진"
+    "tw": "샤워 후 **drain** 이 막혀서 물 차오르는 중 머리카락 범인 나임…"
   },
   "d04-e31": {
     "en": "The store sells **dairy products**.",
@@ -503,14 +482,12 @@
   "d04-e42": {
     "en": "The ink began to **fade**.",
     "ko": "잉크가 **희미해지기** 시작했다.",
-    "tw": "빨래 돌렸더니 검정티 색 **fade** 됨 새로 산지 일주일인데 슬픔",
-    "cf": "fade 희미해지다 ↔ faded 바랜"
+    "tw": "빨래 돌렸더니 검정티 색 **fade** 됨 새로 산지 일주일인데 슬픔"
   },
   "d04-e43": {
     "en": "Which **carrier** are you flying with?",
     "ko": "어느 **항공사**로 가시나요?",
-    "tw": "저가 **carrier** 타고 가는데 수하물 비용이 티켓값보다 비쌈ㅋㅋ",
-    "cf": "carrier 항공사/운송업체 ↔ career 경력"
+    "tw": "저가 **carrier** 타고 가는데 수하물 비용이 티켓값보다 비쌈ㅋㅋ"
   },
   "d04-e44": {
     "en": "He works at a **hardware store**.",
@@ -520,8 +497,7 @@
   "d04-e45": {
     "en": "The **choir** will sing at the ceremony.",
     "ko": "**합창단**이 행사에서 노래할 것이다.",
-    "tw": "학교 **choir** 동아리 들어갔는데 음치라 립싱크 중임 들키면 어쩌지",
-    "cf": "choir 합창단 ↔ chair 의자"
+    "tw": "학교 **choir** 동아리 들어갔는데 음치라 립싱크 중임 들키면 어쩌지"
   },
   "d04-e46": {
     "en": "Let's **take turns** driving.",
@@ -531,7 +507,8 @@
   "d04-e47": {
     "en": "The **caterer** will bring the food.",
     "ko": "**음식 조달 업체**가 음식을 가져올 것이다.",
-    "tw": "**caterer** 부른 파티 먹을게 남아서 일주일 먹음 이정도면 흑자임ㅋㅋ"
+    "tw": "**caterer** 부른 파티 먹을게 남아서 일주일 먹음 이정도면 흑자임ㅋㅋ",
+    "tip": "품사: catering 출장 음식 제공"
   },
   "d04-e48": {
     "en": "The kitchen **faucet** is leaking.",
@@ -556,8 +533,7 @@
   "d04-e52": {
     "en": "The files are stored in the **basement**.",
     "ko": "파일들은 **지하실**에 보관되어 있다.",
-    "tw": "**basement** 반지하 살다가 곰팡이랑 동거했음 이사간 지금 너무 행복…",
-    "cf": "basement 지하실 ↔ ground floor 1층"
+    "tw": "**basement** 반지하 살다가 곰팡이랑 동거했음 이사간 지금 너무 행복…"
   },
   "d04-e53": {
     "en": "They offer an **interest-free loan**.",
@@ -567,7 +543,6 @@
   "d04-e54": {
     "en": "The hotel has a private **cabin**.",
     "ko": "그 호텔에는 독립된 **객실**이 있다.",
-    "tw": "제주도 **cabin** 숙소에서 불멍 하는데 인생 힐링이다 이래서 여행가나봄",
-    "cf": "cabin 객실/오두막 ↔ cabinet 캐비닛"
+    "tw": "제주도 **cabin** 숙소에서 불멍 하는데 인생 힐링이다 이래서 여행가나봄"
   }
 }

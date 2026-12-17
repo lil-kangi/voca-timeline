@@ -3,29 +3,30 @@
     "en": "Smoking is **prohibited** inside the building.",
     "ko": "건물 내에서는 흡연이 **금지되어** 있다.",
     "tw": "우리 아파트 복도 흡연 **prohibit** 인데 매일 냄새남 이거 머임 ㅠㅠ",
-    "cf": "prohibit 금지하다 ↔ prohibition 금지"
+    "tip": "짝꿍: prohibit A from ~ing A가 ~하는 것을 금지하다"
   },
   "d09-c02": {
     "en": "We are **thrilled** to announce our new partnership.",
     "ko": "새로운 제휴를 발표하게 되어 **매우 기쁩니다**.",
-    "tw": "콘서트 당첨돼서 **thrilled** 해서 새벽에 소리지름 ㅋㅋ 이웃 미안"
+    "tw": "콘서트 당첨돼서 **thrilled** 해서 새벽에 소리지름 ㅋㅋ 이웃 미안",
+    "tip": "짝꿍: be thrilled to ~하게 되어 신나다"
   },
   "d09-c03": {
     "en": "Guests receive **complimentary** breakfast every morning.",
     "ko": "투숙객은 매일 아침 **무료** 조식을 받는다.",
     "tw": "**complimentary** 음료 준다길래 갔는데 물 한잔이었음 ㅋㅋ",
-    "cf": "complimentary 무료의 ↔ complementary 보완하는"
+    "tip": "헷갈림: complementary 보완하는"
   },
   "d09-c04": {
     "en": "We **look forward to** meeting you next week.",
     "ko": "다음 주에 뵙기를 **고대합니다**.",
-    "tw": "금요일 퇴근만 **look forward to** 하며 월화수목 버티는 중임 ㅠㅠ"
+    "tw": "금요일 퇴근만 **look forward to** 하며 월화수목 버티는 중임 ㅠㅠ",
+    "tip": "짝꿍: look forward to ~ing ~하기를 고대하다"
   },
   "d09-c05": {
     "en": "The new desk will **fit** in the corner.",
     "ko": "새 책상은 구석에 **맞을** 것이다.",
-    "tw": "작년에 산 청바지 이제 **fit** 안됨.. 세탁기가 줄인거 맞음?",
-    "cf": "fit 맞다 ↔ fix 고치다"
+    "tw": "작년에 산 청바지 이제 **fit** 안됨.. 세탁기가 줄인거 맞음?"
   },
   "d09-c06": {
     "en": "The **article** appeared in yesterday's newspaper.",
@@ -41,7 +42,7 @@
     "en": "She is a **renowned** expert in marine biology.",
     "ko": "그녀는 해양 생물학에서 **유명한** 전문가이다.",
     "tw": "**renowned** 맛집이라며 줄 섰는데 평범한 김밥이었음 ㅋㅋ 낚임",
-    "cf": "renowned 유명한 ↔ renewed 갱신된"
+    "tip": "짝꿍: be renowned for ~로 유명하다"
   },
   "d09-c09": {
     "en": "Each participant will receive an information **packet**.",
@@ -52,7 +53,7 @@
     "en": "She has to **commute** an hour to the office.",
     "ko": "그녀는 사무실까지 한 시간 **통근해야** 한다.",
     "tw": "왕복 3시간 **commute** 하는 직장인 손 ㅠㅠ 지하철에서 인생 보냄",
-    "cf": "commute 통근하다 ↔ commit 저지르다"
+    "tip": "품사: commuter 통근자"
   },
   "d09-c11": {
     "en": "The firm plans to **market** its products overseas.",
@@ -72,7 +73,8 @@
   "d09-c14": {
     "en": "I am **confident** that we will win the contract.",
     "ko": "나는 우리가 계약을 따낼 거라고 **확신한다**.",
-    "tw": "면접 때 **confident** 한척 했는데 손이 덜덜 떨렸음 ㅠㅠ"
+    "tw": "면접 때 **confident** 한척 했는데 손이 덜덜 떨렸음 ㅠㅠ",
+    "tip": "헷갈림: confidential 기밀의"
   },
   "d09-c15": {
     "en": "The weather was **favorable** for the outdoor event.",
@@ -87,8 +89,7 @@
   "d09-c17": {
     "en": "The shop sells **unique** handmade gifts.",
     "ko": "그 가게는 **독특한** 수제 선물을 판다.",
-    "tw": "**unique** 한 아이디어라며 자신만만했는데 이미 누가 만들어놨음 ㅋㅋ",
-    "cf": "unique 독특한 ↔ unite 통합하다"
+    "tw": "**unique** 한 아이디어라며 자신만만했는데 이미 누가 만들어놨음 ㅋㅋ"
   },
   "d09-c18": {
     "en": "No other company can **match** our prices.",
@@ -98,8 +99,7 @@
   "d09-c19": {
     "en": "The **mayor** will cut the ribbon at the opening.",
     "ko": "**시장**이 개막식에서 리본을 자를 것이다.",
-    "tw": "우리 **mayor** 가 길에서 악수해주심 ㅋㅋ 나 투표 안했는데 ㅠ",
-    "cf": "mayor 시장 ↔ major 주요한"
+    "tw": "우리 **mayor** 가 길에서 악수해주심 ㅋㅋ 나 투표 안했는데 ㅠ"
   },
   "d09-c20": {
     "en": "Her speech **inspired** the entire team.",
@@ -109,7 +109,8 @@
   "d09-c21": {
     "en": "The cafeteria serves **nutritious** meals.",
     "ko": "구내식당은 **영양가 있는** 식사를 제공한다.",
-    "tw": "**nutritious** 한 식단 하려다가 결국 컵라면에 계란 넣고 합리화함"
+    "tw": "**nutritious** 한 식단 하려다가 결국 컵라면에 계란 넣고 합리화함",
+    "tip": "품사: nutrition 영양"
   },
   "d09-c22": {
     "en": "She **pointed out** a mistake in the report.",
@@ -124,40 +125,41 @@
   "d09-c24": {
     "en": "The CEO will deliver the **keynote** speech.",
     "ko": "CEO가 **기조** 연설을 할 것이다.",
-    "tw": "**keynote** 발표 때 노트북 먹통됨 ㅋㅋ 나 오늘 죽는날인듯"
+    "tw": "**keynote** 발표 때 노트북 먹통됨 ㅋㅋ 나 오늘 죽는날인듯",
+    "tip": "짝꿍: keynote speech 기조연설"
   },
   "d09-c25": {
     "en": "Please do not **disturb** the guests in the room.",
     "ko": "객실의 손님을 **방해하지** 마세요.",
-    "tw": "자는데 윗집이 **disturb** 해서 새벽 2시에 천장 쳐다보는중 ㅠㅠ",
-    "cf": "disturb 방해하다 ↔ distribute 배포하다"
+    "tw": "자는데 윗집이 **disturb** 해서 새벽 2시에 천장 쳐다보는중 ㅠㅠ"
   },
   "d09-c26": {
     "en": "The factory handles **hazardous** chemicals.",
     "ko": "그 공장은 **위험한** 화학 물질을 취급한다.",
-    "tw": "바닥에 **hazardous** 한 물질 쏟아져서 사무실 난리남.. 알고보니 커피 ㅋㅋ"
+    "tw": "바닥에 **hazardous** 한 물질 쏟아져서 사무실 난리남.. 알고보니 커피 ㅋㅋ",
+    "tip": "짝꿍: hazardous materials 위험 물질"
   },
   "d09-c27": {
     "en": "Her creativity **sets her apart** from other designers.",
     "ko": "그녀의 창의력은 다른 디자이너들과 그녀를 **구별 짓는다**.",
-    "tw": "내 개성 **set apart** 하려고 노란 머리했더니 너무 튐 ㅠㅠ"
+    "tw": "내 개성 **set apart** 하려고 노란 머리했더니 너무 튐 ㅠㅠ",
+    "tip": "짝꿍: set A apart from B A를 B와 구별되게 하다"
   },
   "d09-c28": {
     "en": "We need to **prepare** for the audit next week.",
     "ko": "우리는 다음 주 감사를 **준비해야** 한다.",
-    "tw": "내일 시험 **prepare** 한다고 책상 정리만 3시간 햇음 ㅋㅋ 인정?"
+    "tw": "내일 시험 **prepare** 한다고 책상 정리만 3시간 햇음 ㅋㅋ 인정?",
+    "tip": "짝꿍: be prepared to ~할 준비가 되다"
   },
   "d09-c29": {
     "en": "The **device** can be charged with a USB cable.",
     "ko": "그 **기기**는 USB 케이블로 충전할 수 있다.",
-    "tw": "새 **device** 샀는데 설명서가 영어라서 일단 박스 껴안고 잠 ㅠ",
-    "cf": "device 기기 ↔ devise 고안하다"
+    "tw": "새 **device** 샀는데 설명서가 영어라서 일단 박스 껴안고 잠 ㅠ"
   },
   "d09-c30": {
     "en": "Only **minor** changes are needed in the design.",
     "ko": "디자인에는 **사소한** 수정만 필요하다.",
-    "tw": "**minor** 한 실수였는데 팀장님이 대형사고처럼 말하심 ㅠㅠ",
-    "cf": "minor 사소한 ↔ major 중요한"
+    "tw": "**minor** 한 실수였는데 팀장님이 대형사고처럼 말하심 ㅠㅠ"
   },
   "d09-c31": {
     "en": "Please **take time** to read the instructions.",
@@ -167,18 +169,19 @@
   "d09-c32": {
     "en": "Check out our **latest** collection online.",
     "ko": "온라인에서 **최신** 컬렉션을 확인하세요.",
-    "tw": "**latest** 아이폰 사려다 신장 가격 보고 접음 ㅋㅋ 중고나라 ㄱㄱ",
-    "cf": "latest 최신의 ↔ later 나중에"
+    "tw": "**latest** 아이폰 사려다 신장 가격 보고 접음 ㅋㅋ 중고나라 ㄱㄱ"
   },
   "d09-c33": {
     "en": "Staff will **decorate** the hall for the party.",
     "ko": "직원들이 파티를 위해 홀을 **장식할** 것이다.",
-    "tw": "크리스마스 트리 **decorate** 하다가 전구가 엉켜서 한시간 씨름함"
+    "tw": "크리스마스 트리 **decorate** 하다가 전구가 엉켜서 한시간 씨름함",
+    "tip": "품사: decoration 장식"
   },
   "d09-c34": {
     "en": "The firm is known for its **innovative** designs.",
     "ko": "그 회사는 **혁신적인** 디자인으로 알려져 있다.",
-    "tw": "**innovative** 한 아이디어라는데 설명 들으니 그냥 앱 하나 더임 ㅋㅋ"
+    "tw": "**innovative** 한 아이디어라는데 설명 들으니 그냥 앱 하나 더임 ㅋㅋ",
+    "tip": "품사: innovation 혁신"
   },
   "d09-c35": {
     "en": "Employees will **vote** on the new schedule.",
@@ -203,25 +206,26 @@
   "d09-c39": {
     "en": "Meteorologists **forecast** heavy rain for tomorrow.",
     "ko": "기상학자들은 내일 폭우를 **예보한다**.",
-    "tw": "일기 **forecast** 믿고 우산 안챙겼다가 홀딱 젖음 ㅠㅠ 기상청 미워"
+    "tw": "일기 **forecast** 믿고 우산 안챙겼다가 홀딱 젖음 ㅠㅠ 기상청 미워",
+    "tip": "짝꿍: weather forecast 일기 예보"
   },
   "d09-c40": {
     "en": "Workers are trying to **restore** power to the area.",
     "ko": "작업자들이 그 지역에 전기를 **복구하려** 애쓰고 있다.",
     "tw": "폰 실수로 초기화 해서 사진 **restore** 해야되는데 방법을 모름 ㅠ",
-    "cf": "restore 복구하다 ↔ store 저장하다"
+    "tip": "품사: restoration 복원"
   },
   "d09-c41": {
     "en": "She is an **expert** in computer security.",
     "ko": "그녀는 컴퓨터 보안 **전문가**이다.",
     "tw": "라면 끓이기 **expert** 인 나.. 이력서에 쓰면 안되나? ㅋㅋ",
-    "cf": "expert 전문가 ↔ experience 경험"
+    "tip": "짝꿍: expert in ~의 전문가"
   },
   "d09-c42": {
     "en": "The ceremony was a special **occasion** for everyone.",
     "ko": "그 기념식은 모두에게 특별한 **행사**였다.",
     "tw": "특별한 **occasion** 이라 새 옷 샀는데 막상 비가와서 못입음 ㅠㅠ",
-    "cf": "occasion 행사 ↔ occupation 직업"
+    "tip": "짝꿍: special occasion 특별한 행사"
   },
   "d09-c43": {
     "en": "I will **follow up with** the client tomorrow.",
@@ -236,7 +240,8 @@
   "d09-c45": {
     "en": "It is an **honor** to speak at this conference.",
     "ko": "이 학회에서 연설하게 되어 **영광**입니다.",
-    "tw": "이번 졸업 **honor** 인지 내 가족이 더 좋아함 ㅋㅋ 효도했다"
+    "tw": "이번 졸업 **honor** 인지 내 가족이 더 좋아함 ㅋㅋ 효도했다",
+    "tip": "짝꿍: in honor of ~을 기념하여"
   },
   "d09-c46": {
     "en": "Construction of the new stadium is already **underway**.",
@@ -256,8 +261,7 @@
   "d09-c49": {
     "en": "The job **fair** attracted hundreds of students.",
     "ko": "취업 **박람회**는 수백 명의 학생을 끌어모았다.",
-    "tw": "취업 **fair** 갔다가 기업은 못만나고 사은품만 챙겨왔음 ㅋㅋ",
-    "cf": "fair 박람회/공정한 ↔ fare 요금"
+    "tw": "취업 **fair** 갔다가 기업은 못만나고 사은품만 챙겨왔음 ㅋㅋ"
   },
   "d09-c50": {
     "en": "I will **get back to** you after the meeting.",
@@ -267,8 +271,7 @@
   "d09-e01": {
     "en": "Several people are **interested** in the position.",
     "ko": "여러 사람이 그 자리에 **관심이 있다**.",
-    "tw": "요즘 코딩에 **interested** 생겨서 유튜브 보는데 3분만에 잠듦 ㅋㅋ",
-    "cf": "interested 관심 있는 ↔ interesting 흥미로운"
+    "tw": "요즘 코딩에 **interested** 생겨서 유튜브 보는데 3분만에 잠듦 ㅋㅋ"
   },
   "d09-e02": {
     "en": "The company ran an **ad** on television.",
@@ -278,8 +281,7 @@
   "d09-e03": {
     "en": "A **relative** of mine works at that firm.",
     "ko": "내 **친척** 한 명이 그 회사에서 일한다.",
-    "tw": "명절에 **relative** 들이 취업 언제하냐고 물음.. 나도 궁금함 ㅠㅠ",
-    "cf": "relative 친척 ↔ relation 관계"
+    "tw": "명절에 **relative** 들이 취업 언제하냐고 물음.. 나도 궁금함 ㅠㅠ"
   },
   "d09-e04": {
     "en": "He is **no longer** employed by our company.",
@@ -309,7 +311,8 @@
   "d09-e09": {
     "en": "Please **specify** your preferred delivery date.",
     "ko": "원하시는 배송 날짜를 **명시해** 주세요.",
-    "tw": "약속 시간을 **specify** 안해서 친구는 3시, 나는 5시 도착함 ㅋㅋ"
+    "tw": "약속 시간을 **specify** 안해서 친구는 3시, 나는 5시 도착함 ㅋㅋ",
+    "tip": "품사: specific 구체적인"
   },
   "d09-e10": {
     "en": "This tool is very **handy** for office work.",
@@ -324,8 +327,7 @@
   "d09-e12": {
     "en": "The store only sells **organic** vegetables.",
     "ko": "그 가게는 **유기농** 채소만 판다.",
-    "tw": "**organic** 채소 샀는데 벌레 나와서 오히려 진짜인줄 알고 안심함 ㅋㅋ",
-    "cf": "organic 유기농의 ↔ organized 조직된"
+    "tw": "**organic** 채소 샀는데 벌레 나와서 오히려 진짜인줄 알고 안심함 ㅋㅋ"
   },
   "d09-e13": {
     "en": "She is a **world-renowned** violinist.",
@@ -340,8 +342,7 @@
   "d09-e15": {
     "en": "Who **invented** the telephone?",
     "ko": "누가 전화기를 **발명했나요**?",
-    "tw": "누가 **invent** 했는지 모르겠는데 월요일 폐지좀 ㅠㅠ 알티 부탁",
-    "cf": "invent 발명하다 ↔ discover 발견하다"
+    "tw": "누가 **invent** 했는지 모르겠는데 월요일 폐지좀 ㅠㅠ 알티 부탁"
   },
   "d09-e16": {
     "en": "Be careful not to **scratch** the new table.",
@@ -456,8 +457,7 @@
   "d09-e38": {
     "en": "The company sells a **patented** cleaning device.",
     "ko": "그 회사는 **특허 받은** 청소 기기를 판매한다.",
-    "tw": "**patented** 기술이라며 자랑하는데 써보니 그냥 평범한 걸레임 ㅋㅋ",
-    "cf": "patented 특허 받은 ↔ patient 환자"
+    "tw": "**patented** 기술이라며 자랑하는데 써보니 그냥 평범한 걸레임 ㅋㅋ"
   },
   "d09-e39": {
     "en": "This jacket is **water-resistant**.",
@@ -492,13 +492,13 @@
   "d09-e45": {
     "en": "The **durability** of this material is impressive.",
     "ko": "이 소재의 **내구성**은 인상적이다.",
-    "tw": "이 보조배터리 **durability** 믿고 샀는데 떨어뜨리자마자 사망 ㅋㅋ"
+    "tw": "이 보조배터리 **durability** 믿고 샀는데 떨어뜨리자마자 사망 ㅋㅋ",
+    "tip": "품사: durable 내구성 있는"
   },
   "d09-e46": {
     "en": "The software can **simulate** real driving conditions.",
     "ko": "그 소프트웨어는 실제 운전 환경을 **모방할** 수 있다.",
-    "tw": "AI가 사람 목소리 **simulate** 하는거 들었는데 우리 엄마랑 똑같아 소름",
-    "cf": "simulate 모방하다 ↔ stimulate 자극하다"
+    "tw": "AI가 사람 목소리 **simulate** 하는거 들었는데 우리 엄마랑 똑같아 소름"
   },
   "d09-e47": {
     "en": "The city plans to **beautify** the main street.",
@@ -513,13 +513,13 @@
   "d09-e49": {
     "en": "The company targets **emerging** markets in Asia.",
     "ko": "회사는 아시아의 **신흥** 시장을 목표로 한다.",
-    "tw": "**emerging** 가수 응원하는 중ㅋㅋ 뜨기 전에 알았다고 나중에 자랑할거임"
+    "tw": "**emerging** 가수 응원하는 중ㅋㅋ 뜨기 전에 알았다고 나중에 자랑할거임",
+    "tip": "짝꿍: emerging market 신흥 시장"
   },
   "d09-e50": {
     "en": "His **untimely** departure surprised everyone.",
     "ko": "그의 **때 이른** 퇴사는 모두를 놀라게 했다.",
-    "tw": "**untimely** 한 비 때문에 놀러가려던 소풍 취소됨.. 하늘도 야속 ㅠㅠ",
-    "cf": "timely 시기적절한 ↔ untimely 때 이른"
+    "tw": "**untimely** 한 비 때문에 놀러가려던 소풍 취소됨.. 하늘도 야속 ㅠㅠ"
   },
   "d09-e51": {
     "en": "The **federal** government introduced a new law.",
@@ -529,18 +529,17 @@
   "d09-e52": {
     "en": "The new policy caused a lot of **controversy**.",
     "ko": "새 정책은 많은 **논란**을 일으켰다.",
-    "tw": "연예인 **controversy** 터져서 오늘 하루종일 트윗 폭주함 ㅋㅋ"
+    "tw": "연예인 **controversy** 터져서 오늘 하루종일 트윗 폭주함 ㅋㅋ",
+    "tip": "품사: controversial 논란이 많은"
   },
   "d09-e53": {
     "en": "He published his **autobiography** last year.",
     "ko": "그는 작년에 **자서전**을 출간했다.",
-    "tw": "**autobiography** 쓰고 싶은데 내 인생 요약하면 \"라면 먹음\" 이 전부 ㅋㅋ",
-    "cf": "autobiography 자서전 ↔ biography 전기"
+    "tw": "**autobiography** 쓰고 싶은데 내 인생 요약하면 \"라면 먹음\" 이 전부 ㅋㅋ"
   },
   "d09-e54": {
     "en": "The **proprietor** greeted every customer at the door.",
     "ko": "**소유주**는 문 앞에서 모든 손님을 맞이했다.",
-    "tw": "우리 동네 카페 **proprietor** 님이 단골 이름 다 외우심 ㅠㅠ 감동",
-    "cf": "proprietor 소유주 ↔ property 재산"
+    "tw": "우리 동네 카페 **proprietor** 님이 단골 이름 다 외우심 ㅠㅠ 감동"
   }
 }

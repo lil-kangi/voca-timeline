@@ -2,332 +2,309 @@
   "d14-c01": {
     "en": "We had to **reschedule** the meeting for Thursday.",
     "ko": "우리는 회의를 목요일로 **다시 잡아야** 했다.",
-    "tw": "소개팅 일정 또 **reschedule** 됨 이쯤되면 운명이 막는듯ㅋㅋ",
-    "cf": "reschedule 일정 조정하다 ↔ schedule 일정을 잡다"
+    "tw": "소개팅 일정 또 **reschedule** 됨 이쯤되면 운명이 막는듯ㅋㅋ"
   },
   "d14-c02": {
     "en": "Please **separate** the recyclables from the trash.",
     "ko": "재활용품을 쓰레기와 **분리해** 주세요.",
     "tw": "쓰레기 **separate** 하다 플라스틱이랑 캔 나누는 데 한시간 씀 ㅠㅠ",
-    "cf": "separate 분리하다 ↔ desperate 절박한"
+    "tip": "짝꿍: separate A from B A를 B와 분리하다"
   },
   "d14-c03": {
     "en": "The gallery will **exhibit** works by local artists.",
     "ko": "갤러리는 지역 예술가들의 작품을 **전시할** 것이다.",
     "tw": "오늘 미술관에서 작품 **exhibit** 한다길래 갔는데 줄 개길음",
-    "cf": "exhibit 전시하다 ↔ inhibit 막다"
+    "tip": "품사: exhibition 전시회"
   },
   "d14-c04": {
     "en": "Customers often **compare** prices before buying.",
     "ko": "고객들은 구매 전에 가격을 **비교하는** 경우가 많다.",
     "tw": "친구 월급이랑 내 월급 **compare** 하지 말자.. 마음 아픔 ㅠㅠ",
-    "cf": "compare 비교하다 ↔ compere 사회자"
+    "tip": "짝꿍: compared to ~와 비교하여"
   },
   "d14-c05": {
     "en": "Only three tickets **remain** for tonight's show.",
     "ko": "오늘 밤 공연 표가 세 장만 **남아 있다**.",
-    "tw": "다 퇴근했는데 나만 사무실에 **remain** 해서 불끄러 다님ㅋㅋ",
-    "cf": "remain 남아 있다 ↔ remind 상기시키다"
+    "tw": "다 퇴근했는데 나만 사무실에 **remain** 해서 불끄러 다님ㅋㅋ"
   },
   "d14-c06": {
     "en": "The hotel does not **allow** pets in the rooms.",
     "ko": "호텔은 객실 내 반려동물을 **허용하지** 않는다.",
     "tw": "우리집은 고양이 침대 **allow** 인데 내가 바닥에서 잠 이왜진",
-    "cf": "allow 허용하다 ↔ aloud 소리 내어"
+    "tip": "짝꿍: allow A to do A가 ~하게 허락하다"
   },
   "d14-c07": {
     "en": "The firm will **announce** its new CEO on Monday.",
     "ko": "회사는 월요일에 새 CEO를 **발표할** 것이다.",
     "tw": "드디어 신곡 발매 **announce** 떴다!! 심장 부여잡고 알티 부탁",
-    "cf": "announce 발표하다 ↔ denounce 비난하다"
+    "tip": "품사: announcement 발표"
   },
   "d14-c08": {
     "en": "A supervisor will **oversee** the entire project.",
     "ko": "감독관이 프로젝트 전체를 **감독할** 것이다.",
-    "tw": "신입 일은 내가 **oversee** 한다고 팀장님이 말해놓고 퇴근하심",
-    "cf": "oversee 감독하다 ↔ overlook 간과하다"
+    "tw": "신입 일은 내가 **oversee** 한다고 팀장님이 말해놓고 퇴근하심"
   },
   "d14-c09": {
     "en": "The product must **meet** all safety requirements.",
     "ko": "그 제품은 모든 안전 요건을 **충족해야** 한다.",
     "tw": "마감 기한 **meet** 하려고 카페에서 밤샘 중 아이스아메 4잔째",
-    "cf": "meet 충족하다 ↔ meat 고기"
+    "tip": "짝꿍: meet the deadline 마감을 맞추다"
   },
   "d14-c10": {
     "en": "The trainer will **instruct** new staff on the machines.",
     "ko": "교육 담당자가 신입에게 기계 사용법을 **교육할** 것이다.",
     "tw": "선배가 일을 **instruct** 해줬는데 설명이 암호문 수준임ㅋㅋ",
-    "cf": "instruct 지시하다 ↔ construct 건설하다"
+    "tip": "품사: instructions 지시 사항·설명서"
   },
   "d14-c11": {
     "en": "The firm wants to **broaden** its customer base.",
     "ko": "회사는 고객층을 **넓히고** 싶어 한다.",
-    "tw": "시야 **broaden** 하려고 해외여행 갔더니 통장만 넓어짐.. 아님 좁아짐",
-    "cf": "broaden 넓히다 ↔ board 승선하다"
+    "tw": "시야 **broaden** 하려고 해외여행 갔더니 통장만 넓어짐.. 아님 좁아짐"
   },
   "d14-c12": {
     "en": "I would like to **book** a flight to Seoul.",
     "ko": "서울행 항공편을 **예약하고** 싶습니다.",
     "tw": "연휴 비행기표 **book** 했는데 가격 보고 내 눈 의심함 ㅠㅠ",
-    "cf": "book 예약하다 ↔ reserve 예약하다"
+    "tip": "짝꿍: be fully booked 예약이 꽉 차다"
   },
   "d14-c13": {
     "en": "She **admitted** that she had made a mistake.",
     "ko": "그녀는 실수를 했음을 **인정했다**.",
     "tw": "지각해놓고 늦잠 잤다고 **admit** 했더니 팀장님이 웃음ㅋㅋ",
-    "cf": "admit 인정하다 ↔ omit 생략하다"
+    "tip": "품사: admission 입장·입학"
   },
   "d14-c14": {
     "en": "Please **notify** us of any address changes.",
     "ko": "주소 변경이 있으면 저희에게 **알려** 주세요.",
     "tw": "택배 도착했다고 **notify** 문자 왔는데 문앞에 없음 이왜진??",
-    "cf": "notify 통지하다 ↔ modify 수정하다"
+    "tip": "짝꿍: notify A of B A에게 B를 알리다"
   },
   "d14-c15": {
     "en": "Ms. Park will **represent** the company at the fair.",
     "ko": "박 씨가 박람회에서 회사를 **대표할** 것이다.",
     "tw": "학교 **represent** 해서 대회 나가는 중 긴장돼서 손 떨림 ㅠㅠ",
-    "cf": "represent 대표하다 ↔ resent 분개하다"
+    "tip": "품사: representative 직원·대표"
   },
   "d14-c16": {
     "en": "The lawyer **advised** him to sign the contract.",
     "ko": "변호사는 그에게 계약서에 서명하라고 **조언했다**.",
     "tw": "엄마가 취업 **advise** 해주는데 3시간 넘음 ㅠㅠ 효도 중임",
-    "cf": "advise 조언하다 ↔ advice 조언(명사)"
+    "tip": "짝꿍: be advised to do ~하도록 권고받다"
   },
   "d14-c17": {
     "en": "My passport will **expire** next month.",
     "ko": "내 여권은 다음 달에 **만료된다**.",
     "tw": "헉 내 쿠폰 오늘로 **expire** 인데 아직 안씀 지금 달려감 ㅋㅋ",
-    "cf": "expire 만료되다 ↔ inspire 영감을 주다"
+    "tip": "품사: expiration date 만료일"
   },
   "d14-c18": {
     "en": "The train will **depart** from platform three.",
     "ko": "기차는 3번 승강장에서 **출발할** 것이다.",
     "tw": "기차 **depart** 3분 전에 도착햇다 심장 터질뻔 진심 다행ㅠㅠ",
-    "cf": "depart 떠나다 ↔ deport 추방하다"
+    "tip": "품사: departure 출발"
   },
   "d14-c19": {
     "en": "The board will **appoint** a new director next week.",
     "ko": "이사회는 다음 주에 새 이사를 **임명할** 것이다.",
     "tw": "내가 프로젝트 팀장으로 **appoint** 됐대.. 승진 아니고 일만 늘음",
-    "cf": "appoint 임명하다 ↔ disappoint 실망시키다"
+    "tip": "품사: appointment 약속·임명"
   },
   "d14-c20": {
     "en": "The delay **resulted** from a mechanical failure.",
     "ko": "지연은 기계 고장의 **결과로** 일어났다.",
     "tw": "열심히 공부했더니 시험 **result** 가 좋음 나 울어도 되나요 ㅠㅠ",
-    "cf": "result 결과로 되다 ↔ resolve 해결하다"
+    "tip": "헷갈림: result in ~을 낳다 ↔ result from ~에서 비롯되다"
   },
   "d14-c21": {
     "en": "The gym is **equipped** with new machines.",
     "ko": "그 헬스장은 새 기계를 **갖추고** 있다.",
     "tw": "야외 캠핑 **equip** 사는데 텐트 20만원 이게 왜 이렇게 비쌈",
-    "cf": "equip 갖추다 ↔ equal 동등한"
+    "tip": "짝꿍: be equipped with ~을 갖추다"
   },
   "d14-c22": {
     "en": "Please **remove** your shoes before entering.",
     "ko": "입장하기 전에 신발을 **벗어** 주세요.",
-    "tw": "얼굴 점 **remove** 하고 왔다 반창고 붙이고 다니는 중ㅋㅋ",
-    "cf": "remove 제거하다 ↔ move 움직이다"
+    "tw": "얼굴 점 **remove** 하고 왔다 반창고 붙이고 다니는 중ㅋㅋ"
   },
   "d14-c23": {
     "en": "The campaign **targets** young professionals.",
     "ko": "그 캠페인은 젊은 직장인을 **겨냥한다**.",
-    "tw": "올해 연봉 5천 **target** 으로 삼았는데 현실은 통장 잔고 3천원",
-    "cf": "target 목표로 삼다 ↔ tarnish 흐리게 하다"
+    "tw": "올해 연봉 5천 **target** 으로 삼았는데 현실은 통장 잔고 3천원"
   },
   "d14-c24": {
     "en": "The new design should **appeal** to young customers.",
     "ko": "새 디자인은 젊은 고객의 **흥미를 끌** 것이다.",
     "tw": "예쁜 카페 인테리어가 나한테 **appeal** 함 사진 100장 찍음",
-    "cf": "appeal 흥미를 끌다 ↔ apple 사과"
+    "tip": "짝꿍: appeal to ~의 흥미를 끌다"
   },
   "d14-c25": {
     "en": "I **subscribe** to three business magazines.",
     "ko": "나는 비즈니스 잡지 세 개를 **구독한다**.",
     "tw": "유튜브 **subscribe** 부탁드려요 트친들 알림까지 ㅠㅠ",
-    "cf": "subscribe 구독하다 ↔ describe 묘사하다"
+    "tip": "짝꿍: subscribe to ~을 구독하다"
   },
   "d14-c26": {
     "en": "All employees must **adhere** to the dress code.",
     "ko": "모든 직원은 복장 규정을 **준수해야** 한다.",
     "tw": "새벽에 붙인 스티커가 **adhere** 안돼서 풀 사러 감 인생 힘듬",
-    "cf": "adhere 고수하다 ↔ adhesive 접착제"
+    "tip": "짝꿍: adhere to ~을 준수하다"
   },
   "d14-c27": {
     "en": "We should **conserve** energy in the office.",
     "ko": "우리는 사무실에서 에너지를 **절약해야** 한다.",
     "tw": "에너지 **conserve** 하려고 에어컨 끄는데 땀이 비오듯 ㅠㅠ",
-    "cf": "conserve 절약하다 ↔ conversation 대화"
+    "tip": "짝꿍: conserve energy 에너지를 절약하다"
   },
   "d14-c28": {
     "en": "The new system will **eliminate** paperwork.",
     "ko": "새 시스템은 서류 작업을 **없애** 줄 것이다.",
-    "tw": "이번엔 군살 **eliminate** 하겠다고 다짐 (벌써 3번째 다짐임)",
-    "cf": "eliminate 없애다 ↔ illuminate 밝히다"
+    "tw": "이번엔 군살 **eliminate** 하겠다고 다짐 (벌써 3번째 다짐임)"
   },
   "d14-c29": {
     "en": "The two departments agreed to **cooperate** on the project.",
     "ko": "두 부서는 프로젝트에서 **협력하기로** 합의했다.",
     "tw": "조별과제에서 **cooperate** 하는 사람 나 혼자 같음 진심..",
-    "cf": "cooperate 협력하다 ↔ operate 작동하다"
+    "tip": "짝꿍: cooperate with ~와 협력하다"
   },
   "d14-c30": {
     "en": "We **encountered** a few technical problems.",
     "ko": "우리는 몇 가지 기술적 문제에 **직면했다**.",
-    "tw": "길에서 전 직장 상사를 **encounter** 했다 모른척 해야하나?",
-    "cf": "encounter 직면하다 ↔ counter 계산대"
+    "tw": "길에서 전 직장 상사를 **encounter** 했다 모른척 해야하나?"
   },
   "d14-c31": {
     "en": "The hotel will **provide** free breakfast.",
     "ko": "호텔은 무료 조식을 **제공할** 것이다.",
     "tw": "야식 **provide** 해주는 회사 있으면 지금 이력서 낼게요",
-    "cf": "provide 제공하다 ↔ proved 입증했다"
+    "tip": "짝꿍: provide A with B A에게 B를 제공하다"
   },
   "d14-c32": {
     "en": "Everyone **contributed** to the success of the event.",
     "ko": "모두가 행사의 성공에 **기여했다**.",
     "tw": "신입이 회의에 **contribute** 했더니 팀장님이 공 가로챔 ㅋㅋ",
-    "cf": "contribute 기여하다 ↔ distribute 배포하다"
+    "tip": "짝꿍: contribute to ~에 기여하다"
   },
   "d14-c33": {
     "en": "The team worked overnight to **resolve** the issue.",
     "ko": "팀은 그 문제를 **해결하기** 위해 밤새 일했다.",
-    "tw": "친구랑 싸운거 **resolve** 하려고 카톡 길게 썼다 지움 ㅠㅠ",
-    "cf": "resolve 해결하다 ↔ revolve 회전하다"
+    "tw": "친구랑 싸운거 **resolve** 하려고 카톡 길게 썼다 지움 ㅠㅠ"
   },
   "d14-c34": {
     "en": "We should **utilize** our resources more efficiently.",
     "ko": "우리는 자원을 더 효율적으로 **활용해야** 한다.",
-    "tw": "점심시간을 **utilize** 해서 낮잠 자는 나 시간관리 천재ㅋㅋ",
-    "cf": "utilize 활용하다 ↔ utility 공공요금"
+    "tw": "점심시간을 **utilize** 해서 낮잠 자는 나 시간관리 천재ㅋㅋ"
   },
   "d14-c35": {
     "en": "Bad weather may **prolong** the construction period.",
     "ko": "악천후가 공사 기간을 **연장할** 수 있다.",
-    "tw": "여행 하루 더 **prolong** 하고싶다 월요일이 날 부르고있음 ㅠㅠ",
-    "cf": "prolong 늘이다 ↔ prolonged 장기의"
+    "tw": "여행 하루 더 **prolong** 하고싶다 월요일이 날 부르고있음 ㅠㅠ"
   },
   "d14-c36": {
     "en": "We **anticipate** strong sales this holiday season.",
     "ko": "우리는 이번 연휴 시즌에 강한 매출을 **예상한다**.",
-    "tw": "월급날 **anticipate** 하며 하루종일 통장 확인중ㅋㅋ",
-    "cf": "anticipate 예상하다 ↔ participate 참가하다"
+    "tw": "월급날 **anticipate** 하며 하루종일 통장 확인중ㅋㅋ"
   },
   "d14-c37": {
     "en": "The recipe **combines** local ingredients with spices.",
     "ko": "그 레시피는 지역 재료와 향신료를 **결합한다**.",
     "tw": "라면에 치즈 **combine** 했더니 이게 천국임 인정?",
-    "cf": "combine 결합시키다 ↔ combat 싸우다"
+    "tip": "짝꿍: combine A with B A와 B를 결합하다"
   },
   "d14-c38": {
     "en": "The two firms agreed to **settle** the dispute.",
     "ko": "두 회사는 분쟁을 **해결하기로** 합의했다.",
-    "tw": "이사 끝!! 새 집에 **settle** 하는 중 박스 100개 ㅠㅠ",
-    "cf": "settle 해결하다 ↔ settlement 합의"
+    "tw": "이사 끝!! 새 집에 **settle** 하는 중 박스 100개 ㅠㅠ"
   },
   "d14-c39": {
     "en": "The manager **attributed** the loss to poor planning.",
     "ko": "매니저는 손실을 부실한 계획 **탓으로 돌렸다**.",
     "tw": "지각을 교통체증 탓에 **attribute** 했는데 팀장님이 지도앱 보여줌",
-    "cf": "attribute 탓으로 돌리다 ↔ contribute 기여하다"
+    "tip": "짝꿍: attribute A to B A를 B 덕분으로 돌리다"
   },
   "d14-c40": {
     "en": "The speaker **emphasized** the importance of safety.",
     "ko": "연사는 안전의 중요성을 **강조했다**.",
-    "tw": "시험 범위 **emphasize** 하신 교수님 말 못들음 ㅠㅠ 큰일",
-    "cf": "emphasize 강조하다 ↔ emphasis 강조"
+    "tw": "시험 범위 **emphasize** 하신 교수님 말 못들음 ㅠㅠ 큰일"
   },
   "d14-c41": {
     "en": "Many locals **patronize** this small bakery.",
     "ko": "많은 지역 주민이 이 작은 빵집을 **애용한다**.",
     "tw": "단골 카페 **patronize** 하다 사장님이 서비스 쿠키 주심 감동",
-    "cf": "patronize 애용하다 ↔ patron 후원자"
+    "tip": "품사: patron 고객·후원자"
   },
   "d14-c42": {
     "en": "You can **redeem** your points for free gifts.",
     "ko": "포인트를 무료 선물로 **교환할** 수 있다.",
     "tw": "쌓인 포인트 현금으로 **redeem** 했다 3천원.. 치킨도 못삼 ㅋㅋ",
-    "cf": "redeem 교환하다 ↔ deem 여기다"
+    "tip": "짝꿍: redeem a coupon 쿠폰을 사용하다"
   },
   "d14-c43": {
     "en": "The government plans to **abolish** the old tax.",
     "ko": "정부는 낡은 세금을 **폐지할** 계획이다.",
-    "tw": "야자 **abolish** 하자는 청원에 서명함 학생들 알티 부탁",
-    "cf": "abolish 폐지하다 ↔ demolish 파괴하다"
+    "tw": "야자 **abolish** 하자는 청원에 서명함 학생들 알티 부탁"
   },
   "d14-c44": {
     "en": "Please **dispose** of the old files properly.",
     "ko": "오래된 파일은 올바르게 **처리해** 주세요.",
     "tw": "오래된 서류 **dispose** 하려고 파쇄기 돌리는데 기계가 먹통임",
-    "cf": "dispose 처리하다 ↔ expose 노출하다"
+    "tip": "짝꿍: dispose of ~을 처리하다"
   },
   "d14-c45": {
     "en": "The committee voted to **amend** the contract.",
     "ko": "위원회는 계약서를 **수정하기로** 표결했다.",
     "tw": "계약서 한 줄 **amend** 하려고 법무팀에 메일 3통 씀 ㅠㅠ",
-    "cf": "amend 수정하다 ↔ emend 교정하다"
+    "tip": "품사: amendment 수정안"
   },
   "d14-c46": {
     "en": "The festival will **commence** at noon.",
     "ko": "축제는 정오에 **시작될** 것이다.",
-    "tw": "오늘 신입 교육 **commence** 인데 잠이 안깸 커피 수혈중",
-    "cf": "commence 시작하다 ↔ commerce 상업"
+    "tw": "오늘 신입 교육 **commence** 인데 잠이 안깸 커피 수혈중"
   },
   "d14-c47": {
     "en": "She **conceived** a new plan to cut costs.",
     "ko": "그녀는 비용을 줄일 새 계획을 **구상했다**.",
-    "tw": "새 아이디어 **conceive** 했다!! 근데 샤워하다 까먹음 ㅋㅋㅋ",
-    "cf": "conceive 구상하다 ↔ perceive 인지하다"
+    "tw": "새 아이디어 **conceive** 했다!! 근데 샤워하다 까먹음 ㅋㅋㅋ"
   },
   "d14-c48": {
     "en": "You must **activate** your account before use.",
     "ko": "사용 전에 계정을 **활성화해야** 한다.",
-    "tw": "새 폰 **activate** 하는데 본인인증만 20분.. 지침",
-    "cf": "activate 가동하다 ↔ actuate 작동시키다"
+    "tw": "새 폰 **activate** 하는데 본인인증만 20분.. 지침"
   },
   "d14-c49": {
     "en": "Small businesses **thrive** in this neighborhood.",
     "ko": "소규모 업체들이 이 동네에서 **번창한다**.",
-    "tw": "선인장은 **thrive** 하는데 내가 키운 화분은 다 죽음 ㅠㅠ 금손 아님",
-    "cf": "thrive 번영하다 ↔ thrift 절약"
+    "tw": "선인장은 **thrive** 하는데 내가 키운 화분은 다 죽음 ㅠㅠ 금손 아님"
   },
   "d14-c50": {
     "en": "An expert will **assess** the damage to the building.",
     "ko": "전문가가 건물의 피해를 **평가할** 것이다.",
     "tw": "면접관이 내 장점 **assess** 하는 중 나는 가슴이 콩닥콩닥",
-    "cf": "assess 평가하다 ↔ asset 자산"
+    "tip": "품사: assessment 평가"
   },
   "d14-c51": {
     "en": "The new menu **complements** the restaurant's theme.",
     "ko": "새 메뉴는 식당의 콘셉트를 **보완한다**.",
     "tw": "흰티랑 청바지가 서로 **complement** 해서 코디 완성 ㄹㅇ 인정",
-    "cf": "complement 보완하다 ↔ compliment 칭찬하다"
+    "tip": "헷갈림: compliment 칭찬"
   },
   "d14-c52": {
     "en": "The ad **captured** the attention of young viewers.",
     "ko": "그 광고는 젊은 시청자의 관심을 **사로잡았다**.",
-    "tw": "순간을 **capture** 하려다 폰 떨어뜨려서 액정 박살 ㅠㅠ",
-    "cf": "capture 붙잡다 ↔ capital 수도/자본"
+    "tw": "순간을 **capture** 하려다 폰 떨어뜨려서 액정 박살 ㅠㅠ"
   },
   "d14-c53": {
     "en": "The report **reflects** the views of all members.",
     "ko": "보고서는 모든 구성원의 견해를 **반영한다**.",
-    "tw": "내 기분이 얼굴에 그대로 **reflect** 됨 팀장님이 알아채심 ㅋㅋ",
-    "cf": "reflect 반영하다 ↔ reflex 반사작용"
+    "tw": "내 기분이 얼굴에 그대로 **reflect** 됨 팀장님이 알아채심 ㅋㅋ"
   },
   "d14-c54": {
     "en": "Savings from the move will **offset** the higher rent.",
     "ko": "이전으로 인한 절감이 더 높은 임대료를 **상쇄할** 것이다.",
-    "tw": "월급 오른거 물가가 **offset** 해서 체감 0원임 ㅠㅠ",
-    "cf": "offset 상쇄하다 ↔ upset 속상하게 하다"
+    "tw": "월급 오른거 물가가 **offset** 해서 체감 0원임 ㅠㅠ"
   },
   "d14-e01": {
     "en": "Competitors **undersell** us by ten percent.",
     "ko": "경쟁사들은 우리보다 10퍼센트 **싸게 판다**.",
-    "tw": "우리 동네 마트 **undersell** 전략 쓰는데 옆집 망함 불쌍.. 근데 싸서 감",
-    "cf": "undersell 싸게 팔다 ↔ outsell 더 많이 팔다"
+    "tw": "우리 동네 마트 **undersell** 전략 쓰는데 옆집 망함 불쌍.. 근데 싸서 감"
   },
   "d14-e02": {
     "en": "Our new model **outsold** all its rivals.",
@@ -342,14 +319,12 @@
   "d14-e04": {
     "en": "The warning light **flashed** on the control panel.",
     "ko": "제어판에서 경고등이 **깜빡였다**.",
-    "tw": "번개가 **flash** 해서 놀랐는데 알고보니 형광등 고장ㅋㅋ",
-    "cf": "flash 깜빡이다 ↔ flush 물을 내리다"
+    "tw": "번개가 **flash** 해서 놀랐는데 알고보니 형광등 고장ㅋㅋ"
   },
   "d14-e05": {
     "en": "The store will **rebate** customers who return the item.",
     "ko": "매장은 상품을 반품하는 고객에게 **환불해** 줄 것이다.",
-    "tw": "불량품 샀더니 쇼핑몰이 **rebate** 해줌 감동 ㅠㅠ 리뷰 5점",
-    "cf": "rebate 환불 ↔ refund 환불"
+    "tw": "불량품 샀더니 쇼핑몰이 **rebate** 해줌 감동 ㅠㅠ 리뷰 5점"
   },
   "d14-e06": {
     "en": "Years of hard work finally **paid off**.",
@@ -360,7 +335,7 @@
     "en": "The two directors **disagree** about the budget.",
     "ko": "두 이사는 예산에 대해 **의견이 다르다**.",
     "tw": "의견이 **disagree** 해서 팀 회의가 법정이 됨 ㅠㅠ",
-    "cf": "disagree 의견을 달리하다 ↔ disappear 사라지다"
+    "tip": "짝꿍: disagree with ~와 의견이 다르다"
   },
   "d14-e08": {
     "en": "The boss **singled out** Ms. Kim for a promotion.",
@@ -370,55 +345,48 @@
   "d14-e09": {
     "en": "The clinic will **vaccinate** all staff against flu.",
     "ko": "병원은 모든 직원에게 독감 **예방 접종을 할** 것이다.",
-    "tw": "독감 **vaccinate** 하러 갔는데 팔 아파서 하루종일 누워있음",
-    "cf": "vaccinate 접종하다 ↔ vacate 비우다"
+    "tw": "독감 **vaccinate** 하러 갔는데 팔 아파서 하루종일 누워있음"
   },
   "d14-e10": {
     "en": "Doctors **treat** patients with respect.",
     "ko": "의사들은 환자를 정중하게 **치료한다**.",
-    "tw": "감기를 **treat** 하려고 병원 갔더니 대기만 1시간 ㅠㅠ",
-    "cf": "treat 치료하다 ↔ threat 위협"
+    "tw": "감기를 **treat** 하려고 병원 갔더니 대기만 1시간 ㅠㅠ"
   },
   "d14-e11": {
     "en": "The pillars **support** the roof of the hall.",
     "ko": "기둥들이 홀의 지붕을 **지탱한다**.",
-    "tw": "친구가 내 퇴사를 **support** 해줌 이게 진짜 친구임 눈물남",
-    "cf": "support 지지하다 ↔ suppress 억누르다"
+    "tw": "친구가 내 퇴사를 **support** 해줌 이게 진짜 친구임 눈물남"
   },
   "d14-e12": {
     "en": "The chart **illustrates** the rise in sales.",
     "ko": "그래프는 매출 상승을 **설명한다**.",
-    "tw": "선배가 업무를 그림으로 **illustrate** 해줬는데 내 이해력이 부족했음",
-    "cf": "illustrate 설명하다 ↔ illuminate 밝히다"
+    "tw": "선배가 업무를 그림으로 **illustrate** 해줬는데 내 이해력이 부족했음"
   },
   "d14-e13": {
     "en": "Customers can **sign up** for the newsletter online.",
     "ko": "고객은 온라인으로 뉴스레터를 **등록할** 수 있다.",
-    "tw": "동아리 **sign up** 했는데 첫 모임 날 까먹음 ㅋㅋ"
+    "tw": "동아리 **sign up** 했는데 첫 모임 날 까먹음 ㅋㅋ",
+    "tip": "짝꿍: sign up for ~에 등록하다"
   },
   "d14-e14": {
     "en": "Our team **defeated** the rival in the sales contest.",
     "ko": "우리 팀이 영업 대회에서 경쟁팀을 **이겼다**.",
-    "tw": "롤에서 **defeat** 당했다.. 팀원 탓 하는 중 (사실 내 탓)",
-    "cf": "defeat 패배시키다 ↔ defect 결함"
+    "tw": "롤에서 **defeat** 당했다.. 팀원 탓 하는 중 (사실 내 탓)"
   },
   "d14-e15": {
     "en": "The event will be **streamed** live online.",
     "ko": "그 행사는 온라인으로 생중계**될** 것이다.",
-    "tw": "주말 내내 드라마 **stream** 하다 눈 빠질듯 시즌2 가자",
-    "cf": "stream 스트리밍하다 ↔ steam 증기"
+    "tw": "주말 내내 드라마 **stream** 하다 눈 빠질듯 시즌2 가자"
   },
   "d14-e16": {
     "en": "They **buried** the cables under the road.",
     "ko": "그들은 도로 아래에 케이블을 **묻었다**.",
-    "tw": "돈 아끼려고 빵을 사다 **bury** 해버림 (냉장고 깊숙히) ㅠㅠ",
-    "cf": "bury 묻다 ↔ berry 열매"
+    "tw": "돈 아끼려고 빵을 사다 **bury** 해버림 (냉장고 깊숙히) ㅠㅠ"
   },
   "d14-e17": {
     "en": "The host will **recite** the company pledge.",
     "ko": "사회자가 회사 신조를 **낭송할** 것이다.",
-    "tw": "구구단 **recite** 하던 초딩 시절이 그립다 지금은 업무 암기 ㅠㅠ",
-    "cf": "recite 암송하다 ↔ resit 재시험"
+    "tw": "구구단 **recite** 하던 초딩 시절이 그립다 지금은 업무 암기 ㅠㅠ"
   },
   "d14-e18": {
     "en": "The new CEO helped **turn around** the failing firm.",
@@ -428,14 +396,12 @@
   "d14-e19": {
     "en": "The company plans to **downsize** by ten percent.",
     "ko": "회사는 인원을 10퍼센트 **감축할** 계획이다.",
-    "tw": "회사가 인원 **downsize** 한다는 소문에 다들 새로고침 중",
-    "cf": "downsize 축소하다 ↔ upsize 확대하다"
+    "tw": "회사가 인원 **downsize** 한다는 소문에 다들 새로고침 중"
   },
   "d14-e20": {
     "en": "The painting **depicts** a busy market scene.",
     "ko": "그 그림은 붐비는 시장 풍경을 **묘사한다**.",
-    "tw": "웹툰 작가가 감정을 너무 잘 **depict** 해서 울면서 정주행함",
-    "cf": "depict 묘사하다 ↔ deplete 고갈시키다"
+    "tw": "웹툰 작가가 감정을 너무 잘 **depict** 해서 울면서 정주행함"
   },
   "d14-e21": {
     "en": "Staff **turn to** their manager for advice.",
@@ -446,13 +412,12 @@
     "en": "She **devoted** her career to public health.",
     "ko": "그녀는 경력을 공중 보건에 **바쳤다**.",
     "tw": "시험 합격에 시간 다 **devote** 했더니 연애는 이미 끝 ㅋㅋㅋ",
-    "cf": "devote 바치다 ↔ devout 독실한"
+    "tip": "짝꿍: be devoted to ~에 전념하다"
   },
   "d14-e23": {
     "en": "The virus can **infect** the whole network.",
     "ko": "그 바이러스는 전체 네트워크를 **감염시킬** 수 있다.",
-    "tw": "옆자리 감기를 **infect** 당해서 내 목도 칼칼 ㅠㅠ 마스크 써...",
-    "cf": "infect 감염시키다 ↔ affect 영향을 미치다"
+    "tw": "옆자리 감기를 **infect** 당해서 내 목도 칼칼 ㅠㅠ 마스크 써..."
   },
   "d14-e24": {
     "en": "Many employees now **telecommute** twice a week.",
@@ -462,157 +427,137 @@
   "d14-e25": {
     "en": "The renovation will **transform** the lobby.",
     "ko": "리노베이션은 로비를 **변모시킬** 것이다.",
-    "tw": "헤어스타일 **transform** 했더니 아무도 날 못알아봄 이왜진",
-    "cf": "transform 변형시키다 ↔ transfer 이전하다"
+    "tw": "헤어스타일 **transform** 했더니 아무도 날 못알아봄 이왜진"
   },
   "d14-e26": {
     "en": "The firm will **dispatch** the goods tomorrow.",
     "ko": "회사는 내일 상품을 **발송할** 것이다.",
-    "tw": "신입이 서류를 잘못 **dispatch** 했다 팀장님 폭발 직전 ㅠㅠ",
-    "cf": "dispatch 발송하다 ↔ dispute 분쟁"
+    "tw": "신입이 서류를 잘못 **dispatch** 했다 팀장님 폭발 직전 ㅠㅠ"
   },
   "d14-e27": {
     "en": "Never **overestimate** your team's abilities.",
     "ko": "팀의 능력을 결코 **과대평가하지** 마세요.",
-    "tw": "내 실력 **overestimate** 하고 시험 쳤는데 점수는 정직했다 ㅠㅠ",
-    "cf": "overestimate 과대평가하다 ↔ underestimate 과소평가하다"
+    "tw": "내 실력 **overestimate** 하고 시험 쳤는데 점수는 정직했다 ㅠㅠ"
   },
   "d14-e28": {
     "en": "The mayor **commended** the staff for their courage.",
     "ko": "시장은 직원들의 용기를 **칭찬했다**.",
     "tw": "팀장님이 내 보고서 **commend** 해주심 오늘 하루 천국이다 ㅠㅠ",
-    "cf": "commend 칭찬하다 ↔ command 명령하다"
+    "tip": "짝꿍: commend A for B A를 B로 칭찬하다"
   },
   "d14-e29": {
     "en": "The airline will **compensate** passengers for the delay.",
     "ko": "항공사는 지연에 대해 승객들에게 **보상할** 것이다.",
     "tw": "야근 **compensate** 로 대휴 주신대 근데 쓸 시간이 없음 ㅋㅋ",
-    "cf": "compensate 보상하다 ↔ compensation 보상"
+    "tip": "짝꿍: compensate for ~을 보상하다"
   },
   "d14-e30": {
     "en": "The clerk accidentally **undercharged** the customer.",
     "ko": "점원이 실수로 고객에게 요금을 **덜 청구했다**.",
-    "tw": "계산대 점원이 가격 **undercharge** 해서 알려드렸다 양심 지킴 ㅋㅋ",
-    "cf": "undercharge 덜 청구하다 ↔ overcharge 바가지 씌우다"
+    "tw": "계산대 점원이 가격 **undercharge** 해서 알려드렸다 양심 지킴 ㅋㅋ"
   },
   "d14-e31": {
     "en": "The study was **confined** to small firms.",
     "ko": "그 연구는 소규모 회사로 **한정되었다**.",
     "tw": "강아지를 좁은 집에 **confine** 하기 싫어서 산책 2번 함 내 허리..",
-    "cf": "confine 한정하다 ↔ confirm 확인하다"
+    "tip": "짝꿍: be confined to ~에 한정되다"
   },
   "d14-e32": {
     "en": "Women **constitute** half of our workforce.",
     "ko": "여성이 우리 인력의 절반을 **구성한다**.",
-    "tw": "이게 팀워크를 **constitute** 하는 거 맞음? 나만 일하는데ㅋㅋ",
-    "cf": "constitute 구성하다 ↔ institute 마련하다"
+    "tw": "이게 팀워크를 **constitute** 하는 거 맞음? 나만 일하는데ㅋㅋ"
   },
   "d14-e33": {
     "en": "The manager will **allot** each team a room.",
     "ko": "매니저가 각 팀에 방을 하나씩 **할당할** 것이다.",
-    "tw": "팀원들에게 업무 **allot** 하는데 다 내 몫 됨 ㅠㅠ",
-    "cf": "allot 할당하다 ↔ allocate 할당하다"
+    "tw": "팀원들에게 업무 **allot** 하는데 다 내 몫 됨 ㅠㅠ"
   },
   "d14-e34": {
     "en": "The mayor will **inaugurate** the new bridge on Friday.",
     "ko": "시장은 금요일에 새 다리를 **개통할** 것이다.",
-    "tw": "새 지점 **inaugurate** 하는 날 떡 돌렸다 진짜 맛있었음 ㅋㅋ",
-    "cf": "inaugurate 개시하다 ↔ integrate 통합하다"
+    "tw": "새 지점 **inaugurate** 하는 날 떡 돌렸다 진짜 맛있었음 ㅋㅋ"
   },
   "d14-e35": {
     "en": "The app will **incorporate** user feedback.",
     "ko": "그 앱은 사용자 의견을 **통합할** 것이다.",
     "tw": "프로젝트에 새 기능 **incorporate** 해달라는 요청 마감 하루 전에 옴",
-    "cf": "incorporate 통합하다 ↔ cooperate 협력하다"
+    "tip": "짝꿍: incorporate A into B A를 B에 포함하다"
   },
   "d14-e36": {
     "en": "The company will **embark on** a new venture.",
     "ko": "회사는 새로운 벤처 사업에 **착수할** 것이다.",
-    "tw": "새 사업 **embark on** 한다며 퇴사한 친구 3개월째 소식 없음.. 걱정",
-    "cf": "embark 승선하다/착수하다 ↔ disembark 내리다"
+    "tw": "새 사업 **embark on** 한다며 퇴사한 친구 3개월째 소식 없음.. 걱정"
   },
   "d14-e37": {
     "en": "Stress can **induce** headaches.",
     "ko": "스트레스는 두통을 **유발할** 수 있다.",
-    "tw": "아메리카노가 나를 졸음 **induce** 함 아니 이게 왜 잠이 와",
-    "cf": "induce 유발하다 ↔ deduce 추론하다"
+    "tw": "아메리카노가 나를 졸음 **induce** 함 아니 이게 왜 잠이 와"
   },
   "d14-e38": {
     "en": "The factory will **cease** production next month.",
     "ko": "그 공장은 다음 달 생산을 **중단할** 것이다.",
-    "tw": "알람 **cease** 하려고 폰 던졌는데 이불 속으로 들어감 (알람 계속 울림)",
-    "cf": "cease 그치다 ↔ seize 붙잡다"
+    "tw": "알람 **cease** 하려고 폰 던졌는데 이불 속으로 들어감 (알람 계속 울림)"
   },
   "d14-e39": {
     "en": "The hotel will **refurbish** all its rooms.",
     "ko": "호텔은 모든 객실을 **재단장할** 것이다.",
-    "tw": "카페 **refurbish** 했는데 의자가 불편해서 차라리 예전이 낫다 ㅠㅠ",
-    "cf": "refurbish 재단장하다 ↔ furnish 비치하다"
+    "tw": "카페 **refurbish** 했는데 의자가 불편해서 차라리 예전이 낫다 ㅠㅠ"
   },
   "d14-e40": {
     "en": "The crowd began to **disperse** after the show.",
     "ko": "공연이 끝나자 군중이 **흩어지기** 시작했다.",
-    "tw": "퇴근 시간 되면 사람들 **disperse** 하는데 나만 야근중 ㅋㅋ",
-    "cf": "disperse 흩어지다 ↔ dispense 나눠주다"
+    "tw": "퇴근 시간 되면 사람들 **disperse** 하는데 나만 야근중 ㅋㅋ"
   },
   "d14-e41": {
     "en": "The contract **stipulates** that payment is due in thirty days.",
     "ko": "계약서는 대금이 30일 내 지급되어야 한다고 **명시한다**.",
-    "tw": "계약서에 연장근무 수당 **stipulate** 돼 있음 근데 안줌 ㅠㅠ",
-    "cf": "stipulate 명시하다 ↔ stimulate 자극하다"
+    "tw": "계약서에 연장근무 수당 **stipulate** 돼 있음 근데 안줌 ㅠㅠ"
   },
   "d14-e42": {
     "en": "The firm moved quickly to **rectify** the error.",
     "ko": "회사는 오류를 **바로잡으려고** 재빨리 움직였다.",
-    "tw": "실수 **rectify** 하려고 새벽에 수정함 이거 누가 알아줌?",
-    "cf": "rectify 바로잡다 ↔ ratify 비준하다"
+    "tw": "실수 **rectify** 하려고 새벽에 수정함 이거 누가 알아줌?"
   },
   "d14-e43": {
     "en": "Critics **raved** about the new restaurant.",
     "ko": "비평가들은 새 식당을 **격찬했다**.",
     "tw": "신작 영화 **rave** 하는 후기 보고 예매 완료 ㄹㅇ 기대중",
-    "cf": "rave 격찬하다 ↔ rage 분노"
+    "tip": "짝꿍: rave reviews 극찬"
   },
   "d14-e44": {
     "en": "The new policy **empowers** staff to make decisions.",
     "ko": "새 정책은 직원이 결정을 내릴 **권한을 준다**.",
-    "tw": "신입한테 업무 권한 **empower** 했더니 일 폭주함 팀장님 흡족 ㅋㅋ",
-    "cf": "empower 권한을 부여하다 ↔ impower 힘을 주다"
+    "tw": "신입한테 업무 권한 **empower** 했더니 일 폭주함 팀장님 흡족 ㅋㅋ"
   },
   "d14-e45": {
     "en": "The new product **intrigued** many investors.",
     "ko": "새 제품은 많은 투자자의 **흥미를 돋우었다**.",
-    "tw": "이 웹툰 설정이 **intrigue** 해서 새벽 3시까지 정주행 ㅠㅠ",
-    "cf": "intrigue 흥미를 돋우다 ↔ intricate 복잡한"
+    "tw": "이 웹툰 설정이 **intrigue** 해서 새벽 3시까지 정주행 ㅠㅠ"
   },
   "d14-e46": {
     "en": "Low prices **allure** shoppers to the store.",
     "ko": "낮은 가격이 쇼핑객을 매장으로 **유혹한다**.",
-    "tw": "마트 시식코너 향기가 **allure** 해서 만두 샀는데 후회 안함",
-    "cf": "allure 유혹하다 ↔ alleviate 완화하다"
+    "tw": "마트 시식코너 향기가 **allure** 해서 만두 샀는데 후회 안함"
   },
   "d14-e47": {
     "en": "The report **characterizes** the market as unstable.",
     "ko": "보고서는 시장을 불안정하다고 **특징지었다**.",
-    "tw": "내 성격을 한 마디로 **characterize** 하면 '귀차니즘' ㅋㅋ",
-    "cf": "characterize 특징짓다 ↔ character 성격"
+    "tw": "내 성격을 한 마디로 **characterize** 하면 '귀차니즘' ㅋㅋ"
   },
   "d14-e48": {
     "en": "High costs may **preclude** small firms from entering.",
     "ko": "높은 비용은 소기업의 진입을 **가로막을** 수 있다.",
     "tw": "돈 없음이 여행을 **preclude** 함 집에서 유튜브 여행 중 ㅠㅠ",
-    "cf": "preclude 방지하다 ↔ include 포함하다"
+    "tip": "짝꿍: preclude A from -ing A가 ~하지 못하게 막다"
   },
   "d14-e49": {
     "en": "The records **attest** to her skill.",
     "ko": "그 기록들은 그녀의 실력을 **입증한다**.",
-    "tw": "영수증이 내 소비를 **attest** 함 이번달 배달비만 40만원 ㅠㅠ",
-    "cf": "attest 증명하다 ↔ attend 참석하다"
+    "tw": "영수증이 내 소비를 **attest** 함 이번달 배달비만 40만원 ㅠㅠ"
   },
   "d14-e50": {
     "en": "The firm had to **liquidate** its assets.",
     "ko": "회사는 자산을 **청산해야** 했다.",
-    "tw": "쓸모없는 주식 **liquidate** 하고 치킨 사먹음 -80% 인생 ㅋㅋ",
-    "cf": "liquidate 청산하다 ↔ liquid 액체"
+    "tw": "쓸모없는 주식 **liquidate** 하고 치킨 사먹음 -80% 인생 ㅋㅋ"
   }
 }

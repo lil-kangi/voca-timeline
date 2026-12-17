@@ -3,48 +3,48 @@
     "en": "Logs are **piled** beside the cabin.",
     "ko": "통나무들이 오두막 옆에 **쌓여** 있다.",
     "tw": "책상 위 서류 **pile** 이 내 키를 넘음ㅋㅋ 무너지면 나도 묻히는거임",
-    "cf": "pile 쌓다 ↔ peel 껍질을 벗기다"
+    "tip": "짝꿍: be piled up 쌓여 있다"
   },
   "d02-c02": {
     "en": "Boxes are **stored** in the warehouse.",
     "ko": "상자들이 창고에 **보관되어** 있다.",
     "tw": "자취방 창고에 안쓰는 짐 **store** 해놨는데 뭐가 어디갔는지 모름 ㅠㅠ",
-    "cf": "store 보관하다 ↔ stare 쳐다보다"
+    "tip": "품사: storage 보관·저장"
   },
   "d02-c03": {
     "en": "A woman is **picking up** a basket.",
     "ko": "여자가 바구니를 **집어 들고** 있다.",
-    "tw": "길에서 떨어진 에코백 **pick up** 해줬더니 내꺼였음.. 정신 어디감"
+    "tw": "길에서 떨어진 에코백 **pick up** 해줬더니 내꺼였음.. 정신 어디감",
+    "tip": "짝꿍: pick up a package 소포를 찾아오다"
   },
   "d02-c04": {
     "en": "A waiter is **serving** drinks to the guests.",
     "ko": "웨이터가 손님들에게 음료를 **제공하고** 있다.",
     "tw": "알바하다 손님 **serve** 하는데 쟁반이 기울어짐 나만 그럼?? 식은땀남",
-    "cf": "serve 제공하다 ↔ severe 심각한"
+    "tip": "짝꿍: serve as ~의 역할을 하다"
   },
   "d02-c05": {
     "en": "Passengers are **boarding** the plane.",
     "ko": "승객들이 비행기에 **탑승하고** 있다.",
     "tw": "공항 게이트 **board** 시작인데 나만 화장실 갔다옴 뛰는중",
-    "cf": "board 탑승하다 ↔ broad 넓은"
+    "tip": "짝꿍: board a plane 비행기에 탑승하다"
   },
   "d02-c06": {
     "en": "She is **framing** a photograph.",
     "ko": "그녀가 사진을 **액자에 넣고** 있다.",
-    "tw": "졸업사진 **frame** 에 넣어서 걸어놨더니 엄마가 맨날 쳐다봄ㅋㅋㅋㅋ",
-    "cf": "frame 틀에 넣다 ↔ flame 불꽃"
+    "tw": "졸업사진 **frame** 에 넣어서 걸어놨더니 엄마가 맨날 쳐다봄ㅋㅋㅋㅋ"
   },
   "d02-c07": {
     "en": "A bicycle is **resting** against the fence.",
     "ko": "자전거가 울타리에 **기대어 놓여** 있다.",
     "tw": "자전거가 담벼락에 **rest** 하고있길래 나도 같이 쉬고싶어졌음",
-    "cf": "rest 휴식하다 ↔ wrist 손목"
+    "tip": "짝꿍: rest against ~에 기대어 놓여 있다"
   },
   "d02-c08": {
     "en": "A man is **rolling** a cart down the aisle.",
     "ko": "남자가 통로에서 카트를 **굴리고** 있다.",
     "tw": "장보고 카트 **roll** 하다가 앞사람 발 쳤음.. 죄송합니다 진심…",
-    "cf": "roll 굴리다 ↔ role 역할"
+    "tip": "짝꿍: roll up 걷어 올리다"
   },
   "d02-c09": {
     "en": "A worker is **emptying** a trash can.",
@@ -55,31 +55,29 @@
     "en": "They are **clearing** the table.",
     "ko": "그들이 식탁을 **치우고** 있다.",
     "tw": "회식 끝나고 테이블 **clear** 하는 사람이 결국 나임ㅋㅋ 다 도망감",
-    "cf": "clear 치우다 ↔ clean 청소하다"
+    "tip": "짝꿍: clear the table 식탁을 치우다"
   },
   "d02-c11": {
     "en": "Souvenirs are **displayed** in the window.",
     "ko": "기념품이 진열창에 **전시되어** 있다.",
     "tw": "쇼윈도에 **display** 된 가방 3시간째 구경중.. 통장은 안녕임",
-    "cf": "display 전시하다 ↔ disperse 흩어지다"
+    "tip": "짝꿍: on display 전시 중인"
   },
   "d02-c12": {
     "en": "He is **extending** his arm to shake hands.",
     "ko": "그가 악수하려고 팔을 **뻗고** 있다.",
     "tw": "악수하려고 손 **extend** 했는데 상대는 하이파이브 준비함 개민망ㅋㅋ",
-    "cf": "extend 뻗다/연장하다 ↔ extent 정도"
+    "tip": "품사: extension 연장"
   },
   "d02-c13": {
     "en": "A cook is **stirring** soup in a pot.",
     "ko": "요리사가 냄비의 수프를 **젓고** 있다.",
-    "tw": "라면 끓이다 국물 **stir** 하는데 계란 터짐 오늘도 망했네",
-    "cf": "stir 젓다 ↔ star 별"
+    "tw": "라면 끓이다 국물 **stir** 하는데 계란 터짐 오늘도 망했네"
   },
   "d02-c14": {
     "en": "She is **sipping** tea at her desk.",
     "ko": "그녀가 책상에서 차를 **홀짝이고** 있다.",
-    "tw": "뜨아를 **sip** 하다 혀 데엿음 ㅠㅠ 이제 한모금도 무섭다",
-    "cf": "sip 홀짝이다 ↔ sit 앉다"
+    "tw": "뜨아를 **sip** 하다 혀 데엿음 ㅠㅠ 이제 한모금도 무섭다"
   },
   "d02-c15": {
     "en": "Engineers are **working on** a new design.",
@@ -89,112 +87,109 @@
   "d02-c16": {
     "en": "A man is **sweeping** the sidewalk.",
     "ko": "남자가 보도를 **쓸고** 있다.",
-    "tw": "아침부터 마당 **sweep** 하는데 낙엽이 쓸어도 쓸어도 또나옴ㅋㅋ",
-    "cf": "sweep 쓸다 ↔ sleep 자다"
+    "tw": "아침부터 마당 **sweep** 하는데 낙엽이 쓸어도 쓸어도 또나옴ㅋㅋ"
   },
   "d02-c17": {
     "en": "Shoppers are **browsing** in a bookstore.",
     "ko": "쇼핑객들이 서점에서 **둘러보고** 있다.",
-    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 결제 누를까 말까",
-    "cf": "browse 둘러보다 ↔ brow 눈썹"
+    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 결제 누를까 말까"
   },
   "d02-c18": {
     "en": "A book is **lying** on the desk.",
     "ko": "책 한 권이 책상 위에 **놓여** 있다.",
     "tw": "폰이 침대에 **lie** 해있는데 나도 같이 누움 이래서 출근못함",
-    "cf": "lie 눕다 ↔ lay 놓다"
+    "tip": "헷갈림: lay 놓다 ↔ lie 놓여 있다"
   },
   "d02-c19": {
     "en": "A clerk is **wrapping** a gift.",
     "ko": "점원이 선물을 **포장하고** 있다.",
     "tw": "덕질용 굿즈 **wrap** 하다가 뽁뽁이 터트리는 재미에 1시간 날림",
-    "cf": "wrap 포장하다 ↔ rap 랩"
+    "tip": "짝꿍: wrap up 마무리하다"
   },
   "d02-c20": {
     "en": "A woman is **stepping** off the bus.",
     "ko": "여자가 버스에서 **내려서고** 있다.",
-    "tw": "버스에서 내리다 **step** 잘못해서 웅덩이에 발 풍덩.. 양말 어떡해"
+    "tw": "버스에서 내리다 **step** 잘못해서 웅덩이에 발 풍덩.. 양말 어떡해",
+    "tip": "짝꿍: step out 잠깐 자리를 비우다"
   },
   "d02-c21": {
     "en": "Fans are **waving** flags.",
     "ko": "팬들이 깃발을 **흔들고** 있다.",
-    "tw": "콘서트에서 응원봉 **wave** 하다 옆사람 눈 칠뻔함ㅋㅋ 죄송해요",
-    "cf": "wave 흔들다 ↔ weave 짜다"
+    "tw": "콘서트에서 응원봉 **wave** 하다 옆사람 눈 칠뻔함ㅋㅋ 죄송해요"
   },
   "d02-c22": {
     "en": "A fence **borders** the property.",
     "ko": "울타리가 그 부지의 **경계를 이룬다**.",
-    "tw": "우리집 마당이랑 옆집이 울타리로 **border** 되어있는데 감 넘어옴;;",
-    "cf": "border 경계 ↔ order 주문"
+    "tw": "우리집 마당이랑 옆집이 울타리로 **border** 되어있는데 감 넘어옴;;"
   },
   "d02-c23": {
     "en": "Workers are **setting up** a stage.",
     "ko": "작업자들이 무대를 **설치하고** 있다.",
-    "tw": "캠핑가서 텐트 **set up** 하는데 1시간째 폴대랑 싸우는중임…"
+    "tw": "캠핑가서 텐트 **set up** 하는데 1시간째 폴대랑 싸우는중임…",
+    "tip": "품사: setup 설치·구성"
   },
   "d02-c24": {
     "en": "He is **spreading** a cloth on the table.",
     "ko": "그가 탁자 위에 천을 **펼치고** 있다.",
-    "tw": "피크닉 가서 돗자리 **spread** 했더니 바람에 날아감 개웃김"
+    "tw": "피크닉 가서 돗자리 **spread** 했더니 바람에 날아감 개웃김",
+    "tip": "짝꿍: spread out 펼쳐 놓다"
   },
   "d02-c25": {
     "en": "A cleaner is **wiping** a window.",
     "ko": "청소부가 창문을 **닦고** 있다.",
     "tw": "책상 **wipe** 하다가 3개월전 영수증 발견함 나 청소 안했네..",
-    "cf": "wipe 닦다 ↔ whip 휘젓다"
+    "tip": "짝꿍: wipe off 닦아 내다"
   },
   "d02-c26": {
     "en": "Guests are **dining** on the terrace.",
     "ko": "손님들이 테라스에서 **식사하고** 있다.",
     "tw": "오늘 퇴근하고 호텔 뷔페에서 **dine** 함 내 월급 탕진 시작 ㅎㅎ",
-    "cf": "dine 식사하다 ↔ diner 식당"
+    "tip": "짝꿍: dine out 외식하다"
   },
   "d02-c27": {
     "en": "A clerk is **stocking** the shelves with goods.",
     "ko": "점원이 선반에 상품을 **채우고** 있다.",
     "tw": "편의점 알바 야간에 냉장고 **stock** 하는데 우유 개무거움…",
-    "cf": "stock 채우다 ↔ stack 쌓다"
+    "tip": "헷갈림: stack 쌓다"
   },
   "d02-c28": {
     "en": "She is **fastening** her seat belt.",
     "ko": "그녀가 안전벨트를 **매고** 있다.",
     "tw": "비행기 이륙하는데 안전벨트 **fasten** 하라니까 쫄아서 두번 확인함",
-    "cf": "fasten 매다 ↔ fast 빠른"
+    "tip": "짝꿍: fasten a seat belt 안전벨트를 매다"
   },
   "d02-c29": {
     "en": "They are **exchanging** business cards.",
     "ko": "그들이 명함을 **교환하고** 있다.",
     "tw": "명함 **exchange** 하다 내 명함 구겨진거 줘버림ㅋㅋ 신입 인생 끝",
-    "cf": "exchange 교환하다 ↔ change 바꾸다"
+    "tip": "짝꿍: exchange A for B A를 B로 교환하다"
   },
   "d02-c30": {
     "en": "Men are **lifting** a heavy box.",
     "ko": "남자들이 무거운 상자를 **들어 올리고** 있다.",
-    "tw": "이삿날 냉장고 **lift** 하다 허리 나감.. 트친들 파스 추천좀",
-    "cf": "lift 들어 올리다 ↔ left 왼쪽"
+    "tw": "이삿날 냉장고 **lift** 하다 허리 나감.. 트친들 파스 추천좀"
   },
   "d02-c31": {
     "en": "He is **polishing** a pair of shoes.",
     "ko": "그가 구두를 **윤이 나도록 닦고** 있다.",
-    "tw": "면접 전날 구두 **polish** 하는 나 ㄹㅇ 긴장한거 티남;;",
-    "cf": "polish 닦다 ↔ Polish 폴란드의"
+    "tw": "면접 전날 구두 **polish** 하는 나 ㄹㅇ 긴장한거 티남;;"
   },
   "d02-c32": {
     "en": "A path **runs** along the river.",
     "ko": "길이 강을 따라 **나 있다**.",
-    "tw": "제주도 올레길이 바다 따라 **run** 하는데 걷다보니 풍경이 미쳤음"
+    "tw": "제주도 올레길이 바다 따라 **run** 하는데 걷다보니 풍경이 미쳤음",
+    "tip": "짝꿍: run along ~을 따라 나 있다"
   },
   "d02-c33": {
     "en": "A worker is **sorting** mail.",
     "ko": "직원이 우편물을 **분류하고** 있다.",
     "tw": "택배 **sort** 알바 3일차인데 송장 글씨체가 내 시력 테스트임…",
-    "cf": "sort 분류하다 ↔ sport 스포츠"
+    "tip": "짝꿍: sort through 분류하며 살펴보다"
   },
   "d02-c34": {
     "en": "A woman is **sewing** a button on a shirt.",
     "ko": "여자가 셔츠에 단추를 **꿰매고** 있다.",
-    "tw": "교복 단추 떨어져서 **sew** 해봤는데 손가락만 찔러댐 피남",
-    "cf": "sew 바느질하다 ↔ sow 씨를 뿌리다"
+    "tw": "교복 단추 떨어져서 **sew** 해봤는데 손가락만 찔러댐 피남"
   },
   "d02-c35": {
     "en": "He is **putting away** the tools.",
@@ -204,76 +199,76 @@
   "d02-c36": {
     "en": "Customers are **entering** the store.",
     "ko": "손님들이 가게에 **들어가고** 있다.",
-    "tw": "카페에 **enter** 하자마자 와이파이부터 찾는 나 문제있나??"
+    "tw": "카페에 **enter** 하자마자 와이파이부터 찾는 나 문제있나??",
+    "tip": "품사: entrance 입구"
   },
   "d02-c37": {
     "en": "He is **staring** at a monitor.",
     "ko": "그가 모니터를 **쳐다보고** 있다.",
     "tw": "회의중 팀장님 넥타이만 **stare** 함 무늬가 최면걸듯 돌아감ㅋㅋ",
-    "cf": "stare 응시하다 ↔ store 보관하다"
+    "tip": "짝꿍: stare at ~을 응시하다"
   },
   "d02-c38": {
     "en": "A truck is **pulling** a trailer.",
     "ko": "트럭이 트레일러를 **끌고** 있다.",
     "tw": "트럭이 고장난 차를 **pull** 해가는거 보는데 월요일에 출근하는 내 모습 같음…",
-    "cf": "pull 당기다 ↔ push 밀다"
+    "tip": "짝꿍: pull into ~에 들어서다"
   },
   "d02-c39": {
     "en": "Hikers are **climbing** a hill.",
     "ko": "등산객들이 언덕을 **오르고** 있다.",
-    "tw": "북한산 **climb** 하다가 중간에 포기각 쟀는데 내려가는게 더 힘듦",
-    "cf": "climb 오르다 ↔ clime 기후"
+    "tw": "북한산 **climb** 하다가 중간에 포기각 쟀는데 내려가는게 더 힘듦"
   },
   "d02-c40": {
     "en": "Boats are **rowing** across the lake.",
     "ko": "배들이 호수를 가로질러 **노를 젓고** 있다.",
-    "tw": "한강에서 오리배 **row** 하는데 다리 터질거같음.. 이거 운동이었음"
+    "tw": "한강에서 오리배 **row** 하는데 다리 터질거같음.. 이거 운동이었음",
+    "tip": "짝꿍: in a row 한 줄로·연달아"
   },
   "d02-c41": {
     "en": "Passengers are **exiting** the train.",
     "ko": "승객들이 열차에서 **내리고** 있다.",
-    "tw": "지하철에서 **exit** 하려는데 문 앞 사람들이 안비켜줘서 한 정거장 더 갈뻔ㅋㅋ",
-    "cf": "exit 출구 ↔ exist 존재하다"
+    "tw": "지하철에서 **exit** 하려는데 문 앞 사람들이 안비켜줘서 한 정거장 더 갈뻔ㅋㅋ"
   },
   "d02-c42": {
     "en": "A technician is **mounting** a camera on the wall.",
     "ko": "기술자가 벽에 카메라를 **설치하고** 있다.",
     "tw": "벽에 TV **mount** 하다 구멍 3번 뚫음 월세집인데 어떡하지…",
-    "cf": "mount 장착하다 ↔ amount 양"
+    "tip": "짝꿍: be mounted on ~에 설치되어 있다"
   },
   "d02-c43": {
     "en": "A ship is **docking** at the pier.",
     "ko": "배가 부두에 **정박하고** 있다.",
-    "tw": "배가 **dock** 하는거 보는데 내 주차실력보다 훨씬 좋음ㅋㅋ"
+    "tw": "배가 **dock** 하는거 보는데 내 주차실력보다 훨씬 좋음ㅋㅋ",
+    "tip": "짝꿍: be docked at ~에 정박해 있다"
   },
   "d02-c44": {
     "en": "Workers are **putting up** a banner.",
     "ko": "작업자들이 현수막을 **내걸고** 있다.",
     "tw": "학교 앞에 졸업 현수막 **put up** 한 사람 누구냐 내 이름 틀림",
-    "cf": "put up 설치하다 ↔ put off 미루다"
+    "tip": "짝꿍: put up a sign 표지판을 세우다"
   },
   "d02-c45": {
     "en": "The tree **casts** a shadow on the lawn.",
     "ko": "나무가 잔디밭에 그림자를 **드리운다**.",
-    "tw": "가로수가 그림자를 **cast** 해서 벤치가 딱 시원함 여기서 퇴근시간까지 버티고싶다"
+    "tw": "가로수가 그림자를 **cast** 해서 벤치가 딱 시원함 여기서 퇴근시간까지 버티고싶다",
+    "tip": "짝꿍: cast a shadow 그림자를 드리우다"
   },
   "d02-c46": {
     "en": "Notices are **posted** on the bulletin board.",
     "ko": "게시판에 공지가 **게시되어** 있다.",
     "tw": "동아리 모집 **post** 했는데 연락 0건 ㅠㅠ 알티좀",
-    "cf": "post 게시하다 ↔ host 주최하다"
+    "tip": "짝꿍: post a notice 공지를 게시하다"
   },
   "d02-c47": {
     "en": "Travelers are **taking off** their coats.",
     "ko": "여행객들이 코트를 **벗고** 있다.",
-    "tw": "식당 들어가서 코트 **take off** 하다가 옆자리 국물에 소매 담금ㅋㅋ",
-    "cf": "take off 벗다/이륙하다 ↔ take on 맡다"
+    "tw": "식당 들어가서 코트 **take off** 하다가 옆자리 국물에 소매 담금ㅋㅋ"
   },
   "d02-e01": {
     "en": "Snow covers the **roof** of the building.",
     "ko": "눈이 건물 **지붕**을 덮고 있다.",
-    "tw": "태풍와서 **roof** 날아갈뻔함 진심 자취방 꼭대기층의 서러움…",
-    "cf": "roof 지붕 ↔ proof 증거"
+    "tw": "태풍와서 **roof** 날아갈뻔함 진심 자취방 꼭대기층의 서러움…"
   },
   "d02-e02": {
     "en": "Flowers decorate the **balcony**.",
@@ -288,13 +283,13 @@
   "d02-e04": {
     "en": "A woman is **watering** the plants.",
     "ko": "여자가 화초에 **물을 주고** 있다.",
-    "tw": "화분에 **water** 주는거 까먹어서 선인장도 죽임 뭐임?ㅋㅋㅋ"
+    "tw": "화분에 **water** 주는거 까먹어서 선인장도 죽임 뭐임?ㅋㅋㅋ",
+    "tip": "짝꿍: water the plants 화초에 물을 주다"
   },
   "d02-e05": {
     "en": "One **wheel** of the cart is broken.",
     "ko": "카트의 **바퀴** 하나가 고장 났다.",
-    "tw": "캐리어 **wheel** 이 공항에서 빠졌음.. 이거 들고 걷는중 개피곤",
-    "cf": "wheel 바퀴 ↔ weal 복지"
+    "tw": "캐리어 **wheel** 이 공항에서 빠졌음.. 이거 들고 걷는중 개피곤"
   },
   "d02-e06": {
     "en": "A gardener is **spraying** the flowers.",
@@ -304,8 +299,7 @@
   "d02-e07": {
     "en": "Trash is thrown into the **bin**.",
     "ko": "쓰레기가 **통**에 버려진다.",
-    "tw": "분리수거 **bin** 앞에서 재활용인지 일반인지 5분 고민함 나만 그럼?",
-    "cf": "bin 통 ↔ been (be 과거분사)"
+    "tw": "분리수거 **bin** 앞에서 재활용인지 일반인지 5분 고민함 나만 그럼?"
   },
   "d02-e08": {
     "en": "A sailor is tying a **rope**.",
@@ -315,14 +309,13 @@
   "d02-e09": {
     "en": "Workers are **digging** a hole.",
     "ko": "인부들이 구덩이를 **파고** 있다.",
-    "tw": "강아지가 마당에 구멍 **dig** 해놨는데 내 화분 있던자리임…",
-    "cf": "dig 파다 ↔ big 큰"
+    "tw": "강아지가 마당에 구멍 **dig** 해놨는데 내 화분 있던자리임…"
   },
   "d02-e10": {
     "en": "Some people are **working out** in a gym.",
     "ko": "몇몇 사람들이 체육관에서 **운동하고** 있다.",
     "tw": "헬스장 가서 **work out** 한다더니 거울만 30분 봄ㅋㅋ 이게 뭐하는거임",
-    "cf": "work out 운동하다/해결되다"
+    "tip": "품사: workout 운동"
   },
   "d02-e11": {
     "en": "He is **throwing away** old magazines.",
@@ -332,14 +325,12 @@
   "d02-e12": {
     "en": "Boats are **sailing** across the bay.",
     "ko": "배들이 만을 가로질러 **항해하고** 있다.",
-    "tw": "요트타고 **sail** 하는 상상만 했는데 현실은 배달앱 켜는중임",
-    "cf": "sail 항해하다 ↔ sale 판매"
+    "tw": "요트타고 **sail** 하는 상상만 했는데 현실은 배달앱 켜는중임"
   },
   "d02-e13": {
     "en": "A **pedestrian** is crossing the street.",
     "ko": "**보행자**가 길을 건너고 있다.",
-    "tw": "신호 무시한 **pedestrian** 때문에 급브레이크 밟음 심장 떨어질뻔",
-    "cf": "pedestrian 보행자 ↔ 평범한"
+    "tw": "신호 무시한 **pedestrian** 때문에 급브레이크 밟음 심장 떨어질뻔"
   },
   "d02-e14": {
     "en": "A **motorcycle** is parked in front of the shop.",
@@ -384,8 +375,7 @@
   "d02-e22": {
     "en": "A man is **twisting** a wire.",
     "ko": "남자가 전선을 **비틀고** 있다.",
-    "tw": "이어폰 줄 **twist** 되어서 풀다가 포기함 결국 새로 삼ㅋㅋ",
-    "cf": "twist 비틀다 ↔ twice 두 번"
+    "tw": "이어폰 줄 **twist** 되어서 풀다가 포기함 결국 새로 삼ㅋㅋ"
   },
   "d02-e23": {
     "en": "A sign hangs above the **entryway**.",
@@ -425,8 +415,7 @@
   "d02-e30": {
     "en": "A wheelchair **ramp** leads to the entrance.",
     "ko": "휠체어용 **경사로**가 입구로 이어진다.",
-    "tw": "유모차 끌고 **ramp** 찾아 3바퀴 돌았음 엘베도 고장이라 개힘듦",
-    "cf": "ramp 경사로 ↔ lamp 램프"
+    "tw": "유모차 끌고 **ramp** 찾아 3바퀴 돌았음 엘베도 고장이라 개힘듦"
   },
   "d02-e31": {
     "en": "People are sitting on the **deck**.",
@@ -441,8 +430,7 @@
   "d02-e33": {
     "en": "Ducks are swimming in the **pond**.",
     "ko": "오리들이 **연못**에서 헤엄치고 있다.",
-    "tw": "공원 **pond** 잉어한테 빵 던져주니까 떼로 몰려옴 내 출근길 지하철 같음",
-    "cf": "pond 연못 ↔ pound 파운드"
+    "tw": "공원 **pond** 잉어한테 빵 던져주니까 떼로 몰려옴 내 출근길 지하철 같음"
   },
   "d02-e34": {
     "en": "**Traffic cones** are lined up along the road.",
@@ -452,8 +440,7 @@
   "d02-e35": {
     "en": "Workers are **erecting** a tent.",
     "ko": "인부들이 천막을 **세우고** 있다.",
-    "tw": "마당에 텐트 **erect** 하다가 팩이 안박혀서 결국 거실에서 잤음",
-    "cf": "erect 세우다 ↔ elect 선출하다"
+    "tw": "마당에 텐트 **erect** 하다가 팩이 안박혀서 결국 거실에서 잤음"
   },
   "d02-e36": {
     "en": "An **oar** is leaning against the boat.",
@@ -468,14 +455,12 @@
   "d02-e38": {
     "en": "A fruit **stall** is open at the market.",
     "ko": "시장에 과일 **가판대**가 열려 있다.",
-    "tw": "시장 호떡 **stall** 앞 줄이 20명인데 서있는 나 ㄹㅇ 호떡에 진심임",
-    "cf": "stall 가판대 ↔ stool 의자"
+    "tw": "시장 호떡 **stall** 앞 줄이 20명인데 서있는 나 ㄹㅇ 호떡에 진심임"
   },
   "d02-e39": {
     "en": "A **vendor** is selling vegetables.",
     "ko": "**상인**이 채소를 팔고 있다.",
-    "tw": "시장 **vendor** 이모가 덤으로 귤 한봉지 주심 나 오늘 사랑받았음",
-    "cf": "vendor 상인 ↔ venue 장소"
+    "tw": "시장 **vendor** 이모가 덤으로 귤 한봉지 주심 나 오늘 사랑받았음"
   },
   "d02-e40": {
     "en": "An **open-air market** is crowded with shoppers.",
@@ -485,14 +470,12 @@
   "d02-e41": {
     "en": "**Spectators** are cheering in the stands.",
     "ko": "**관중**이 관중석에서 환호하고 있다.",
-    "tw": "야구장 **spectator** 석에서 치맥하는데 경기는 안봄 분위기에 취함",
-    "cf": "spectator 관중 ↔ inspector 검사관"
+    "tw": "야구장 **spectator** 석에서 치맥하는데 경기는 안봄 분위기에 취함"
   },
   "d02-e42": {
     "en": "People are **marching** down the street.",
     "ko": "사람들이 거리를 따라 **행진하고** 있다.",
-    "tw": "시위대가 도로에서 **march** 중이라 버스 경로 바뀜 출근길 개꼬임",
-    "cf": "march 행진하다 ↔ March 3월"
+    "tw": "시위대가 도로에서 **march** 중이라 버스 경로 바뀜 출근길 개꼬임"
   },
   "d02-e43": {
     "en": "Crews are **resurfacing** the road.",
@@ -507,8 +490,7 @@
   "d02-e45": {
     "en": "A worker is **pruning** a tree.",
     "ko": "작업자가 나무를 **가지치기하고** 있다.",
-    "tw": "엄마가 마당 나무 **prune** 한다고 내 머리까지 자르려함 ㅠㅠ",
-    "cf": "prune 가지치기하다 ↔ prone ~하기 쉬운"
+    "tw": "엄마가 마당 나무 **prune** 한다고 내 머리까지 자르려함 ㅠㅠ"
   },
   "d02-e46": {
     "en": "**Debris** is scattered on the ground.",
@@ -518,8 +500,7 @@
   "d02-e47": {
     "en": "A **barn** stands next to the field.",
     "ko": "**헛간**이 들판 옆에 서 있다.",
-    "tw": "시골 할머니댁 **barn** 에서 사진 찍었는데 감성 미쳤음 필터 필요없음",
-    "cf": "barn 헛간 ↔ born 태어난"
+    "tw": "시골 할머니댁 **barn** 에서 사진 찍었는데 감성 미쳤음 필터 필요없음"
   },
   "d02-e48": {
     "en": "A tall **hedge** surrounds the garden.",
@@ -534,26 +515,22 @@
   "d02-e50": {
     "en": "A farmer is stacking **hay**.",
     "ko": "농부가 **건초**를 쌓고 있다.",
-    "tw": "시골 체험가서 **hay** 만져봤는데 재채기 폭발 알레르기 있었네…",
-    "cf": "hay 건초 ↔ hey 이봐"
+    "tw": "시골 체험가서 **hay** 만져봤는데 재채기 폭발 알레르기 있었네…"
   },
   "d02-e51": {
     "en": "Volunteers are picking up **litter**.",
     "ko": "자원봉사자들이 **쓰레기**를 줍고 있다.",
-    "tw": "한강 치킨 먹고 **litter** 안치우고 간 사람들 진심 양심 어디감",
-    "cf": "litter 쓰레기 ↔ letter 편지"
+    "tw": "한강 치킨 먹고 **litter** 안치우고 간 사람들 진심 양심 어디감"
   },
   "d02-e52": {
     "en": "A steel **beam** supports the roof.",
     "ko": "강철 **기둥**이 지붕을 떠받치고 있다.",
-    "tw": "천장 **beam** 에 머리 박았음 키큰 사람의 서러움 이 집 낮음 ㅠㅠ",
-    "cf": "beam 기둥/빔 ↔ team 팀"
+    "tw": "천장 **beam** 에 머리 박았음 키큰 사람의 서러움 이 집 낮음 ㅠㅠ"
   },
   "d02-e53": {
     "en": "A **vine** is climbing up the wall.",
     "ko": "**덩굴 식물**이 벽을 타고 올라가고 있다.",
-    "tw": "베란다 **vine** 이 창문까지 점령함 방치했더니 정글 됐음;;",
-    "cf": "vine 덩굴 ↔ wine 와인"
+    "tw": "베란다 **vine** 이 창문까지 점령함 방치했더니 정글 됐음;;"
   },
   "d02-e54": {
     "en": "A **flattened box** is leaning against the wall.",

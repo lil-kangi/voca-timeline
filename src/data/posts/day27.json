@@ -7,12 +7,14 @@
   "d27-c02": {
     "en": "We offer **customized** uniforms for large groups.",
     "ko": "단체를 위해 **맞춤** 유니폼을 제공합니다.",
-    "tw": "내 이름 넣은 **customized** 케이스 왔는데 이름 오타남ㅠㅠ 세상에 하나뿐인 오타"
+    "tw": "내 이름 넣은 **customized** 케이스 왔는데 이름 오타남ㅠㅠ 세상에 하나뿐인 오타",
+    "tip": "품사: customize 맞춤 제작하다"
   },
   "d27-c03": {
     "en": "You can track your **online order** through our website.",
     "ko": "웹사이트에서 **온라인 주문**을 추적할 수 있습니다.",
-    "tw": "새벽에 **online order** 눌러놓고 아침에 후회하는중... 카드값 어쩔"
+    "tw": "새벽에 **online order** 눌러놓고 아침에 후회하는중... 카드값 어쩔",
+    "tip": "짝꿍: place an order 주문하다"
   },
   "d27-c04": {
     "en": "The blue jackets are **in stock** at all branches.",
@@ -22,12 +24,14 @@
   "d27-c05": {
     "en": "Your sofa is on **back order** until June.",
     "ko": "소파는 6월까지 **밀린 주문** 상태입니다.",
-    "tw": "**back order** 걸려서 3주 뒤 배송이라는데 그때쯤이면 나 이 옷 안입을듯"
+    "tw": "**back order** 걸려서 3주 뒤 배송이라는데 그때쯤이면 나 이 옷 안입을듯",
+    "tip": "짝꿍: be on back order 주문이 밀려 있다"
   },
   "d27-c06": {
     "en": "The balance is **due** on the first of the month.",
     "ko": "잔액은 매월 1일에 **지불해야 합니다**.",
-    "tw": "월세 **due** 내일인데 통장 잔고 보고 눈물남.. 월급아 빨리와"
+    "tw": "월세 **due** 내일인데 통장 잔고 보고 눈물남.. 월급아 빨리와",
+    "tip": "짝꿍: be due to do ~할 예정이다"
   },
   "d27-c07": {
     "en": "We have sofas in every **price range**.",
@@ -47,12 +51,14 @@
   "d27-c10": {
     "en": "The accessories are sold in a **separate** package.",
     "ko": "액세서리는 **별도** 포장으로 판매됩니다.",
-    "tw": "배달음식 **separate** 포장 해달라햇는데 다 한봉지에 섞여옴ㅋㅋㅋㅋ"
+    "tw": "배달음식 **separate** 포장 해달라햇는데 다 한봉지에 섞여옴ㅋㅋㅋㅋ",
+    "tip": "짝꿍: be separate from ~와 별개다"
   },
   "d27-c11": {
     "en": "Our **wholesale** prices apply to orders over 100 units.",
     "ko": "100개 이상 주문에는 **도매** 가격이 적용됩니다.",
-    "tw": "**wholesale** 가격이라 박스로 샀더니 라면만 40개임 자취방 라면창고됨"
+    "tw": "**wholesale** 가격이라 박스로 샀더니 라면만 40개임 자취방 라면창고됨",
+    "tip": "짝꿍: wholesale price 도매가"
   },
   "d27-c12": {
     "en": "Please contact us to discuss **payment arrangements**.",
@@ -62,22 +68,26 @@
   "d27-c13": {
     "en": "Thank you for your **continued** support.",
     "ko": "**계속되는** 성원에 감사드립니다.",
-    "tw": "**continued** 되는 야근에 내 다크서클도 계속 진화중임 ㅠㅠ"
+    "tw": "**continued** 되는 야근에 내 다크서클도 계속 진화중임 ㅠㅠ",
+    "tip": "짝꿍: continued support 지속적인 지원"
   },
   "d27-c14": {
     "en": "Please send any **query** about billing to our help desk.",
     "ko": "청구에 관한 **문의**는 고객센터로 보내주세요.",
-    "tw": "고객센터에 **query** 남겼는데 사흘째 답이 없음 이왜진"
+    "tw": "고객센터에 **query** 남겼는데 사흘째 답이 없음 이왜진",
+    "tip": "짝꿍: respond to a query 문의에 답하다"
   },
   "d27-c15": {
     "en": "We will do our best to **accommodate** your request.",
     "ko": "요청에 **부응하도록** 최선을 다하겠습니다.",
-    "tw": "우리 원룸은 친구 한명도 **accommodate** 못함 발디딜틈 없음ㅋㅋ"
+    "tw": "우리 원룸은 친구 한명도 **accommodate** 못함 발디딜틈 없음ㅋㅋ",
+    "tip": "품사: accommodation 숙박 시설"
   },
   "d27-c16": {
     "en": "You will receive a **confirmation** by email shortly.",
     "ko": "곧 이메일로 **확인서**를 받게 됩니다.",
-    "tw": "호텔 예약 **confirmation** 메일 아직도 안옴 불안해서 잠 못잠ㅠㅠ"
+    "tw": "호텔 예약 **confirmation** 메일 아직도 안옴 불안해서 잠 못잠ㅠㅠ",
+    "tip": "짝꿍: confirmation number 예약 확인 번호"
   },
   "d27-c17": {
     "en": "The cracked screen made the phone **unusable**.",
@@ -92,7 +102,8 @@
   "d27-c19": {
     "en": "I was **disappointed** with the quality of the item.",
     "ko": "상품 품질에 **실망했습니다**.",
-    "tw": "기대한 치킨 크기 보고 **disappointed** 함ㅋㅋ 사진은 거인이던데"
+    "tw": "기대한 치킨 크기 보고 **disappointed** 함ㅋㅋ 사진은 거인이던데",
+    "tip": "짝꿍: be disappointed with ~에 실망하다"
   },
   "d27-c20": {
     "en": "**Unfortunately**, the item is sold out.",
@@ -107,7 +118,8 @@
   "d27-c22": {
     "en": "The toaster has a **defect** in its heating coil.",
     "ko": "토스터의 열선에 **결함**이 있다.",
-    "tw": "새로 산 이어폰 한쪽 안나옴 **defect** 인듯 ㅠㅠ 교환각"
+    "tw": "새로 산 이어폰 한쪽 안나옴 **defect** 인듯 ㅠㅠ 교환각",
+    "tip": "품사: defective 결함 있는"
   },
   "d27-c23": {
     "en": "The **faulty** blender was replaced free of charge.",
@@ -117,12 +129,14 @@
   "d27-c24": {
     "en": "If the problem **persists**, call our hotline.",
     "ko": "문제가 **지속되면** 핫라인으로 전화하세요.",
-    "tw": "감기가 **persist** 하는중... 약먹은지 일주일째인데 왜 안나음?"
+    "tw": "감기가 **persist** 하는중... 약먹은지 일주일째인데 왜 안나음?",
+    "tip": "품사: persistent 끊임없는"
   },
   "d27-c25": {
     "en": "The product **fell short of** my expectations.",
     "ko": "제품이 내 기대**에 못 미쳤다**.",
-    "tw": "이번달 월급 내 기대에 **fall short of** 함ㅋㅋ 통장 스치기만 함"
+    "tw": "이번달 월급 내 기대에 **fall short of** 함ㅋㅋ 통장 스치기만 함",
+    "tip": "짝꿍: fall short of expectations 기대에 못 미치다"
   },
   "d27-c26": {
     "en": "Items must be returned in their **original packaging**.",
@@ -142,12 +156,14 @@
   "d27-c29": {
     "en": "The remaining **balance** will be charged to your card.",
     "ko": "남은 **잔액**은 카드로 청구됩니다.",
-    "tw": "월급날 3일 전 계좌 **balance** 보고 한숨.. 잔고가 두자리임"
+    "tw": "월급날 3일 전 계좌 **balance** 보고 한숨.. 잔고가 두자리임",
+    "tip": "짝꿍: outstanding balance 미지불 잔액"
   },
   "d27-c30": {
     "en": "We will **credit** the refund to your account.",
     "ko": "환불금은 계정에 **입금해** 드리겠습니다.",
-    "tw": "환불금 **credit** 된다더니 돈 들어온 알림이 없음 나만 못받음?"
+    "tw": "환불금 **credit** 된다더니 돈 들어온 알림이 없음 나만 못받음?",
+    "tip": "짝꿍: credit your account 계좌에 입금하다"
   },
   "d27-c31": {
     "en": "**Repayment** of the loan begins next month.",
@@ -157,7 +173,8 @@
   "d27-c32": {
     "en": "The airline will **reimburse** you for the extra fee.",
     "ko": "항공사는 추가 요금을 **돌려줄** 것이다.",
-    "tw": "출장비 **reimburse** 해준다더니 한달째 소식없음 회사 믿고 먼저 쏨ㅠㅠ"
+    "tw": "출장비 **reimburse** 해준다더니 한달째 소식없음 회사 믿고 먼저 쏨ㅠㅠ",
+    "tip": "품사: reimbursement 상환·환급"
   },
   "d27-c33": {
     "en": "Please keep your **proof of purchase** for returns.",
@@ -167,7 +184,8 @@
   "d27-c34": {
     "en": "Customers are entitled to a **full refund**.",
     "ko": "고객은 **전액 환불**을 받을 수 있다.",
-    "tw": "**full refund** 받음!! 오늘 세상에서 제일 행복한 사람임ㅋㅋㅋ"
+    "tw": "**full refund** 받음!! 오늘 세상에서 제일 행복한 사람임ㅋㅋㅋ",
+    "tip": "짝꿍: issue a full refund 전액 환불해 주다"
   },
   "d27-c35": {
     "en": "Submit all **application materials** by Friday.",
@@ -182,12 +200,14 @@
   "d27-c37": {
     "en": "She is **well suited** for the sales position.",
     "ko": "그녀는 영업직에 **적합하다**.",
-    "tw": "나 사람 많은 곳은 **well suited** 아닌듯 집에 가고싶다는 생각만 함"
+    "tw": "나 사람 많은 곳은 **well suited** 아닌듯 집에 가고싶다는 생각만 함",
+    "tip": "짝꿍: be well suited for ~에 적합하다"
   },
   "d27-c38": {
     "en": "He serves in the **capacity** of project manager.",
     "ko": "그는 프로젝트 매니저 **직책**을 맡고 있다.",
-    "tw": "저희 팀장님 **capacity** 로는 그냥 야근 담당이심ㅋㅋ 야근이 곧 직업"
+    "tw": "저희 팀장님 **capacity** 로는 그냥 야근 담당이심ㅋㅋ 야근이 곧 직업",
+    "tip": "짝꿍: in one's capacity as ~의 자격으로"
   },
   "d27-c39": {
     "en": "The **hiring decision** will be announced on Monday.",
@@ -197,7 +217,8 @@
   "d27-c40": {
     "en": "Mr. Han is a **good fit** for our team.",
     "ko": "한 씨는 우리 팀에 **적임자**이다.",
-    "tw": "이 카페 인테리어 나랑 **good fit** 임 오늘부터 여기 출근할거임"
+    "tw": "이 카페 인테리어 나랑 **good fit** 임 오늘부터 여기 출근할거임",
+    "tip": "짝꿍: a good fit for ~에 적임자"
   },
   "d27-c41": {
     "en": "The applicant has a **strong background** in marketing.",
@@ -217,17 +238,20 @@
   "d27-c44": {
     "en": "Her advice was **invaluable** to our team.",
     "ko": "그녀의 조언은 우리 팀에 **매우 유용했다**.",
-    "tw": "엑셀 단축키 알려준 선배 진짜 **invaluable** 임 이분은 내 은인"
+    "tw": "엑셀 단축키 알려준 선배 진짜 **invaluable** 임 이분은 내 은인",
+    "tip": "헷갈림: invaluable 매우 귀중한 ↔ valueless 가치 없는"
   },
   "d27-c45": {
     "en": "I got the job through a **referral** from a friend.",
     "ko": "친구의 **추천서** 덕분에 취직했다.",
-    "tw": "친구가 **referral** 해준 회사 지원함 알티 부탁 나 붙게 해줘ㅠㅠ"
+    "tw": "친구가 **referral** 해준 회사 지원함 알티 부탁 나 붙게 해줘ㅠㅠ",
+    "tip": "품사: refer 소개하다·참조하다"
   },
   "d27-c46": {
     "en": "New staff should **report to** the front desk at 9 a.m.",
     "ko": "신입 직원은 오전 9시에 안내 데스크로 **출근해야 합니다**.",
-    "tw": "내일 첫날 9시까지 로비로 **report to** 해야함 설레서 잠 못잠"
+    "tw": "내일 첫날 9시까지 로비로 **report to** 해야함 설레서 잠 못잠",
+    "tip": "짝꿍: report to work 출근하다"
   },
   "d27-c47": {
     "en": "Please sign the **employment agreement** and return it.",
@@ -247,22 +271,26 @@
   "d27-c50": {
     "en": "She will **supervise** the new interns.",
     "ko": "그녀가 신입 인턴들을 **감독할** 것이다.",
-    "tw": "팀장님이 우리 **supervise** 한다고 뒤에서 모니터 쳐다보심ㅋㅋㅋ 숨막힘"
+    "tw": "팀장님이 우리 **supervise** 한다고 뒤에서 모니터 쳐다보심ㅋㅋㅋ 숨막힘",
+    "tip": "품사: supervisor 관리자"
   },
   "d27-c51": {
     "en": "He **excels** at solving customer problems.",
     "ko": "그는 고객 문제 해결에 **뛰어나다**.",
-    "tw": "우리 막내 발표 **excel** 했음 내가 다 뿌듯해서 눈물남ㅠㅠ"
+    "tw": "우리 막내 발표 **excel** 했음 내가 다 뿌듯해서 눈물남ㅠㅠ",
+    "tip": "짝꿍: excel in ~에 뛰어나다"
   },
   "d27-c52": {
     "en": "Thank you for your **dedication** to the company.",
     "ko": "회사에 대한 당신의 **헌신**에 감사드립니다.",
-    "tw": "덕질에 쏟는 **dedication** 의 반만 일에 쏟았어도 난 사장이엇음"
+    "tw": "덕질에 쏟는 **dedication** 의 반만 일에 쏟았어도 난 사장이엇음",
+    "tip": "짝꿍: dedication to ~에 대한 헌신"
   },
   "d27-c53": {
     "en": "The startup is seeking **funding** from investors.",
     "ko": "그 스타트업은 투자자들로부터 **자금**을 구하고 있다.",
-    "tw": "스타트업 **funding** 받았다는 친구 소식에 조용히 배아픔.. 축하는 함"
+    "tw": "스타트업 **funding** 받았다는 친구 소식에 조용히 배아픔.. 축하는 함",
+    "tip": "짝꿍: secure funding 자금을 확보하다"
   },
   "d27-c54": {
     "en": "Please review the attached **business plan**.",
@@ -277,7 +305,8 @@
   "d27-c56": {
     "en": "We will **proceed with** the plan as scheduled.",
     "ko": "계획을 예정대로 **진행하겠습니다**.",
-    "tw": "회식 장소 정해졌으니 **proceed with** 하겟습니다 라는 말에 한숨남"
+    "tw": "회식 장소 정해졌으니 **proceed with** 하겟습니다 라는 말에 한숨남",
+    "tip": "헷갈림: precede 앞서다"
   },
   "d27-c57": {
     "en": "The **calculation** shows a profit of $2,000.",
@@ -287,7 +316,8 @@
   "d27-c58": {
     "en": "The lawyer will **draw up** a new contract.",
     "ko": "변호사가 새 계약서를 **작성할** 것이다.",
-    "tw": "팀장님이 새 보고서 **draw up** 하래서 오늘도 야근확정ㅠㅠ"
+    "tw": "팀장님이 새 보고서 **draw up** 하래서 오늘도 야근확정ㅠㅠ",
+    "tip": "짝꿍: draw up a contract 계약서를 작성하다"
   },
   "d27-c59": {
     "en": "The terms are **acceptable** to both sides.",
@@ -302,12 +332,14 @@
   "d27-c61": {
     "en": "We made an **adjustment** to the delivery date.",
     "ko": "우리는 배송일을 **조정했다**.",
-    "tw": "사진 **adjustment** 3시간 했는데 원본이 더 나은거 같음 이왜진"
+    "tw": "사진 **adjustment** 3시간 했는데 원본이 더 나은거 같음 이왜진",
+    "tip": "짝꿍: make adjustments 조정하다"
   },
   "d27-c62": {
     "en": "Late delivery is a **breach** of contract.",
     "ko": "배송 지연은 계약 **위반**이다.",
-    "tw": "약속 시간 **breach** 한 친구한테 30분째 기다리는중 진심 서운함"
+    "tw": "약속 시간 **breach** 한 친구한테 30분째 기다리는중 진심 서운함",
+    "tip": "짝꿍: breach of contract 계약 위반"
   },
   "d27-c63": {
     "en": "The **pricing** of the new plan is very competitive.",
@@ -317,12 +349,14 @@
   "d27-c64": {
     "en": "The **scope** of work includes cleaning and repairs.",
     "ko": "작업 **범위**에는 청소와 수리가 포함된다.",
-    "tw": "프로젝트 **scope** 계속 늘어나는데 월급은 그대로임"
+    "tw": "프로젝트 **scope** 계속 늘어나는데 월급은 그대로임",
+    "tip": "짝꿍: scope of the project 프로젝트 범위"
   },
   "d27-c65": {
     "en": "The firm **subcontracted** the painting to a local company.",
     "ko": "회사는 도장 작업을 지역 업체에 **하도급 주었다**.",
-    "tw": "일 너무 많아서 **subcontract** 하고싶다 근데 맡길 사람이 없음 ㅠㅠ"
+    "tw": "일 너무 많아서 **subcontract** 하고싶다 근데 맡길 사람이 없음 ㅠㅠ",
+    "tip": "품사: subcontractor 하도급 업체"
   },
   "d27-c66": {
     "en": "We hope you will **renew your contract** this year.",
@@ -337,7 +371,8 @@
   "d27-c68": {
     "en": "I will **follow up on** your inquiry tomorrow.",
     "ko": "내일 귀하의 문의에 **후속 조치를 하겠습니다**.",
-    "tw": "메일 보내고 3일뒤 **follow up on** 하는게 제일 눈치보임ㅋㅋ"
+    "tw": "메일 보내고 3일뒤 **follow up on** 하는게 제일 눈치보임ㅋㅋ",
+    "tip": "품사: follow-up 후속 조치"
   },
   "d27-c69": {
     "en": "The company decided to **outsource** its payroll work.",
@@ -357,7 +392,8 @@
   "d27-c72": {
     "en": "The annual **outing** will be held at the beach.",
     "ko": "연례 **야유회**가 해변에서 열린다.",
-    "tw": "회사 **outing** 간대서 설렛는데 결국 등산이엇음 ㅋㅋ 아 퇴근하고싶다"
+    "tw": "회사 **outing** 간대서 설렛는데 결국 등산이엇음 ㅋㅋ 아 퇴근하고싶다",
+    "tip": "짝꿍: company outing 회사 야유회"
   },
   "d27-c73": {
     "en": "The picnic will go ahead **rain or shine**.",
@@ -367,7 +403,8 @@
   "d27-c74": {
     "en": "The **turnout** at the seminar was higher than expected.",
     "ko": "세미나의 **참석률**은 예상보다 높았다.",
-    "tw": "팬미팅 **turnout** 보고 소름.. 객석 꽉참 우리 오빠 사랑해ㅠㅠ"
+    "tw": "팬미팅 **turnout** 보고 소름.. 객석 꽉참 우리 오빠 사랑해ㅠㅠ",
+    "tip": "짝꿍: high turnout 높은 참석률"
   },
   "d27-c75": {
     "en": "The final **count** of attendees was 250.",
@@ -392,7 +429,8 @@
   "d27-c79": {
     "en": "Speakers will present in their **respective** fields.",
     "ko": "연사들은 **각자의** 분야에서 발표할 것이다.",
-    "tw": "다들 **respective** 자리로 돌아가라는 말에 퇴근인줄 알고 좋아햇음 ㅋㅋ"
+    "tw": "다들 **respective** 자리로 돌아가라는 말에 퇴근인줄 알고 좋아햇음 ㅋㅋ",
+    "tip": "헷갈림: respectful 공손한"
   },
   "d27-c80": {
     "en": "The chairman **adjourned** the meeting at noon.",
@@ -407,7 +445,8 @@
   "d27-c82": {
     "en": "The **duration** of the training is two weeks.",
     "ko": "교육 **기간**은 2주이다.",
-    "tw": "오늘 회의 **duration** 4시간 실화냐.. 엉덩이에 쥐남 ㅠㅠ"
+    "tw": "오늘 회의 **duration** 4시간 실화냐.. 엉덩이에 쥐남 ㅠㅠ",
+    "tip": "짝꿍: for the duration of ~하는 동안 내내"
   },
   "d27-c83": {
     "en": "Please choose a convenient **time slot** online.",
@@ -492,7 +531,8 @@
   "d27-e11": {
     "en": "I am writing to **inquire about** your rates.",
     "ko": "귀사의 요금**에 대해 문의하려고** 이 글을 씁니다.",
-    "tw": "이메일로 **inquire about** 했더니 자동응답만 돌아옴 사람 있긴 함?"
+    "tw": "이메일로 **inquire about** 했더니 자동응답만 돌아옴 사람 있긴 함?",
+    "tip": "품사: inquiry 문의"
   },
   "d27-e12": {
     "en": "Attach a **cover letter** to your resume.",

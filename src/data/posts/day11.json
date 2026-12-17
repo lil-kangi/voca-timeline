@@ -3,34 +3,37 @@
     "en": "The team will **conduct** a customer survey next month.",
     "ko": "팀은 다음 달에 고객 설문조사를 **실시할** 것이다.",
     "tw": "팀장님이 설문 **conduct** 하라는데 응답자가 나 혼자임 ㅋㅋ",
-    "cf": "conduct 실시하다 ↔ conduce 이바지하다"
+    "tip": "짝꿍: conduct a survey 설문 조사를 실시하다"
   },
   "d11-c02": {
     "en": "I can **assure** you that the order will arrive on time.",
     "ko": "주문이 제때 도착할 것이라고 **보장합니다**.",
     "tw": "엄마가 \"다 괜찮다\" 고 **assure** 하는데 목소리가 안괜찮음 ㅠㅠ",
-    "cf": "ensure 확실히 하다 ↔ insure 보험 들다"
+    "tip": "헷갈림: assure 장담하다 ↔ ensure 확실히 하다"
   },
   "d11-c03": {
     "en": "The chart **indicates** a steady rise in sales.",
     "ko": "그래프는 매출이 꾸준히 오르고 있음을 **나타낸다**.",
-    "tw": "체중계가 내 몸무게 **indicate** 하는 숫자 보고 눈 감음 ㅋㅋ"
+    "tw": "체중계가 내 몸무게 **indicate** 하는 숫자 보고 눈 감음 ㅋㅋ",
+    "tip": "품사: indicator 지표"
   },
   "d11-c04": {
     "en": "The supplier failed to **fulfill** the terms of the contract.",
     "ko": "공급업체는 계약 조건을 **이행하지** 못했다.",
-    "tw": "팀장님 기대 **fulfill** 하려다 내 건강은 이미 파산함 ㅠㅠ"
+    "tw": "팀장님 기대 **fulfill** 하려다 내 건강은 이미 파산함 ㅠㅠ",
+    "tip": "짝꿍: fulfill an order 주문을 처리하다"
   },
   "d11-c05": {
     "en": "The company will **implement** the new policy in January.",
     "ko": "회사는 1월에 새 정책을 **시행할** 것이다.",
-    "tw": "새 근무제 **implement** 한다는데 아직도 결재는 도장으로 함 ㅋㅋ"
+    "tw": "새 근무제 **implement** 한다는데 아직도 결재는 도장으로 함 ㅋㅋ",
+    "tip": "품사: implementation 시행"
   },
   "d11-c06": {
     "en": "Regular maintenance can **prevent** costly equipment failures.",
     "ko": "정기 점검은 값비싼 장비 고장을 **방지할** 수 있다.",
     "tw": "감기 **prevent** 하려고 손 씻는데 어제도 걸렸음 ㅠㅠ 인생",
-    "cf": "prevent 방지하다 ↔ present 제시하다"
+    "tip": "짝꿍: prevent A from ~ing A가 ~하지 못하게 막다"
   },
   "d11-c07": {
     "en": "The firm plans to **launch** its new app in May.",
@@ -41,19 +44,19 @@
     "en": "The manager will **assign** a mentor to each new hire.",
     "ko": "매니저는 신입 사원마다 멘토를 **배정할** 것이다.",
     "tw": "팀장님이 나한테 제일 귀찮은 일 **assign** 하셨다 ㅋㅋ 인정합니다",
-    "cf": "assign 배정하다 ↔ assent 동의하다"
+    "tip": "품사: assignment 배정·과제"
   },
   "d11-c09": {
     "en": "Our office will **relocate** to a bigger building this fall.",
     "ko": "우리 사무실은 올가을 더 큰 건물로 **이전할** 것이다.",
     "tw": "사무실 **relocate** 한다는데 새 위치가 집에서 더 멀어짐 ㅠㅠ",
-    "cf": "locate 위치하다"
+    "tip": "품사: relocation 이전"
   },
   "d11-c10": {
     "en": "The weather may **affect** the outdoor event schedule.",
     "ko": "날씨가 야외 행사 일정에 **영향을 미칠** 수 있다.",
     "tw": "날씨가 내 기분에 **affect** 하는거 ㄹㅇ 비오면 이불속이 집임",
-    "cf": "affect 영향을 미치다 ↔ effect 효과"
+    "tip": "헷갈림: effect 효과·영향"
   },
   "d11-c11": {
     "en": "Online orders **soared** during the holiday season.",
@@ -64,18 +67,18 @@
     "en": "Please **attach** your résumé to the application email.",
     "ko": "지원 이메일에 이력서를 **첨부해** 주세요.",
     "tw": "메일 보내고 나서 파일 **attach** 안한거 발견 ㅋㅋ 이불킥 각",
-    "cf": "attach 첨부하다 ↔ attack 공격하다"
+    "tip": "짝꿍: be attached to ~에 첨부되다"
   },
   "d11-c13": {
     "en": "We plan to **recruit** ten engineers this year.",
     "ko": "우리는 올해 엔지니어 열 명을 **채용할** 계획이다.",
-    "tw": "동아리 **recruit** 하는데 지원자 0명.. 나 혼자 동아리장임 ㅋㅋ",
-    "cf": "recruit 채용하다 ↔ retain 유지하다"
+    "tw": "동아리 **recruit** 하는데 지원자 0명.. 나 혼자 동아리장임 ㅋㅋ"
   },
   "d11-c14": {
     "en": "The board will **consider** all proposals before deciding.",
     "ko": "이사회는 결정하기 전에 모든 제안을 **고려할** 것이다.",
-    "tw": "퇴사 **consider** 중인데 월급날이면 마음이 바뀜 ㅠㅠ 반복중"
+    "tw": "퇴사 **consider** 중인데 월급날이면 마음이 바뀜 ㅠㅠ 반복중",
+    "tip": "짝꿍: consider ~ing ~하는 것을 고려하다"
   },
   "d11-c15": {
     "en": "The training aims to **enhance** employee communication skills.",
@@ -85,13 +88,13 @@
   "d11-c16": {
     "en": "A guide will **accompany** the group throughout the tour.",
     "ko": "가이드가 투어 내내 단체를 **동행할** 것이다.",
-    "tw": "쇼핑몰 **accompany** 해달라던 친구가 결국 3시간 걸림 ㅠㅠ"
+    "tw": "쇼핑몰 **accompany** 해달라던 친구가 결국 3시간 걸림 ㅠㅠ",
+    "tip": "짝꿍: be accompanied by ~을 동반하다"
   },
   "d11-c17": {
     "en": "The store will **guarantee** delivery within two days.",
     "ko": "그 매장은 이틀 내 배송을 **보장할** 것이다.",
-    "tw": "3일 배송 **guarantee** 라더니 일주일째 소식 없음 이왜진?",
-    "cf": "guarantee 보장하다 ↔ warranty 품질 보증"
+    "tw": "3일 배송 **guarantee** 라더니 일주일째 소식 없음 이왜진?"
   },
   "d11-c18": {
     "en": "The CEO decided to **reorganize** the sales department.",
@@ -101,24 +104,25 @@
   "d11-c19": {
     "en": "The company hopes to **retain** its best employees.",
     "ko": "회사는 최고의 직원들을 **유지하기를** 바란다.",
-    "tw": "다이어트 해도 뱃살은 **retain** 하는 이 몸 신기함 ㅋㅋ 효율 좋음",
-    "cf": "retain 유지하다 ↔ remain 남아 있다"
+    "tw": "다이어트 해도 뱃살은 **retain** 하는 이 몸 신기함 ㅋㅋ 효율 좋음"
   },
   "d11-c20": {
     "en": "We cannot **afford** to hire more staff this quarter.",
     "ko": "우리는 이번 분기에 직원을 더 뽑을 **여유가 없다**.",
-    "tw": "이번 달 월세는 **afford** 가 되는데 치킨은 못먹음 ㅠㅠ 슬프다"
+    "tw": "이번 달 월세는 **afford** 가 되는데 치킨은 못먹음 ㅠㅠ 슬프다",
+    "tip": "짝꿍: can afford to ~할 여유가 있다"
   },
   "d11-c21": {
     "en": "She had to **decline** the invitation due to a conflict.",
     "ko": "그녀는 일정이 겹쳐 초대를 **거절해야** 했다.",
     "tw": "소개팅 **decline** 했더니 엄마가 한숨 쉬심 ㅋㅋ 내 인생이잖아요",
-    "cf": "decline 거절하다 ↔ deny 부인하다"
+    "tip": "짝꿍: decline an offer 제안을 거절하다"
   },
   "d11-c22": {
     "en": "Our team will **collaborate** with the design department.",
     "ko": "우리 팀은 디자인 부서와 **협력할** 것이다.",
-    "tw": "조별과제 **collaborate** 하자더니 결국 나 혼자 PPT 만드는중 ㅠㅠ"
+    "tw": "조별과제 **collaborate** 하자더니 결국 나 혼자 PPT 만드는중 ㅠㅠ",
+    "tip": "짝꿍: collaborate with ~와 협력하다"
   },
   "d11-c23": {
     "en": "The hotel plans to **enlarge** its conference hall.",
@@ -128,24 +132,25 @@
   "d11-c24": {
     "en": "Could you **clarify** the deadline for this project?",
     "ko": "이 프로젝트의 마감일을 **분명히** 해 주시겠어요?",
-    "tw": "팀장님 지시가 애매해서 **clarify** 해달라 했는데 더 모호해짐 ㅠㅠ",
-    "cf": "clarify 분명히 하다 ↔ classify 분류하다"
+    "tw": "팀장님 지시가 애매해서 **clarify** 해달라 했는데 더 모호해짐 ㅠㅠ"
   },
   "d11-c25": {
     "en": "We had to **modify** the contract before signing.",
     "ko": "서명하기 전에 계약서를 **수정해야** 했다.",
     "tw": "보고서 **modify** 3번째.. 최종_진짜최종_마지막_final.docx 됨 ㅋㅋ",
-    "cf": "modify 수정하다 ↔ notify 통지하다"
+    "tip": "품사: modification 수정"
   },
   "d11-c26": {
     "en": "Please **acknowledge** receipt of this email.",
     "ko": "이 이메일을 받았음을 **확인해** 주세요.",
-    "tw": "메일 읽었다고 **acknowledge** 만 했는데 일이 더 늘었음 ㅠㅠ"
+    "tw": "메일 읽었다고 **acknowledge** 만 했는데 일이 더 늘었음 ㅠㅠ",
+    "tip": "짝꿍: acknowledge receipt 수령을 확인하다"
   },
   "d11-c27": {
     "en": "The factory will **undergo** a safety inspection next week.",
     "ko": "그 공장은 다음 주에 안전 점검을 **받을** 것이다.",
-    "tw": "병원에서 검사 **undergo** 하는데 간호사가 웃음 참는게 보임 ㅋㅋ"
+    "tw": "병원에서 검사 **undergo** 하는데 간호사가 웃음 참는게 보임 ㅋㅋ",
+    "tip": "짝꿍: undergo renovations 보수 공사를 하다"
   },
   "d11-c28": {
     "en": "The new ad campaign should **boost** sales.",
@@ -156,18 +161,18 @@
     "en": "Shipping costs **vary** depending on the destination.",
     "ko": "배송비는 목적지에 따라 **다르다**.",
     "tw": "맛집 후기는 **vary** 해서 믿을 수가 없음 ㅋㅋ 별 5개 별 1개",
-    "cf": "vary 다르다 ↔ very 매우"
+    "tip": "짝꿍: vary in size 크기가 다양하다"
   },
   "d11-c30": {
     "en": "The speaker managed to **engage** the entire audience.",
     "ko": "연사는 청중 전체를 **끌어들이는** 데 성공했다.",
-    "tw": "회의에서 **engage** 하라는데 내가 말하면 분위기 싸해짐 ㅠㅠ"
+    "tw": "회의에서 **engage** 하라는데 내가 말하면 분위기 싸해짐 ㅠㅠ",
+    "tip": "짝꿍: engage in ~에 참여하다"
   },
   "d11-c31": {
     "en": "The museum works to **preserve** ancient documents.",
     "ko": "박물관은 고문서를 **보존하려고** 노력한다.",
-    "tw": "냉장고에 음식 **preserve** 하다가 3개월 된 반찬 발견함 ㅋㅋ",
-    "cf": "preserve 보존하다 ↔ reserve 예약하다"
+    "tw": "냉장고에 음식 **preserve** 하다가 3개월 된 반찬 발견함 ㅋㅋ"
   },
   "d11-c32": {
     "en": "How did the market **react** to the announcement?",
@@ -178,25 +183,24 @@
     "en": "The warehouse was **converted** into a modern office.",
     "ko": "그 창고는 현대식 사무실로 **전환되었다**.",
     "tw": "엑셀 파일 PDF로 **convert** 하는데 표가 다 깨짐 ㅋㅋ 인생 허무",
-    "cf": "convert 전환하다 ↔ convey 전달하다"
+    "tip": "짝꿍: convert A into B A를 B로 바꾸다"
   },
   "d11-c34": {
     "en": "You must **obtain** a permit before building.",
     "ko": "건축하기 전에 허가를 **얻어야** 한다.",
-    "tw": "콘서트 티켓 **obtain** 하려고 3시간 대기했는데 결국 실패 ㅠㅠ",
-    "cf": "obtain 얻다 ↔ maintain 유지하다"
+    "tw": "콘서트 티켓 **obtain** 하려고 3시간 대기했는데 결국 실패 ㅠㅠ"
   },
   "d11-c35": {
     "en": "A parked truck **obstructed** the loading entrance.",
     "ko": "주차된 트럭이 하역 입구를 **막고** 있었다.",
     "tw": "앞차가 길 **obstruct** 해서 지각각임.. 하필 그날 면접 ㅠㅠ",
-    "cf": "obstruct 방해하다 ↔ construct 건설하다"
+    "tip": "짝꿍: obstruct the view 시야를 가리다"
   },
   "d11-c36": {
     "en": "We **expect** the shipment to arrive on Friday.",
     "ko": "우리는 금요일에 배송이 도착할 것으로 **예상한다**.",
     "tw": "엄마는 내가 일찍 올거라 **expect** 하는데 나 약속 3개임 ㅋㅋ",
-    "cf": "expect 예상하다 ↔ suspect 의심하다"
+    "tip": "짝꿍: be expected to ~할 예정이다"
   },
   "d11-c37": {
     "en": "Our savings have **dwindled** since the project began.",
@@ -207,19 +211,18 @@
     "en": "The committee will **solicit** feedback from all members.",
     "ko": "위원회는 모든 회원에게 의견을 **요청할** 것이다.",
     "tw": "팀장님이 아이디어 **solicit** 하시는데 회의실 정적 ㅋㅋ 다들 외면",
-    "cf": "solicit 요청하다 ↔ solicitor 법무사"
+    "tip": "짝꿍: solicit feedback 의견을 구하다"
   },
   "d11-c39": {
     "en": "The director will **allocate** funds to each department.",
     "ko": "이사는 각 부서에 자금을 **할당할** 것이다.",
     "tw": "이번 달 식비 **allocate** 했는데 첫주에 다 씀 ㅠㅠ 라면 인생",
-    "cf": "allocate 할당하다 ↔ allot 배당하다"
+    "tip": "품사: allocation 배분"
   },
   "d11-c40": {
     "en": "The program aims to **foster** young talent.",
     "ko": "그 프로그램은 젊은 인재를 **육성하는** 것을 목표로 한다.",
-    "tw": "새싹 **foster** 하려고 화분 샀는데 3일만에 곰팡이.. 내 손 문제",
-    "cf": "foster 육성하다 ↔ faster 더 빠른"
+    "tw": "새싹 **foster** 하려고 화분 샀는데 3일만에 곰팡이.. 내 손 문제"
   },
   "d11-c41": {
     "en": "The new chairs should **alleviate** back pain.",
@@ -234,13 +237,13 @@
   "d11-c43": {
     "en": "Do not **omit** any details from the report.",
     "ko": "보고서에서 어떤 세부 사항도 **누락하지** 마세요.",
-    "tw": "과제 **omit** 한줄 알고 아침에 깨닫고 3시간만에 씀 ㅋㅋ 인생",
-    "cf": "omit 생략하다 ↔ emit 방출하다"
+    "tw": "과제 **omit** 한줄 알고 아침에 깨닫고 3시간만에 씀 ㅋㅋ 인생"
   },
   "d11-c44": {
     "en": "The company **incurred** heavy losses last year.",
     "ko": "그 회사는 작년에 막대한 손실을 **입었다**.",
-    "tw": "폰 액정 깨져서 수리비 **incur** 돼서 알바 더 해야함 ㅠㅠ"
+    "tw": "폰 액정 깨져서 수리비 **incur** 돼서 알바 더 해야함 ㅠㅠ",
+    "tip": "짝꿍: incur costs 비용이 발생하다"
   },
   "d11-c45": {
     "en": "The driver had to **maneuver** the truck through a narrow alley.",
@@ -251,13 +254,12 @@
     "en": "Please **expedite** my refund request.",
     "ko": "제 환불 요청을 **신속히 처리해** 주세요.",
     "tw": "배송 **expedite** 하려고 추가금 냈는데 오히려 더 늦음 ㅠㅠ 이왜진",
-    "cf": "expedite 신속 처리하다 ↔ expend 쓰다"
+    "tip": "짝꿍: expedited shipping 빠른 배송"
   },
   "d11-c47": {
     "en": "This job **entails** frequent travel.",
     "ko": "이 일은 잦은 출장을 **수반한다**.",
-    "tw": "새집 이사에는 돈과 체력이 **entail** 되는데 나는 둘다 없음 ㅋㅋ",
-    "cf": "entail 수반하다 ↔ detail 세부 사항"
+    "tw": "새집 이사에는 돈과 체력이 **entail** 되는데 나는 둘다 없음 ㅋㅋ"
   },
   "d11-c48": {
     "en": "The mayor will **officiate** at the opening ceremony.",
@@ -268,36 +270,35 @@
     "en": "Please **remit** the payment by the end of the month.",
     "ko": "월말까지 대금을 **송금해** 주세요.",
     "tw": "부모님께 용돈 **remit** 하는 날 통장 보며 한숨... 효도는 힘들다",
-    "cf": "remit 송금하다 ↔ permit 허가하다"
+    "tip": "품사: remittance 송금"
   },
   "d11-c50": {
     "en": "Fuel prices **fluctuate** from week to week.",
     "ko": "연료 가격은 주마다 **변동한다**.",
     "tw": "환율이 **fluctuate** 해서 해외직구 타이밍 놓침 ㅠㅠ 달러 미워",
-    "cf": "fluctuate 변동하다 ↔ fluent 유창한"
+    "tip": "품사: fluctuation 변동"
   },
   "d11-c51": {
     "en": "I managed to **retrieve** the deleted files.",
     "ko": "나는 삭제된 파일을 **되찾는** 데 성공했다.",
-    "tw": "잃어버린 우산 **retrieve** 하러 지하철 분실물센터 감.. 없음 ㅋㅋ",
-    "cf": "retrieve 되찾다 ↔ receive 받다"
+    "tw": "잃어버린 우산 **retrieve** 하러 지하철 분실물센터 감.. 없음 ㅋㅋ"
   },
   "d11-c52": {
     "en": "She **achieved** her sales target ahead of schedule.",
     "ko": "그녀는 예정보다 일찍 영업 목표를 **달성했다**.",
-    "tw": "오늘 만보 **achieve** 했다!! 지하철 환승 두번 덕분임 ㅎㅎ"
+    "tw": "오늘 만보 **achieve** 했다!! 지하철 환승 두번 덕분임 ㅎㅎ",
+    "tip": "품사: achievement 성취"
   },
   "d11-c53": {
     "en": "The festival helps **promote** local businesses.",
     "ko": "그 축제는 지역 업체를 **촉진하는** 데 도움이 된다.",
     "tw": "신상 맛집 **promote** 하는 인스타 광고에 속아서 갔다가 후회함 ㅠㅠ",
-    "cf": "promote 촉진하다 ↔ demote 강등시키다"
+    "tip": "짝꿍: be promoted to ~로 승진하다"
   },
   "d11-e01": {
     "en": "Employees should **respect** their colleagues' opinions.",
     "ko": "직원들은 동료의 의견을 **존중해야** 한다.",
-    "tw": "우리 팀장님 진짜 **respect** 함 퇴근 시간 칼같이 지켜주시는 분 ㅠㅠ",
-    "cf": "respect 존경하다 ↔ inspect 검사하다"
+    "tw": "우리 팀장님 진짜 **respect** 함 퇴근 시간 칼같이 지켜주시는 분 ㅠㅠ"
   },
   "d11-e02": {
     "en": "The new form will **simplify** the application process.",
@@ -307,20 +308,18 @@
   "d11-e03": {
     "en": "The new model **resembles** the older version.",
     "ko": "새 모델은 이전 버전을 **닮았다**.",
-    "tw": "나 우리 엄마 **resemble** 하는거 인정.. 잔소리 하는 나 발견함 ㅠㅠ",
-    "cf": "resemble 닮다 ↔ reassemble 재조립하다"
+    "tw": "나 우리 엄마 **resemble** 하는거 인정.. 잔소리 하는 나 발견함 ㅠㅠ"
   },
   "d11-e04": {
     "en": "The board **concluded** that the merger was too risky.",
     "ko": "이사회는 합병이 너무 위험하다고 **결론을 내렸다**.",
-    "tw": "오늘 회의 **conclude** 하는데 결론은 다음 회의에서 정하자임 ㅋㅋ",
-    "cf": "conclude 결론내리다 ↔ include 포함하다"
+    "tw": "오늘 회의 **conclude** 하는데 결론은 다음 회의에서 정하자임 ㅋㅋ"
   },
   "d11-e05": {
     "en": "New hires must **adapt** quickly to the company culture.",
     "ko": "신입 사원은 회사 문화에 빨리 **적응해야** 한다.",
     "tw": "새 회사 **adapt** 하는중인데 점심 메뉴 정하기부터 어려움 ㅠㅠ",
-    "cf": "adapt 적응하다 ↔ adopt 채택하다"
+    "tip": "헷갈림: adopt 채택하다"
   },
   "d11-e06": {
     "en": "Please **tap** the screen to start the payment.",
@@ -330,8 +329,7 @@
   "d11-e07": {
     "en": "Please **delete** all outdated files from the server.",
     "ko": "서버에서 오래된 파일을 모두 **삭제해** 주세요.",
-    "tw": "흑역사 트윗 **delete** 했는데 이미 캡처 돼있음 ㅠㅠ 내 인생 끝",
-    "cf": "delete 삭제하다 ↔ deplete 고갈시키다"
+    "tw": "흑역사 트윗 **delete** 했는데 이미 캡처 돼있음 ㅠㅠ 내 인생 끝"
   },
   "d11-e08": {
     "en": "A panel will **judge** the entries next week.",
@@ -346,8 +344,7 @@
   "d11-e10": {
     "en": "He chose to **ignore** the warning message.",
     "ko": "그는 경고 메시지를 **무시하기로** 했다.",
-    "tw": "읽씹 당했는데 걔가 다른 사람 톡은 **ignore** 안하는거 앎 ㅠㅠ",
-    "cf": "ignore 무시하다 ↔ ignorant 무지한"
+    "tw": "읽씹 당했는데 걔가 다른 사람 톡은 **ignore** 안하는거 앎 ㅠㅠ"
   },
   "d11-e11": {
     "en": "Please **log on to** the system with your ID.",
@@ -363,7 +360,7 @@
     "en": "Some members **oppose** the new dress code.",
     "ko": "일부 직원들은 새 복장 규정에 **반대한다**.",
     "tw": "내 의견에 팀원들이 다 **oppose** 하는데 이유가 \"귀찮아서\" 임 ㅋㅋ",
-    "cf": "oppose 반대하다 ↔ expose 노출하다"
+    "tip": "짝꿍: be opposed to ~에 반대하다"
   },
   "d11-e14": {
     "en": "The merger could **bring about** major changes.",
@@ -379,7 +376,7 @@
     "en": "Two engineers **founded** the company in 2010.",
     "ko": "두 명의 엔지니어가 2010년에 회사를 **설립했다**.",
     "tw": "우리 회사 대표님 2년 전에 **found** 했는데 아직도 막막하다고 하심 ㅋㅋ",
-    "cf": "found 설립하다 ↔ find 발견하다(과거 found)"
+    "tip": "헷갈림: found 설립하다 ↔ find-found 찾았다"
   },
   "d11-e17": {
     "en": "Please **drop off** the package at the front desk.",
@@ -389,37 +386,35 @@
   "d11-e18": {
     "en": "We aim to **minimize** waste in the production line.",
     "ko": "우리는 생산 라인의 낭비를 **최소화하는** 것이 목표다.",
-    "tw": "지출 **minimize** 하려고 편의점 안가기로 했는데 3시간 지남 ㅋㅋ",
-    "cf": "minimize 최소화하다 ↔ maximize 최대화하다"
+    "tw": "지출 **minimize** 하려고 편의점 안가기로 했는데 3시간 지남 ㅋㅋ"
   },
   "d11-e19": {
     "en": "The new tenant will **occupy** the third floor.",
     "ko": "새 입주자가 3층을 **차지할** 것이다.",
-    "tw": "지하철 임산부석 **occupy** 한 아저씨 때문에 임산부분이 서계심 ㅠㅠ"
+    "tw": "지하철 임산부석 **occupy** 한 아저씨 때문에 임산부분이 서계심 ㅠㅠ",
+    "tip": "헷갈림: occupation 직업"
   },
   "d11-e20": {
     "en": "An expert was hired to **mediate** the labor dispute.",
     "ko": "전문가가 노사 분쟁을 **중재하도록** 고용되었다.",
-    "tw": "룸메 싸움 **mediate** 하는데 둘다 나한테 불만임 ㅋㅋ 중재자 힘듦",
-    "cf": "mediate 중재하다 ↔ meditate 명상하다"
+    "tw": "룸메 싸움 **mediate** 하는데 둘다 나한테 불만임 ㅋㅋ 중재자 힘듦"
   },
   "d11-e21": {
     "en": "Construction noise **disrupted** the morning meeting.",
     "ko": "공사 소음이 아침 회의를 **방해했다**.",
     "tw": "수업중에 누가 방귀 뀌어서 **disrupt** 됨 ㅋㅋ 교수님도 웃음 참음",
-    "cf": "disrupt 방해하다 ↔ interrupt 중단시키다"
+    "tip": "품사: disruption 지장"
   },
   "d11-e22": {
     "en": "High fees may **inhibit** small businesses from joining.",
     "ko": "높은 수수료는 소기업의 참여를 **막을** 수 있다.",
-    "tw": "다이어트 **inhibit** 하는 주범 = 야식 ㅠㅠ 알면서도 시킴",
-    "cf": "inhibit 막다 ↔ inhabit 거주하다"
+    "tw": "다이어트 **inhibit** 하는 주범 = 야식 ㅠㅠ 알면서도 시킴"
   },
   "d11-e23": {
     "en": "The firm **owes** its suppliers a large sum.",
     "ko": "그 회사는 공급업체에 큰 금액을 **빚지고 있다**.",
     "tw": "친구한테 점심 **owe** 인데 갚으려니 다른 사람한테도 빚 있음 ㅋㅋ",
-    "cf": "owe 빚지다 ↔ own 소유하다"
+    "tip": "짝꿍: owe A to B A는 B 덕분이다"
   },
   "d11-e24": {
     "en": "We **ended up** working overtime again.",
@@ -429,8 +424,7 @@
   "d11-e25": {
     "en": "The startup **evolved** into a global company.",
     "ko": "그 스타트업은 글로벌 기업으로 **발전했다**.",
-    "tw": "내 요리 실력은 **evolve** 안하고 라면 끓이는 수준에서 멈춤 ㅋㅋ",
-    "cf": "evolve 진화하다 ↔ involve 포함시키다"
+    "tw": "내 요리 실력은 **evolve** 안하고 라면 끓이는 수준에서 멈춤 ㅋㅋ"
   },
   "d11-e26": {
     "en": "The manager tried to **reconcile** the two rivals.",
@@ -450,20 +444,18 @@
   "d11-e29": {
     "en": "She was **elevated** to regional manager last year.",
     "ko": "그녀는 작년에 지역 매니저로 **승진했다**.",
-    "tw": "직급 올라서 **elevate** 됐는데 월급 그대로고 일만 많아짐 ㅠㅠ",
-    "cf": "elevate 승진시키다 ↔ elevator 승강기"
+    "tw": "직급 올라서 **elevate** 됐는데 월급 그대로고 일만 많아짐 ㅠㅠ"
   },
   "d11-e30": {
     "en": "The figures do not **correspond** with the report.",
     "ko": "수치가 보고서와 **일치하지** 않는다.",
     "tw": "택배 주소랑 실제 위치가 **correspond** 안돼서 기사님 헤맴 ㅋㅋ",
-    "cf": "correspond 일치하다 ↔ respond 응답하다"
+    "tip": "짝꿍: correspond with ~와 서신을 주고받다"
   },
   "d11-e31": {
     "en": "The team finally **attained** its sales goal.",
     "ko": "팀은 마침내 영업 목표를 **달성했다**.",
-    "tw": "다이어트 목표 **attain** 하면 치킨 먹기로 했는데 이미 먹고있음",
-    "cf": "attain 달성하다 ↔ obtain 얻다"
+    "tw": "다이어트 목표 **attain** 하면 치킨 먹기로 했는데 이미 먹고있음"
   },
   "d11-e32": {
     "en": "The chairman will **preside over** the annual meeting.",
@@ -483,14 +475,12 @@
   "d11-e35": {
     "en": "Visitors who **trespass** on private property may be fined.",
     "ko": "사유지에 **불법 침입하는** 방문객은 벌금을 물 수 있다.",
-    "tw": "남의 집 마당 **trespass** 하려던 고양이 발견ㅋㅋ 귀여워서 혼내지도 못함",
-    "cf": "trespass 침입하다 ↔ pass 지나가다"
+    "tw": "남의 집 마당 **trespass** 하려던 고양이 발견ㅋㅋ 귀여워서 혼내지도 못함"
   },
   "d11-e36": {
     "en": "They **accused** the firm of misleading customers.",
     "ko": "그들은 그 회사가 고객을 속였다고 **고발했다**.",
-    "tw": "친구가 나를 **accuse** 했는데 내 치킨 먹은건 맞음 ㅋㅋ 인정함",
-    "cf": "accuse 고발하다 ↔ excuse 용서하다"
+    "tw": "친구가 나를 **accuse** 했는데 내 치킨 먹은건 맞음 ㅋㅋ 인정함"
   },
   "d11-e37": {
     "en": "Let us **stick to** the original schedule.",
@@ -505,8 +495,7 @@
   "d11-e39": {
     "en": "Please **extract** the key points from the report.",
     "ko": "보고서에서 핵심 내용을 **발췌해** 주세요.",
-    "tw": "책에서 좋은 문장 **extract** 해서 인스타에 올림 ㅎㅎ 감성인척",
-    "cf": "extract 발췌하다 ↔ extra 추가의"
+    "tw": "책에서 좋은 문장 **extract** 해서 인스타에 올림 ㅎㅎ 감성인척"
   },
   "d11-e40": {
     "en": "Staff had to **evacuate** guests during the fire drill.",
@@ -536,14 +525,12 @@
   "d11-e45": {
     "en": "The building can **withstand** strong earthquakes.",
     "ko": "그 건물은 강한 지진을 **견딜** 수 있다.",
-    "tw": "내 멘탈이 월요일을 **withstand** 하려면 커피 5잔 필요함 ㅋㅋ",
-    "cf": "withstand 견디다 ↔ understand 이해하다"
+    "tw": "내 멘탈이 월요일을 **withstand** 하려면 커피 5잔 필요함 ㅋㅋ"
   },
   "d11-e46": {
     "en": "The survey was designed to **elicit** honest opinions.",
     "ko": "설문은 솔직한 의견을 **끌어내도록** 설계되었다.",
-    "tw": "면접관이 내 속마음을 **elicit** 하려고 압박질문함 ㅠㅠ 식은땀",
-    "cf": "elicit 끌어내다 ↔ illicit 불법의"
+    "tw": "면접관이 내 속마음을 **elicit** 하려고 압박질문함 ㅠㅠ 식은땀"
   },
   "d11-e47": {
     "en": "Rent **accounts for** half of our monthly costs.",
@@ -563,7 +550,6 @@
   "d11-e50": {
     "en": "The troops had to **retreat** after heavy losses.",
     "ko": "군대는 큰 손실 후 **후퇴해야** 했다.",
-    "tw": "회의에서 반박당하니 **retreat** 하고 화장실 가서 숨음 ㅋㅋ",
-    "cf": "retreat 후퇴하다 ↔ treat 대하다"
+    "tw": "회의에서 반박당하니 **retreat** 하고 화장실 가서 숨음 ㅋㅋ"
   }
 }

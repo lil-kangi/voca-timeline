@@ -2,20 +2,18 @@
   "d05-c01": {
     "en": "The **candidate** has five years of experience.",
     "ko": "그 **지원자**는 5년의 경력이 있다.",
-    "tw": "면접 대기실에 **candidate** 가 나포함 12명.. 다들 표정이 사형수임ㅋㅋ",
-    "cf": "candidate 지원자 ↔ candid 솔직한"
+    "tw": "면접 대기실에 **candidate** 가 나포함 12명.. 다들 표정이 사형수임ㅋㅋ"
   },
   "d05-c02": {
     "en": "We have several **options** to choose from.",
     "ko": "선택할 수 있는 **선택지**가 여러 개 있다.",
-    "tw": "메뉴 **option** 이 너무 많아서 고르다 결국 늘 먹던거 시킴 나만 그럼?",
-    "cf": "option 선택 ↔ operation 작동"
+    "tw": "메뉴 **option** 이 너무 많아서 고르다 결국 늘 먹던거 시킴 나만 그럼?"
   },
   "d05-c03": {
     "en": "We need to **replace** the broken printer.",
     "ko": "고장 난 프린터를 **교체해야** 한다.",
     "tw": "고장난 이어폰 **replace** 하려고 샀는데 이번엔 한쪽만 들림…",
-    "cf": "replace 교체하다 ↔ repay 갚다"
+    "tip": "짝꿍: replace A with B A를 B로 교체하다"
   },
   "d05-c04": {
     "en": "**Not until** Monday can we start.",
@@ -26,31 +24,31 @@
     "en": "The bank will **issue** a new card.",
     "ko": "은행이 새 카드를 **발급할** 것이다.",
     "tw": "여권 **issue** 받으러 갔더니 사진이 내 인생 최악 10년 동안 이 얼굴로 다녀야함",
-    "cf": "issue 발급하다/문제 ↔ tissue 휴지"
+    "tip": "짝꿍: address an issue 문제를 다루다"
   },
   "d05-c06": {
     "en": "She got a **promotion** last month.",
     "ko": "그녀는 지난달 **승진했다**.",
     "tw": "올해도 **promotion** 에서 떨어짐 내 위에 아무도 안나가는 이 팀…",
-    "cf": "promotion 승진/판촉 ↔ motion 움직임"
+    "tip": "짝꿍: get a promotion 승진하다"
   },
   "d05-c07": {
     "en": "I work the night **shift** this week.",
     "ko": "나는 이번 주 야간 **근무**를 한다.",
     "tw": "야간 **shift** 끝나고 나오니 해가 떠있음 이게 아침인가 저녁인가",
-    "cf": "shift 교대 근무 ↔ shaft 샤프트"
+    "tip": "짝꿍: night shift 야간 근무"
   },
   "d05-c08": {
     "en": "There is an **opening** in the sales department.",
     "ko": "영업부에 **공석**이 있다.",
     "tw": "회사에 **opening** 났다길래 지원했는데 이미 내정자 있었음 이왜진",
-    "cf": "opening 공석 ↔ opinion 의견"
+    "tip": "짝꿍: job opening 일자리 공석"
   },
   "d05-c09": {
     "en": "The client was **impressed** with our service.",
     "ko": "고객은 우리 서비스에 **깊은 인상을 받았다**.",
     "tw": "면접관이 내 포트폴리오 보고 **impressed** 하심 오늘 치킨 먹어도 됨 ㅎㅎ",
-    "cf": "impressed 감동한 ↔ impressive 인상적인"
+    "tip": "짝꿍: be impressed with ~에 감명받다"
   },
   "d05-c10": {
     "en": "Let's **brainstorm** some ideas for the campaign.",
@@ -66,49 +64,45 @@
     "en": "Please **confirm** your reservation by phone.",
     "ko": "전화로 예약을 **확인해** 주세요.",
     "tw": "호텔 예약 **confirm** 메일 안와서 3번 새로고침 불안병 도짐 ㅋㅋ",
-    "cf": "confirm 확인하다 ↔ conform 따르다"
+    "tip": "품사: confirmation 확인"
   },
   "d05-c13": {
     "en": "The company has a strong **domestic** market.",
     "ko": "그 회사는 강한 **국내** 시장을 갖고 있다.",
-    "tw": "**domestic** 항공권이 해외여행값이랑 비슷하네 이게 맞나요 제주도 가는데",
-    "cf": "domestic 국내의 ↔ foreign 외국의"
+    "tw": "**domestic** 항공권이 해외여행값이랑 비슷하네 이게 맞나요 제주도 가는데"
   },
   "d05-c14": {
     "en": "The laptop comes with a one-year **warranty**.",
     "ko": "노트북은 1년 **보증**이 포함되어 있다.",
     "tw": "산지 한달만에 고장났는데 **warranty** 영수증 잃어버림 인생 힘들다",
-    "cf": "warranty 보증 ↔ guarantee 보장"
+    "tip": "짝꿍: under warranty 보증 기간 중인"
   },
   "d05-c15": {
     "en": "The insurance will **cover** the repair costs.",
     "ko": "보험이 수리 비용을 **보상할** 것이다.",
-    "tw": "결근한 동료 일 **cover** 했더니 내 일은 누가 해줌?? 억울해…",
-    "cf": "cover 보장하다 ↔ discover 발견하다"
+    "tw": "결근한 동료 일 **cover** 했더니 내 일은 누가 해줌?? 억울해…"
   },
   "d05-c16": {
     "en": "Please attend the **upcoming** workshop.",
     "ko": "**다가오는** 워크숍에 참석해 주세요.",
-    "tw": "**upcoming** 시험이 일주일 남았는데 아직 책 펴지도 않음 ㄹㅇ 대책없다",
-    "cf": "upcoming 다가오는 ↔ coming 오는"
+    "tw": "**upcoming** 시험이 일주일 남았는데 아직 책 펴지도 않음 ㄹㅇ 대책없다"
   },
   "d05-c17": {
     "en": "Please **select** a time slot.",
     "ko": "시간대를 **선택해** 주세요.",
     "tw": "뷔페에서 **select** 하다 접시에 다 담음 결국 반은 남김 반성중",
-    "cf": "select 고르다 ↔ elect 선출하다"
+    "tip": "품사: selection 선택·구색"
   },
   "d05-c18": {
     "en": "A technician will **install** the software.",
     "ko": "기술자가 소프트웨어를 **설치할** 것이다.",
     "tw": "에어컨 **install** 기사님이 오셨는데 집이 너무 지저분해서 얼굴 못듦",
-    "cf": "install 설치하다 ↔ instill 주입하다"
+    "tip": "품사: installation 설치"
   },
   "d05-c19": {
     "en": "The **community** center offers free classes.",
     "ko": "**지역 사회** 센터는 무료 강좌를 제공한다.",
-    "tw": "우리 동네 **community** 카페에서 당근 거래함 이웃 사촌이 맞음 ㅋㅋ",
-    "cf": "community 지역 사회 ↔ committee 위원회"
+    "tw": "우리 동네 **community** 카페에서 당근 거래함 이웃 사촌이 맞음 ㅋㅋ"
   },
   "d05-c20": {
     "en": "Please check the project **timeline**.",
@@ -119,37 +113,34 @@
     "en": "The firm will **publish** the report next week.",
     "ko": "그 회사는 다음 주에 보고서를 **발표할** 것이다.",
     "tw": "내 글이 드디어 책으로 **publish** 됨 부모님 서점 가서 사재기중ㅋㅋ",
-    "cf": "publish 출판하다 ↔ punish 벌주다"
+    "tip": "품사: publication 출판물"
   },
   "d05-c22": {
     "en": "I can't **locate** the invoice.",
     "ko": "청구서를 **찾을** 수가 없다.",
     "tw": "폰 어딨냐 **locate** 하려고 전화했는데 무음이라 소파 밑에서 빛남",
-    "cf": "locate 찾다/위치시키다 ↔ allocate 할당하다"
+    "tip": "짝꿍: be located in ~에 위치하다"
   },
   "d05-c23": {
     "en": "The **contractor** finished the work early.",
     "ko": "**하청 업자**가 작업을 일찍 끝냈다.",
-    "tw": "인테리어 **contractor** 가 3일 걸린다더니 3주째 공사중 실화임?",
-    "cf": "contractor 계약자 ↔ contract 계약"
+    "tw": "인테리어 **contractor** 가 3일 걸린다더니 3주째 공사중 실화임?"
   },
   "d05-c24": {
     "en": "The committee **rejected** the proposal.",
     "ko": "위원회가 제안서를 **거부했다**.",
     "tw": "공모전 출품작 **reject** 당함 심사위원이 나를 몰라보는것 같음 ㅠㅠ",
-    "cf": "reject 거절하다 ↔ eject 내쫓다"
+    "tip": "품사: rejection 거절"
   },
   "d05-c25": {
     "en": "You can **check out** up to five books.",
     "ko": "책을 최대 5권까지 **대출할** 수 있다.",
-    "tw": "호텔 **check out** 시간 11시인데 자고있다가 전화 받고 뛰쳐나감ㅋㅋ",
-    "cf": "check out 대출/퇴실 ↔ check in 입실"
+    "tw": "호텔 **check out** 시간 11시인데 자고있다가 전화 받고 뛰쳐나감ㅋㅋ"
   },
   "d05-c26": {
     "en": "There is an **extra** charge for delivery.",
     "ko": "배달에는 **추가** 요금이 있다.",
-    "tw": "떡볶이에 **extra** 치즈 얹었더니 개맛있음 이 맛에 월급 쓰는거임",
-    "cf": "extra 추가의 ↔ extract 추출하다"
+    "tw": "떡볶이에 **extra** 치즈 얹었더니 개맛있음 이 맛에 월급 쓰는거임"
   },
   "d05-c27": {
     "en": "The **payroll** is processed on the 25th.",
@@ -160,13 +151,13 @@
     "en": "He **apologized** for the delay.",
     "ko": "그는 지연에 대해 **사과했다**.",
     "tw": "지각해서 팀장님께 **apologize** 했더니 커피사오래 오늘 월급 깎임ㅋㅋ",
-    "cf": "apologize 사과하다 ↔ apology 사과"
+    "tip": "짝꿍: apologize for ~에 대해 사과하다"
   },
   "d05-c29": {
     "en": "The **assembly** takes about an hour.",
     "ko": "**조립**에는 약 한 시간이 걸린다.",
     "tw": "이케아 책상 **assembly** 하다 나사 3개 남음 이거 없어도 되는거 맞지?",
-    "cf": "assembly 조립/집회 ↔ assemble 조립하다"
+    "tip": "짝꿍: assembly line 조립 라인"
   },
   "d05-c30": {
     "en": "A **plumber** is fixing the sink.",
@@ -177,7 +168,7 @@
     "en": "I'd like to make a **reservation** for two.",
     "ko": "두 명으로 **예약**하고 싶어요.",
     "tw": "핫플 식당 **reservation** 3주 전에 했는데 오늘 내 이름 없다함…",
-    "cf": "reservation 예약 ↔ preservation 보존"
+    "tip": "짝꿍: make a reservation 예약하다"
   },
   "d05-c32": {
     "en": "The news used **footage** from the event.",
@@ -188,31 +179,27 @@
     "en": "She has ten years of **experience**.",
     "ko": "그녀는 10년의 **경력**이 있다.",
     "tw": "신입인데 **experience** 3년 이상 구함 이거 ㄹㅇ 신입 아니지 않음?",
-    "cf": "experience 경험 ↔ experiment 실험"
+    "tip": "품사: experienced 경험이 많은"
   },
   "d05-c34": {
     "en": "The new **facility** opens next month.",
     "ko": "새 **시설**이 다음 달에 문을 연다.",
-    "tw": "새로 지은 **facility** 헬스장 짱 좋은데 나는 등록만 하고 안감",
-    "cf": "facility 시설 ↔ faculty 교수진"
+    "tw": "새로 지은 **facility** 헬스장 짱 좋은데 나는 등록만 하고 안감"
   },
   "d05-c35": {
     "en": "He took out a bank **loan**.",
     "ko": "그는 은행 **대출**을 받았다.",
-    "tw": "은행에서 **loan** 상담 받았는데 이자가 월급보다 높음 눈앞이 노래짐",
-    "cf": "loan 대출 ↔ lone 외로운"
+    "tw": "은행에서 **loan** 상담 받았는데 이자가 월급보다 높음 눈앞이 노래짐"
   },
   "d05-c36": {
     "en": "I **spotted** an error in the report.",
     "ko": "나는 보고서에서 오류를 **발견했다**.",
-    "tw": "옷에 커피 **spot** 생겼는데 나가는 길이라 어쩔수없이 그냥 감…",
-    "cf": "spot 발견하다 ↔ spit 뱉다"
+    "tw": "옷에 커피 **spot** 생겼는데 나가는 길이라 어쩔수없이 그냥 감…"
   },
   "d05-c37": {
     "en": "This **recipe** requires only three ingredients.",
     "ko": "이 **조리법**은 재료가 세 가지만 필요하다.",
-    "tw": "유튜브 **recipe** 보고 따라했는데 사진이랑 완전 다른 결과물ㅋㅋ 괴식임",
-    "cf": "recipe 조리법 ↔ receipt 영수증"
+    "tw": "유튜브 **recipe** 보고 따라했는데 사진이랑 완전 다른 결과물ㅋㅋ 괴식임"
   },
   "d05-c38": {
     "en": "Please **stop by** my office anytime.",
@@ -223,7 +210,7 @@
     "en": "The pharmacist filled my **prescription**.",
     "ko": "약사가 내 **처방전**대로 약을 조제했다.",
     "tw": "병원 **prescription** 받고 약국 갔는데 문닫음.. 아픈데 왜이렇게 일이 꼬이냐",
-    "cf": "prescription 처방전 ↔ subscription 구독"
+    "tip": "짝꿍: fill a prescription 처방약을 조제하다"
   },
   "d05-c40": {
     "en": "Let's **put together** a proposal.",
@@ -233,32 +220,30 @@
   "d05-c41": {
     "en": "The room is **spacious** and bright.",
     "ko": "방은 **넓고** 밝다.",
-    "tw": "이번 이사한 집 **spacious** 해서 좋긴한데 청소가 끝이 안남 월세도 비쌈 ㅜㅜ",
-    "cf": "spacious 넓은 ↔ special 특별한"
+    "tw": "이번 이사한 집 **spacious** 해서 좋긴한데 청소가 끝이 안남 월세도 비쌈 ㅜㅜ"
   },
   "d05-c42": {
     "en": "He is a **potential** customer.",
     "ko": "그는 **잠재** 고객이다.",
     "tw": "나도 **potential** 있다고 믿는중 아직 한번도 발휘 못했을뿐임",
-    "cf": "potential 잠재의 ↔ potent 강력한"
+    "tip": "짝꿍: potential customers 잠재 고객"
   },
   "d05-c43": {
     "en": "We need to make an **improvement** to the system.",
     "ko": "우리는 시스템을 **개선해야** 한다.",
     "tw": "매일 영단어 외우는데 **improvement** 는 0 이거 두뇌 문제임?? 슬퍼",
-    "cf": "improvement 개선 ↔ movement 움직임"
+    "tip": "짝꿍: improvement in ~의 향상"
   },
   "d05-c44": {
     "en": "They signed a two-year **lease**.",
     "ko": "그들은 2년 **임대차 계약**에 서명했다.",
-    "tw": "원룸 **lease** 계약서 읽다가 특약사항 때문에 눈 돌아감 이게 맞나?",
-    "cf": "lease 임대 ↔ release 석방"
+    "tw": "원룸 **lease** 계약서 읽다가 특약사항 때문에 눈 돌아감 이게 맞나?"
   },
   "d05-c45": {
     "en": "We are trying to **raise** money for charity.",
     "ko": "우리는 자선 기금을 **모으려고** 노력하고 있다.",
     "tw": "드디어 연봉 **raise** 됐다 십만원 올랐는데 물가가 더 올랐음 ㅎㅎ",
-    "cf": "raise 올리다 ↔ rise 오르다"
+    "tip": "헷갈림: rise 오르다 ↔ raise 올리다"
   },
   "d05-c46": {
     "en": "We have an **overseas** branch.",
@@ -269,7 +254,7 @@
     "en": "Please create an **account** online.",
     "ko": "온라인에서 **계정**을 만들어 주세요.",
     "tw": "은행 **account** 잔고가 마이너스 월급이 통장을 스쳐지나감 진심",
-    "cf": "account 계정/계좌 ↔ accountant 회계사"
+    "tip": "짝꿍: account for ~을 설명하다·차지하다"
   },
   "d05-e01": {
     "en": "It is a **revolutionary** new product.",
@@ -314,32 +299,27 @@
   "d05-e09": {
     "en": "The delay was **frustrating** for everyone.",
     "ko": "지연은 모두에게 **불만스러웠다**.",
-    "tw": "와이파이 끊겨서 **frustrating** 해 죽겠음 이 순간에 제일 중요한 메일 보내야 함",
-    "cf": "frustrating 답답한 ↔ frustrated 좌절한"
+    "tw": "와이파이 끊겨서 **frustrating** 해 죽겠음 이 순간에 제일 중요한 메일 보내야 함"
   },
   "d05-e10": {
     "en": "Draw a **vertical** line on the chart.",
     "ko": "차트에 **수직** 선을 그으세요.",
-    "tw": "**vertical** 영상 찍어서 올렸더니 친구가 가로로 찍으래 뭐가 다른거임",
-    "cf": "vertical 수직의 ↔ horizontal 수평의"
+    "tw": "**vertical** 영상 찍어서 올렸더니 친구가 가로로 찍으래 뭐가 다른거임"
   },
   "d05-e11": {
     "en": "The walls are painted a **pale** blue.",
     "ko": "벽은 **옅은** 파란색으로 칠해져 있다.",
-    "tw": "**pale** 핑크 티셔츠 샀는데 입으니까 시체같음ㅋㅋ 색이 안받음 ㅠㅠ",
-    "cf": "pale 옅은 ↔ pail 양동이"
+    "tw": "**pale** 핑크 티셔츠 샀는데 입으니까 시체같음ㅋㅋ 색이 안받음 ㅠㅠ"
   },
   "d05-e12": {
     "en": "I like the **texture** of this fabric.",
     "ko": "나는 이 천의 **질감**이 좋다.",
-    "tw": "이 니트 **texture** 만지는 맛에 비싸도 샀음 근데 보풀 장난 아님",
-    "cf": "texture 질감 ↔ texted 문자 보냈다"
+    "tw": "이 니트 **texture** 만지는 맛에 비싸도 샀음 근데 보풀 장난 아님"
   },
   "d05-e13": {
     "en": "There is a **crack** in the wall.",
     "ko": "벽에 **금**이 가 있다.",
-    "tw": "폰 액정에 **crack** 생겼는데 안깨진척 쓰는중 속은 쓰림…",
-    "cf": "crack 금 ↔ track 길"
+    "tw": "폰 액정에 **crack** 생겼는데 안깨진척 쓰는중 속은 쓰림…"
   },
   "d05-e14": {
     "en": "The room is painted in a **solid color**.",
@@ -354,14 +334,12 @@
   "d05-e16": {
     "en": "The lobby has an **elegant** design.",
     "ko": "로비는 **우아한** 디자인이다.",
-    "tw": "친구 결혼식 하객룩 **elegant** 하게 입었는데 신부보다 튀어서 눈치 보임",
-    "cf": "elegant 우아한 ↔ element 요소"
+    "tw": "친구 결혼식 하객룩 **elegant** 하게 입었는데 신부보다 튀어서 눈치 보임"
   },
   "d05-e17": {
     "en": "Adjust the **strap** to fit your shoulder.",
     "ko": "어깨에 맞게 **끈**을 조정하세요.",
-    "tw": "가방 **strap** 끊어져서 길거리에서 가방 두팔로 안고 걸어감 개민망",
-    "cf": "strap 끈 ↔ trap 덫"
+    "tw": "가방 **strap** 끊어져서 길거리에서 가방 두팔로 안고 걸어감 개민망"
   },
   "d05-e18": {
     "en": "The bag is **lightweight** and durable.",
@@ -376,8 +354,7 @@
   "d05-e20": {
     "en": "We stayed at a small **inn**.",
     "ko": "우리는 작은 **호텔**에 묵었다.",
-    "tw": "시골 **inn** 에서 하룻밤 잤는데 주인 할머니 밥이 존맛 힐링 제대로임",
-    "cf": "inn 여관 ↔ in 안에"
+    "tw": "시골 **inn** 에서 하룻밤 잤는데 주인 할머니 밥이 존맛 힐링 제대로임"
   },
   "d05-e21": {
     "en": "The new **wing** of the hospital opens soon.",
@@ -407,8 +384,7 @@
   "d05-e26": {
     "en": "A bronze **statue** stands in the park.",
     "ko": "공원에 청동 **조각상**이 서 있다.",
-    "tw": "광장 **statue** 앞에서 만나자 했는데 광장에 그런게 세개나 있음 다들 따로 서있음..",
-    "cf": "statue 조각상 ↔ status 상태"
+    "tw": "광장 **statue** 앞에서 만나자 했는데 광장에 그런게 세개나 있음 다들 따로 서있음.."
   },
   "d05-e27": {
     "en": "The wedding will be held in the **ballroom**.",
@@ -418,14 +394,12 @@
   "d05-e28": {
     "en": "The shop sells **assorted** chocolates.",
     "ko": "가게는 **갖가지** 초콜릿을 판다.",
-    "tw": "**assorted** 쿠키 박스 샀는데 내가 좋아하는 맛만 사라짐 누가 먹었냐",
-    "cf": "assorted 다양한 ↔ sorted 분류된"
+    "tw": "**assorted** 쿠키 박스 샀는데 내가 좋아하는 맛만 사라짐 누가 먹었냐"
   },
   "d05-e29": {
     "en": "We are **desperate** for new staff.",
     "ko": "우리는 새 직원이 **간절히 필요하다**.",
-    "tw": "월급날 **desperate** 하게 기다리는중 통장 잔고 4천원이 나를 울린다",
-    "cf": "desperate 절박한 ↔ separate 분리하다"
+    "tw": "월급날 **desperate** 하게 기다리는중 통장 잔고 4천원이 나를 울린다"
   },
   "d05-e30": {
     "en": "Do you **by any chance** have a pen?",
@@ -445,14 +419,12 @@
   "d05-e33": {
     "en": "Use this **template** for the report.",
     "ko": "보고서에는 이 **견본**을 사용하세요.",
-    "tw": "PPT **template** 만 3시간 고르다 정작 내용은 한줄도 못씀ㅋㅋ",
-    "cf": "template 견본 ↔ temple 사원"
+    "tw": "PPT **template** 만 3시간 고르다 정작 내용은 한줄도 못씀ㅋㅋ"
   },
   "d05-e34": {
     "en": "A **counselor** will help with your career.",
     "ko": "**상담사**가 경력 문제를 도와줄 것이다.",
-    "tw": "**counselor** 선생님한테 고민 털어놨는데 눈물만 흘리다 끝남 개후련",
-    "cf": "counselor 상담사 ↔ council 의회"
+    "tw": "**counselor** 선생님한테 고민 털어놨는데 눈물만 흘리다 끝남 개후련"
   },
   "d05-e35": {
     "en": "I have an **errand** to run at lunch.",
@@ -467,8 +439,7 @@
   "d05-e37": {
     "en": "It is easy to **navigate** our website.",
     "ko": "우리 웹사이트는 **돌아다니기** 쉽다.",
-    "tw": "회사 사이트 **navigate** 하다 메뉴가 너무 복잡해서 포기 이게 UX냐…",
-    "cf": "navigate 항해하다/탐색하다 ↔ navy 해군"
+    "tw": "회사 사이트 **navigate** 하다 메뉴가 너무 복잡해서 포기 이게 UX냐…"
   },
   "d05-e38": {
     "en": "Flowers are the **centerpiece** of the table.",
@@ -478,14 +449,12 @@
   "d05-e39": {
     "en": "A software **glitch** delayed the flight.",
     "ko": "소프트웨어 **결함**이 비행을 지연시켰다.",
-    "tw": "앱에 **glitch** 생겨서 쿠폰 두번 쓰임 이거 신고해야함? 이득임?",
-    "cf": "glitch 결함 ↔ glitter 반짝임"
+    "tw": "앱에 **glitch** 생겨서 쿠폰 두번 쓰임 이거 신고해야함? 이득임?"
   },
   "d05-e40": {
     "en": "The costume **wardrobe** is on the second floor.",
     "ko": "의상 **보관실**은 2층에 있다.",
-    "tw": "**wardrobe** 가득인데 입을 옷이 없음 이거 나만 그런거 아니지?? 알티좀",
-    "cf": "wardrobe 옷장 ↔ warehouse 창고"
+    "tw": "**wardrobe** 가득인데 입을 옷이 없음 이거 나만 그런거 아니지?? 알티좀"
   },
   "d05-e41": {
     "en": "The company imports **lumber** from Canada.",
@@ -520,8 +489,7 @@
   "d05-e47": {
     "en": "The doctor **diagnosed** the problem quickly.",
     "ko": "의사는 문제를 빠르게 **진단했다**.",
-    "tw": "감기 증상 검색했더니 **diagnose** 결과가 죽음 앞두고 있다네 인터넷 의사 금지",
-    "cf": "diagnose 진단하다 ↔ diagram 도표"
+    "tw": "감기 증상 검색했더니 **diagnose** 결과가 죽음 앞두고 있다네 인터넷 의사 금지"
   },
   "d05-e48": {
     "en": "The carpet has a **geometric** pattern.",
