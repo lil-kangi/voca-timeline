@@ -80,7 +80,7 @@ export function Settings({ onBack }: { onBack: () => void }) {
               className={st.rate === r ? 'on' : ''}
               onClick={() => {
                 setSettings({ rate: r })
-                speak('available', r)
+                speak('available', r, 'w/d03-c02')
               }}
             >
               {r === 0.75 ? '느리게' : r === 0.95 ? '보통' : '빠르게'}

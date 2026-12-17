@@ -13,7 +13,7 @@ import { Toast } from './components/ui'
 import { WORD, plainMeaning } from './lib/data'
 import { reviewRemaining, useStore } from './lib/store'
 import { toast, useToast } from './lib/toast'
-import { speak } from './lib/tts'
+import { speakWord } from './lib/tts'
 import { openWord, useWordSheet } from './lib/wordSheet'
 
 type Tab = 'home' | 'search' | 'noti' | 'bm' | 'me'
@@ -107,7 +107,7 @@ function WordSheet() {
   const rate = useStore((s) => s.settings.rate)
   const w = id ? WORD.get(id) : undefined
   useEffect(() => {
-    if (w) speak(w.word, rate)
+    if (w) speakWord(w, rate)
   }, [w, rate])
   if (!w) return null
   return (
@@ -116,7 +116,7 @@ function WordSheet() {
         <div className="grab" />
         <div className="w">
           {w.word}
-          <button className="iconbtn" style={{ margin: 0, color: 'var(--accent)' }} onClick={() => speak(w.word, rate)} aria-label="발음">
+          <button className="iconbtn" style={{ margin: 0, color: 'var(--accent)' }} onClick={() => speakWord(w, rate)} aria-label="발음">
             <Icon name="speaker" size={22} />
           </button>
         </div>

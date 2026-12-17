@@ -3,7 +3,7 @@ import { WORD, plainMeaning } from '../lib/data'
 import { makeQuestion } from '../lib/quiz'
 import { shuffle } from '../lib/rand'
 import { finishBoss, getState, useStore, weekWrong } from '../lib/store'
-import { speak } from '../lib/tts'
+import { speakWord } from '../lib/tts'
 import { Icon } from './icons'
 import { BackBar, Confetti } from './ui'
 
@@ -181,7 +181,7 @@ export function Boss({ onBack }: { onBack: () => void }) {
             <span className="lk">@나</span> {TAUNTS[n % TAUNTS.length]}
             {'\n'}
             <b style={{ fontSize: 24 }}>{q.word.word}</b>{' '}
-            <button className="lk" onClick={() => speak(q.word.word, rate)} aria-label="발음">
+            <button className="lk" onClick={() => speakWord(q.word, rate)} aria-label="발음">
               <Icon name="speaker" size={18} />
             </button>
           </div>

@@ -3,7 +3,7 @@ import { plainMeaning, type Post } from '../lib/data'
 import { BOT, fakePoll, fakeVotes, personaFor, xnum } from '../lib/personas'
 import { checkSpell, type Question } from '../lib/quiz'
 import { hash } from '../lib/rand'
-import { speak } from '../lib/tts'
+import { speakWord } from '../lib/tts'
 import { Icon } from './icons'
 import { Avatar, Bold, NameLine, Rich } from './ui'
 
@@ -77,7 +77,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
 
   useEffect(() => {
     if (q.type === 'listen' || (autoSpeak && q.type === 'meaning')) {
-      const t = setTimeout(() => speak(q.word.word, rate), 200)
+      const t = setTimeout(() => speakWord(q.word, rate), 200)
       return () => clearTimeout(t)
     }
     if (q.type === 'spell') {
@@ -89,7 +89,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   const finish = (ok: boolean) => {
     setResult(ok)
     if (ok) {
-      if (autoSpeak && q.type !== 'meaning' && q.type !== 'listen') speak(q.word.word, rate)
+      if (autoSpeak && q.type !== 'meaning' && q.type !== 'listen') speakWord(q.word, rate)
       setTimeout(() => onDone(true), 750)
     }
   }
@@ -134,7 +134,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
         </div>
 
         {q.type === 'listen' && (
-          <button type="button" className="audio" style={{ width: '100%' }} onClick={() => speak(q.word.word, rate)} aria-label="다시 듣기">
+          <button type="button" className="audio" style={{ width: '100%' }} onClick={() => speakWord(q.word, rate)} aria-label="다시 듣기">
             <span className="pb">
               <Icon name="play" size={20} fill />
             </span>
@@ -185,7 +185,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
         <div className="pmeta">
           {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result === null ? '투표하면 결과가 보여요' : '최종 결과'}`}
           {q.type !== 'listen' && (
-            <button className="lk" style={{ marginLeft: 8 }} onClick={() => speak(q.word.word, rate)}>
+            <button className="lk" style={{ marginLeft: 8 }} onClick={() => speakWord(q.word, rate)}>
               🔊 발음
             </button>
           )}

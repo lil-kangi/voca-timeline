@@ -1,7 +1,7 @@
 import { memo, useState } from 'react'
 import { plainMeaning, type Post, type Word } from '../lib/data'
 import { fakeMeta, personaFor, TOEIC_BOT, xnum } from '../lib/personas'
-import { speak } from '../lib/tts'
+import { speakSentence, speakWord } from '../lib/tts'
 import { openWord } from '../lib/wordSheet'
 import { Icon } from './icons'
 import { Avatar, Bold, NameLine, Rich } from './ui'
@@ -138,7 +138,7 @@ export const Tweet = memo(function Tweet({ word, post, hide, liked, marked, onLi
                   <Icon name="bookmark" fill={marked} />
                 </span>
               </button>
-              <button className="act spk" onClick={() => speak(example ? example.en.replace(/\*\*/g, '') : word.word, rate)} aria-label="발음 듣기">
+              <button className="act spk" onClick={() => (example ? speakSentence(word.id, example.en, rate) : speakWord(word, rate))} aria-label="발음 듣기">
                 <span className="ib">
                   <Icon name="speaker" />
                 </span>
