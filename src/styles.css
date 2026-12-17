@@ -285,7 +285,8 @@ button.audio { color: inherit; text-align: left; font: inherit; }
 
 /* 로그인 권유 시트 (Day 완주 직후, '나중에'로 닫을 수 있음) */
 .login-sheet { padding-left: 32px; padding-right: 32px; }
-.login-logo { display: flex; justify-content: center; padding: 4px 0 12px; }
+.login-logo { position: relative; display: flex; justify-content: center; padding: 4px 0 12px; }
+.login-back { position: absolute; left: -16px; top: 2px; margin: 0; }
 .login-sheet h2 { font-size: 23px; line-height: 28px; font-weight: 800; margin: 0 0 24px; text-align: center; word-break: keep-all; }
 .login-actions { display: flex; flex-direction: column; gap: 12px; }
 .login-google { background: #fff; color: #0f1419; border: 1px solid var(--line2); gap: 10px; font-size: 16px; }

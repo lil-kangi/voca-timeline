@@ -2,7 +2,7 @@ import { useEffect, useState, useSyncExternalStore } from 'react'
 import { authErrorText, clearAuthError, resetPassword, signInEmail, signInGoogle, signUpEmail, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
 import { useStore } from '../lib/store'
-import { Logo } from './icons'
+import { Icon, Logo } from './icons'
 
 // 로그인은 강제하지 않는다. Day마다 최대 세 번 아래 시트로 권하고, '나중에'로 닫을 수 있다.
 // ① 그 Day에 처음 ♥나 북마크를 눌렀을 때  ② 1회차 탐라를 끝까지 내렸을 때  ③ 그 Day의 퀴즈까지 끝냈을 때
@@ -119,6 +119,20 @@ function LoginSheet({ onLater }: { onLater: () => void }) {
       <div className="sheet login-sheet" onClick={(e) => e.stopPropagation()}>
         <div className="grab" />
         <div className="login-logo">
+          {mode !== 'start' && (
+            // X 로그인 창처럼 왼쪽 위 화살표로 처음(구글/이메일 선택)으로 돌아간다
+            <button
+              type="button"
+              className="iconbtn login-back"
+              onClick={() => {
+                setErr('')
+                setMode('start')
+              }}
+              aria-label="뒤로"
+            >
+              <Icon name="back" size={20} />
+            </button>
+          )}
           <Logo size={30} />
         </div>
         {mode === 'start' ? (
