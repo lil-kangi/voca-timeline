@@ -12,7 +12,18 @@ X(트위터) 타임라인처럼 스크롤하며 토익 단어를 외우는 PWA. 
   - 작업 단위(기능 하나, 버그 하나, 데이터 수정 하나)가 끝나면 아래 '검사'를 통과시킨 뒤 커밋까지 한다.
   - push하기 전에 무엇이 바뀌고 무엇이 좋아지는지(위험도 함께) 설명하고, 사용자가 허락하면 `git push`.
   - 운영에 올리기 전에 확인하고 싶으면 미리보기 배포: `vercel deploy --archive=tgz --yes` (파일이 많아 tgz 필요, 운영에 영향 없음).
-  - 브랜치는 `main` 하나만 쓴다.
+- **작업 창(세션)마다 자기 작업 공간에서 작업한다.** 여러 창이 같은 폴더를 동시에 고치면 파일이 덮어써지고, 커밋·push에 남의 작업이 섞인다.
+  - 시작할 때 이 폴더(`voca-studying`)에서 바로 파일을 고치지 않는다. 먼저 자기 작업 공간을 만든다:
+    ```bash
+    git fetch
+    git worktree add ../voca-wt/<작업이름> -b work/<작업이름> origin/main   # 예: work/scroll-fix
+    ```
+    - 새 작업 공간에 `node_modules`는 이 폴더 것을 연결(Windows: `New-Item -ItemType Junction`)하고, `.env*` 파일은 복사한다.
+    - 개발 서버는 다른 창과 겹치지 않는 포트로 띄운다.
+  - 커밋은 자기 브랜치(`work/...`)에만 한다. 이 폴더의 `main`은 건드리지 않는다.
+  - **운영 반영(허락받은 뒤):** `git fetch` → 자기 브랜치를 `origin/main` 위로 rebase → 검사 통과 → `git push origin HEAD:main`. 자기 작업만 올라가게 된다.
+    - rebase 중 다른 창 작업과 충돌하면 임의로 고르지 말고 사용자에게 묻는다.
+  - 작업이 끝나 운영에 반영됐으면 작업 공간을 지운다: `git worktree remove ../voca-wt/<작업이름>`, `git branch -d work/<작업이름>`.
 - **커밋 메시지에 AI 공동 작성자(Co-Authored-By: Claude …)나 "Generated with Claude" 같은 AI 표기를 절대 넣지 않는다.** PR 본문도 마찬가지.
 - 커밋 메시지는 한국어로, 무엇을 왜 바꿨는지 한 줄 요약 + 필요하면 본문.
 - 비밀 파일(`.env*`, `.vercel/`), 빌드 결과물(`dist/`), 홍보 캡처(`promo/`), PDF는 커밋하지 않는다(`.gitignore`에 있음).
