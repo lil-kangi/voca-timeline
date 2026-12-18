@@ -1,5 +1,6 @@
 // 진도 백업 복구. 백업 파일(backups/progress-YYYY-MM-DD.json)을 받아 Redis에 다시 넣는다.
-// 1) 백업 받기:  vercel blob get backups/progress-2026-12-19.json  (또는 대시보드 Storage → voca-backup)
+// 1) 백업 받기:  vercel blob get backups/progress-2026-12-19.json --access private --rw-token <BLOB_READ_WRITE_TOKEN> -o b.json
+//               (토큰은 .env.local, 또는 대시보드 Storage → voca-backup에서 내려받기)
 // 2) 미리 보기:  node scripts/restore_backup.mjs <백업.json> <env 파일>                 ← 무엇이 바뀌는지만 보여 줌
 // 3) 한 명 복구:  node scripts/restore_backup.mjs <백업.json> <env 파일> voca:user:fb:<uid> --apply
 // 4) 전부 복구:  node scripts/restore_backup.mjs <백업.json> <env 파일> --all --apply   (주의: 그 이후 진도는 사라짐)

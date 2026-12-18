@@ -56,6 +56,7 @@ npx vite build                    # 빌드
 - Vercel Pro. 환경 변수: `VITE_FIREBASE_API_KEY`·`VITE_FIREBASE_PROJECT_ID`·`VITE_FIREBASE_APP_ID`(공개), `FIREBASE_PROJECT_ID`, `KV_REST_API_URL`·`KV_REST_API_TOKEN`(Upstash)
 - `vercel.json`: `/__/auth`·`/__/firebase`를 `voca-timeline.firebaseapp.com`으로 프록시(구글 리디렉트 로그인용), `/audio/*` 1년 캐시
 - 사용량 확인: `vercel billing usage --breakdown daily`
+- 진도 백업: 매일 03:00(KST) `api/backup.ts`(Vercel Schedules `progress-backup`)가 비공개 Blob `voca-backup`에 `backups/progress-YYYY-MM-DD.json` 저장, 14일 보관. 복구는 `scripts/restore_backup.mjs`(미리 보기 → `--apply`). 지금 바로 백업: `vercel schedules invoke progress-backup`
 
 ## 트윗 문장 규칙
 
