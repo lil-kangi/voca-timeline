@@ -17,8 +17,8 @@ async function sha256(text: string) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
-/** 인증된 시연 계정으로 로그인했을 때만 true (개발 환경에서는 항상) */
-export function useIsAdmin(): boolean {
+/** 인증된 시연 계정으로 로그인했을 때만 true (개발 환경 여부와 상관없이 진짜 계정만) */
+export function useIsAdminAccount(): boolean {
   const { email, emailVerified } = useAccount()
   const [ok, setOk] = useState(false)
   useEffect(() => {
@@ -29,7 +29,12 @@ export function useIsAdmin(): boolean {
       live = false
     }
   }, [email, emailVerified])
-  return ok || !!DEV
+  return ok
+}
+
+/** 시연 메뉴를 보여 줄지: 시연 계정이거나 개발 환경 */
+export function useIsAdmin(): boolean {
+  return useIsAdminAccount() || !!DEV
 }
 
 export type DemoStage = 'p1' | 'p2' | 'p3' | 'quiz' | 'done' | 'all'

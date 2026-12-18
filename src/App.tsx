@@ -8,7 +8,8 @@ import { Icon } from './components/icons'
 import { Notifications } from './components/Notifications'
 import { Profile } from './components/Profile'
 import { Search } from './components/Search'
-import { Settings, type DemoDest } from './components/Settings'
+import { Settings } from './components/Settings'
+import { DemoBar, type DemoDest } from './components/DemoBar'
 import { Toast } from './components/ui'
 import { WORD, plainMeaning } from './lib/data'
 import { reviewRemaining, useStore } from './lib/store'
@@ -66,7 +67,7 @@ export default function App() {
     setTab(t)
   }
   const toProfile = () => go('me')
-  // 시연 모드: 설정에서 고른 화면으로 바로 이동
+  // 시연 모드: 시연 버튼에서 고른 화면으로 바로 이동
   const demoGo = (d: DemoDest) => {
     if (d === 'boss') {
       setOverlayRaw({ kind: 'boss' })
@@ -79,7 +80,7 @@ export default function App() {
 
   let page
   if (overlay?.kind === 'day') page = <DayView day={overlay.day} onBack={back} />
-  else if (overlay?.kind === 'settings') page = <Settings onBack={back} onSignedOut={() => go('home')} onDemoGo={demoGo} />
+  else if (overlay?.kind === 'settings') page = <Settings onBack={back} onSignedOut={() => go('home')} />
   else if (overlay?.kind === 'boss') page = <Boss onBack={back} />
   else if (tab === 'home') page = <Home goTab={() => go('noti')} onProfile={toProfile} onBoss={() => setOverlay({ kind: 'boss' })} />
   else if (tab === 'search') page = <Search onOpenDay={(d) => setOverlay({ kind: 'day', day: d })} onProfile={toProfile} />
@@ -97,6 +98,7 @@ export default function App() {
         <NavBtn icon="bookmark" on={tab === 'bm' && !overlay} onClick={() => go('bm')} label="북마크" />
         <NavBtn icon="user" on={tab === 'me' && !overlay} onClick={() => go('me')} label="프로필" />
       </nav>
+      <DemoBar onGo={demoGo} />
       <WordSheet />
       <LoginPrompt />
       {msg && <Toast msg={msg} onDone={() => toast(null)} />}
