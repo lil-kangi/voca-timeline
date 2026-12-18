@@ -1,3 +1,4 @@
+import { loadDayAudio } from '../lib/tts'
 import { useEffect, useRef } from 'react'
 import { WORD, type Post } from '../lib/data'
 import { Tweet } from './Tweet'
@@ -26,6 +27,16 @@ export function Feed({ ids, getPost, hide, liked, marked, onLike, onMark, rate, 
   const ref = useRef<HTMLDivElement>(null)
   const restored = useRef(false)
   const ready = ids.length > 0 && !!getPost(ids[0]) // 트윗 문장이 불러와졌는지
+
+  // 발음 묶음: 이 타임라인에 많이 나오는 Day만 받는다 (저장함처럼 여러 Day가 조금씩 섞인 곳은 단어별 파일로)
+  useEffect(() => {
+    const n = new Map<number, number>()
+    for (const id of ids) {
+      const d = Number(id.slice(1, 3))
+      n.set(d, (n.get(d) ?? 0) + 1)
+    }
+    for (const [d, c] of n) if (c >= 20) loadDayAudio(d)
+  }, [ids])
 
   // 문장이 다 불러와진 뒤 한 번만 위치 복원 (짧게 그려진 상태에서 복원하면 엉뚱한 곳으로 감)
   useEffect(() => {

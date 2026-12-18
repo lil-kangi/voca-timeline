@@ -33,7 +33,6 @@ const url = (clip: string) => `/audio/${clip}.mp3?v=${AUDIO_VERSION}`
 const SILENT = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YSADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='
 let player: HTMLAudioElement | null = null
 let playToken = 0
-const warmed = new Set<string>()
 
 function getPlayer() {
   if (!player) {
@@ -62,38 +61,41 @@ function stop() {
   if (typeof speechSynthesis !== 'undefined' && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel()
 }
 
-/** 곧 누를 것 같은 녹음을 미리 받아 둔다(브라우저 캐시에 남음) */
-export function warm(...clips: string[]) {
-  if (typeof fetch === 'undefined') return
-  for (const c of clips) {
-    if (warmed.has(c)) continue
-    warmed.add(c)
-    fetch(url(c)).catch(() => warmed.delete(c))
-  }
+// Day별 발음 묶음(public/audio/pack/dXX.bin, scripts/pack_audio.py): Day 하나 공부할 때 요청 1건으로 끝낸다.
+// 파일마다 따로 받으면 한 사람이 Day 하나에 요청 200건 가까이 써서 Vercel CDN 요청 한도를 금방 쓴다.
+// 형식: [헤더 길이 4바이트 LE][헤더 JSON {"w/d01-c01": [시작, 길이]}][mp3 바이트들]
+type Pack = { data: Uint8Array<ArrayBuffer>; idx: Record<string, [number, number]> }
+const packs = new Map<number, Pack>()
+const loading = new Set<number>()
+const blobUrls = new Map<string, string>()
+
+/** 그 Day의 발음 묶음을 받아 둔다 (타임라인·퀴즈를 열 때 호출) */
+export function loadDayAudio(day: number) {
+  if (packs.has(day) || loading.has(day) || typeof fetch === 'undefined') return
+  loading.add(day)
+  fetch(`/audio/pack/d${String(day).padStart(2, '0')}.bin?v=${AUDIO_VERSION}`)
+    .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
+    .then((buf) => {
+      const n = new DataView(buf).getUint32(0, true)
+      const idx = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n)))
+      packs.set(day, { data: new Uint8Array(buf, 4 + n), idx })
+    })
+    .catch(() => {})
+    .finally(() => loading.delete(day))
 }
 
-// 타임라인: 화면 가까이 온 트윗의 녹음만 미리 받는다
-const clipsOf = new WeakMap<Element, string[]>()
-const io =
-  typeof IntersectionObserver !== 'undefined'
-    ? new IntersectionObserver(
-        (entries) => {
-          for (const e of entries) {
-            if (!e.isIntersecting) continue
-            warm(...(clipsOf.get(e.target) ?? []))
-            io?.unobserve(e.target)
-          }
-        },
-        { rootMargin: '800px 0px' },
-      )
-    : null
-
-export function warmWhenNear(el: Element | null, clips: string[]) {
-  if (!el) return
-  if (!io) return warm(...clips)
-  clipsOf.set(el, clips)
-  io.observe(el)
-  return () => io.unobserve(el)
+/** 묶음이 있으면 그 안의 소리(blob 주소), 없으면 파일 하나 주소 */
+function srcOf(clip: string) {
+  const hit = blobUrls.get(clip)
+  if (hit) return hit
+  const pack = packs.get(Number(clip.slice(3, 5))) // 'w/d01-c01' → 1
+  const at = pack?.idx[clip]
+  if (pack && at) {
+    const u = URL.createObjectURL(new Blob([pack.data.subarray(at[0], at[0] + at[1])], { type: 'audio/mpeg' }))
+    blobUrls.set(clip, u)
+    return u
+  }
+  return url(clip)
 }
 
 function clean(text: string) {
@@ -132,7 +134,7 @@ export function speak(text: string, rate = BASE_RATE, clip?: string) {
     synth(text, rate)
   }
   a.onerror = fallback
-  a.src = url(clip)
+  a.src = srcOf(clip)
   a.defaultPlaybackRate = a.playbackRate = rate / BASE_RATE // 주소를 바꾸면 배속이 기본값으로 돌아가서 둘 다 지정
   a.play().catch((e: unknown) => {
     if ((e as Error)?.name !== 'AbortError') fallback()

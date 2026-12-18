@@ -3,7 +3,7 @@ import { plainMeaning, type Post } from '../lib/data'
 import { BOT, fakePoll, fakeVotes, personaFor, xnum } from '../lib/personas'
 import { checkSpell, type Question } from '../lib/quiz'
 import { hash } from '../lib/rand'
-import { speakWord, warm } from '../lib/tts'
+import { loadDayAudio, speakWord } from '../lib/tts'
 import { Icon } from './icons'
 import { Avatar, Bold, NameLine, Rich } from './ui'
 
@@ -76,7 +76,8 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   const hoursLeft = (hash(q.id + '#left') % 23) + 1 // X 투표처럼 '남은 시간' (문제마다 1~23시간)
   const text = pick(T[q.type], q.id).replace('{w}', q.word.word).replace('{m}', meaning)
 
-  useEffect(() => warm(`w/${q.word.id}`), [q.word.id])
+  // Day 퀴즈·복습은 그 단어 Day의 발음 묶음을 받아 둔다 (같은 Day 문제가 이어서 나오므로)
+  useEffect(() => loadDayAudio(q.word.day), [q.word.day])
   useEffect(() => {
     if (q.type === 'listen' || (autoSpeak && q.type === 'meaning')) {
       const t = setTimeout(() => speakWord(q.word, rate), 200)
