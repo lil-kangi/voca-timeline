@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { dayInfo, LAST_DAY, TOTAL, wordsOfDay } from '../lib/data'
 import { BOT } from '../lib/personas'
 import { makeQuestion, pickType } from '../lib/quiz'
@@ -81,7 +81,12 @@ function DayHome({ day, header, goTab, onBoss }: { day: number; header: (c?: Rea
   const run = useStore((s) => s.days[day])!
   const phase = run.phase
   const [tab, setTab] = useState<HomeTab>(phase === 'quiz' ? 'quiz' : 'feed')
+  // 회차가 실제로 바뀔 때만 맨 위로. 다른 탭에 갔다 돌아와 다시 그려질 때는 하지 않는다
+  // (자식인 탐라가 먼저 이어보기 위치로 스크롤한 걸 여기서 0으로 덮어쓰던 문제)
+  const prevPhase = useRef(phase)
   useEffect(() => {
+    if (prevPhase.current === phase) return
+    prevPhase.current = phase
     setTab(phase === 'quiz' ? 'quiz' : 'feed')
     window.scrollTo(0, 0)
   }, [phase])
