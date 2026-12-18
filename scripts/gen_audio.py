@@ -20,8 +20,7 @@ def clean(t):  # src/lib/tts.ts 의 clean 과 같은 규칙
 jobs = []
 words = json.load(open(os.path.join(ROOT, 'src/data/words.json'), encoding='utf-8'))['words']
 for w in words:
-    # 단어만 읽으면 끝소리를 흘리는 경우가 있어서(-ge·-dge: postage → '포스티') 마침표로 끝맺어 읽힌다
-    jobs.append(('w', w['id'], clean(w['word']) + '.'))
+    jobs.append(('w', w['id'], clean(w['word'])))
 for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/posts/*.json'))):
     for pid, p in json.load(open(f, encoding='utf-8')).items():
         if p.get('en'):
@@ -30,12 +29,23 @@ jobs = jobs[shard::shards]
 
 from kokoro import KPipeline
 pipe = KPipeline(lang_code='a', repo_id='hexgrad/Kokoro-82M')
+
+def word_text(t):
+    """단어 하나만 읽힐 때: Kokoro가 끝소리를 흘리는 경우가 있어 마침표로 끝맺는다.
+    끝이 '쥐(ʤ)' 소리인 단어(arrange, judge…)는 그래도 끝소리가 안 들려서, 짧은 '이'를 붙인 발음 기호로 읽힌다(어레인쥐)."""
+    head, _, last = t.rpartition(' ')
+    ps, _ = pipe.g2p(last)
+    if ps.endswith('ʤ'):
+        return (head + ' ' if head else '') + f'[{last}](/{ps}ɪ/).'
+    return t + '.'
 done = 0
 for kind, id_, text in jobs:
     out = os.path.join(ROOT, 'public/audio', kind, id_ + '.mp3')
     if os.path.exists(out) or not text:
         continue
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    if kind == 'w':
+        text = word_text(text)
     audio = np.concatenate([a.numpy() for _, _, a in pipe(text, voice='af_heart', speed=1.0)])
     open(out + '.tmp', 'wb').write(encode(trim(audio, 24000), 24000))
     os.replace(out + '.tmp', out)
