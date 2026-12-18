@@ -1,3 +1,4 @@
+import type { FirebaseApp } from 'firebase/app'
 import type { Auth, User } from 'firebase/auth'
 import { useSyncExternalStore } from 'react'
 
@@ -11,7 +12,7 @@ export const AUTH_ENABLED = !!(API_KEY && PROJECT_ID && APP_ID)
 
 // Firebase 코드는 크기가 커서(앱 전체 JS의 절반 가까이) 첫 화면과 따로 받는다.
 // 화면을 먼저 그리고, 그 뒤에 받아서 로그인 상태를 확인한다.
-type Fb = { auth: Auth; m: typeof import('firebase/auth') }
+type Fb = { app: FirebaseApp; auth: Auth; m: typeof import('firebase/auth') }
 let auth: Auth | undefined
 const fbReady: Promise<Fb | null> = AUTH_ENABLED
   ? Promise.all([import('firebase/app'), import('firebase/auth')])
@@ -29,7 +30,7 @@ const fbReady: Promise<Fb | null> = AUTH_ENABLED
         // 구글 로그인에서 돌아왔을 때 생긴 오류 (예: 같은 이메일이 다른 방식으로 가입돼 있음)
         m.getRedirectResult(auth).catch((e: { code?: string }) => set({ ...state, error: authErrorText(e?.code) }))
         m.onIdTokenChanged(auth, (user) => set({ ...state, loaded: true, user }))
-        return { auth, m }
+        return { app, auth, m }
       })
       .catch(() => {
         // 오프라인 등으로 로그인 코드를 못 받으면: 로그인 없이 이 기기 진도로 계속 쓴다
@@ -71,6 +72,11 @@ export function useAccount() {
     emailVerified: !!s.user?.emailVerified,
     error: s.error,
   }
+}
+
+/** 로그인된 Firebase 앱 (진도 알림 벨 등에서 같이 쓴다). 로그인을 못 쓰는 환경이면 null */
+export async function firebaseApp(): Promise<FirebaseApp | null> {
+  return (await fbReady)?.app ?? null
 }
 
 /** 서버(api/sync)에 보낼 로그인 토큰 */

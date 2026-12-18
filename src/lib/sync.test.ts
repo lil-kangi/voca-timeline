@@ -34,6 +34,14 @@ vi.mock('jose', () => ({
 let token: string | null = null
 vi.mock('./account', () => ({ getIdToken: async () => token }))
 
+// ── 가짜 알림 벨 (Firestore 대신): 울린 기록을 남기고, 테스트에서 직접 울릴 수 있게 ──
+const bell = { rings: [] as { uid: string; t: number }[], onRing: null as ((t: number) => void) | null }
+vi.mock('./notify', () => ({
+  listenBell: async (_uid: string, cb: (t: number) => void) => void (bell.onRing = cb),
+  ringBell: async (uid: string, t: number) => void bell.rings.push({ uid, t }),
+  stopBell: () => void (bell.onRing = null),
+}))
+
 // ── 브라우저 흉내: localStorage · document · window ──
 function installBrowser() {
   const ls = new Map<string, string>()
@@ -292,20 +300,57 @@ describe('시연 모드와 동기화', () => {
   })
 })
 
-describe('보고 있는 화면에 다른 기기 진도 반영', () => {
-  it('창 전환 없이 화면만 켜 둬도 30초 안에 다른 기기에서 한 진도를 받는다', async () => {
+describe('보고 있는 화면에 다른 기기 진도 반영 (알림 벨)', () => {
+  it('다른 기기가 저장하고 벨을 울리면 화면을 켜 둔 기기가 바로 받는다', async () => {
     installBrowser()
     const app = await loadApp()
     app.store.resetAll()
     login('u7')
     app.sync.startSync('u7')
     await settle(2000)
+    expect(bell.onRing).toBeTruthy()
     expect(app.store.getState().days[1]).toBeUndefined()
-    // 다른 기기(폰)가 Day 1을 끝내고 올림
+    // 다른 기기(폰)가 Day 1을 끝내고 올린 뒤 벨을 울림
     const phone = structuredClone(app.store.getState())
     phone.days[1] = { phase: 'done', liked: [], marked: [], startedOn: '2026-12-18', doneOn: '2026-12-18' }
-    redisData.set('voca:user:fb:u7', { updatedAt: Date.now() + 1000, state: phone })
+    const t = Date.now() + 1000
+    redisData.set('voca:user:fb:u7', { updatedAt: t, state: phone })
+    bell.onRing!(t)
+    await settle(0)
+    expect(app.store.getState().days[1]?.phase).toBe('done')
+  })
+
+  it('내가 저장하면 벨을 울리고, 내 벨 소리에는 다시 받지 않는다', async () => {
+    installBrowser()
+    const app = await loadApp()
+    app.store.resetAll()
+    login('u8')
+    app.sync.startSync('u8')
+    await settle(2000)
+    bell.rings.length = 0
+    app.store.startDay(1)
+    await settle(2000)
     await settle(31_000)
+    expect(bell.rings.length).toBe(1)
+    expect(bell.rings[0].uid).toBe('u8')
+    const puts = putBodies.length
+    bell.onRing!(bell.rings[0].t) // 내 벨 소리
+    await settle(0)
+    expect(putBodies.length).toBe(puts)
+    expect(app.store.getState().days[1]?.phase).toBe('p1')
+  })
+
+  it('벨이 막혀도 화면을 켜 두면 5분 안에 받는다 (예비)', async () => {
+    installBrowser()
+    const app = await loadApp()
+    app.store.resetAll()
+    login('u6')
+    app.sync.startSync('u6')
+    await settle(2000)
+    const phone = structuredClone(app.store.getState())
+    phone.days[1] = { phase: 'done', liked: [], marked: [], startedOn: '2026-12-18', doneOn: '2026-12-18' }
+    redisData.set('voca:user:fb:u6', { updatedAt: Date.now() + 1000, state: phone })
+    await settle(5 * 60_000 + 1000)
     expect(app.store.getState().days[1]?.phase).toBe('done')
   })
 })

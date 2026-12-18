@@ -1,0 +1,16 @@
+rules_version = '2';
+// 진도 동기화 '알림 벨': 계정마다 sync/{uid} 문서 하나에 마지막 저장 시각만 둔다.
+// 진도 자체는 Upstash(api/sync)에 있고, 여기엔 시각 숫자 하나뿐. 자기 계정 문서만 읽고 쓸 수 있다.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /sync/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['updatedAt'])
+        && request.resource.data.updatedAt is int;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

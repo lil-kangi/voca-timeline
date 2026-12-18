@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { getIdToken } from './account'
+import { listenBell, ringBell, stopBell } from './notify'
 import { exitDemo, getState, isDemo, onStateChange, replaceState, resetAll } from './store'
 
 // 로그인한 계정 기준 서버 동기화
@@ -78,7 +79,8 @@ function adopt(saved: Saved) {
 // 서버 저장은 모아서 한다: 바뀐 뒤 최대 30초 안에 한 번, 앱을 닫거나 다른 앱으로 넘어갈 때는 바로.
 // (바뀔 때마다 올리면 퀴즈 한 번에 100번 넘게 저장돼서 서버 한도를 빨리 쓴다)
 const PUSH_EVERY = 30_000
-const PULL_EVERY = 30_000
+// 알림 벨(Firestore)이 막혔을 때를 대비한 예비 확인 간격. 평소엔 벨로 바로 받는다.
+const PULL_EVERY = 5 * 60_000
 let pushTimer: ReturnType<typeof setTimeout> | undefined
 function schedulePush() {
   if (pushTimer) return
@@ -130,6 +132,7 @@ async function push(): Promise<void> {
       else if (res.ok) {
         if (shrink) allowShrinkOnce = false
         m.pushedAt = Math.max(m.pushedAt, updatedAt)
+        void ringBell(m.userId, updatedAt) // 다른 기기에 '진도 바뀜' 알림
         saveMeta()
         setStatus({ syncedAt: Date.now(), error: false })
       } else setStatus({ error: true })
@@ -196,7 +199,7 @@ function listen() {
   window.addEventListener('pagehide', () => void flush())
   window.addEventListener('focus', () => void pull())
   window.addEventListener('online', () => void pull(true))
-  // 화면을 보고만 있어도(창 전환 없이) 다른 기기에서 한 진도가 들어오게: 보이는 동안 30초마다 확인
+  // 예비: 알림 벨이 안 될 때도 화면을 켜 둔 기기가 언젠가는 받게 (보이는 동안 5분마다)
   setInterval(() => {
     if (document.visibilityState === 'visible') void pull()
   }, PULL_EVERY)
@@ -223,6 +226,11 @@ export function startSync(userId: string) {
   lastJson = JSON.stringify(getState())
   checked = false
   listen()
+  // 다른 기기가 진도를 저장하면 바로 받는다 (내가 올린 것·이미 받은 것은 무시)
+  void listenBell(userId, (t) => {
+    if (!meta || meta.userId !== userId || isDemo() || t <= meta.changedAt) return
+    void pull(true)
+  })
   void pull(true)
 }
 
@@ -230,6 +238,7 @@ export function startSync(userId: string) {
 export async function finishSync() {
   exitDemo() // 시연 중이었으면 진짜 진도로 돌아와서 마지막 변경을 올리고 지운다
   await flush().catch(() => {})
+  stopBell()
   meta = null
   checked = false
   saveMeta()
