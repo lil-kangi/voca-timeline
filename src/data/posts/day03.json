@@ -37,7 +37,7 @@
   "d03-c07": {
     "en": "Please keep a **record** of all expenses.",
     "ko": "모든 지출의 **기록**을 보관해 주세요.",
-    "tw": "회의 내용 **record** 하려다 핸드폰 용량 없어서 못함ㅋㅋ 메모리 부족",
+    "tw": "회의 내용 **record** 하려다 핸드폰 용량 없어서 못함. 메모리 부족",
     "tip": "짝꿍: record profits 기록적인 수익"
   },
   "d03-c08": {
@@ -508,7 +508,7 @@
   "d03-e47": {
     "en": "Thousands attended the **convention**.",
     "ko": "수천 명이 **총회**에 참석했다.",
-    "tw": "우리 동네 **convention** 센터에서 덕질 행사함 월급 다 털려서 옴ㅋㅋ"
+    "tw": "우리 동네 **convention** 센터에서 덕질 행사함 월급 다 털려서 옴"
   },
   "d03-e48": {
     "en": "You need **authorization** to enter.",
@@ -544,6 +544,6 @@
   "d03-e54": {
     "en": "Please print it on **company letterhead**.",
     "ko": "**회사 이름이 인쇄된 편지지**에 출력해 주세요.",
-    "tw": "**company letterhead** 로 편지 쓰니까 평범한 인사도 엄청 공식적임ㅋㅋ"
+    "tw": "**company letterhead** 로 편지 쓰니까 평범한 인사도 엄청 공식적임"
   }
 }
