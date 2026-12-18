@@ -8,7 +8,7 @@
   "d03-c02": {
     "en": "Is Mr. Kim **available** this afternoon?",
     "ko": "김 씨는 오늘 오후에 **시간이 되나요**?",
-    "tw": "팀장님 오늘 시간 **available** 하신가요 물었더니 읽씹당함 ㅜㅜ",
+    "tw": "팀장님 오늘 오후 **available** 하신가요 물었더니 읽씹당함 ㅜㅜ",
     "tip": "품사: availability 이용 가능성"
   },
   "d03-c03": {
@@ -165,7 +165,7 @@
   "d03-c30": {
     "en": "Mr. Park will **retire** next year.",
     "ko": "박 씨는 내년에 **퇴직할** 것이다.",
-    "tw": "우리 부장님 내년에 **retire** 하신대 눈물 한방울 안나는건 나만임?",
+    "tw": "우리 부장님 내년에 **retire** 하신대 부장님 없는 사무실 상상이 안됨",
     "tip": "품사: retirement 은퇴"
   },
   "d03-c31": {
@@ -204,7 +204,7 @@
   "d03-c37": {
     "en": "I'll send you the first **draft** tomorrow.",
     "ko": "내일 첫 **초안**을 보내 드릴게요.",
-    "tw": "논문 **draft** 쓰는데 3줄 쓰고 유튜브 봄 교수님 죄송합니다 ㅠㅠ"
+    "tw": "논문 **draft** 쓰는데 3줄 쓰고 영상 봄 교수님 죄송합니다 ㅠㅠ"
   },
   "d03-c38": {
     "en": "The date **depends on** the weather.",
@@ -221,7 +221,7 @@
   "d03-c40": {
     "en": "We are running out of office **supplies**.",
     "ko": "우리는 **비품**이 떨어져 가고 있다.",
-    "tw": "사무실 **supply** 칸에 볼펜이 하나도 없음 다들 가져가고 안 돌려놓는듯;;",
+    "tw": "사무실 **supply** 칸에 볼펜이 하나도 없음 결국 내 볼펜 들고 다니는중;;",
     "tip": "짝꿍: office supplies 사무용품"
   },
   "d03-c41": {
@@ -244,7 +244,7 @@
   "d03-c44": {
     "en": "I'll **find out** when the next train leaves.",
     "ko": "다음 열차가 언제 떠나는지 **알아볼게요**.",
-    "tw": "걔가 나 좋아하는지 **find out** 하려고 인스타 스토킹중임 도와줘"
+    "tw": "걔가 나 좋아하는지 **find out** 하려고 걔 SNS 정주행중임 도와줘"
   },
   "d03-c45": {
     "en": "Both sides signed the **agreement**.",
@@ -318,7 +318,7 @@
   "d03-e09": {
     "en": "The **instructor** answered all the questions.",
     "ko": "**강사**가 모든 질문에 답했다.",
-    "tw": "헬스 **instructor** 쌤이 한개만 더 하래서 거짓말인줄 알았는데 열개임"
+    "tw": "헬스 **instructor** 쌤이 한개만 더 하래서 믿었는데 열개임"
   },
   "d03-e10": {
     "en": "Each **trainee** receives a manual.",
@@ -388,7 +388,7 @@
   "d03-e23": {
     "en": "Could you **give me a hand** with these boxes?",
     "ko": "이 상자들 옮기는 걸 **도와주시겠어요**?",
-    "tw": "이사날 친구가 **give a hand** 해준다더니 치킨만 먹고 감ㅋㅋ 도움이 아님"
+    "tw": "이사날 친구가 **give a hand** 해준다더니 치킨만 먹고 감ㅋㅋ 짐은 내가 다 옮김"
   },
   "d03-e24": {
     "en": "I'm taking a **day off** tomorrow.",
@@ -498,7 +498,7 @@
   "d03-e45": {
     "en": "The directors met in the **boardroom**.",
     "ko": "이사들은 **중역 회의실**에서 만났다.",
-    "tw": "**boardroom** 에 불려가서 고개만 끄덕임.. 이사님들 앞에선 말못함"
+    "tw": "**boardroom** 에 불려가서 고개만 끄덕임.. 높으신 분들 앞에선 말못함"
   },
   "d03-e46": {
     "en": "We held a **videoconference** with Tokyo.",

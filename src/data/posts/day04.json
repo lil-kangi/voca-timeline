@@ -19,7 +19,7 @@
   "d04-c04": {
     "en": "You should **consult** your supervisor first.",
     "ko": "먼저 상사와 **상의해야** 한다.",
-    "tw": "선배한테 **consult** 했더니 퇴사하래.. 상담이 이런거 아니잖아요",
+    "tw": "선배한테 **consult** 했더니 퇴사하래.. 이런 답을 원한 게 아니잖아요",
     "tip": "품사: consultant 상담가"
   },
   "d04-c05": {
@@ -65,7 +65,7 @@
   "d04-c12": {
     "en": "Please **label** each box clearly.",
     "ko": "각 상자에 **라벨을 붙여** 주세요.",
-    "tw": "냉동실 반찬 **label** 안붙였더니 뭐가 뭔지 모름 미스터리 박스 오픈"
+    "tw": "냉동실 반찬 **label** 안 해놨더니 뭐가 뭔지 모름 미스터리 박스 오픈"
   },
   "d04-c13": {
     "en": "My **supervisor** is on a business trip.",
@@ -159,7 +159,7 @@
   "d04-c29": {
     "en": "The package was **delivered** this morning.",
     "ko": "소포는 오늘 아침 **배달되었다**.",
-    "tw": "쿠팡 기사님이 새벽에 **deliver** 해주심 오늘도 감사합니다 진심 ㅠㅠ",
+    "tw": "택배 기사님이 새벽에 **deliver** 해주심 오늘도 감사합니다 진심 ㅠㅠ",
     "tip": "품사: delivery 배달"
   },
   "d04-c30": {
@@ -182,7 +182,7 @@
   "d04-c33": {
     "en": "Do you **know if** the store is open?",
     "ko": "그 가게가 문을 열었는지 **아세요**?",
-    "tw": "이 버튼 누르면 뭐 되는건지 **know if** 아는 사람? 눌러도 되나 불안함"
+    "tw": "Anyone **know if** 이 버튼 눌러도 되는거임? 뭐 터질까봐 못 누르는 중"
   },
   "d04-c34": {
     "en": "Could you **lend** me your pen?",
@@ -237,7 +237,7 @@
   "d04-c43": {
     "en": "I don't like **either** of them.",
     "ko": "나는 둘 중 **어느 것도** 좋아하지 않는다.",
-    "tw": "친구가 마라탕 안 땡긴다길래 me **either** 했는데 사실 엄청 먹고 싶었음;;",
+    "tw": "마라탕이랑 떡볶이 중에 **either** 괜찮다 했는데 사실 마라탕 엄청 먹고 싶었음;;",
     "tip": "짝꿍: either A or B A 또는 B"
   },
   "d04-c44": {
@@ -249,7 +249,7 @@
   "d04-c45": {
     "en": "He owns a **local** bakery.",
     "ko": "그는 **지역** 제과점을 운영한다.",
-    "tw": "**local** 맛집은 동네 사람한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음"
+    "tw": "**local** 맛집은 거기 오래 산 사람한테 물어봐야함 오늘 할머니 추천 식당 존맛이었음"
   },
   "d04-c46": {
     "en": "She **deserves** a promotion.",
@@ -346,7 +346,7 @@
   "d04-e15": {
     "en": "I received a **gift certificate** for my birthday.",
     "ko": "나는 생일 선물로 **상품권**을 받았다.",
-    "tw": "**gift certification** 받았는데 쓸데가 없어서 3개월째 지갑속임…"
+    "tw": "**gift certificate** 받았는데 쓸데가 없어서 3개월째 지갑속임…"
   },
   "d04-e16": {
     "en": "Put the letter in an **envelope**.",
@@ -412,7 +412,7 @@
   "d04-e28": {
     "en": "The **screening** starts at eight.",
     "ko": "**상영**은 8시에 시작한다.",
-    "tw": "영화 **screening** 시사회 당첨됨 트친들 부러워해줘 ㅋㅋㅋㅋ"
+    "tw": "영화 **screening** 초대 당첨됨 트친들 부러워해줘 ㅋㅋㅋㅋ"
   },
   "d04-e29": {
     "en": "She works for the **editorial** department.",
@@ -447,7 +447,7 @@
   "d04-e35": {
     "en": "I have a **prior engagement** that evening.",
     "ko": "그날 저녁엔 **선약**이 있다.",
-    "tw": "**prior engagement** 있다고 회식 빠졌음 약속은 집에서 누워있기 ㅎㅎ"
+    "tw": "**prior engagement** 있다고 회식 빠졌음 사실 계획은 집에서 누워있기 ㅎㅎ"
   },
   "d04-e36": {
     "en": "There is a **scheduling conflict** on Friday.",
@@ -462,12 +462,12 @@
   "d04-e38": {
     "en": "I bought a **paperback** novel.",
     "ko": "나는 **종이 표지** 소설책을 샀다.",
-    "tw": "**paperback** 책 들고 카페갔는데 휴대폰만 보다 한페이지도 못읽음 ㅠㅠ"
+    "tw": "**paperback** 하나 들고 카페갔는데 휴대폰만 보다 한페이지도 못읽음 ㅠㅠ"
   },
   "d04-e39": {
     "en": "The monitor supports **high-definition** video.",
     "ko": "그 모니터는 **고화질** 영상을 지원한다.",
-    "tw": "**high-definition** TV로 보니까 배우 모공이 보임 현실 직시 중..ㅋㅋ"
+    "tw": "**high-definition** TV로 보니까 드라마 속 소품 글씨까지 다 읽힘 눈이 호강함"
   },
   "d04-e40": {
     "en": "Please take the **leftovers** home.",
@@ -523,22 +523,22 @@
   "d04-e50": {
     "en": "A large **billboard** stands by the road.",
     "ko": "큰 **광고판**이 도로 옆에 서 있다.",
-    "tw": "지하철 **billboard** 에 우리 오빠 광고 떳다 출근길 이거보려고 일찍감"
+    "tw": "역 앞 **billboard** 에 우리 오빠 얼굴 떴다 출근길 이거보려고 일찍감"
   },
   "d04-e51": {
     "en": "We visited the **botanical garden**.",
     "ko": "우리는 **식물원**을 방문했다.",
-    "tw": "**botanical garden** 가서 사진만 200장 찍음 식물은 안봄 인스타용 ㅋㅋ"
+    "tw": "**botanical garden** 가서 사진만 200장 찍음 정작 꽃은 제대로 안봄 프사용 ㅋㅋ"
   },
   "d04-e52": {
     "en": "The files are stored in the **basement**.",
     "ko": "파일들은 **지하실**에 보관되어 있다.",
-    "tw": "**basement** 반지하 살다가 곰팡이랑 동거했음 이사간 지금 너무 행복…"
+    "tw": "**basement** 방 살다가 곰팡이랑 동거했음 이사간 지금 너무 행복…"
   },
   "d04-e53": {
     "en": "They offer an **interest-free loan**.",
     "ko": "그들은 **무이자 대출**을 제공한다.",
-    "tw": "**interest-free loan** 라고 믿고 계약했는데 수수료가 이자였음 속았다"
+    "tw": "**interest-free loan** 라고 믿고 계약했는데 수수료로 결국 다 냄 속았다"
   },
   "d04-e54": {
     "en": "The hotel has a private **cabin**.",

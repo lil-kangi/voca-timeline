@@ -96,7 +96,7 @@
   "d01-c17": {
     "en": "An engineer is **inspecting** the machine.",
     "ko": "기술자가 기계를 **자세히 살펴보고** 있다.",
-    "tw": "위생점검 나오셨는데 **inspect** 하는 눈빛이 진심 레이저임 쫄았다",
+    "tw": "구청에서 나오셨는데 주방 구석구석 **inspect** 하는 눈빛이 진심 레이저임 쫄았다",
     "tip": "품사: inspection 점검"
   },
   "d01-c18": {
@@ -216,7 +216,7 @@
   "d01-c38": {
     "en": "She is **folding** towels at the counter.",
     "ko": "그녀가 카운터에서 수건을 **개고** 있다.",
-    "tw": "호텔 수건 **fold** 장인됨 이제 눈감고도 갬 ㄹㅇ"
+    "tw": "호텔 수건 **fold** 장인됨 이제 눈감고도 각 나옴 ㄹㅇ"
   },
   "d01-c39": {
     "en": "Mountains are **reflected** in the lake.",
@@ -251,7 +251,7 @@
   "d01-c44": {
     "en": "Boxes are **stacked** in the warehouse.",
     "ko": "창고에 상자들이 **쌓여** 있다.",
-    "tw": "창고 상자 **stack** 하다가 도미노 됨 다시 쌓는 중…",
+    "tw": "창고 상자 **stack** 하다가 도미노 됨 처음부터 다시 하는 중…",
     "tip": "헷갈림: stock 채워 넣다"
   },
   "d01-c45": {
@@ -273,18 +273,18 @@
   },
   "d01-e01": {
     "en": "Shopping carts are lined up in the **aisle**.",
-    "ko": "통로에 쇼핑 카트가 줄지어 있다.",
+    "ko": "**통로**에 쇼핑 카트가 줄지어 있다.",
     "tw": "마트 **aisle** 7번에서 길 잃은 손님 또 만남 오늘만 세번째임",
     "tip": "짝꿍: aisle seat 통로 좌석"
   },
   "d01-e02": {
     "en": "A **lid** is covering the pot.",
-    "ko": "뚜껑이 냄비를 덮고 있다.",
+    "ko": "**뚜껑**이 냄비를 덮고 있다.",
     "tw": "주방에서 냄비 **lid** 못찾아서 20분 헤맴 알고보니 손에 들고 있었음"
   },
   "d01-e03": {
     "en": "There are several **pillows** on the bed.",
-    "ko": "침대 위에 베개가 여러 개 있다.",
+    "ko": "침대 위에 **베개**가 여러 개 있다.",
     "tw": "호텔 객실 **pillow** 6개 세팅 끝ㅋㅋ 던지면서 싸우고싶다"
   },
   "d01-e04": {
@@ -334,7 +334,7 @@
   "d01-e12": {
     "en": "She is folding the **laundry**.",
     "ko": "그녀가 **세탁물**을 개고 있다.",
-    "tw": "호텔 **laundry** 실에서 양말 한짝 또 사라짐 양말 먹는 세탁기 있음?",
+    "tw": "호텔 **laundry** 정리하는데 양말 한짝 또 사라짐 양말만 먹는 기계 있음?",
     "tip": "짝꿍: do the laundry 빨래하다"
   },
   "d01-e13": {
@@ -393,7 +393,7 @@
   "d01-e23": {
     "en": "The bakery sells various **baked goods**.",
     "ko": "그 빵집은 다양한 **제빵류**를 판다.",
-    "tw": "야근 후 남은 **baked goods** 들고 퇴근함ㅎㅎ 오늘 저녁은 빵"
+    "tw": "야근 후 남은 **baked goods** 들고 퇴근함ㅎㅎ 오늘 저녁 해결"
   },
   "d01-e24": {
     "en": "He is **buttoning** his shirt.",
@@ -440,7 +440,7 @@
   "d01-e32": {
     "en": "Racks are filled with **garments**.",
     "ko": "옷걸이에 **의복**이 가득하다.",
-    "tw": "세일기간 **garment** 정리하다보니 내 옷도 사고싶어짐 위험함"
+    "tw": "세일기간 **garment** 정리하다보니 내 것도 사고싶어짐 위험함"
   },
   "d01-e33": {
     "en": "The cook is wearing an **apron**.",
@@ -521,7 +521,7 @@
   "d01-e48": {
     "en": "The chef puts the ingredients on the **scale**.",
     "ko": "요리사가 재료를 **저울**에 올린다.",
-    "tw": "정육점 사장님이 **scale** 위에 손 슬쩍 올리는거 봄 다 보여요 사장님"
+    "tw": "정육점 **scale** 숫자 올라가는 거 보면서 내 지갑 떨림 그만 담아주세요 사장님"
   },
   "d01-e49": {
     "en": "The two desks are **identical**.",

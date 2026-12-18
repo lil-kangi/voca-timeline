@@ -37,7 +37,7 @@
   "d02-c07": {
     "en": "A bicycle is **resting** against the fence.",
     "ko": "자전거가 울타리에 **기대어 놓여** 있다.",
-    "tw": "자전거가 담벼락에 **rest** 하고있길래 나도 같이 쉬고싶어졌음",
+    "tw": "자전거가 담벼락에 **rest** 하고있길래 나도 옆에 털썩 앉고싶어졌음",
     "tip": "짝꿍: rest against ~에 기대어 놓여 있다"
   },
   "d02-c08": {
@@ -87,7 +87,7 @@
   "d02-c16": {
     "en": "A man is **sweeping** the sidewalk.",
     "ko": "남자가 보도를 **쓸고** 있다.",
-    "tw": "아침부터 마당 **sweep** 하는데 낙엽이 쓸어도 쓸어도 또나옴.. 가을 너무해"
+    "tw": "아침부터 마당 **sweep** 하는데 낙엽이 치워도 치워도 또나옴.. 가을 너무해"
   },
   "d02-c17": {
     "en": "Shoppers are **browsing** in a bookstore.",
@@ -97,7 +97,7 @@
   "d02-c18": {
     "en": "A book is **lying** on the desk.",
     "ko": "책 한 권이 책상 위에 **놓여** 있다.",
-    "tw": "폰이 침대에 **lie** 해있는데 나도 같이 누움 이래서 출근못함",
+    "tw": "폰이 침대에 **lie** 해있는데 나도 같이 뒹굴거림 이래서 출근못함",
     "tip": "헷갈림: lay 놓다 ↔ lie 놓여 있다"
   },
   "d02-c19": {
@@ -220,9 +220,9 @@
     "tw": "북한산 **climb** 하다가 중간에 포기각 쟀는데 내려가는게 더 힘듦"
   },
   "d02-c40": {
-    "en": "Boats are **rowing** across the lake.",
-    "ko": "배들이 호수를 가로질러 **노를 젓고** 있다.",
-    "tw": "한강에서 오리배 **row** 하는데 다리 터질거같음.. 이거 운동이었음",
+    "en": "A man is **rowing** a boat across the lake.",
+    "ko": "남자가 호수를 가로질러 배의 **노를 젓고** 있다.",
+    "tw": "한강에서 보트 **row** 하는데 팔 터질거같음.. 이거 운동이었음",
     "tip": "짝꿍: in a row 한 줄로·연달아"
   },
   "d02-c41": {
@@ -283,7 +283,7 @@
   "d02-e04": {
     "en": "A woman is **watering** the plants.",
     "ko": "여자가 화초에 **물을 주고** 있다.",
-    "tw": "화분에 **water** 주는거 까먹어서 선인장도 죽임 뭐임?ㅋㅋㅋ",
+    "tw": "화분 **water** 하는거 까먹어서 선인장도 죽임 뭐임?ㅋㅋㅋ",
     "tip": "짝꿍: water the plants 화초에 물을 주다"
   },
   "d02-e05": {
@@ -350,7 +350,7 @@
   "d02-e17": {
     "en": "A **cyclist** is riding along the road.",
     "ko": "**자전거를 타는 사람**이 도로를 따라 달리고 있다.",
-    "tw": "한강 **cyclist** 들 장비 가격 알고 놀람.. 내 자전거는 당근행"
+    "tw": "한강 **cyclist** 들 장비 가격 알고 놀람.. 내 자전거는 중고장터행"
   },
   "d02-e18": {
     "en": "Some people are **hiking** in the mountains.",
@@ -470,7 +470,7 @@
   "d02-e41": {
     "en": "**Spectators** are cheering in the stands.",
     "ko": "**관중**이 관중석에서 환호하고 있다.",
-    "tw": "야구장 **spectator** 석에서 치맥하는데 경기는 안봄 분위기에 취함"
+    "tw": "야구장 **spectator** 들 사이에서 치맥하는데 경기는 안봄 분위기에 취함"
   },
   "d02-e42": {
     "en": "People are **marching** down the street.",
@@ -510,7 +510,7 @@
   "d02-e49": {
     "en": "Workers are **tearing down** an old wall.",
     "ko": "인부들이 오래된 벽을 **허물고** 있다.",
-    "tw": "옆건물 **tear down** 하는 소리에 낮잠 실패 이게 철거야 전쟁이야"
+    "tw": "옆건물 **tear down** 하는 소리에 낮잠 실패 이게 공사야 전쟁이야"
   },
   "d02-e50": {
     "en": "A farmer is stacking **hay**.",
@@ -535,6 +535,6 @@
   "d02-e54": {
     "en": "A **flattened box** is leaning against the wall.",
     "ko": "**납작하게 접은 상자**가 벽에 기대어 있다.",
-    "tw": "다 쓴 택배 **flattened box** 로 만들어서 내놓음 이제 접기 장인임"
+    "tw": "다 쓴 택배 **flattened box** 로 만들어서 내놓음 이제 분리수거 장인임"
   }
 }
