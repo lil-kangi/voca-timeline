@@ -3,8 +3,6 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
-  // Vercel의 Clerk 연동이 넣어 주는 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY(공개 키)를 그대로 읽는다
-  envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
   plugins: [
     react(),
     VitePWA({
