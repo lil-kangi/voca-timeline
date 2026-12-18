@@ -87,7 +87,11 @@ export async function getIdToken(): Promise<string | null> {
 
 export async function signInGoogle() {
   const fb = await fbReady
-  if (fb) await fb.m.signInWithRedirect(fb.auth, new fb.m.GoogleAuthProvider())
+  if (!fb) return
+  const provider = new fb.m.GoogleAuthProvider()
+  // 지난번 구글 계정으로 바로 넘어가지 않고 매번 계정 고르기 화면을 띄운다 (다른 계정으로 바꿔 로그인할 수 있게)
+  provider.setCustomParameters({ prompt: 'select_account' })
+  await fb.m.signInWithRedirect(fb.auth, provider)
 }
 
 export async function signInEmail(email: string, password: string) {
