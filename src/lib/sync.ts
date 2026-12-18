@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { getIdToken } from './account'
-import { getState, onStateChange, replaceState, resetAll } from './store'
+import { exitDemo, getState, isDemo, onStateChange, replaceState, resetAll } from './store'
 
 // 로그인한 계정 기준 서버 동기화
 // - 진도가 바뀌면 잠시 뒤 서버에 올리고, 앱을 열거나 다시 볼 때마다 서버를 먼저 확인한다.
@@ -61,7 +61,7 @@ async function authed(init: RequestInit = {}): Promise<Response | null> {
 }
 
 function adopt(saved: Saved) {
-  if (!meta) return
+  if (!meta || isDemo()) return
   applying = true
   try {
     replaceState(saved.state)
@@ -97,7 +97,7 @@ function flush(): Promise<void> {
 function checkChange() {
   clearTimeout(checkTimer)
   checkTimer = undefined
-  if (!meta) return
+  if (!meta || isDemo()) return
   const json = JSON.stringify(getState())
   if (json === lastJson) return
   lastJson = json
@@ -107,6 +107,7 @@ function checkChange() {
 }
 
 async function push(): Promise<void> {
+  if (isDemo()) return // 시연용 진도는 서버에 올리지 않는다
   if (pushing) {
     await pushing
     if (!meta || meta.changedAt <= meta.pushedAt) return
@@ -143,7 +144,7 @@ async function push(): Promise<void> {
 
 /** 서버 확인: 서버가 더 최근이면 받아오고, 이 기기가 더 최근이면 올린다 */
 async function pull(force = false) {
-  if (!meta) return
+  if (!meta || isDemo()) return // 시연 중엔 서버 진도로 덮지 않는다
   if (!force && Date.now() - lastPull < 10_000) return
   lastPull = Date.now()
   if (checkTimer) checkChange()
@@ -207,6 +208,7 @@ export function startSync(userId: string) {
   }
   if (meta && meta.userId !== userId) {
     // 다른 계정의 진도가 남아 있으면 섞이지 않게 비운다
+    exitDemo()
     meta = null
     resetAll()
   }
@@ -221,12 +223,18 @@ export function startSync(userId: string) {
 
 /** 로그아웃: 마지막 변경을 올리고, 이 기기의 진도를 지운다 */
 export async function finishSync() {
+  exitDemo() // 시연 중이었으면 진짜 진도로 돌아와서 마지막 변경을 올리고 지운다
   await flush().catch(() => {})
   meta = null
   checked = false
   saveMeta()
   resetAll()
   setStatus({ syncedAt: 0, error: false })
+}
+
+/** 시연 모드로 들어가기 전에: 아직 안 올린 진짜 진도 변경을 먼저 올린다 */
+export async function flushBeforeDemo() {
+  await flush().catch(() => {})
 }
 
 export function useSync(): SyncStatus {

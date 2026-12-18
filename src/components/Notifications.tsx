@@ -12,14 +12,14 @@ import { Avatar, NameLine, Tabs, TopBar } from './ui'
 
 type NTab = 'all' | 'mention' | 'weak'
 
-export function Notifications({ onProfile, onBoss }: { onProfile: () => void; onBoss: () => void }) {
+export function Notifications({ onProfile, onBoss, initialTab = 'mention' }: { onProfile: () => void; onBoss: () => void; initialTab?: NTab }) {
   const boss = useStore(bossAvailable)
   const bossCount = useStore((s) => weekWrong(s).length)
   const bossBest = useStore((s) => s.boss.best)
   const review = useStore((s) => s.review)
   const todayStr = useStore((s) => today(s))
   const leechIds = useStore(leeches)
-  const [tab, setTab] = useState<NTab>('mention')
+  const [tab, setTab] = useState<NTab>(initialTab)
 
   useEffect(() => {
     ensureReview()

@@ -262,3 +262,32 @@ describe('예전(Clerk) 계정 진도 이전', () => {
     expect(redisData.has('voca:migrate:old2@test.com')).toBe(true)
   })
 })
+
+describe('시연 모드와 동기화', () => {
+  it('시연 중에는 계정에 올리지도 받지도 않고, 끄면 진짜 진도로 이어간다', async () => {
+    const accountAmount = await seedAccount('u9')
+    installBrowser()
+    const app = await loadApp()
+    login('u9')
+    app.sync.startSync('u9')
+    await settle(2000)
+    const real = app.store.getState()
+    expect(amount(real)).toBe(accountAmount)
+    const { demoState } = await import('./demo')
+    await app.sync.flushBeforeDemo()
+    app.store.enterDemo(demoState(12, 'quiz'))
+    putBodies.length = 0
+    app.store.advancePhase(12)
+    await settle(2000)
+    await settle(31_000)
+    await app.sync.flushBeforeDemo()
+    expect(putBodies.length).toBe(0)
+    expect(amount(saved('voca:user:fb:u9')!.state)).toBe(accountAmount)
+    expect(app.store.getState().days[12]).toBeDefined() // 서버 진도로 덮이지 않음
+    app.store.exitDemo()
+    expect(JSON.stringify(app.store.getState())).toBe(JSON.stringify(real))
+    await settle(2000)
+    await settle(31_000)
+    expect(amount(saved('voca:user:fb:u9')!.state)).toBe(accountAmount)
+  })
+})

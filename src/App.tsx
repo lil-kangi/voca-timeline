@@ -8,7 +8,7 @@ import { Icon } from './components/icons'
 import { Notifications } from './components/Notifications'
 import { Profile } from './components/Profile'
 import { Search } from './components/Search'
-import { Settings } from './components/Settings'
+import { Settings, type DemoDest } from './components/Settings'
 import { Toast } from './components/ui'
 import { WORD, plainMeaning } from './lib/data'
 import { reviewRemaining, useStore } from './lib/store'
@@ -22,6 +22,7 @@ type Overlay = { kind: 'day'; day: number } | { kind: 'settings' } | { kind: 'bo
 export default function App() {
   const [tab, setTab] = useState<Tab>('home')
   const [overlay, setOverlayRaw] = useState<Overlay>(null)
+  const [notiTab, setNotiTab] = useState<{ tab: 'mention' | 'weak'; n: number }>({ tab: 'mention', n: 0 })
   const theme = useStore((s) => s.settings.theme)
   const reviews = useStore(reviewRemaining)
   const msg = useToast()
@@ -65,14 +66,24 @@ export default function App() {
     setTab(t)
   }
   const toProfile = () => go('me')
+  // 시연 모드: 설정에서 고른 화면으로 바로 이동
+  const demoGo = (d: DemoDest) => {
+    if (d === 'boss') {
+      setOverlayRaw({ kind: 'boss' })
+      window.scrollTo(0, 0)
+      return
+    }
+    if (d === 'noti' || d === 'weak') setNotiTab((x) => ({ tab: d === 'weak' ? 'weak' : 'mention', n: x.n + 1 }))
+    go(d === 'weak' ? 'noti' : d)
+  }
 
   let page
   if (overlay?.kind === 'day') page = <DayView day={overlay.day} onBack={back} />
-  else if (overlay?.kind === 'settings') page = <Settings onBack={back} onSignedOut={() => go('home')} />
+  else if (overlay?.kind === 'settings') page = <Settings onBack={back} onSignedOut={() => go('home')} onDemoGo={demoGo} />
   else if (overlay?.kind === 'boss') page = <Boss onBack={back} />
   else if (tab === 'home') page = <Home goTab={() => go('noti')} onProfile={toProfile} onBoss={() => setOverlay({ kind: 'boss' })} />
   else if (tab === 'search') page = <Search onOpenDay={(d) => setOverlay({ kind: 'day', day: d })} onProfile={toProfile} />
-  else if (tab === 'noti') page = <Notifications onProfile={toProfile} onBoss={() => setOverlay({ kind: 'boss' })} />
+  else if (tab === 'noti') page = <Notifications key={notiTab.n} initialTab={notiTab.tab} onProfile={toProfile} onBoss={() => setOverlay({ kind: 'boss' })} />
   else if (tab === 'bm') page = <Bookmarks onProfile={toProfile} />
   else page = <Profile onSettings={() => setOverlay({ kind: 'settings' })} />
 

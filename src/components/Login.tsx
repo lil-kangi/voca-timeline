@@ -1,7 +1,7 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { authErrorText, clearAuthError, resetPassword, signInEmail, signInGoogle, signUpEmail, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
-import { useStore } from '../lib/store'
+import { isDemo, useStore } from '../lib/store'
 import { Icon, Logo } from './icons'
 
 // 로그인은 강제하지 않는다. Day마다 최대 세 번 아래 시트로 권하고, '나중에'로 닫을 수 있다.
@@ -55,7 +55,8 @@ export function LoginPrompt() {
   // 조건이 된 시점들 (나중 일부터). 하나를 보여 주고, 닫으면 이미 지난 시점들도 함께 '물어봄' 처리해서 연달아 뜨지 않게 한다
   const met = [doneDay && `${doneDay}-done`, reachedDay && `${reachedDay}-r1`, actDay && `${actDay}-act`].filter((k): k is string => !!k && !asked.includes(k))
   const pending = met[0]
-  const due = enabled && loaded && !signedIn && !!pending
+  // 시연 중엔 시연용 진도로 로그인 안내를 띄우지 않는다
+  const due = enabled && loaded && !signedIn && !!pending && !isDemo()
   // ♥·북마크: 누른 게 화면에 반영된 뒤 / 1회차: 맨 아래 '2회차 보기' 버튼이 먼저 보이게 / 퀴즈: 완주 축하 화면을 잠깐 본 뒤에
   useEffect(() => {
     if (!due) {

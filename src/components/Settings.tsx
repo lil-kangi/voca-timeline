@@ -1,6 +1,8 @@
 import { useRef, useState, type ReactNode } from 'react'
-import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
-import { allowShrink, finishSync, useSync } from '../lib/sync'
+import { exitDemo, exportJson, importJson, isDemo, resetAll, setDemoState, setSettings, shiftDate, today, useStore } from '../lib/store'
+import { LAST_DAY } from '../lib/data'
+import { demoState, useIsAdmin, type DemoStage } from '../lib/demo'
+import { allowShrink, finishSync, flushBeforeDemo, useSync } from '../lib/sync'
 import { resendVerification, signOut as accountSignOut, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
 import { speak } from '../lib/tts'
@@ -12,11 +14,16 @@ import { BackBar } from './ui'
 
 const DEV = typeof location !== 'undefined' && new URLSearchParams(location.search).has('dev')
 
-type Page = 'main' | 'account' | 'display' | 'speech' | 'data' | 'install'
+type Page = 'main' | 'account' | 'display' | 'speech' | 'data' | 'install' | 'demo'
 
-export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSignedOut: () => void }) {
+/** 시연 모드에서 이동할 화면 */
+export type DemoDest = 'home' | 'noti' | 'weak' | 'boss' | 'me'
+
+export function Settings({ onBack, onSignedOut, onDemoGo }: { onBack: () => void; onSignedOut: () => void; onDemoGo: (d: DemoDest) => void }) {
   const [page, setPage] = useState<Page>('main')
   const { email } = useAccount()
+  const admin = useIsAdmin()
+  const demoOn = useStore(() => isDemo())
   const back = () => {
     if (page === 'main') onBack()
     else setPage('main')
@@ -32,6 +39,7 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
   if (page === 'speech') return <SpeechPage onBack={back} />
   if (page === 'data') return <DataPage onBack={back} />
   if (page === 'install') return <InstallPage onBack={back} />
+  if (page === 'demo') return <DemoPage onBack={back} onGo={onDemoGo} />
 
   return (
     <>
@@ -42,6 +50,14 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
         <MenuRow icon="speaker" title="발음" desc="퀴즈 자동 발음과 발음 속도를 정해요." onClick={() => open('speech')} />
         <MenuRow icon="archive" title="진도 관리" desc="진도를 파일로 내보내거나 불러오고, 초기화해요." onClick={() => open('data')} />
         <MenuRow icon="phone" title="홈 화면에 설치" desc="앱처럼 홈 화면에서 바로 열 수 있게 설치해요." onClick={() => open('install')} />
+        {(admin || demoOn) && (
+          <MenuRow
+            icon="play"
+            title="시연 모드"
+            desc={demoOn ? '시연 중이에요. 진짜 진도는 따로 보관돼 있어요.' : '진도와 상관없이 원하는 Day·회차·퀴즈 화면으로 바로 가요. 관리자만 보여요.'}
+            onClick={() => open('demo')}
+          />
+        )}
       </div>
       {DEV && <DevDate />}
     </>
@@ -237,6 +253,98 @@ function InstallPage({ onBack }: { onBack: () => void }) {
       <Row title="아이폰" desc="Safari에서 열고 아래 공유 버튼 → '홈 화면에 추가'를 눌러요." />
       <Row title="안드로이드" desc="크롬에서 열고 오른쪽 위 메뉴 → '앱 설치' 또는 '홈 화면에 추가'를 눌러요." />
       <Row title="PC" desc="크롬 주소창 오른쪽의 설치 아이콘을 눌러요." />
+    </>
+  )
+}
+
+const STAGES: { stage: DemoStage; title: string; desc: string }[] = [
+  { stage: 'p1', title: '1회차 탐라', desc: '뜻이 보이는 첫 번째 탐라' },
+  { stage: 'p2', title: '2회차 탐라', desc: '뜻이 가려진 탐라 (1회차에서 ♥·북마크한 상태)' },
+  { stage: 'p3', title: '3회차 탐라', desc: '북마크한 헷갈리는 단어 8개만' },
+  { stage: 'quiz', title: '멘션 퀴즈', desc: '트친 멘션에 답하는 오늘의 퀴즈' },
+  { stage: 'done', title: 'Day 완료 화면', desc: '퀴즈를 끝낸 뒤 나오는 트렌드 화면' },
+]
+const EXTRAS: { dest: DemoDest; title: string; desc: string }[] = [
+  { dest: 'noti', title: '복습 멘션', desc: '알림 탭: 망각 곡선에 맞춰 다시 묻는 퀴즈 12개' },
+  { dest: 'weak', title: '약점 단어', desc: '알림 탭: 3번 이상 틀린 단어 4개' },
+  { dest: 'boss', title: '주간 보스전', desc: '이번 주 틀린 단어 8개로 60초 타임어택' },
+  { dest: 'me', title: '프로필', desc: '30 Day 지도와 학습 기록이 채워진 모습' },
+]
+
+let lastDemoDay = 3
+
+function DemoPage({ onBack, onGo }: { onBack: () => void; onGo: (d: DemoDest) => void }) {
+  const on = useStore(() => isDemo())
+  const [day, setDayRaw] = useState(lastDemoDay)
+  const setDay = (f: (d: number) => number) =>
+    setDayRaw((d) => {
+      lastDemoDay = f(d)
+      return lastDemoDay
+    })
+  const enter = async (d: number, stage: DemoStage) => {
+    if (!isDemo()) await flushBeforeDemo()
+    setDemoState(demoState(d, stage))
+  }
+  const go = async (stage: DemoStage, dest: DemoDest) => {
+    // 복습·보스전은 지난 Day 기록이 있어야 보여서 최소 Day 3으로
+    await enter(dest === 'home' ? day : Math.max(day, 3), stage)
+    onGo(dest)
+  }
+  return (
+    <>
+      <BackBar title="시연 모드" onBack={onBack} />
+      <Row
+        title="시연 모드"
+        desc={on ? '시연용 진도로 보는 중이에요. 끄면 원래 진도로 돌아와요.' : '켜면 진짜 진도는 그대로 보관하고 시연용 진도로 바꿔요. 시연 중에는 계정에 저장하지 않아요.'}
+        onClick={async () => {
+          if (on) {
+            exitDemo()
+            toast('원래 진도로 돌아왔어요')
+          } else {
+            await enter(day, 'p1')
+            toast('시연 모드를 켰어요')
+          }
+        }}
+        right={<span className={`switch ${on ? 'on' : ''}`} />}
+      />
+      <Section>Day</Section>
+      <Row
+        title={`Day ${day}`}
+        desc={day > 1 ? `Day 1~${day - 1}은 끝낸 상태로 시작해요.` : '처음 시작하는 상태예요.'}
+        right={
+          <div className="seg">
+            <button onClick={() => setDay((d) => Math.max(1, d - 1))} aria-label="이전 Day">
+              −
+            </button>
+            <button onClick={() => setDay((d) => Math.min(LAST_DAY, d + 1))} aria-label="다음 Day">
+              +
+            </button>
+          </div>
+        }
+      />
+      <Section>바로 가기</Section>
+      {STAGES.map((x) => (
+        <Row key={x.stage} title={x.title} desc={x.desc} onClick={() => go(x.stage, 'home')} right={<ChevronRight />} />
+      ))}
+      {EXTRAS.map((x) => (
+        <Row key={x.dest} title={x.title} desc={x.desc} onClick={() => go('p1', x.dest)} right={<ChevronRight />} />
+      ))}
+      <Row title="30 Day 완주" desc="모든 Day를 끝낸 화면" onClick={() => go('all', 'home')} right={<ChevronRight />} />
+      {on && (
+        <>
+          <div className="set-gap" />
+          <Row
+            title="시연 끝내기"
+            desc="시연용 진도를 지우고 원래 진도로 돌아가요."
+            danger
+            onClick={() => {
+              exitDemo()
+              toast('원래 진도로 돌아왔어요')
+              onGo('home')
+            }}
+          />
+        </>
+      )}
     </>
   )
 }

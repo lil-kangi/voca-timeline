@@ -43,7 +43,12 @@ export type State = {
   settings: { autoSpeak: boolean; rate: number; dateOffset: number; theme: 'dark' | 'light' | 'system' }
 }
 
-const KEY = 'voca-timeline-v1'
+const REAL_KEY = 'voca-timeline-v1'
+// 시연 모드: 진짜 진도(REAL_KEY)는 손대지 않고 시연용 진도를 따로 저장한다. 이 키가 있으면 시연 중.
+const DEMO_KEY = 'voca-timeline-demo'
+let demo = typeof localStorage !== 'undefined' && localStorage.getItem(DEMO_KEY) !== null
+const key = () => (demo ? DEMO_KEY : REAL_KEY)
+export const isDemo = () => demo
 
 function fresh(): State {
   return {
@@ -63,7 +68,7 @@ function fresh(): State {
 
 function load(): State {
   try {
-    const raw = localStorage.getItem(KEY)
+    const raw = localStorage.getItem(key())
     if (raw) {
       const saved = JSON.parse(raw)
       const base = fresh()
@@ -102,7 +107,7 @@ export function getState() {
 function flush() {
   clearTimeout(saveTimer)
   saveTimer = undefined
-  if (typeof localStorage !== 'undefined') localStorage.setItem(KEY, JSON.stringify(state))
+  if (typeof localStorage !== 'undefined') localStorage.setItem(key(), JSON.stringify(state))
 }
 
 export function setState(fn: (s: State) => State) {
@@ -122,7 +127,7 @@ if (typeof window !== 'undefined') {
   window.addEventListener('focus', refreshToday)
   // 다른 탭에서 저장하면 이 탭도 같은 진도로 맞춘다 (덮어쓰기 방지)
   window.addEventListener('storage', (e) => {
-    if (e.key !== KEY || !e.newValue) return
+    if (e.key !== key() || !e.newValue) return
     try {
       const base = fresh()
       const saved = JSON.parse(e.newValue)
@@ -298,13 +303,20 @@ const scrollMap: Record<string, number> = (() => {
     return {}
   }
 })()
+/** 시연 중 이어보기 위치는 메모리에만 (진짜 이어보기 위치 보호) */
+let demoScroll: Record<string, number> = {}
 /** 이어보기 위치: 리렌더 없이 따로 저장 */
 export function saveScroll(day: number, phase: Phase, idx: number) {
+  if (demo) {
+    demoScroll[`${day}-${phase}`] = idx
+    return
+  }
   scrollMap[`${day}-${phase}`] = idx
   clearTimeout(scrollTimer)
   scrollTimer = setTimeout(() => typeof localStorage !== 'undefined' && localStorage.setItem(SCROLL_KEY, JSON.stringify(scrollMap)), 400)
 }
 export function getScroll(day: number, phase: Phase): number | undefined {
+  if (demo) return demoScroll[`${day}-${phase}`]
   return scrollMap[`${day}-${phase}`] ?? state.days[day]?.scroll?.[phase]
 }
 
@@ -332,7 +344,7 @@ export function advancePhase(day: number) {
   })
 }
 
-function makeQuiz(day: number): QuizRun {
+export function makeQuiz(day: number): QuizRun {
   const ids = shuffle(wordsOfDay(day).map((w) => w.id))
   return { queue: ids, total: ids.length, graded: {}, attempts: {}, correct: 0, combo: 0, maxCombo: 0 }
 }
@@ -481,6 +493,10 @@ export function replaceState(raw: unknown) {
 }
 
 export function resetAll() {
+  if (demo) {
+    demoScroll = {}
+    return setState(() => ({ ...fresh(), settings: state.settings }))
+  }
   for (const k of Object.keys(scrollMap)) delete scrollMap[k]
   if (typeof localStorage !== 'undefined') localStorage.removeItem(SCROLL_KEY)
   setState(() => fresh())
@@ -489,6 +505,40 @@ export function resetAll() {
 /** 개발용: 날짜를 n일 이동 */
 export function shiftDate(n: number) {
   setSettings({ dateOffset: state.settings.dateOffset + n })
+}
+
+// ───────────── 시연 모드 ─────────────
+
+/** 시연 시작: 진짜 진도를 저장해 두고 시연용 진도로 바꾼다 */
+export function enterDemo(next: State) {
+  if (!demo) {
+    flush() // 진짜 진도를 REAL_KEY에 확실히 남긴다
+    demo = true
+  }
+  demoScroll = {}
+  state = { ...next, settings: { ...state.settings } }
+  subs.forEach((f) => f())
+  flush()
+}
+
+/** 시연 중 진도 바꾸기 (화면 이동용) */
+export function setDemoState(next: State) {
+  if (!demo) return enterDemo(next)
+  demoScroll = {}
+  state = { ...next, settings: { ...state.settings } }
+  subs.forEach((f) => f())
+  flush()
+}
+
+/** 시연 끝: 시연용 진도를 지우고 진짜 진도로 돌아온다 */
+export function exitDemo() {
+  if (!demo) return
+  clearTimeout(saveTimer)
+  saveTimer = undefined
+  if (typeof localStorage !== 'undefined') localStorage.removeItem(DEMO_KEY)
+  demo = false
+  state = typeof localStorage === 'undefined' ? fresh() : load()
+  subs.forEach((f) => f())
 }
 
 export const _internal = { fresh, stepQuiz, addDays, WORD, LAST_DAY }
