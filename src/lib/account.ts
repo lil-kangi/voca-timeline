@@ -1,21 +1,4 @@
-import { initializeApp } from 'firebase/app'
-import {
-  browserLocalPersistence,
-  browserPopupRedirectResolver,
-  createUserWithEmailAndPassword,
-  getRedirectResult,
-  GoogleAuthProvider,
-  indexedDBLocalPersistence,
-  initializeAuth,
-  onIdTokenChanged,
-  sendEmailVerification,
-  sendPasswordResetEmail,
-  signInWithEmailAndPassword,
-  signInWithRedirect,
-  signOut as fbSignOut,
-  type Auth,
-  type User,
-} from 'firebase/auth'
+import type { Auth, User } from 'firebase/auth'
 import { useSyncExternalStore } from 'react'
 
 // 로그인: Firebase Authentication (구글 · 이메일/비밀번호)
@@ -26,19 +9,34 @@ const APP_ID: string | undefined = import.meta.env.VITE_FIREBASE_APP_ID
 
 export const AUTH_ENABLED = !!(API_KEY && PROJECT_ID && APP_ID)
 
+// Firebase 코드는 크기가 커서(앱 전체 JS의 절반 가까이) 첫 화면과 따로 받는다.
+// 화면을 먼저 그리고, 그 뒤에 받아서 로그인 상태를 확인한다.
+type Fb = { auth: Auth; m: typeof import('firebase/auth') }
 let auth: Auth | undefined
-if (AUTH_ENABLED) {
-  const app = initializeApp({
-    apiKey: API_KEY,
-    projectId: PROJECT_ID,
-    appId: APP_ID,
-    // 로그인 창(/__/auth)을 우리 주소로 프록시한다(vercel.json). 사파리 등에서 리디렉트 로그인이 막히지 않게.
-    authDomain: location.host,
-  })
-  // popupRedirectResolver가 없으면 구글 로그인(리디렉트)이 바로 실패한다
-  auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence], popupRedirectResolver: browserPopupRedirectResolver })
-  auth.languageCode = 'ko'
-}
+const fbReady: Promise<Fb | null> = AUTH_ENABLED
+  ? Promise.all([import('firebase/app'), import('firebase/auth')])
+      .then(([{ initializeApp }, m]) => {
+        const app = initializeApp({
+          apiKey: API_KEY,
+          projectId: PROJECT_ID,
+          appId: APP_ID,
+          // 로그인 창(/__/auth)을 우리 주소로 프록시한다(vercel.json). 사파리 등에서 리디렉트 로그인이 막히지 않게.
+          authDomain: location.host,
+        })
+        // popupRedirectResolver가 없으면 구글 로그인(리디렉트)이 바로 실패한다
+        auth = m.initializeAuth(app, { persistence: [m.indexedDBLocalPersistence, m.browserLocalPersistence], popupRedirectResolver: m.browserPopupRedirectResolver })
+        auth.languageCode = 'ko'
+        // 구글 로그인에서 돌아왔을 때 생긴 오류 (예: 같은 이메일이 다른 방식으로 가입돼 있음)
+        m.getRedirectResult(auth).catch((e: { code?: string }) => set({ ...state, error: authErrorText(e?.code) }))
+        m.onIdTokenChanged(auth, (user) => set({ ...state, loaded: true, user }))
+        return { auth, m }
+      })
+      .catch(() => {
+        // 오프라인 등으로 로그인 코드를 못 받으면: 로그인 없이 이 기기 진도로 계속 쓴다
+        set({ ...state, loaded: true })
+        return null
+      })
+  : Promise.resolve(null)
 
 type AccountState = { loaded: boolean; user: User | null; error: string }
 let state: AccountState = { loaded: !AUTH_ENABLED, user: null, error: '' }
@@ -48,14 +46,8 @@ const set = (s: AccountState) => {
   subs.forEach((f) => f())
 }
 
-if (auth) {
-  // 구글 로그인에서 돌아왔을 때 생긴 오류 (예: 같은 이메일이 다른 방식으로 가입돼 있음)
-  getRedirectResult(auth).catch((e: { code?: string }) => set({ ...state, error: authErrorText(e?.code) }))
-  onIdTokenChanged(auth, (user) => set({ ...state, loaded: true, user }))
-}
-
 // 인증 메일 링크를 누르고 앱으로 돌아오면 인증 상태를 새로 받는다
-if (auth && typeof document !== 'undefined')
+if (AUTH_ENABLED && typeof document !== 'undefined')
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && auth?.currentUser && !auth.currentUser.emailVerified) void reloadUser().catch(() => {})
   })
@@ -83,30 +75,32 @@ export function useAccount() {
 
 /** 서버(api/sync)에 보낼 로그인 토큰 */
 export async function getIdToken(): Promise<string | null> {
-  const u = auth?.currentUser
+  const u = (await fbReady)?.auth.currentUser
   return u ? u.getIdToken() : null
 }
 
 export async function signInGoogle() {
-  if (!auth) return
-  await signInWithRedirect(auth, new GoogleAuthProvider())
+  const fb = await fbReady
+  if (fb) await fb.m.signInWithRedirect(fb.auth, new fb.m.GoogleAuthProvider())
 }
 
 export async function signInEmail(email: string, password: string) {
-  if (!auth) return
-  await signInWithEmailAndPassword(auth, email.trim(), password)
+  const fb = await fbReady
+  if (fb) await fb.m.signInWithEmailAndPassword(fb.auth, email.trim(), password)
 }
 
 export async function signUpEmail(email: string, password: string) {
-  if (!auth) return
-  const { user } = await createUserWithEmailAndPassword(auth, email.trim(), password)
+  const fb = await fbReady
+  if (!fb) return
+  const { user } = await fb.m.createUserWithEmailAndPassword(fb.auth, email.trim(), password)
   // 이메일 인증을 마쳐야 예전 계정의 진도를 이어받을 수 있다(남의 이메일로 가입해 진도를 가져가는 것 방지)
-  await sendEmailVerification(user).catch(() => {})
+  await fb.m.sendEmailVerification(user).catch(() => {})
 }
 
 export async function resendVerification() {
-  const u = auth?.currentUser
-  if (u) await sendEmailVerification(u)
+  const fb = await fbReady
+  const u = fb?.auth.currentUser
+  if (fb && u) await fb.m.sendEmailVerification(u)
 }
 
 /** 인증 메일의 링크를 누르고 돌아왔을 때 최신 상태로 */
@@ -119,12 +113,13 @@ export async function reloadUser() {
 }
 
 export async function resetPassword(email: string) {
-  if (!auth) return
-  await sendPasswordResetEmail(auth, email.trim())
+  const fb = await fbReady
+  if (fb) await fb.m.sendPasswordResetEmail(fb.auth, email.trim())
 }
 
 export async function signOut() {
-  if (auth) await fbSignOut(auth)
+  const fb = await fbReady
+  if (fb) await fb.m.signOut(fb.auth)
 }
 
 export function authErrorText(code?: string): string {
