@@ -54,7 +54,7 @@ export function Settings({ onBack, onSignedOut, onDemoGo }: { onBack: () => void
           <MenuRow
             icon="play"
             title="시연 모드"
-            desc={demoOn ? '시연 중이에요. 진짜 진도는 따로 보관돼 있어요.' : '진도와 상관없이 원하는 Day·회차·퀴즈 화면으로 바로 가요. 관리자만 보여요.'}
+            desc={demoOn ? '시연 중이에요. 진짜 진도는 따로 보관돼 있어요.' : '진도와 상관없이 원하는 Day·회차·퀴즈 화면으로 바로 가요. 시연 계정에만 보여요.'}
             onClick={() => open('demo')}
           />
         )}

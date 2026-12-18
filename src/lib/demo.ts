@@ -6,10 +6,10 @@ import { hash, rng, shuffle } from './rand'
 import { LEECH_LAPSES, newCard } from './srs'
 import { getState, justFinished, makeQuiz, today, type QuizRun, type State } from './store'
 
-// 관리자용 시연 모드: 진도 제한 없이 원하는 화면을 바로 보여 주기 위한 가짜 진도를 만든다.
+// 시연 계정 전용 시연 모드: 진도 제한 없이 원하는 화면을 바로 보여 주기 위한 가짜 진도를 만든다.
 
-/** 관리자 이메일의 SHA-256 (이메일 자체를 코드에 남기지 않으려고 해시로 비교) */
-const ADMIN_HASHES = new Set(['9e6d1b8adcc2725d1e963f9910a6bbdaa63b28889b2ee51287d0d6850418c854'])
+/** 시연 전용 계정 이메일의 SHA-256 (이메일 자체를 코드에 남기지 않으려고 해시로 비교). 일반 계정에는 시연 메뉴가 없다 */
+const ADMIN_HASHES = new Set(['d0ad542450e5cf547313b910fb9708b44ef15cfd15143fa19dba023be1e6aebf'])
 const DEV = import.meta.env?.DEV || (typeof location !== 'undefined' && new URLSearchParams(location.search).has('dev'))
 
 async function sha256(text: string) {
@@ -17,7 +17,7 @@ async function sha256(text: string) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
-/** 인증된 관리자 계정으로 로그인했을 때만 true (개발 환경에서는 항상) */
+/** 인증된 시연 계정으로 로그인했을 때만 true (개발 환경에서는 항상) */
 export function useIsAdmin(): boolean {
   const { email, emailVerified } = useAccount()
   const [ok, setOk] = useState(false)
