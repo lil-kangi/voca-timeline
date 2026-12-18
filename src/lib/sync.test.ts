@@ -291,3 +291,21 @@ describe('시연 모드와 동기화', () => {
     expect(amount(saved('voca:user:fb:u9')!.state)).toBe(accountAmount)
   })
 })
+
+describe('보고 있는 화면에 다른 기기 진도 반영', () => {
+  it('창 전환 없이 화면만 켜 둬도 30초 안에 다른 기기에서 한 진도를 받는다', async () => {
+    installBrowser()
+    const app = await loadApp()
+    app.store.resetAll()
+    login('u7')
+    app.sync.startSync('u7')
+    await settle(2000)
+    expect(app.store.getState().days[1]).toBeUndefined()
+    // 다른 기기(폰)가 Day 1을 끝내고 올림
+    const phone = structuredClone(app.store.getState())
+    phone.days[1] = { phase: 'done', liked: [], marked: [], startedOn: '2026-12-18', doneOn: '2026-12-18' }
+    redisData.set('voca:user:fb:u7', { updatedAt: Date.now() + 1000, state: phone })
+    await settle(31_000)
+    expect(app.store.getState().days[1]?.phase).toBe('done')
+  })
+})

@@ -78,6 +78,7 @@ function adopt(saved: Saved) {
 // 서버 저장은 모아서 한다: 바뀐 뒤 최대 30초 안에 한 번, 앱을 닫거나 다른 앱으로 넘어갈 때는 바로.
 // (바뀔 때마다 올리면 퀴즈 한 번에 100번 넘게 저장돼서 서버 한도를 빨리 쓴다)
 const PUSH_EVERY = 30_000
+const PULL_EVERY = 30_000
 let pushTimer: ReturnType<typeof setTimeout> | undefined
 function schedulePush() {
   if (pushTimer) return
@@ -195,6 +196,10 @@ function listen() {
   window.addEventListener('pagehide', () => void flush())
   window.addEventListener('focus', () => void pull())
   window.addEventListener('online', () => void pull(true))
+  // 화면을 보고만 있어도(창 전환 없이) 다른 기기에서 한 진도가 들어오게: 보이는 동안 30초마다 확인
+  setInterval(() => {
+    if (document.visibilityState === 'visible') void pull()
+  }, PULL_EVERY)
 }
 
 /** 로그인 확인 후 호출 */
