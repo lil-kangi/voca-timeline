@@ -142,7 +142,7 @@ describe('진도 동기화', () => {
     app.store.startDay(1) // 서버 응답 전에 앱이 새 Day 1을 만들어 버림
     await settle(2000)
     await settle(5000)
-    await settle(31_000)
+    await settle(121_000)
     expect(amount(saved('voca:user:fb:u1')!.state)).toBe(accountAmount)
     expect(app.store.getState().days[1].phase).toBe('done') // 기기도 계정 진도를 받음
   })
@@ -167,7 +167,7 @@ describe('진도 동기화', () => {
     app.store.toggleLike(1, app.data.wordsOfDay(1)[0].id) // 응답 전에 또 바뀜
     await settle(2000)
     await settle(5000)
-    await settle(31_000)
+    await settle(121_000)
     expect(app.store.getState().days[1].phase).toBe('done')
     expect(amount(saved('voca:user:fb:u2')!.state)).toBe(accountAmount)
   })
@@ -183,7 +183,7 @@ describe('진도 동기화', () => {
     expect(amount(saved('voca:user:fb:u3')!.state)).toBe(amount(app.store.getState()))
   })
 
-  it('바뀐 진도는 30초 동안 모아서 한 번만 저장한다', async () => {
+  it('바뀐 진도는 2분 동안 모아서 한 번만 저장한다', async () => {
     const app = await loadApp()
     app.store.resetAll()
     app.store.startDay(1)
@@ -196,7 +196,9 @@ describe('진도 동기화', () => {
       await settle(2000)
     }
     expect(putBodies.length).toBe(before) // 아직 안 올림
-    await settle(31_000)
+    await settle(30_000)
+    expect(putBodies.length).toBe(before) // 30초가 지나도 아직 (2분 모으기)
+    await settle(121_000)
     expect(putBodies.length).toBe(before + 1)
   })
 })
@@ -226,7 +228,7 @@ describe('서버 안전장치', () => {
     app.sync.allowShrink()
     app.store.resetAll()
     await settle(2000)
-    await settle(31_000)
+    await settle(121_000)
     expect(amount(saved('voca:user:fb:u6')!.state)).toBe(0)
     expect(putBodies.at(-1)?.allowShrink).toBe(true)
   })
@@ -252,7 +254,7 @@ describe('예전(Clerk) 계정 진도 이전', () => {
     app.store.startDay(1)
     await settle(2000)
     await settle(5000)
-    await settle(31_000)
+    await settle(121_000)
     expect(amount(saved('voca:user:fb:n1')!.state)).toBe(accountAmount)
     expect(app.store.getState().days[1].phase).toBe('done')
     expect(redisData.has('voca:migrate:old1@test.com')).toBe(false)
@@ -287,7 +289,7 @@ describe('시연 모드와 동기화', () => {
     putBodies.length = 0
     app.store.advancePhase(12)
     await settle(2000)
-    await settle(31_000)
+    await settle(121_000)
     await app.sync.flushBeforeDemo()
     expect(putBodies.length).toBe(0)
     expect(amount(saved('voca:user:fb:u9')!.state)).toBe(accountAmount)
@@ -295,7 +297,7 @@ describe('시연 모드와 동기화', () => {
     app.store.exitDemo()
     expect(JSON.stringify(app.store.getState())).toBe(JSON.stringify(real))
     await settle(2000)
-    await settle(31_000)
+    await settle(121_000)
     expect(amount(saved('voca:user:fb:u9')!.state)).toBe(accountAmount)
   })
 })
@@ -330,7 +332,7 @@ describe('보고 있는 화면에 다른 기기 진도 반영 (알림 벨)', () 
     bell.rings.length = 0
     app.store.startDay(1)
     await settle(2000)
-    await settle(31_000)
+    await settle(121_000)
     expect(bell.rings.length).toBe(1)
     expect(bell.rings[0].uid).toBe('u8')
     const puts = putBodies.length

@@ -9,7 +9,8 @@ import { startSync } from './lib/sync'
 import './styles.css'
 
 // 새 버전 확인: 앱은 저장해 둔 화면을 먼저 띄우기 때문에, 켜 둔 채로 쓰면 새 배포를 모를 수 있다.
-// 앱으로 돌아올 때(다른 창·앱에서 복귀)와 30분마다 서버에 새 버전이 있는지 묻고, 있으면 받아서 바로 새로고침한다(autoUpdate).
+// 앱을 열 때와 앱으로 돌아올 때(다른 창·앱에서 복귀)만 새 버전이 있는지 묻고, 있으면 받아서 새로고침한다(autoUpdate).
+// 쓰는 도중(화면을 계속 보고 있을 때)에는 묻지 않아서 갑자기 새로고침되지 않는다.
 registerSW({
   immediate: true,
   onRegisteredSW(_url, reg) {
@@ -22,7 +23,6 @@ registerSW({
     }
     document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check())
     window.addEventListener('focus', check)
-    setInterval(check, 30 * 60_000)
   },
 })
 

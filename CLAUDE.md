@@ -51,9 +51,14 @@ npx vite build                    # 빌드
 - `src/lib/store.ts` — 진도 저장소(하루 흐름 p1→p2→p3→quiz→done, 복습, 보스전). 기기에는 localStorage
 - `src/lib/account.ts` — 로그인(Firebase Authentication: 구글·이메일). Firebase 코드는 첫 화면과 따로 받는다(동적 import)
 - `src/lib/sync.ts` + `api/sync.ts` — 로그인 계정의 진도를 서버(Upstash Redis `voca:user:fb:<uid>`)와 동기화
-  - 로그인 후 서버를 먼저 확인하기 전엔 저장하지 않음, 처음 맞추는 기기는 계정 진도를 받음, 저장은 30초마다 모아서
+  - 로그인 후 서버를 먼저 확인하기 전엔 저장하지 않음, 처음 맞추는 기기는 계정 진도를 받음
+  - 저장: 공부하는 동안 2분마다 모아서, 앱을 닫거나 다른 앱으로 넘어갈 때는 바로
+  - 받기: 알림 벨(아래), 앱을 열 때·돌아올 때·인터넷 재연결 때, 예비로 화면이 보이는 동안 5분마다
   - 서버는 학습량(Day·카드)이 줄어드는 저장을 거절(409). 진도 초기화·가져오기만 `allowShrink`로 허용
   - 예전 Clerk 가입자 이전: `voca:migrate:<이메일>` → 예전 진도 `voca:user:<Clerk id>`(인증된 이메일, 불러올 때 1회)
+- `src/lib/notify.ts` — 진도 '알림 벨'(Firestore). 저장에 성공하면 `sync/{uid}`에 `updatedAt`만 쓰고, 다른 기기는 이 문서를 듣다가 바뀌면 바로 받음(1~2초). 실패해도 조용히 넘어감(위의 받기 경로가 대신함)
+  - 규칙은 `firestore.rules`(자기 문서만, `updatedAt` 숫자 하나만). **push로 배포되지 않는다**: 고치면 `firebase deploy --only firestore:rules`
+- `src/lib/demo.ts` — 시연 모드(시연 전용 계정에서만 설정에 보임). 진짜 진도는 따로 두고 시연용 진도로 바꿈, 시연 중엔 서버와 동기화 안 함
 - `src/lib/tts.ts` — 발음. Kokoro(af_heart) 녹음 `public/audio/{w,s}/<id>.mp3`, Day별 묶음 `public/audio/pack/dXX.bin`(요청 1건)
   - 녹음을 새로 만들면: `scripts/gen_audio.py`(생성·무음 다듬기) → `scripts/pack_audio.py`(묶음) → `tts.ts`의 `AUDIO_VERSION` 올리기(1년 캐시)
   - 트윗마다 미리 받기 같은 파일별 요청은 넣지 않는다(Vercel CDN 요청 한도를 빠르게 씀)
@@ -67,6 +72,15 @@ npx vite build                    # 빌드
 - Vercel Pro. 환경 변수: `VITE_FIREBASE_API_KEY`·`VITE_FIREBASE_PROJECT_ID`·`VITE_FIREBASE_APP_ID`(공개), `FIREBASE_PROJECT_ID`, `KV_REST_API_URL`·`KV_REST_API_TOKEN`(Upstash)
 - `vercel.json`: `/__/auth`·`/__/firebase`를 `voca-timeline.firebaseapp.com`으로 프록시(구글 리디렉트 로그인용), `/audio/*` 1년 캐시
 - 사용량 확인: `vercel billing usage --breakdown daily`
+- Firebase(프로젝트 `voca-timeline`): Authentication(로그인), Firestore(서울 `asia-northeast3`, 알림 벨 전용). `firebase` CLI가 이 프로젝트에 연결돼 있음(`.firebaserc`)
+- **주소(도메인)를 바꾸거나 추가하면 두 곳에 같이 넣는다.** 하나라도 빠지면 로그인이 통째로 안 된다(2026-12-18에 API 키 웹사이트 목록에 운영 주소가 빠져 로그인·토큰 갱신이 모두 거절된 적 있음)
+  - Google Cloud 콘솔 → API 및 서비스 → 사용자 인증 정보 → Browser key → 웹사이트 제한사항 (지금: `voca-timeline.vercel.app`, `voca-timeline.firebaseapp.com`, `localhost:5199`, `localhost:5173`)
+  - Firebase 콘솔 → Authentication → 설정 → 승인된 도메인
+- 무료 한도와 감당 가능한 하루 사용자(2분 저장 기준 추정, 2026-12-18 하루 41명):
+  - Upstash Redis 무료: 한 달 명령 50만 → 하루 약 180명. **먼저 부족해지는 곳.** 넘으면 Upstash 고정 요금제(250MB, 월 10달러, 명령 무제한)로 바꾼다
+  - Firestore 무료(Spark): 하루 쓰기 2만·읽기 5만 → 하루 약 600명. 넘으면 그달은 알림 벨만 멈춤(진도 동기화는 계속)
+  - 사용량: Vercel 대시보드 → Storage → voca-sync → Upstash 콘솔, Firebase 콘솔 → Firestore → 사용량
+- 장애 시: 진도는 항상 기기(localStorage)에 먼저 저장되므로 Upstash·Firebase·로그인이 멈춰도 기기 진도는 남고, 복구되면 다시 올라간다
 - 진도 백업: 매일 03:00(KST) `api/backup.ts`(Vercel Schedules `progress-backup`)가 비공개 Blob `voca-backup`에 `backups/progress-YYYY-MM-DD.json` 저장, 14일 보관. 복구는 `scripts/restore_backup.mjs`(미리 보기 → `--apply`). 지금 바로 백업: `vercel schedules invoke progress-backup`
 
 ## 트윗 문장 규칙
