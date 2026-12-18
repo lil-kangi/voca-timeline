@@ -20,7 +20,8 @@ def clean(t):  # src/lib/tts.ts 의 clean 과 같은 규칙
 jobs = []
 words = json.load(open(os.path.join(ROOT, 'src/data/words.json'), encoding='utf-8'))['words']
 for w in words:
-    jobs.append(('w', w['id'], clean(w['word'])))
+    # 단어만 읽으면 끝소리를 흘리는 경우가 있어서(-ge·-dge: postage → '포스티') 마침표로 끝맺어 읽힌다
+    jobs.append(('w', w['id'], clean(w['word']) + '.'))
 for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/posts/*.json'))):
     for pid, p in json.load(open(f, encoding='utf-8')).items():
         if p.get('en'):
