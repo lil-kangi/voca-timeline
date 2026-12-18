@@ -7,19 +7,22 @@ X(트위터) 타임라인처럼 스크롤하며 토익 단어를 외우는 PWA. 
 
 ## Git 규칙 (항상 지킬 것)
 
-- **변경이 생길 때마다 알아서 커밋하고 푸시한다.** 사용자에게 따로 묻지 않는다.
-  - 작업 단위(기능 하나, 버그 하나, 데이터 수정 하나)가 끝나면 아래 '검사'를 통과시킨 뒤 바로 커밋 → `git push`.
+- **`main`에 push하면 Vercel이 곧바로 운영(voca-timeline.vercel.app)에 배포한다.** push = 운영 배포.
+- **커밋은 알아서, push는 허락받고.**
+  - 작업 단위(기능 하나, 버그 하나, 데이터 수정 하나)가 끝나면 아래 '검사'를 통과시킨 뒤 커밋까지 한다.
+  - push하기 전에 무엇이 바뀌고 무엇이 좋아지는지(위험도 함께) 설명하고, 사용자가 허락하면 `git push`.
+  - 운영에 올리기 전에 확인하고 싶으면 미리보기 배포: `vercel deploy --archive=tgz --yes` (파일이 많아 tgz 필요, 운영에 영향 없음).
   - 브랜치는 `main` 하나만 쓴다.
 - **커밋 메시지에 AI 공동 작성자(Co-Authored-By: Claude …)나 "Generated with Claude" 같은 AI 표기를 절대 넣지 않는다.** PR 본문도 마찬가지.
 - 커밋 메시지는 한국어로, 무엇을 왜 바꿨는지 한 줄 요약 + 필요하면 본문.
 - 비밀 파일(`.env*`, `.vercel/`), 빌드 결과물(`dist/`), 홍보 캡처(`promo/`), PDF는 커밋하지 않는다(`.gitignore`에 있음).
-- 배포(`vercel deploy --prod`)는 사용자가 요청할 때만 한다.
+- `vercel deploy --prod`(직접 운영 배포)는 쓰지 않는다. 운영 반영은 허락받은 push로만.
 
 ## 검사 (커밋 전에 통과해야 함)
 
 ```bash
 npx tsc -p tsconfig.json          # 타입 검사
-npx vitest run                    # 테스트 (SRS, 진행 흐름, 퀴즈 출제 전수 검사)
+npx vitest run                    # 테스트 (SRS, 진행 흐름, 퀴즈 출제 전수 검사, 진도 동기화)
 python -I scripts/check_posts.py           # 트윗 데이터: 형식·길이·금지어
 python -I scripts/check_repeat.py          # 말버릇 반복·이모지·띄어쓰기
 python -I scripts/check_leak.py            # 트윗에 단어 뜻이 노출됐는지
@@ -27,16 +30,32 @@ npx vite build                    # 빌드
 ```
 
 데이터(`src/data/posts/*.json`)를 바꾸지 않았으면 파이썬 검사 세 개는 건너뛰어도 된다.
+- 현재 `check_repeat.py`는 기존 데이터(ㅋㅋ·ㅠㅠ·이왜진 등 말버릇 과다)로 실패 중이며, 정리는 사용자가 보류함(2026-12-18). 새로 바꾼 트윗이 반복을 더 늘리지 않는지만 확인한다.
+- 진도 동기화(`src/lib/sync.ts`, `api/sync.ts`)를 고치면 `src/lib/sync.test.ts`를 반드시 통과시킨다. 이 테스트는 실제로 났던 진도 덮어쓰기 사고(첫 로그인·재로그인)를 재현한다.
 
 ## 구조
 
 - `src/data/words.json` — 30 Day, 3,155단어 (`scripts/extract_words.py`로 PDF에서 추출)
 - `src/data/posts/dayXX.json` — 단어별 트윗(`tw`), 예문(`en`/`ko`), 헷갈리는 단어(`cf`)
-- `src/lib/store.ts` — 진도 저장소(하루 흐름 p1→p2→p3→quiz→done, 복습, 보스전)
+- `src/lib/store.ts` — 진도 저장소(하루 흐름 p1→p2→p3→quiz→done, 복습, 보스전). 기기에는 localStorage
+- `src/lib/account.ts` — 로그인(Firebase Authentication: 구글·이메일). Firebase 코드는 첫 화면과 따로 받는다(동적 import)
+- `src/lib/sync.ts` + `api/sync.ts` — 로그인 계정의 진도를 서버(Upstash Redis `voca:user:fb:<uid>`)와 동기화
+  - 로그인 후 서버를 먼저 확인하기 전엔 저장하지 않음, 처음 맞추는 기기는 계정 진도를 받음, 저장은 30초마다 모아서
+  - 서버는 학습량(Day·카드)이 줄어드는 저장을 거절(409). 진도 초기화·가져오기만 `allowShrink`로 허용
+  - 예전 Clerk 가입자 이전: `voca:migrate:<이메일>` → 예전 진도 `voca:user:<Clerk id>`(인증된 이메일, 불러올 때 1회)
+- `src/lib/tts.ts` — 발음. Kokoro(af_heart) 녹음 `public/audio/{w,s}/<id>.mp3`, Day별 묶음 `public/audio/pack/dXX.bin`(요청 1건)
+  - 녹음을 새로 만들면: `scripts/gen_audio.py`(생성·무음 다듬기) → `scripts/pack_audio.py`(묶음) → `tts.ts`의 `AUDIO_VERSION` 올리기(1년 캐시)
+  - 트윗마다 미리 받기 같은 파일별 요청은 넣지 않는다(Vercel CDN 요청 한도를 빠르게 씀)
 - `src/lib/srs.ts` — 망각 곡선 복습 간격(1·3·7·14·30·60일)
 - `src/components/` — X 스타일 화면(Home, Notifications, Search, Bookmarks, Profile, Boss 등)
 - `docs/tone-guide.md` — 트윗 말투 가이드(자연스러운 트위터 말투 + 유머, 반복 상한, 금지어)
 - `scripts/capture.mjs` — 아이폰 해상도 캡처(개발 서버 5199 포트 필요)
+
+## 운영 환경
+
+- Vercel Pro. 환경 변수: `VITE_FIREBASE_API_KEY`·`VITE_FIREBASE_PROJECT_ID`·`VITE_FIREBASE_APP_ID`(공개), `FIREBASE_PROJECT_ID`, `KV_REST_API_URL`·`KV_REST_API_TOKEN`(Upstash)
+- `vercel.json`: `/__/auth`·`/__/firebase`를 `voca-timeline.firebaseapp.com`으로 프록시(구글 리디렉트 로그인용), `/audio/*` 1년 캐시
+- 사용량 확인: `vercel billing usage --breakdown daily`
 
 ## 트윗 문장 규칙
 
