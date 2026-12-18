@@ -67,7 +67,7 @@
   "d03-c12": {
     "en": "Would you like to **join** our team?",
     "ko": "저희 팀에 **합류하시겠어요**?",
-    "tw": "동아리 **join** 했는데 첫날부터 회비 내라함ㅋㅋ 내 지갑 털림"
+    "tw": "새해라 헬스장 **join** 함 오늘까지 간 횟수 0회 회원카드만 지갑에서 운동중"
   },
   "d03-c13": {
     "en": "Can I **borrow** your stapler?",
@@ -84,7 +84,7 @@
   "d03-c15": {
     "en": "The **interview** is scheduled for Monday.",
     "ko": "**면접**은 월요일로 잡혀 있다.",
-    "tw": "**interview** 보는데 긴장해서 내 이름도 헷갈림 ㅠㅠ 망함"
+    "tw": "**interview** 보는데 긴장해서 내 이름도 헷갈림 ㅜㅜ 망함"
   },
   "d03-c16": {
     "en": "Sign at the **bottom** of the page.",
@@ -176,7 +176,7 @@
   "d03-c32": {
     "en": "The **deadline** is next Friday.",
     "ko": "**마감일**은 다음 주 금요일이다.",
-    "tw": "**deadline** 하루전에 시작하는 내 습관 ㄹㅇ 누가 좀 고쳐줘 ㅠㅠ",
+    "tw": "**deadline** 하루전에 시작하는 내 습관 ㄹㅇ 누가 좀 고쳐줘 ㅜㅜ",
     "tip": "짝꿍: meet the deadline 마감을 지키다"
   },
   "d03-c33": {
@@ -204,7 +204,7 @@
   "d03-c37": {
     "en": "I'll send you the first **draft** tomorrow.",
     "ko": "내일 첫 **초안**을 보내 드릴게요.",
-    "tw": "논문 **draft** 쓰는데 3줄 쓰고 영상 봄 교수님 죄송합니다 ㅠㅠ"
+    "tw": "논문 **draft** 쓰는데 3줄 쓰고 영상 봄 교수님 죄송합니다 ㅜㅜ"
   },
   "d03-c38": {
     "en": "The date **depends on** the weather.",
@@ -271,7 +271,7 @@
   "d03-c49": {
     "en": "My magazine **subscription** expires soon.",
     "ko": "내 잡지 **구독**이 곧 만료된다.",
-    "tw": "안쓰는 앱 **subscription** 이 달 3만원씩 빠져나가고 있었음 ㅠㅠ 해지함",
+    "tw": "안쓰는 앱 **subscription** 이 달 3만원씩 빠져나가고 있었음 ㅜㅜ 해지함",
     "tip": "짝꿍: renew a subscription 구독을 갱신하다"
   },
   "d03-e01": {
@@ -283,7 +283,7 @@
   "d03-e02": {
     "en": "The **secretary** will schedule the meeting.",
     "ko": "**비서**가 회의 일정을 잡을 것이다.",
-    "tw": "**secretary** 님 일정 정리 개잘하심 나도 일정 챙겨줄 사람 갖고싶다 ㅠㅠ"
+    "tw": "**secretary** 님 일정 정리 개잘하심 나도 일정 챙겨줄 사람 갖고싶다 ㅜㅜ"
   },
   "d03-e03": {
     "en": "Please check in with the **receptionist**.",
@@ -513,7 +513,7 @@
   "d03-e48": {
     "en": "You need **authorization** to enter.",
     "ko": "입장하려면 **허가**가 필요하다.",
-    "tw": "출입 **authorization** 없어서 회사 못들어감 사원증 집에 놓고 옴 ㅠㅠ",
+    "tw": "출입 **authorization** 없어서 회사 못들어감 사원증 집에 놓고 옴 ㅜㅜ",
     "tip": "품사: authorize 허가하다"
   },
   "d03-e49": {
@@ -534,12 +534,12 @@
   "d03-e52": {
     "en": "The **treasurer** reported on the budget.",
     "ko": "**회계 담당자**가 예산을 보고했다.",
-    "tw": "**treasurer** 맡았는데 모임 회비 계산 안맞아서 내 돈으로 메꿈 ㅠㅠ"
+    "tw": "**treasurer** 맡았는데 모임 회비 계산 안맞아서 내 돈으로 메꿈 ㅜㅜ"
   },
   "d03-e53": {
     "en": "Attach the **packing slip** to the box.",
     "ko": "**운송 전표**를 상자에 붙여 주세요.",
-    "tw": "**packing slip** 안붙이고 보냈다가 박스가 어디로 갔는지 모름;; 큰일남"
+    "tw": "**packing slip** 안넣고 보냈더니 거래처에서 확인 전화만 3통 옴;; 나 또 일 만듦"
   },
   "d03-e54": {
     "en": "Please print it on **company letterhead**.",
