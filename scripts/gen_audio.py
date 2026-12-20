@@ -17,6 +17,13 @@ def clean(t):  # src/lib/tts.ts 의 clean 과 같은 규칙
     t = re.sub(r'[`~*]', '', t)
     return re.sub(r'\s+', ' ', t).strip()
 
+# Kokoro 기본 발음이 토익 듣기에서 익숙한 발음과 다른 단어: 발음 기호를 직접 지정한다
+# (exit: 기본은 '에그짓' → '엑싯')
+PRON = {'exit': 'ˈɛksɪt', 'exits': 'ˈɛksɪts', 'exited': 'ˈɛksɪTᵻd', 'exiting': 'ˈɛksɪTɪŋ'}
+
+def fix_pron(t):
+    return re.sub(r"[A-Za-z]+", lambda m: f'[{m.group()}](/{PRON[m.group().lower()]}/)' if m.group().lower() in PRON else m.group(), t)
+
 jobs = []
 words = json.load(open(os.path.join(ROOT, 'src/data/words.json'), encoding='utf-8'))['words']
 for w in words:
@@ -33,6 +40,8 @@ pipe = KPipeline(lang_code='a', repo_id='hexgrad/Kokoro-82M')
 def word_text(t):
     """단어 하나만 읽힐 때: Kokoro가 끝소리를 흘리는 경우가 있어 마침표로 끝맺는다.
     끝이 '쥐(ʤ)' 소리인 단어(arrange, judge…)는 그래도 끝소리가 안 들려서, 짧은 '이'를 붙인 발음 기호로 읽힌다(어레인쥐)."""
+    if t.lower() in PRON:
+        return fix_pron(t) + '.'
     head, _, last = t.rpartition(' ')
     ps, _ = pipe.g2p(last)
     if ps.endswith('ʤ'):
@@ -44,8 +53,7 @@ for kind, id_, text in jobs:
     if os.path.exists(out) or not text:
         continue
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    if kind == 'w':
-        text = word_text(text)
+    text = word_text(text) if kind == 'w' else fix_pron(text)
     audio = np.concatenate([a.numpy() for _, _, a in pipe(text, voice='af_heart', speed=1.0)])
     open(out + '.tmp', 'wb').write(encode(trim(audio, 24000), 24000))
     os.replace(out + '.tmp', out)
