@@ -129,10 +129,9 @@ function DayFeed({ day, phase, goTab, onBoss }: { day: number; phase: Phase; goT
   const reviews = useStore(reviewRemaining)
   const getPost = usePosts([day])
   const [ids] = useState(() => feedOrder(day, phase, run))
-  const [atEnd, setAtEnd] = useState(false)
   const onPosition = useCallback((i: number) => saveScroll(day, phase, i), [day, phase])
+  // 다음 회차로 넘기는 버튼은 맨 끝 카드에만 둔다. 스크롤 중 위쪽에 뜨는 버튼은 실수로 눌려서 없앴다.
   const onEnd = useCallback(() => {
-    setAtEnd(true)
     if (phase === 'p1') round1Finished(day) // 1회차를 끝까지 내리면 로그인 권유
   }, [day, phase])
   const nextCount = phase === 'p2' ? feedOrder(day, 'p3', run).length : 0
@@ -140,14 +139,6 @@ function DayFeed({ day, phase, goTab, onBoss }: { day: number; phase: Phase; goT
   const info = dayInfo(day)
   return (
     <>
-      {atEnd && (
-        <div className="pill">
-          <button onClick={() => advancePhase(day)}>
-            <Icon name="up" size={16} strokeWidth={2.5} />
-            {nextLabel}
-          </button>
-        </div>
-      )}
       <div className="ctx">
         <span className="ci">
           <Icon name="pin" size={14} strokeWidth={2} />
