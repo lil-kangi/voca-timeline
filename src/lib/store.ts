@@ -93,7 +93,35 @@ function sanitize(s: State): State {
     if (r.phase === 'quiz' && quiz && quiz.queue.length === 0) days[Number(d)] = { ...days[Number(d)], quiz: undefined, phase: 'p3' }
   }
   const review = s.review ? { ...s.review, queue: s.review.queue.filter(ok) } : undefined
-  return { ...s, cards: pick(s.cards), bookmarks: pick(s.bookmarks), memos: pick(s.memos), days, review, wrong: (s.wrong ?? []).filter((w) => ok(w.id)) }
+  return { ...s, cards: pick(s.cards), bookmarks: pick(s.bookmarks), memos: pick(s.memos), days, review, wrong: (s.wrong ?? []).filter((w) => ok(w.id)), streak: repairStreak(s) }
+}
+
+/** 연속 기록 기준을 바꾼 날. 이날까지는 학습 기록(log·Day 완료일)이 있는 날을 모두 인정해서 끊긴 연속 기록을 되살린다. */
+export const STREAK_RULE_FROM = '2026-12-20'
+
+/**
+ * 예전 기준(Day를 끝내야만 하루 인정)으로 끊긴 연속 기록을 되살린다.
+ * 지금 기록이 덮는 날짜 + 기준일까지 학습 기록이 있는 날짜를 합쳐 다시 센다. 기록을 늘리기만 하고 줄이지 않는다.
+ */
+export function repairStreak(s: Pick<State, 'streak' | 'log' | 'days'>): State['streak'] {
+  const cur = s.streak ?? { count: 0, best: 0 }
+  const active = new Set<string>()
+  for (const [d, x] of Object.entries(s.log ?? {})) if (d <= STREAK_RULE_FROM && x && x.rev + x.ok + x.nw > 0) active.add(d)
+  for (const r of Object.values(s.days ?? {})) if (r?.doneOn && r.doneOn <= STREAK_RULE_FROM) active.add(r.doneOn)
+  if (active.size === 0) return cur
+  if (cur.last) for (let i = 0; i < Math.min(cur.count, 3660); i++) active.add(addDays(cur.last, -i))
+  const dates = [...active].sort()
+  let run = 0
+  let longest = 0
+  let prev: string | undefined
+  for (const d of dates) {
+    run = prev && diffDays(d, prev) === 1 ? run + 1 : 1
+    longest = Math.max(longest, run)
+    prev = d
+  }
+  const last = dates[dates.length - 1]
+  if (last === cur.last && run === cur.count && Math.max(cur.best, longest) === cur.best) return cur
+  return { count: run, last, best: Math.max(cur.best, longest) }
 }
 
 let state: State = typeof localStorage === 'undefined' ? fresh() : load()
@@ -333,14 +361,18 @@ export function feedOrder(day: number, phase: Phase, r: DayRun): string[] {
 }
 
 export function advancePhase(day: number) {
-  patchDay(day, (r) => {
-    if (r.phase === 'p1') return { phase: 'p2' }
-    if (r.phase === 'p2') {
+  setState((s) => {
+    const r = s.days[day]
+    if (!r) return s
+    let p: Partial<DayRun> = {}
+    if (r.phase === 'p1') p = { phase: 'p2' }
+    else if (r.phase === 'p2') {
       const p3 = feedOrder(day, 'p3', r)
-      return p3.length ? { phase: 'p3' } : { phase: 'quiz', quiz: makeQuiz(day) }
-    }
-    if (r.phase === 'p3') return { phase: 'quiz', quiz: makeQuiz(day) }
-    return {}
+      p = p3.length ? { phase: 'p3' } : { phase: 'quiz', quiz: makeQuiz(day) }
+    } else if (r.phase === 'p3') p = { phase: 'quiz', quiz: makeQuiz(day) }
+    else return s
+    // 회차 하나를 끝내면 그날 연속 기록 인정 (Day 하나를 하루에 다 하기엔 많아서)
+    return { ...s, streak: touchStreak(s), days: { ...s.days, [day]: { ...r, ...p } } }
   })
 }
 
@@ -440,8 +472,8 @@ export function answerReview(id: string, correct: boolean, attempt?: number) {
     }
     const xp = s.xp + (correct ? (first ? 6 : 2) + Math.min(review.combo, 10) : 0)
     const next: State = { ...s, review, cards, wrong, bookmarks, log, xp }
-    // 다 끝냈고 오늘 학습할 Day가 없으면(전부 완주) 복습만으로 스트릭 인정
-    if (review.queue.length === 0 && currentDay(next) === null) next.streak = touchStreak(next)
+    // 오늘 복습을 다 끝내면 그날 연속 기록 인정
+    if (review.queue.length === 0) next.streak = touchStreak(next)
     return next
   })
 }
