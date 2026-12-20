@@ -2,8 +2,9 @@
   "d06-c01": {
     "en": "The company plans to **expand** into Asian markets next year.",
     "ko": "회사는 내년에 아시아 시장으로 **확장할** 계획이다.",
-    "tw": "우리 가게 **expand** 한다더니 사장님 분점만 내고 월급은 그대로",
-    "tip": "품사: expansion 확장"
+    "tw": "우리 가게 **expand** 한다고 분점까지 냈는데 알바 시급은 그대로임",
+    "tip": "품사: expansion 확장",
+    "p": "sleepy_parttime"
   },
   "d06-c02": {
     "en": "Our **annual** sales meeting will be held in March.",
@@ -15,7 +16,8 @@
     "en": "We need to **promote** the new product through social media.",
     "ko": "우리는 소셜 미디어로 신제품을 **홍보해야** 한다.",
     "tw": "내 책 **promote** 하려고 인스타 열심히 하는데 팔로워 12명 ㅜㅜ",
-    "tip": "짝꿍: be promoted to ~로 승진하다"
+    "tip": "짝꿍: be promoted to ~로 승진하다",
+    "p": "freelance_dl"
   },
   "d06-c04": {
     "en": "The manager decided to **postpone** the training session.",
@@ -48,13 +50,15 @@
     "en": "We must **cut back** on office supplies spending.",
     "ko": "우리는 사무용품 지출을 **줄여야** 한다.",
     "tw": "용돈 **cut back** 당했다.. 이번달은 라면도 사치임 흑흑",
-    "tip": "짝꿍: cut back on ~을 줄이다"
+    "tip": "짝꿍: cut back on ~을 줄이다",
+    "p": "retry_exam"
   },
   "d06-c10": {
     "en": "She is **qualified** for the senior engineer position.",
     "ko": "그녀는 선임 엔지니어 직책에 **자격이 있다**.",
     "tw": "**qualified** 지원자 구한다던데 나 관련 경력만 3년인데 서류 탈락함 ㅜㅜ",
-    "tip": "짝꿍: be qualified for ~에 자격이 있다"
+    "tip": "짝꿍: be qualified for ~에 자격이 있다",
+    "p": "job_seeker"
   },
   "d06-c11": {
     "en": "There is a new cafe in our **neighborhood**.",
@@ -80,8 +84,9 @@
   "d06-c15": {
     "en": "We apologize for any **inconvenience** this may cause.",
     "ko": "**불편**을 끼쳐 드린 점 사과드립니다.",
-    "tw": "지하철 지연으로 **inconvenience** 죄송하다는 방송 이거 3일째 들음",
-    "tip": "짝꿍: apologize for the inconvenience 불편을 드려 죄송하다"
+    "tw": "지하철 지연으로 **inconvenience** 를 드려 죄송하다는 방송 이거 3일째 들음",
+    "tip": "짝꿍: apologize for the inconvenience 불편을 드려 죄송하다",
+    "p": "subway_hell"
   },
   "d06-c16": {
     "en": "The hotel offers **reasonable** rates for long stays.",
@@ -98,7 +103,8 @@
     "en": "Speaking two languages is a big **advantage** in this job.",
     "ko": "두 개 언어를 하는 것은 이 직업에서 큰 **이점**이다.",
     "tw": "학생증 **advantage** 로 영화 할인받음 졸업하면 이거 못쓴다니 슬프다 ㅜㅜ",
-    "tip": "짝꿍: take advantage of ~을 이용하다"
+    "tip": "짝꿍: take advantage of ~을 이용하다",
+    "p": "grad_paper"
   },
   "d06-c19": {
     "en": "Many employees **own** shares in the company.",
@@ -130,13 +136,15 @@
   "d06-c24": {
     "en": "The technician will **connect** the printer to the network.",
     "ko": "기술자가 프린터를 네트워크에 **연결할** 것이다.",
-    "tw": "와이파이 **connect** 안돼서 카페 직원한테 비번 물어봤더니 한글로 줌 ㅋㅋ"
+    "tw": "카페 와이파이 **connect** 하려는데 비번이 대소문자 섞인 16자리라 세 번 틀림",
+    "p": "cafe_regular"
   },
   "d06-c25": {
     "en": "Company **policy** requires all visitors to sign in.",
     "ko": "회사 **방침**에 따라 모든 방문객은 서명해야 한다.",
     "tw": "회사 새 **policy** 로 재택 폐지 나 이제 지하철 지옥 돌아감 ㅜㅜ",
-    "tip": "짝꿍: return policy 반품 정책"
+    "tip": "짝꿍: return policy 반품 정책",
+    "p": "subway_hell"
   },
   "d06-c26": {
     "en": "Update the **spreadsheet** with the latest figures.",
@@ -151,8 +159,9 @@
   "d06-c28": {
     "en": "The conference center can **accommodate** 500 guests.",
     "ko": "그 회의장은 500명의 손님을 **수용할** 수 있다.",
-    "tw": "호텔이 단체 예약 **accommodate** 못해서 우리 MT 장소 새로 찾는중",
-    "tip": "품사: accommodations 숙박 시설"
+    "tw": "펜션이 우리 인원을 **accommodate** 못 한대서 MT 장소 새로 찾는 중",
+    "tip": "품사: accommodations 숙박 시설",
+    "p": "freshman_26"
   },
   "d06-c29": {
     "en": "We decided to **rent** a van for the trade show.",
@@ -173,13 +182,15 @@
     "en": "The company will **release** its new phone in May.",
     "ko": "회사는 5월에 신형 휴대폰을 **출시할** 것이다.",
     "tw": "신작 게임 **release** 날 서버터짐. 오픈 기념으로 대기 2시간 ㅜㅜ",
-    "tip": "짝꿍: press release 보도 자료"
+    "tip": "짝꿍: press release 보도 자료",
+    "p": "gamer_3am"
   },
   "d06-c33": {
     "en": "Travel **expenses** will be reimbursed within a week.",
     "ko": "출장 **경비**는 일주일 안에 환급될 것이다.",
     "tw": "이번 달 **expense** 정산하는데 영수증이 가방에서 마구 나옴 정리 안하는 나 ㅜㅜ",
-    "tip": "짝꿍: travel expenses 출장비"
+    "tip": "짝꿍: travel expenses 출장비",
+    "p": "freelance_dl"
   },
   "d06-c34": {
     "en": "Please **set aside** an hour for the interview.",
@@ -189,7 +200,8 @@
   "d06-c35": {
     "en": "Her **background** in finance helped her get the job.",
     "ko": "금융 분야의 **경력**이 그녀가 취직하는 데 도움이 됐다.",
-    "tw": "면접관이 내 **background** 물어보는데 숨은 흑역사까지 말하게 될뻔 ㅜㅜ"
+    "tw": "면접관이 내 **background** 물어보는데 숨은 흑역사까지 말하게 될뻔 ㅜㅜ",
+    "p": "job_seeker"
   },
   "d06-c36": {
     "en": "Can you **bring up** the sales chart on the screen?",
@@ -231,7 +243,8 @@
     "en": "Two workers were **injured** in the accident.",
     "ko": "그 사고로 근로자 두 명이 **다쳤다**.",
     "tw": "축구하다가 발목 **injure** 해서 목발 신세 회사 가기 싫은건 아닌데 ㅎㅎ",
-    "tip": "품사: injury 부상"
+    "tip": "품사: injury 부상",
+    "p": "wanna_go_home"
   },
   "d06-c44": {
     "en": "The museum is open to the **public** on weekends.",
@@ -246,7 +259,7 @@
   "d06-c46": {
     "en": "Please **fill out** this form before your appointment.",
     "ko": "진료 예약 전에 이 양식을 **작성해** 주세요.",
-    "tw": "병원 접수서 **fill out** 하다가 아는 번호가 하나도 없어서 당황함",
+    "tw": "처음 간 병원이라 접수서 **fill out** 하는데 문진표가 앞뒤로 두 장임. 아파서 왔는데 숙제하는 기분",
     "tip": "짝꿍: fill out a form 양식을 작성하다"
   },
   "d06-c47": {
@@ -268,7 +281,7 @@
   "d06-e02": {
     "en": "Please call our **customer service** department for help.",
     "ko": "도움이 필요하시면 **고객 서비스**부에 전화해 주세요.",
-    "tw": "**customer service** 전화 ARS 8번 거쳐서 상담원 연결 됐는데 퇴근시간임 ㅜㅜ"
+    "tw": "**customer service** 전화했더니 대기 인원 37명이래. 스피커폰 켜 두고 설거지 다 함 ㅜㅜ"
   },
   "d06-e03": {
     "en": "All winter coats are **half-off** this weekend.",
@@ -278,18 +291,18 @@
   "d06-e04": {
     "en": "We **appreciate** your patience during the renovation.",
     "ko": "공사 기간 동안 기다려 주셔서 **감사드립니다**.",
-    "tw": "친구가 내 짐 들어줘서 **appreciate** 해 소리가 절로 나옴 진심 천사임 ㅜ",
+    "tw": "친구가 이삿날 짐 날라 줘서 너무 **appreciate** 함 밥은 내가 삼 진심 천사임 ㅜ",
     "tip": "짝꿍: I would appreciate it if ~해 주시면 감사하겠습니다"
   },
   "d06-e05": {
     "en": "You can **get the money back** if the item is faulty.",
     "ko": "물건에 하자가 있으면 **환불 받을** 수 있다.",
-    "tw": "안맞는 옷 **get the money back** 하려는데 영수증 잃어버림 손절각 ㅜㅜ"
+    "tw": "안 맞는 옷 **get the money back** 하려니까 반품 배송비가 6천원이래. 그냥 입기로 함 ㅜㅜ"
   },
   "d06-e06": {
     "en": "We value our long-term **relationship** with suppliers.",
     "ko": "우리는 공급업체와의 장기적인 **관계**를 소중히 여긴다.",
-    "tw": "썸 **relationship** 정의 못해서 3개월째 애매함 이거 나만 그럼??"
+    "tw": "썸인지 뭔지 우리 **relationship** 을 뭐라고 불러야 할지 3개월째 애매함 이거 나만 그럼??"
   },
   "d06-e07": {
     "en": "It is a **shame** that the event was canceled.",
@@ -354,7 +367,7 @@
   "d06-e19": {
     "en": "The cafe is located on the **ground floor**.",
     "ko": "그 카페는 **1층**에 있다.",
-    "tw": "**ground floor** 카페 인테리어 너무 예뻐서 들어갔는데 커피가 8천원임 ㅜㅜ"
+    "tw": "건물 **ground floor** 에 있는 카페라 지나가다 들어갔는데 커피가 8천원임 ㅜㅜ"
   },
   "d06-e20": {
     "en": "She usually **leaves for the day** at six.",
@@ -369,32 +382,34 @@
   "d06-e22": {
     "en": "The elevator is **broken**, so please use the stairs.",
     "ko": "엘리베이터가 **고장 났으니** 계단을 이용해 주세요.",
-    "tw": "**broken** 마우스 클릭 안돼서 오늘 업무 마비 마우스 하나에 인생이 휘청임"
+    "tw": "마우스 휠이 **broken** 이라 엑셀 3000줄을 스크롤바 잡고 내리는 중"
   },
   "d06-e23": {
     "en": "The address on the package was **incorrect**.",
     "ko": "소포의 주소가 **부정확했다**.",
-    "tw": "비번 **incorrect** 3번째 계정 잠김 비번도 내가 까먹은 내 인생 ㅜㅜ"
+    "tw": "사이트마다 비번 규칙이 달라서 **incorrect** 세 번 뜨고 계정 잠김. 결국 비번 재설정함 ㅜㅜ"
   },
   "d06-e24": {
     "en": "Please bring a **printout** of your e-ticket.",
     "ko": "전자 티켓 **출력물**을 지참해 주세요.",
-    "tw": "**printout** 뽑으러 갔는데 프린터 종이 없음 회사 프린터는 꼭 급한 날 이럼"
+    "tw": "급하게 **printout** 뽑으러 갔는데 종이 걸림. 회사 프린터는 꼭 급한 날 이럼"
   },
   "d06-e25": {
     "en": "Can you **calculate** the total cost for me?",
     "ko": "총 비용을 **계산해** 주시겠어요?",
-    "tw": "식당에서 메뉴별로 **calculate** 하는데 내가 뭐 먹었는지 기억 안 나서 영수증 붙잡고 추리 중"
+    "tw": "친구들이랑 메뉴별로 **calculate** 하다가 같이 시킨 안주에서 막혀서 결국 n분의 1 함"
   },
   "d06-e26": {
     "en": "Each employee received a different **assignment**.",
     "ko": "각 직원은 서로 다른 **임무**를 받았다.",
-    "tw": "신입 사원 **assignment** 받음 첫 업무가 복사임.. 꿈과 현실의 거리"
+    "tw": "신입 사원 **assignment** 받음 첫 업무가 복사임.. 꿈과 현실의 거리",
+    "p": "newbie_survive"
   },
   "d06-e27": {
     "en": "Staff will receive **overtime pay** for working holidays.",
     "ko": "직원들은 휴일 근무에 대해 **초과 근무 수당**을 받는다.",
-    "tw": "**overtime pay** 신청했는데 포괄임금제라 없대 이거 합법인가요 ㅜㅜ"
+    "tw": "**overtime pay** 신청했는데 포괄임금제라 없대 이거 합법인가요 ㅜㅜ",
+    "p": "overtime_fairy"
   },
   "d06-e28": {
     "en": "Use your **tracking number** to check the package status.",
@@ -409,12 +424,13 @@
   "d06-e30": {
     "en": "It was a **tricky** question for the new trainee.",
     "ko": "그것은 신입 사원에게 **까다로운** 질문이었다.",
-    "tw": "토익 파트5 **tricky** 한 문제 너무 많음 이거 출제자 나 싫어하나봄"
+    "tw": "토익 파트5 **tricky** 한 문제 너무 많음 이거 출제자 나 싫어하나봄",
+    "p": "toeic900_go"
   },
   "d06-e31": {
     "en": "There was some **confusion** about the meeting time.",
     "ko": "회의 시간에 대해 약간의 **혼란**이 있었다.",
-    "tw": "단톡방에서 약속 시간 **confusion** 생겨서 다 다른시간에 도착함ㅋㅋ"
+    "tw": "단톡방에서 약속 시간이 두 번 바뀌더니 **confusion** 생겨서 반은 2시, 반은 3시에 옴ㅋㅋ"
   },
   "d06-e32": {
     "en": "This monitor has a high screen **resolution**.",
@@ -424,7 +440,7 @@
   "d06-e33": {
     "en": "Join our **loyalty program** to earn points on every purchase.",
     "ko": "구매할 때마다 포인트를 적립하려면 **고객 보상 제도**에 가입하세요.",
-    "tw": "단골 카페 **loyalty program** 도장 9개 모았는데 앱 지워져서 날림 ㅜㅜ"
+    "tw": "단골 카페 **loyalty program** 도장 9개 모았는데 유효기간 지나서 다 사라짐 ㅜㅜ"
   },
   "d06-e34": {
     "en": "The restaurant is known for its **top-notch** service.",
@@ -499,7 +515,8 @@
   "d06-e48": {
     "en": "A higher **profit margin** means a healthier business.",
     "ko": "더 높은 **수익률**은 더 건강한 사업을 의미한다.",
-    "tw": "장사는 잘되는데 **profit margin** 이 3% 임 사장님 우시는중 ㅜㅜ"
+    "tw": "장사는 잘되는데 **profit margin** 이 3% 임 사장님 우시는중 ㅜㅜ",
+    "p": "sleepy_parttime"
   },
   "d06-e49": {
     "en": "The annual **performance evaluation** begins next week.",
@@ -509,18 +526,21 @@
   "d06-e50": {
     "en": "Please **circulate** the memo to all department heads.",
     "ko": "모든 부서장에게 회람을 **돌려** 주세요.",
-    "tw": "공지문 **circulate** 하라는데 이걸 왜 메일로 안보내고 직접 손으로 하냐 ㅜㅜ"
+    "tw": "공지문 **circulate** 하라는데 이걸 왜 메일로 안보내고 직접 손으로 하냐 ㅜㅜ",
+    "p": "newbie_survive"
   },
   "d06-e51": {
     "en": "Send me the report **by the end of the day**.",
     "ko": "보고서를 **퇴근 전까지** 보내 주세요.",
-    "tw": "**by the end of the day** 달라고 했는데 지금 오후 5시 59분 도와줘 ㅜ"
+    "tw": "**by the end of the day** 달라고 했는데 지금 오후 5시 59분 도와줘 ㅜ",
+    "p": "overtime_fairy"
   },
   "d06-e52": {
     "en": "The firm had to **lay off** fifty workers.",
     "ko": "그 회사는 직원 50명을 **해고해야** 했다.",
     "tw": "회사가 직원 **lay off** 한다는 소문 돌아서 모두 눈치게임중 일이 손에 안잡힘",
-    "tip": "품사: layoff 정리 해고"
+    "tip": "품사: layoff 정리 해고",
+    "p": "wanna_go_home"
   },
   "d06-e53": {
     "en": "There is a **recurring** error in the billing system.",
