@@ -322,6 +322,8 @@ button.audio { color: inherit; text-align: left; font: inherit; }
 /* 테스트 주소·개발 서버 전용: 떠 있는 시연 버튼 + 바로 가기 시트 */
 .demo-fab { position: fixed; z-index: 26; left: max(12px, calc(50% - 300px + 12px)); bottom: calc(53px + 16px + env(safe-area-inset-bottom)); height: 36px; padding: 0 14px 0 12px; border-radius: 9999px; background: var(--ink); color: var(--bg); display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 14px; opacity: .85; box-shadow: rgba(0, 0, 0, 0.25) 0 2px 8px; }
 .demo-fab:active { transform: scale(.96); }
+/* 답글 입력창(스펠링 문제 등)이 있으면 그 위로 비켜 선다 */
+body:has(.composer) .demo-fab { bottom: calc(53px + 57px + 12px + env(safe-area-inset-bottom)); }
 .demo-day { display: flex; align-items: center; justify-content: center; gap: 20px; font-size: 20px; margin-bottom: 16px; }
 .demo-day button { width: 40px; height: 40px; border-radius: 9999px; border: 1px solid var(--line2); font-size: 20px; font-weight: 700; color: var(--ink); }
 .demo-day b { min-width: 88px; text-align: center; }
