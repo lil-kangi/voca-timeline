@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { plainMeaning, type Post } from '../lib/data'
 import { BOT, fakePoll, fakeVotes, personaFor, xnum } from '../lib/personas'
 import { checkSpell, type Question } from '../lib/quiz'
+import { hangulToQwerty } from '../lib/hangul'
 import { hash } from '../lib/rand'
 import { loadDayAudio, speakWord } from '../lib/tts'
 import { Icon } from './icons'
@@ -103,7 +104,9 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   }
   const submit = () => {
     if (result !== null || !typed.trim()) return
-    finish(checkSpell(q, typed))
+    const v = hangulToQwerty(typed) // 조합 중에 바로 답글을 눌러도 영문으로
+    setTyped(v)
+    finish(checkSpell(q, v))
   }
 
   useEffect(() => {
@@ -263,7 +266,15 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           <input
             ref={inputRef}
             value={typed}
-            onChange={(e) => setTyped(e.target.value)}
+            // 한글 자판으로 쳐도 영문으로 바꿔 넣는다. 조합 중에 값을 바꾸면 IME가 꼬이므로 조합이 끝난 뒤에 바꾼다
+            onChange={(e) => {
+              const v = e.target.value
+              setTyped((e.nativeEvent as InputEvent).isComposing ? v : hangulToQwerty(v))
+            }}
+            onCompositionEnd={(e) => setTyped(hangulToQwerty(e.currentTarget.value))}
+            // 이메일 입력 칸으로 알리면 안드로이드 키보드(삼성·Gboard)가 영문 자판으로 바뀐다
+            inputMode="email"
+            lang="en"
             placeholder="답글 게시하기"
             autoCapitalize="off"
             autoCorrect="off"
