@@ -29,6 +29,7 @@ export function BossSpaceCard({ count, best, onJoin }: { count: number; best: nu
 export function Boss({ onBack }: { onBack: () => void }) {
   const [ids] = useState(() => shuffle(weekWrong(getState())))
   const rate = useStore((s) => s.settings.rate)
+  const autoSpeak = useStore((s) => s.settings.autoSpeak)
   const best = useStore((s) => s.boss.best)
   const [phase, setPhase] = useState<'ready' | 'play' | 'end'>('ready')
   const [queue, setQueue] = useState<string[]>(ids)
@@ -50,6 +51,13 @@ export function Boss({ onBack }: { onBack: () => void }) {
     setPhase('end')
     finishBoss(k.length, missedRef.current)
   }
+
+  // '자동 발음'이 켜져 있으면 문제가 뜰 때 단어를 읽어 준다 (일일 퀴즈·복습과 같게)
+  useEffect(() => {
+    if (phase !== 'play' || !q || !autoSpeak) return
+    const t = setTimeout(() => speakWord(q.word, rate), 200)
+    return () => clearTimeout(t)
+  }, [q, phase]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (phase !== 'play') return
