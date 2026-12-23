@@ -48,7 +48,7 @@ const T = {
   ],
 }
 
-/** 뜻·영단어 맞히기: 이 시간 안에 떠올려야 선지가 열린다. 못 떠올리면 오답 */
+/** 선지 문제: 이 시간 안에 떠올려야 선지가 열리고, 열린 뒤에도 이 시간 안에 골라야 한다. 넘기면 오답 */
 export const RECALL_MS = 3000
 
 const WRONG = ['아깝다 ㅜㅜ', '거의 맞았는데!', '괜찮아요 다음엔 맞힐 거예요', '헷갈릴 만했어요 ㅜ', '앗 이건 다시 보기!']
@@ -73,22 +73,31 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
   // 선지를 보기 전에 먼저 떠올리기 (소거법으로 맞히는 것 막기)
-  const timed = q.type === 'meaning' || q.type === 'reverse'
+  const timed = q.type !== 'spell'
   const [open, setOpen] = useState(!timed)
-  const [missed, setMissed] = useState<'time' | 'skip' | null>(null)
+  // 듣기는 발음이 끝난 뒤부터 시간을 잰다
+  const [armed, setArmed] = useState(q.type !== 'listen')
+  const [missed, setMissed] = useState<'time' | 'pick' | 'skip' | null>(null)
   const [left, setLeft] = useState(RECALL_MS)
   const inputRef = useRef<HTMLInputElement>(null)
   const meaning = plainMeaning(q.word.meaning)
   const correctIdx = q.options.indexOf(q.answer)
   const pcts = useMemo(() => fakePoll(q.id, Math.max(q.options.length, 2), correctIdx), [q.id, q.options.length, correctIdx])
   const votes = fakeVotes(q.id)
-  const hoursLeft = (hash(q.id + '#left') % 23) + 1 // X 투표처럼 '남은 시간' (문제마다 1~23시간)
   const text = pick(T[q.type], q.id).replace('{w}', q.word.word).replace('{m}', meaning)
 
   // Day 퀴즈·복습은 그 단어 Day의 발음 묶음을 받아 둔다 (같은 Day 문제가 이어서 나오므로)
   useEffect(() => loadDayAudio(q.word.day), [q.word.day])
   useEffect(() => {
-    if (q.type === 'listen' || (autoSpeak && q.type === 'meaning')) {
+    if (q.type === 'listen') {
+      const t = setTimeout(() => speakWord(q.word, rate, () => setArmed(true)), 200)
+      const safety = setTimeout(() => setArmed(true), 4000) // 소리가 막혀 끝 신호가 안 와도 시작
+      return () => {
+        clearTimeout(t)
+        clearTimeout(safety)
+      }
+    }
+    if (autoSpeak && q.type === 'meaning') {
       const t = setTimeout(() => speakWord(q.word, rate), 200)
       return () => clearTimeout(t)
     }
@@ -105,8 +114,8 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
       setTimeout(() => onDone(true), 750)
     }
   }
-  const giveUp = (why: 'time' | 'skip') => {
-    if (result !== null || open) return
+  const giveUp = (why: 'time' | 'pick' | 'skip') => {
+    if (result !== null) return
     setMissed(why)
     finish(false)
   }
@@ -114,20 +123,27 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
     if (result !== null || open) return
     setOpen(true)
   }
+  // 떠올리기 3초 → (선지 열림) → 고르기 3초
   useEffect(() => {
-    if (open || result !== null) return
+    setLeft(RECALL_MS)
+    if (!timed || !armed || result !== null) return
     const end = Date.now() + RECALL_MS
     const t = setInterval(() => {
       const ms = end - Date.now()
       setLeft(Math.max(0, ms))
       if (ms <= 0) {
         clearInterval(t)
-        giveUp('time')
+        giveUp(open ? 'pick' : 'time')
       }
     }, 100)
     return () => clearInterval(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [open, result])
+  }, [open, armed, result])
+  const bar = timed && result === null && (
+    <div className="recall-bar" aria-hidden key={`${open}-${armed}`}>
+      <i style={{ animationDuration: `${RECALL_MS}ms`, animationPlayState: armed ? 'running' : 'paused' }} />
+    </div>
+  )
 
   const vote = (i: number) => {
     if (result !== null || !open) return
@@ -204,9 +220,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
 
         {q.type !== 'spell' && !open && result === null && (
           <div className="poll recall">
-            <div className="recall-bar" aria-hidden>
-              <i style={{ animationDuration: `${RECALL_MS}ms` }} />
-            </div>
+            {bar}
             <div className="recall-opts" aria-hidden>
               {q.options.map((o) => (
                 <div key={o} className="po">
@@ -225,7 +239,8 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           </div>
         )}
         {q.type !== 'spell' && (open || result !== null) && (
-          <div className="poll">
+          <div className="poll recall">
+            {open && bar}
             {q.options.map((o, i) =>
               result === null ? (
                 <button key={o} className="po" onClick={() => vote(i)}>
@@ -248,7 +263,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           </div>
         )}
         <div className="pmeta">
-          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result !== null ? '최종 결과' : !open ? `${Math.ceil(left / 1000)}초 남음` : `${hoursLeft}시간 남음`}`}
+          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result !== null ? '최종 결과' : `${Math.ceil(left / 1000)}초 남음`}`}
           {q.type !== 'listen' && (
             <button className="lk" style={{ marginLeft: 8 }} onClick={() => speakWord(q.word, rate)}>
               🔊 발음
@@ -288,7 +303,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           <div className="bd">
             <NameLine p={BOT} time="방금" />
             <div className="tx">
-              {missed === 'time' ? '3초 안에 안 떠올랐으면 아직 못 외운 거예요!' : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
+              {missed === 'time' ? '3초 안에 안 떠올랐으면 아직 못 외운 거예요!' : missed === 'pick' ? '고르는 데 3초가 넘으면 아직 헷갈리는 거예요!' : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
               {'\n'}아까 이 트윗 기억나요? 이 단어는 퀴즈 끝에 한 번 더 나와요
             </div>
             {post && (

@@ -65,7 +65,7 @@ export function pickType(opts: {
   card?: Card
   post?: Post
 }): QType {
-  const { word, attempt, liked, card, post, mode } = opts
+  const { word, attempt, liked, card, mode } = opts
   const r = Math.random()
   // 개발/캡처용: localStorage 'dev-qtype'으로 유형 고정
   const forced = import.meta.env.DEV && typeof localStorage !== 'undefined' ? (localStorage.getItem('dev-qtype') as QType | null) : null
@@ -74,7 +74,7 @@ export function pickType(opts: {
   if (mode === 'day') {
     if (liked) {
       if (canSpell(word) && r < 0.3) return 'spell'
-      if (blankable(post) && r < 0.6) return 'blank'
+      if (r < 0.6) return 'meaning' // 빈칸 문제는 뺌(뜻을 보여 주고 영어를 고르는 데다 문맥으로 소거가 됨)
       return 'reverse'
     }
     return r < 0.75 ? 'meaning' : 'listen'
@@ -83,7 +83,7 @@ export function pickType(opts: {
   const leech = (card?.lapses ?? 0) >= 3
   if (leech) return canSpell(word) && r < 0.5 ? 'spell' : 'listen'
   if (stage <= 2) return r < 0.7 ? 'meaning' : 'listen'
-  if (stage <= 4) return blankable(post) && r < 0.4 ? 'blank' : r < 0.75 ? 'reverse' : 'meaning'
+  if (stage <= 4) return r < 0.5 ? 'reverse' : 'meaning'
   if (canSpell(word) && r < 0.45) return 'spell'
   return r < 0.7 ? 'reverse' : 'listen'
 }

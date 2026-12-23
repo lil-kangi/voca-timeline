@@ -110,9 +110,10 @@ function clean(text: string) {
     .trim()
 }
 
-function synth(text: string, rate: number) {
-  if (typeof speechSynthesis === 'undefined') return
+function synth(text: string, rate: number, onEnd?: () => void) {
+  if (typeof speechSynthesis === 'undefined') return onEnd?.()
   const u = new SpeechSynthesisUtterance(clean(text))
+  if (onEnd) u.onend = u.onerror = () => onEnd()
   u.lang = 'en-US'
   u.rate = rate
   if (voice) u.voice = voice
@@ -121,19 +122,21 @@ function synth(text: string, rate: number) {
 
 /**
  * text를 읽는다. clip('w/d01-c01'=단어, 's/d01-c01'=예문)이 있으면 녹음 파일을 먼저 튼다.
+ * onEnd: 다 읽었을 때 (다른 발음이 끼어들어 끊기면 부르지 않음)
  */
-export function speak(text: string, rate = BASE_RATE, clip?: string) {
+export function speak(text: string, rate = BASE_RATE, clip?: string, onEnd?: () => void) {
   stop()
-  if (!clip || typeof Audio === 'undefined') return synth(text, rate)
+  if (!clip || typeof Audio === 'undefined') return synth(text, rate, onEnd)
   const my = playToken
   const a = getPlayer()
   let fellBack = false
   const fallback = () => {
     if (fellBack || my !== playToken) return // 다른 발음이 이미 시작됐으면 무시
     fellBack = true
-    synth(text, rate)
+    synth(text, rate, onEnd)
   }
   a.onerror = fallback
+  a.onended = () => my === playToken && onEnd?.()
   a.src = srcOf(clip)
   a.defaultPlaybackRate = a.playbackRate = rate / BASE_RATE // 주소를 바꾸면 배속이 기본값으로 돌아가서 둘 다 지정
   a.play().catch((e: unknown) => {
@@ -141,5 +144,5 @@ export function speak(text: string, rate = BASE_RATE, clip?: string) {
   })
 }
 
-export const speakWord = (w: { id: string; word: string }, rate?: number) => speak(w.word, rate, `w/${w.id}`)
+export const speakWord = (w: { id: string; word: string }, rate?: number, onEnd?: () => void) => speak(w.word, rate, `w/${w.id}`, onEnd)
 export const speakSentence = (id: string, text: string, rate?: number) => speak(text, rate, `s/${id}`)
