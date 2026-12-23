@@ -48,8 +48,11 @@ const T = {
   ],
 }
 
-/** 선지 문제: 이 시간 안에 떠올려야 선지가 열리고, 열린 뒤에도 이 시간 안에 골라야 한다. 넘기면 오답 */
-export const RECALL_MS = 3000
+/** 선지 문제: 이 시간 안에 떠올려야 선지가 열리고, 열린 뒤에도 PICK_MS 안에 골라야 한다. 넘기면 오답 */
+export const RECALL_MS = 5000
+/** 빈칸 문제는 문장을 읽어야 해서 떠올리는 시간을 더 준다 */
+export const RECALL_BLANK_MS = 7000
+export const PICK_MS = 5000
 
 const WRONG = ['아깝다 ㅜㅜ', '거의 맞았는데!', '괜찮아요 다음엔 맞힐 거예요', '헷갈릴 만했어요 ㅜ', '앗 이건 다시 보기!']
 
@@ -78,7 +81,9 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   // 듣기는 발음이 끝난 뒤부터 시간을 잰다
   const [armed, setArmed] = useState(q.type !== 'listen')
   const [missed, setMissed] = useState<'time' | 'pick' | 'skip' | null>(null)
-  const [left, setLeft] = useState(RECALL_MS)
+  const recallMs = q.type === 'blank' ? RECALL_BLANK_MS : RECALL_MS
+  const limit = open ? PICK_MS : recallMs
+  const [left, setLeft] = useState(recallMs)
   const inputRef = useRef<HTMLInputElement>(null)
   const meaning = plainMeaning(q.word.meaning)
   const correctIdx = q.options.indexOf(q.answer)
@@ -123,11 +128,11 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
     if (result !== null || open) return
     setOpen(true)
   }
-  // 떠올리기 3초 → (선지 열림) → 고르기 3초
+  // 떠올리기 5초(빈칸 7초) → (선지 열림) → 고르기 5초
   useEffect(() => {
-    setLeft(RECALL_MS)
+    setLeft(limit)
     if (!timed || !armed || result !== null) return
-    const end = Date.now() + RECALL_MS
+    const end = Date.now() + limit
     const t = setInterval(() => {
       const ms = end - Date.now()
       setLeft(Math.max(0, ms))
@@ -141,7 +146,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
   }, [open, armed, result])
   const bar = timed && result === null && (
     <div className="recall-bar" aria-hidden key={`${open}-${armed}`}>
-      <i style={{ animationDuration: `${RECALL_MS}ms`, animationPlayState: armed ? 'running' : 'paused' }} />
+      <i style={{ animationDuration: `${limit}ms`, animationPlayState: armed ? 'running' : 'paused' }} />
     </div>
   )
 
@@ -303,7 +308,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           <div className="bd">
             <NameLine p={BOT} time="방금" />
             <div className="tx">
-              {missed === 'time' ? '3초 안에 안 떠올랐으면 아직 못 외운 거예요!' : missed === 'pick' ? '고르는 데 3초가 넘으면 아직 헷갈리는 거예요!' : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
+              {missed === 'time' ? `${recallMs / 1000}초 안에 안 떠올랐으면 아직 못 외운 거예요!` : missed === 'pick' ? `고르는 데 ${PICK_MS / 1000}초가 넘으면 아직 헷갈리는 거예요!` : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
               {'\n'}아까 이 트윗 기억나요? 이 단어는 퀴즈 끝에 한 번 더 나와요
             </div>
             {post && (
