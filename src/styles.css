@@ -338,4 +338,7 @@ body:has(.composer) .demo-fab { bottom: calc(53px + 57px + 12px + env(safe-area-
 .demo-day b { min-width: 88px; text-align: center; }
 .demo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .demo-grid .btn { width: 100%; height: 44px; }
+.demo-qtype { grid-template-columns: repeat(3, 1fr); margin-bottom: 4px; }
+.demo-qtype .btn { height: 38px; padding: 0 8px; }
+.demo-label { color: var(--sub); font-size: 13px; font-weight: 700; margin: 4px 0 8px; }
 .demo-exit { margin-top: 12px; height: 44px; color: var(--danger); }

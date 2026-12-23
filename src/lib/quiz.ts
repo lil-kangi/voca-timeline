@@ -57,6 +57,26 @@ function distractors(w: Word, n: number, key: (x: Word) => string): Word[] {
   return picked
 }
 
+// 시연 메뉴에서 고른 퀴즈 유형 (테스트용, 이 탭에서만 유지). null이면 원래대로 랜덤
+const FORCE_KEY = 'demo-qtype'
+let forced: QType | null = (() => {
+  try {
+    return (sessionStorage.getItem(FORCE_KEY) as QType | null) || null
+  } catch {
+    return null
+  }
+})()
+export const forcedQType = () => forced
+export function setForcedQType(t: QType | null) {
+  forced = t
+  try {
+    if (t) sessionStorage.setItem(FORCE_KEY, t)
+    else sessionStorage.removeItem(FORCE_KEY)
+  } catch {
+    /* 저장 못 해도 이 화면에선 적용됨 */
+  }
+}
+
 export function pickType(opts: {
   mode: 'day' | 'review' | 'practice'
   word: Word
@@ -68,8 +88,8 @@ export function pickType(opts: {
   const { word, attempt, liked, card, post, mode } = opts
   const r = Math.random()
   // 개발/캡처용: localStorage 'dev-qtype'으로 유형 고정
-  const forced = import.meta.env.DEV && typeof localStorage !== 'undefined' ? (localStorage.getItem('dev-qtype') as QType | null) : null
-  if (forced) return forced
+  const dev = import.meta.env.DEV && typeof localStorage !== 'undefined' ? (localStorage.getItem('dev-qtype') as QType | null) : null
+  if (forced ?? dev) return (forced ?? dev)!
   if (attempt > 0) return 'meaning' // 다시 나온 문제는 쉽게
   if (mode === 'day') {
     if (liked) {

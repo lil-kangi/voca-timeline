@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { WORD, plainMeaning } from '../lib/data'
 import { diffDays } from '../lib/date'
 import { BOT, personaFor } from '../lib/personas'
-import { makeQuestion, pickType } from '../lib/quiz'
+import { forcedQType, makeQuestion, pickType } from '../lib/quiz'
 import { answerReview, bossAvailable, ensureReview, leeches, today, useStore, weekWrong } from '../lib/store'
 import { BossSpaceCard } from './Boss'
 import { usePosts } from '../lib/usePosts'
@@ -75,7 +75,7 @@ function ReviewQuiz() {
     if (!id || !post) return null
     return makeQuestion(id, pickType({ mode: 'review', word: WORD.get(id)!, attempt, card: cards[id], post }), post)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, attempt, !!post])
+  }, [id, attempt, !!post, forcedQType()])
 
   if (!review || review.date !== todayStr) return null
   if (id && !q) return null // 트윗 문장 불러오는 중
@@ -104,7 +104,7 @@ function ReviewQuiz() {
         복습 멘션 {done + 1} / {review.total}
         {review.combo >= 2 && <span style={{ color: 'var(--like)', marginLeft: 'auto' }}>🔥 {review.combo}연속</span>}
       </div>
-      <MentionQuiz key={`${id}-${attempt}`} q={q} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
+      <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
     </>
   )
 }

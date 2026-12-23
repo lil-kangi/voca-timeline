@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { LAST_DAY } from '../lib/data'
 import { demoState, useIsAdmin, type DemoStage } from '../lib/demo'
 import { currentDay, exitDemo, isDemo, setDemoState, useStore } from '../lib/store'
+import { forcedQType, setForcedQType, type QType } from '../lib/quiz'
 import { flushBeforeDemo } from '../lib/sync'
 import { toast } from '../lib/toast'
 import { Icon } from './icons'
@@ -24,6 +25,16 @@ const BUTTONS: { label: string; stage: DemoStage; dest: DemoDest }[] = [
   { label: '30 Day 완주', stage: 'all', dest: 'home' },
 ]
 
+/** 퀴즈·복습에서 나올 문제 유형 고정 */
+const QTYPES: { label: string; t: QType | null }[] = [
+  { label: '랜덤', t: null },
+  { label: '뜻 맞히기', t: 'meaning' },
+  { label: '영어 맞히기', t: 'reverse' },
+  { label: '듣기', t: 'listen' },
+  { label: '빈칸', t: 'blank' },
+  { label: '스펠링', t: 'spell' },
+]
+
 let lastDay = 3
 
 async function enter(day: number, stage: DemoStage) {
@@ -37,6 +48,7 @@ export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
   const cur = useStore((s) => Math.min(currentDay(s) ?? LAST_DAY, LAST_DAY))
   const [open, setOpen] = useState(false)
   const [day, setDayRaw] = useState(lastDay)
+  const [qtype, setQtype] = useState(forcedQType())
   const setDay = (d: number) => setDayRaw((lastDay = Math.min(LAST_DAY, Math.max(1, d))))
 
   // 운영 사이트에선 버튼이 없지만, 예전에 켜 둔 시연 모드가 남아 있으면 끝낼 수 있게 보여 준다
@@ -69,6 +81,22 @@ export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
                 +
               </button>
             </div>
+            <div className="demo-label">퀴즈 유형</div>
+            <div className="demo-grid demo-qtype">
+              {QTYPES.map((x) => (
+                <button
+                  key={x.label}
+                  className={`btn ${qtype === x.t ? 'blue' : 'line'}`}
+                  onClick={() => {
+                    setForcedQType(x.t)
+                    setQtype(x.t)
+                  }}
+                >
+                  {x.label}
+                </button>
+              ))}
+            </div>
+            <div className="demo-label">화면</div>
             <div className="demo-grid">
               {BUTTONS.map((b) => (
                 <button key={b.label} className="btn line" onClick={() => go(b.stage, b.dest)}>
