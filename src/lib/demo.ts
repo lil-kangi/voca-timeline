@@ -10,7 +10,11 @@ import { getState, justFinished, makeQuiz, today, type QuizRun, type State } fro
 
 /** 시연 전용 계정 이메일의 SHA-256 (이메일 자체를 코드에 남기지 않으려고 해시로 비교). 일반 계정에는 시연 메뉴가 없다 */
 const ADMIN_HASHES = new Set(['d0ad542450e5cf547313b910fb9708b44ef15cfd15143fa19dba023be1e6aebf'])
-const DEV = import.meta.env?.DEV || (typeof location !== 'undefined' && new URLSearchParams(location.search).has('dev'))
+/** 테스트 주소(운영 반영 전 확인용). 여기서는 로그인 없이도 관리자 모드(시연 메뉴·관리자 전용 기능)가 켜진다 */
+const TEST_HOST = 'voca-timeline-test.vercel.app'
+const DEV =
+  import.meta.env?.DEV ||
+  (typeof location !== 'undefined' && (location.hostname === TEST_HOST || new URLSearchParams(location.search).has('dev')))
 
 async function sha256(text: string) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))
