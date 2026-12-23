@@ -25,9 +25,13 @@ export const wordsOfDay = (day: number) => BY_DAY.get(day) ?? []
 export const dayInfo = (day: number) => DAYS.find((d) => d.day === day)!
 export const LAST_DAY = DAYS[DAYS.length - 1].day
 
-/** "v. 들다, 잡다 / n. 손잡이" → 품사 빼고 "들다, 잡다 / 손잡이" */
+/** "v. 심다 n. 식물"·"v. 들다 / n. 손잡이" → 품사 빼고 "심다 / 식물"·"들다 / 손잡이" */
 export function plainMeaning(m: string): string {
-  return m.replace(/(^|\/\s*)(v|n|a|ad|adv|phr|prep|conj)\.\s*/g, '$1').trim()
+  return m
+    .replace(/(^|\s)(?:v|n|a|ad|adv|phr|prep|conj)\.\s*/g, (_, sp: string) => (sp ? ' / ' : ''))
+    .replace(/(\s*\/\s*)+/g, ' / ')
+    .replace(/^ \/ | \/ $/g, '')
+    .trim()
 }
 
 export function posLabel(w: Word): string {
