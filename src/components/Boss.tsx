@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { WORD, plainMeaning } from '../lib/data'
+import { useIsAdmin } from '../lib/demo'
 import { makeQuestion } from '../lib/quiz'
 import { shuffle } from '../lib/rand'
 import { finishBoss, getState, useStore, weekWrong } from '../lib/store'
@@ -29,7 +30,9 @@ export function BossSpaceCard({ count, best, onJoin }: { count: number; best: nu
 export function Boss({ onBack }: { onBack: () => void }) {
   const [ids] = useState(() => shuffle(weekWrong(getState())))
   const rate = useStore((s) => s.settings.rate)
-  const autoSpeak = useStore((s) => s.settings.autoSpeak)
+  // 자동 발음은 관리자(시연) 계정에서 먼저 확인한 뒤 모두에게 켠다
+  const admin = useIsAdmin()
+  const autoSpeak = useStore((s) => s.settings.autoSpeak) && admin
   const best = useStore((s) => s.boss.best)
   const [phase, setPhase] = useState<'ready' | 'play' | 'end'>('ready')
   const [queue, setQueue] = useState<string[]>(ids)
@@ -57,7 +60,7 @@ export function Boss({ onBack }: { onBack: () => void }) {
     if (phase !== 'play' || !q || !autoSpeak) return
     const t = setTimeout(() => speakWord(q.word, rate), 200)
     return () => clearTimeout(t)
-  }, [q, phase]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [q, phase, autoSpeak]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (phase !== 'play') return
