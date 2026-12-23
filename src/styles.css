@@ -170,6 +170,12 @@ a { color: var(--accent); text-decoration: none; }
 [data-theme='dark'] .pr.win i { background: rgba(29, 155, 240, 0.55); }
 .pr.mine i { background: rgba(249, 24, 128, 0.45); }
 .pmeta { color: var(--sub); margin-top: 12px; }
+.recall { position: relative; }
+.recall-bar { position: absolute; top: -6px; left: 0; right: 0; height: 3px; border-radius: 9999px; background: var(--line); overflow: hidden; }
+.recall-bar i { display: block; height: 100%; background: var(--accent); transform-origin: left; animation: drain linear forwards; }
+.recall-opts { display: grid; gap: 8px; filter: blur(7px); opacity: .6; pointer-events: none; user-select: none; }
+.recall-cover { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 16px; }
+.recall-cover .lk { font-weight: 700; }
 .audio { margin-top: 12px; border: 1px solid var(--line); border-radius: 16px; height: 96px; display: flex; align-items: center; gap: 16px; padding: 0 20px; background: linear-gradient(135deg, rgba(29, 155, 240, 0.25), rgba(120, 86, 255, 0.25)); cursor: pointer; }
 .audio .pb { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; flex: none; }
 .audio .wave { flex: 1; display: flex; align-items: center; gap: 3px; height: 40px; }
@@ -276,6 +282,7 @@ button.audio { color: inherit; text-align: left; font: inherit; }
 .po.po-no { background: var(--like); border-color: var(--like); color: #fff; animation: shake .3s ease; }
 @keyframes blink { 50% { opacity: .35; } }
 @keyframes heart { 0% { transform: scale(1); } 30% { transform: scale(.7); } 60% { transform: scale(1.3); } 100% { transform: scale(1); } }
+@keyframes drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes up { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
 .sheet { animation-name: sheetup; }
