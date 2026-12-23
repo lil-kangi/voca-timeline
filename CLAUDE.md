@@ -36,6 +36,7 @@ X(트위터) 타임라인처럼 스크롤하며 토익 단어를 외우는 PWA. 
   - 커밋은 자기 브랜치(`work/...`)에만 한다. 이 폴더의 `main`은 건드리지 않는다.
   - **운영 반영(허락받은 뒤):** `git fetch` → 자기 브랜치를 `origin/main` 위로 rebase → 검사 통과 → `git push origin HEAD:main`. 자기 작업만 올라가게 된다.
     - rebase 중 다른 창 작업과 충돌하면 임의로 고르지 말고 사용자에게 묻는다.
+    - push한 뒤엔 이 폴더(`voca-studying`)의 `main`도 최신으로 받는다: `git -C <이 폴더> fetch` → `git -C <이 폴더> merge --ff-only origin/main`. 새 작업 창은 이 폴더의 `CLAUDE.md`를 읽으므로, 뒤처지면 예전 규칙을 따른다. (이 폴더에서 파일을 고치지 않는다는 규칙의 유일한 예외. 받기가 실패하면 강제로 덮지 말고 사용자에게 알린다.)
   - 작업이 끝나 운영에 반영됐으면 작업 공간을 지운다: `git worktree remove ../voca-wt/<작업이름>`, `git branch -d work/<작업이름>`.
 - **커밋 메시지에 AI 공동 작성자(Co-Authored-By: Claude …)나 "Generated with Claude" 같은 AI 표기를 절대 넣지 않는다.** PR 본문도 마찬가지.
 - 커밋 메시지는 한국어로, 무엇을 왜 바꿨는지 한 줄 요약 + 필요하면 본문.
