@@ -7,12 +7,13 @@ import { getState, justFinished, makeQuiz, today, type QuizRun, type State } fro
 // 시연 모드: 진도 제한 없이 원하는 화면을 바로 보여 주기 위한 가짜 진도를 만든다.
 // 운영 사이트에는 없고, 테스트 주소와 내 컴퓨터 개발 서버에서만 켜진다.
 
-/** 테스트 주소(운영 반영 전 확인용). 로그인 없이 시연 메뉴가 뜬다 */
-const TEST_HOST = 'voca-timeline-test.vercel.app'
+/** 테스트 주소(운영 반영 전 확인용). 로그인 없이 시연 메뉴가 뜬다.
+ * voca-timeline-test.vercel.app 또는 작업별 voca-timeline-test-<작업이름>.vercel.app (여러 창이 서로 덮어쓰지 않게) */
+const TEST_HOST = /^voca-timeline-test(-[a-z0-9-]+)?\.vercel\.app$/
 
 /** 시연 메뉴를 보여 줄지: 테스트 주소이거나 개발 서버 */
 export function useIsAdmin(): boolean {
-  return !!import.meta.env?.DEV || (typeof location !== 'undefined' && location.hostname === TEST_HOST)
+  return !!import.meta.env?.DEV || (typeof location !== 'undefined' && TEST_HOST.test(location.hostname))
 }
 
 export type DemoStage = 'p1' | 'p2' | 'p3' | 'quiz' | 'done' | 'all'
