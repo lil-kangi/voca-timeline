@@ -82,11 +82,11 @@ export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
                 onClick={() => {
                   exitDemo()
                   setOpen(false)
-                  toast('원래 진도로 돌아왔어요')
+                  toast('처음 상태로 돌아왔어요')
                   onGo('home')
                 }}
               >
-                시연 끝내기 (원래 진도로)
+                처음 상태로
               </button>
             )}
           </div>
