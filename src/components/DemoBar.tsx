@@ -1,13 +1,12 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { LAST_DAY } from '../lib/data'
-import { demoState, useIsAdmin, useIsAdminAccount, type DemoStage } from '../lib/demo'
+import { demoState, useIsAdmin, type DemoStage } from '../lib/demo'
 import { currentDay, exitDemo, isDemo, setDemoState, useStore } from '../lib/store'
-import { flushBeforeDemo, useSync } from '../lib/sync'
+import { flushBeforeDemo } from '../lib/sync'
 import { toast } from '../lib/toast'
 import { Icon } from './icons'
 
-// 시연 계정 전용: 화면 위에 떠 있는 '시연' 버튼. 누르면 Day·회차·퀴즈·복습·보스전 화면으로 바로 간다.
-// 시연 계정으로 앱을 열면 처음부터 시연 모드로 시작한다 (진짜 진도는 따로 보관, 서버에 올리지 않음).
+// 테스트 주소·개발 서버 전용: 화면 위에 떠 있는 '시연' 버튼. 누르면 Day·회차·퀴즈·복습·보스전 화면으로 바로 간다.
 
 /** 시연 모드에서 이동할 화면 */
 export type DemoDest = 'home' | 'noti' | 'weak' | 'boss' | 'me'
@@ -25,7 +24,6 @@ const BUTTONS: { label: string; stage: DemoStage; dest: DemoDest }[] = [
   { label: '30 Day 완주', stage: 'all', dest: 'home' },
 ]
 
-const AUTO_KEY = 'voca-demo-auto' // 이번 실행에서 자동 시연을 이미 켰는지 (끄면 다시 켜지지 않게)
 let lastDay = 3
 
 async function enter(day: number, stage: DemoStage) {
@@ -35,27 +33,13 @@ async function enter(day: number, stage: DemoStage) {
 
 export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
   const admin = useIsAdmin()
-  const account = useIsAdminAccount()
   const on = useStore(() => isDemo())
   const cur = useStore((s) => Math.min(currentDay(s) ?? LAST_DAY, LAST_DAY))
-  const sync = useSync()
   const [open, setOpen] = useState(false)
   const [day, setDayRaw] = useState(lastDay)
   const setDay = (d: number) => setDayRaw((lastDay = Math.min(LAST_DAY, Math.max(1, d))))
 
-  // 시연 계정이면 처음부터 시연 모드 (계정 진도를 한 번 맞춘 뒤, 늦어도 4초 뒤)
-  useEffect(() => {
-    if (!account || isDemo() || sessionStorage.getItem(AUTO_KEY)) return
-    const start = () => {
-      if (isDemo() || sessionStorage.getItem(AUTO_KEY)) return
-      sessionStorage.setItem(AUTO_KEY, '1')
-      void enter(lastDay, 'p1').then(() => toast('시연 모드로 시작해요'))
-    }
-    if (sync.syncedAt || sync.error) return start()
-    const t = setTimeout(start, 4000)
-    return () => clearTimeout(t)
-  }, [account, sync.syncedAt, sync.error])
-
+  // 운영 사이트에선 버튼이 없지만, 예전에 켜 둔 시연 모드가 남아 있으면 끝낼 수 있게 보여 준다
   if (!admin && !on) return null
 
   const go = async (stage: DemoStage, dest: DemoDest) => {
@@ -96,7 +80,6 @@ export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
               <button
                 className="btn block line demo-exit"
                 onClick={() => {
-                  sessionStorage.setItem(AUTO_KEY, '1')
                   exitDemo()
                   setOpen(false)
                   toast('원래 진도로 돌아왔어요')
