@@ -24,7 +24,7 @@ export const ttsSupported = () => typeof speechSynthesis !== 'undefined' || type
 const BASE_RATE = 0.95
 
 /** 녹음을 다시 만들면 올린다 (파일은 1년 캐시라 주소를 바꿔야 새 파일을 받음) */
-const AUDIO_VERSION = 4
+const AUDIO_VERSION = 5
 const url = (clip: string) => `/audio/${clip}.mp3?v=${AUDIO_VERSION}`
 
 // 오디오는 하나만 만들어 계속 재사용한다.
