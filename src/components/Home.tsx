@@ -27,6 +27,7 @@ import { Feed } from './Feed'
 import { round1Finished } from './Login'
 import { Icon } from './icons'
 import { MentionQuiz } from './MentionQuiz'
+import { QuizTimeGate } from './FeatureNews'
 import { Confetti, NameLine, Tabs, TopBar } from './ui'
 
 type HomeTab = 'feed' | 'quiz'
@@ -211,7 +212,11 @@ function DayQuiz({ day }: { day: number }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, attempt, !!post, forcedQType(), settings.quizTypes.join()])
   if (!id || !q) return null
-  return <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={quiz.combo} onDone={(ok) => answerDayQuiz(day, id, ok, attempt)} />
+  return (
+    <QuizTimeGate>
+      <MentionQuiz key={`${id}-${attempt}-${q.type}-${settings.quizTime}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={quiz.combo} onDone={(ok) => answerDayQuiz(day, id, ok, attempt)} />
+    </QuizTimeGate>
+  )
 }
 
 function Notice({ title, text, action, onAction }: { title: string; text: string; action: string; onAction: () => void }) {

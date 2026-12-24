@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { LAST_DAY } from '../lib/data'
 import { demoState, useIsAdmin, type DemoStage } from '../lib/demo'
-import { currentDay, exitDemo, isDemo, setDemoState, useStore } from '../lib/store'
+import { currentDay, exitDemo, isDemo, setDemoState, setSettings, useStore } from '../lib/store'
 import { forcedQType, setForcedQType, type QType } from '../lib/quiz'
 import { flushBeforeDemo } from '../lib/sync'
+import { resetFeatureNews } from './FeatureNews'
 import { toast } from '../lib/toast'
 import { Icon } from './icons'
 
@@ -104,6 +105,16 @@ export function DemoBar({ onGo }: { onGo: (d: DemoDest) => void }) {
                 </button>
               ))}
             </div>
+            <button
+              className="btn block line demo-exit"
+              onClick={() => {
+                resetFeatureNews()
+                setSettings({ quizTime: 0 })
+                location.reload()
+              }}
+            >
+              새 기능 안내 다시 보기
+            </button>
             {on && (
               <button
                 className="btn block line demo-exit"

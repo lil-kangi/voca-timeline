@@ -8,6 +8,7 @@ import { BossSpaceCard } from './Boss'
 import { usePosts } from '../lib/usePosts'
 import { Icon } from './icons'
 import { MentionQuiz } from './MentionQuiz'
+import { QuizTimeGate } from './FeatureNews'
 import { Avatar, NameLine, Tabs, TopBar } from './ui'
 
 type NTab = 'all' | 'mention' | 'weak'
@@ -104,7 +105,9 @@ function ReviewQuiz() {
         복습 멘션 {done + 1} / {review.total}
         {review.combo >= 2 && <span style={{ color: 'var(--like)', marginLeft: 'auto' }}>🔥 {review.combo}연속</span>}
       </div>
-      <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
+      <QuizTimeGate>
+        <MentionQuiz key={`${id}-${attempt}-${q.type}-${settings.quizTime}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
+      </QuizTimeGate>
     </>
   )
 }

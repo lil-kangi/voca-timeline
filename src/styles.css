@@ -345,3 +345,9 @@ body:has(.composer) .demo-fab { bottom: calc(53px + 57px + 12px + env(safe-area-
 .demo-qtype .btn { height: 38px; padding: 0 8px; }
 .demo-label { color: var(--sub); font-size: 13px; font-weight: 700; margin: 4px 0 8px; }
 .demo-exit { margin-top: 12px; height: 44px; color: var(--danger); }
+
+/* 새 기능 안내 (퀴즈 제한 시간) */
+.news-tag { width: fit-content; margin: 0 auto 10px; padding: 2px 10px; border-radius: 9999px; background: rgba(29, 155, 240, 0.15); color: var(--accent); font-size: 13px; font-weight: 700; }
+.news-sheet h2 { margin-bottom: 16px; }
+.news-seg { width: 100%; margin: 0 0 16px; }
+.news-seg button { flex: 1; padding: 10px 0; font-size: 15px; }
