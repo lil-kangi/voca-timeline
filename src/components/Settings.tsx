@@ -1,5 +1,6 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { exportJson, importJson, resetAll, setSettings, shiftDate, today, useStore } from '../lib/store'
+import { ALL_QTYPES, type QType } from '../lib/quiz'
 import { allowShrink, finishSync, useSync } from '../lib/sync'
 import { resendVerification, signOut as accountSignOut, useAccount } from '../lib/account'
 import { toast } from '../lib/toast'
@@ -12,7 +13,7 @@ import { BackBar } from './ui'
 
 const DEV = typeof location !== 'undefined' && new URLSearchParams(location.search).has('dev')
 
-type Page = 'main' | 'account' | 'display' | 'speech' | 'data' | 'install'
+type Page = 'main' | 'account' | 'display' | 'quiz' | 'speech' | 'data' | 'install'
 
 export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSignedOut: () => void }) {
   const [page, setPage] = useState<Page>('main')
@@ -29,6 +30,7 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
 
   if (page === 'account') return <AccountPage onBack={back} onSignedOut={onSignedOut} />
   if (page === 'display') return <DisplayPage onBack={back} />
+  if (page === 'quiz') return <QuizPage onBack={back} />
   if (page === 'speech') return <SpeechPage onBack={back} />
   if (page === 'data') return <DataPage onBack={back} />
   if (page === 'install') return <InstallPage onBack={back} />
@@ -39,6 +41,7 @@ export function Settings({ onBack, onSignedOut }: { onBack: () => void; onSigned
       <div className="set-list">
         <MenuRow icon="user" title="계정" desc={email !== undefined ? '로그인 정보와 진도 저장 상태를 확인하거나 로그아웃해요.' : '로그인하면 진도가 계정에 저장돼서 다른 기기에서도 이어져요.'} onClick={() => open('account')} />
         <MenuRow icon="contrast" title="화면 표시" desc="다크 모드를 켜거나 끄고, 기기 설정을 따를지 정해요." onClick={() => open('display')} />
+        <MenuRow icon="check" title="퀴즈" desc="퀴즈에 낼 문제 종류와 제한 시간을 정해요." onClick={() => open('quiz')} />
         <MenuRow icon="speaker" title="발음" desc="퀴즈 자동 발음과 발음 속도를 정해요." onClick={() => open('speech')} />
         <MenuRow icon="archive" title="진도 관리" desc="진도를 파일로 내보내거나 불러오고, 초기화해요." onClick={() => open('data')} />
         <MenuRow icon="phone" title="홈 화면에 설치" desc="앱처럼 홈 화면에서 바로 열 수 있게 설치해요." onClick={() => open('install')} />
@@ -86,6 +89,7 @@ function Row({ title, desc, right, onClick, danger }: { title: ReactNode; desc?:
 }
 
 const Radio = ({ on }: { on: boolean }) => <span className={`set-radio ${on ? 'on' : ''}`} aria-hidden />
+const Check = ({ on }: { on: boolean }) => <span className={`set-check ${on ? 'on' : ''}`} aria-hidden />
 const Section = ({ children }: { children: ReactNode }) => <h3 className="set-sec">{children}</h3>
 
 function AccountPage({ onBack, onSignedOut }: { onBack: () => void; onSignedOut: () => void }) {
@@ -138,6 +142,45 @@ function DisplayPage({ onBack }: { onBack: () => void }) {
       <Section>다크 모드</Section>
       {opts.map(([m, label, desc]) => (
         <Row key={m} title={label} desc={desc} onClick={() => setSettings({ theme: m })} right={<Radio on={theme === m} />} />
+      ))}
+    </>
+  )
+}
+
+const QTYPE_INFO: Record<QType, [string, string]> = {
+  meaning: ['뜻 맞히기', '영어 단어를 보고 뜻을 골라요.'],
+  listen: ['듣기', '발음을 듣고 뜻을 골라요.'],
+  reverse: ['영어 맞히기', '뜻을 보고 영어 단어를 골라요.'],
+  blank: ['빈칸 채우기', '예문의 빈칸에 들어갈 단어를 골라요.'],
+  spell: ['스펠링', '뜻을 보고 영어 단어를 직접 써요.'],
+}
+
+function QuizPage({ onBack }: { onBack: () => void }) {
+  const st = useStore((s) => s.settings)
+  const types = st.quizTypes
+  const toggle = (t: QType) => {
+    if (types.includes(t)) {
+      if (types.length === 1) return toast('하나 이상은 켜 두어야 해요')
+      setSettings({ quizTypes: types.filter((x) => x !== t) })
+    } else setSettings({ quizTypes: ALL_QTYPES.filter((x) => x === t || types.includes(x)) })
+  }
+  const times = [
+    [0, '제한 없음', '선지를 바로 보여 줘요.'],
+    [3, '3초', undefined],
+    [5, '5초', undefined],
+    [7, '7초', undefined],
+  ] as const
+  return (
+    <>
+      <BackBar title="퀴즈" onBack={onBack} />
+      <Section>문제 종류</Section>
+      {ALL_QTYPES.map((t) => (
+        <Row key={t} title={QTYPE_INFO[t][0]} desc={QTYPE_INFO[t][1]} onClick={() => toggle(t)} right={<Check on={types.includes(t)} />} />
+      ))}
+      <Section>제한 시간</Section>
+      <p className="set-note">시간 안에 뜻이 떠올라야 선지가 열리고, 열린 뒤에도 시간 안에 골라야 해요. 넘기면 오답이에요. 빈칸 채우기는 문장을 읽도록 2초 더 주고, 스펠링은 시간 제한이 없어요.</p>
+      {times.map(([sec, label, desc]) => (
+        <Row key={sec} title={label} desc={desc} onClick={() => setSettings({ quizTime: sec })} right={<Radio on={st.quizTime === sec} />} />
       ))}
     </>
   )

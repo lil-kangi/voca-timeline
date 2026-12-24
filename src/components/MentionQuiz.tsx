@@ -48,11 +48,8 @@ const T = {
   ],
 }
 
-/** 선지 문제: 이 시간 안에 떠올려야 선지가 열리고, 열린 뒤에도 PICK_MS 안에 골라야 한다. 넘기면 오답 */
-export const RECALL_MS = 5000
-/** 빈칸 문제는 문장을 읽어야 해서 떠올리는 시간을 더 준다 */
-export const RECALL_BLANK_MS = 7000
-export const PICK_MS = 5000
+/** 빈칸 문제는 문장을 읽어야 해서 떠올리는 시간을 이만큼 더 준다 */
+const BLANK_EXTRA_MS = 2000
 
 const WRONG = ['아깝다 ㅜㅜ', '거의 맞았는데!', '괜찮아요 다음엔 맞힐 거예요', '헷갈릴 만했어요 ㅜ', '앗 이건 다시 보기!']
 
@@ -67,28 +64,32 @@ type Props = {
   rate: number
   combo: number
   when?: string // "3일 전 트윗" 등
+  /** 제한 시간(초, 설정). 0이면 제한 없이 선지를 바로 보여 준다. 선지 문제는 이 시간 안에 떠올려야 선지가 열리고, 열린 뒤에도 이 시간 안에 골라야 한다 */
+  limit: number
   onDone: (correct: boolean) => void
 }
 
-export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: Props) {
+export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, limit: limitSec, onDone }: Props) {
   const p = personaFor(q.id + '#q' + q.type)
   const [picked, setPicked] = useState<number | null>(null)
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
   // 선지를 보기 전에 먼저 떠올리기 (소거법으로 맞히는 것 막기)
-  const timed = q.type !== 'spell'
+  const timed = q.type !== 'spell' && limitSec > 0
+  const recallMs = limitSec * 1000 + (q.type === 'blank' ? BLANK_EXTRA_MS : 0)
+  const pickMs = limitSec * 1000
   const [open, setOpen] = useState(!timed)
   // 듣기는 발음이 끝난 뒤부터 시간을 잰다
-  const [armed, setArmed] = useState(q.type !== 'listen')
+  const [armed, setArmed] = useState(!timed || q.type !== 'listen')
   const [missed, setMissed] = useState<'time' | 'pick' | 'skip' | null>(null)
-  const recallMs = q.type === 'blank' ? RECALL_BLANK_MS : RECALL_MS
-  const limit = open ? PICK_MS : recallMs
+  const limit = open ? pickMs : recallMs
   const [left, setLeft] = useState(recallMs)
   const inputRef = useRef<HTMLInputElement>(null)
   const meaning = plainMeaning(q.word.meaning)
   const correctIdx = q.options.indexOf(q.answer)
   const pcts = useMemo(() => fakePoll(q.id, Math.max(q.options.length, 2), correctIdx), [q.id, q.options.length, correctIdx])
   const votes = fakeVotes(q.id)
+  const hoursLeft = (hash(q.id + '#left') % 23) + 1 // 제한 시간이 없을 때: X 투표처럼 '남은 시간' (문제마다 1~23시간)
   const text = pick(T[q.type], q.id).replace('{w}', q.word.word).replace('{m}', meaning)
 
   // Day 퀴즈·복습은 그 단어 Day의 발음 묶음을 받아 둔다 (같은 Day 문제가 이어서 나오므로)
@@ -268,7 +269,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           </div>
         )}
         <div className="pmeta">
-          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result !== null ? '최종 결과' : `${Math.ceil(left / 1000)}초 남음`}`}
+          {q.type === 'spell' ? '답글로 정답을 알려 주세요' : `${xnum(votes)}표 · ${result !== null ? '최종 결과' : timed ? `${Math.ceil(left / 1000)}초 남음` : `${hoursLeft}시간 남음`}`}
           {q.type !== 'listen' && (
             <button className="lk" style={{ marginLeft: 8 }} onClick={() => speakWord(q.word, rate)}>
               🔊 발음
@@ -308,7 +309,7 @@ export function MentionQuiz({ q, post, autoSpeak, rate, combo, when, onDone }: P
           <div className="bd">
             <NameLine p={BOT} time="방금" />
             <div className="tx">
-              {missed === 'time' ? `${recallMs / 1000}초 안에 안 떠올랐으면 아직 못 외운 거예요!` : missed === 'pick' ? `고르는 데 ${PICK_MS / 1000}초가 넘으면 아직 헷갈리는 거예요!` : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
+              {missed === 'time' ? `${recallMs / 1000}초 안에 안 떠올랐으면 아직 못 외운 거예요!` : missed === 'pick' ? `고르는 데 ${pickMs / 1000}초가 넘으면 아직 헷갈리는 거예요!` : missed === 'skip' ? '괜찮아요, 지금 외우면 돼요.' : pick(WRONG, q.id)} <b>{q.word.word}</b> = <b>{meaning}</b>
               {'\n'}아까 이 트윗 기억나요? 이 단어는 퀴즈 끝에 한 번 더 나와요
             </div>
             {post && (

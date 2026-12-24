@@ -207,11 +207,11 @@ function DayQuiz({ day }: { day: number }) {
   const q = useMemo(() => {
     if (!id || !post) return null
     const word = wordsOfDay(day).find((w) => w.id === id)!
-    return makeQuestion(id, pickType({ mode: 'day', word, attempt, liked: run.liked.includes(id), post }), post)
+    return makeQuestion(id, pickType({ mode: 'day', word, attempt, post, types: settings.quizTypes }), post)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, attempt, !!post, forcedQType()])
+  }, [id, attempt, !!post, forcedQType(), settings.quizTypes.join()])
   if (!id || !q) return null
-  return <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={quiz.combo} onDone={(ok) => answerDayQuiz(day, id, ok, attempt)} />
+  return <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={quiz.combo} onDone={(ok) => answerDayQuiz(day, id, ok, attempt)} />
 }
 
 function Notice({ title, text, action, onAction }: { title: string; text: string; action: string; onAction: () => void }) {

@@ -3,6 +3,8 @@ import { shuffle } from './rand'
 import type { Card } from './srs'
 
 export type QType = 'meaning' | 'reverse' | 'listen' | 'spell' | 'blank'
+/** 쉬운 것부터 (다시 나온 문제·대체할 때 앞쪽부터 씀) */
+export const ALL_QTYPES: QType[] = ['meaning', 'listen', 'reverse', 'blank', 'spell']
 
 export type Question = {
   id: string
@@ -77,28 +79,35 @@ export function setForcedQType(t: QType | null) {
   }
 }
 
+/**
+ * 문제 종류 고르기. types = 설정에서 켜 둔 종류(없으면 전부).
+ * Day 퀴즈: 켜 둔 종류 중 이 단어로 낼 수 있는 것을 고르게. 복습: 단계에 맞는 종류를 고르되 꺼져 있으면 켜 둔 것 중에서.
+ */
 export function pickType(opts: {
   mode: 'day' | 'review' | 'practice'
   word: Word
   attempt: number
-  liked?: boolean
   card?: Card
   post?: Post
+  types?: QType[]
 }): QType {
-  const { word, attempt, liked, card, post, mode } = opts
-  const r = Math.random()
+  const { word, attempt, post, mode } = opts
   // 개발/캡처용: localStorage 'dev-qtype'으로 유형 고정
   const dev = import.meta.env.DEV && typeof localStorage !== 'undefined' ? (localStorage.getItem('dev-qtype') as QType | null) : null
   if (forced ?? dev) return (forced ?? dev)!
-  if (attempt > 0) return 'meaning' // 다시 나온 문제는 쉽게
-  if (mode === 'day') {
-    if (liked) {
-      if (canSpell(word) && r < 0.3) return 'spell'
-      if (blankable(post) && r < 0.6) return 'blank'
-      return 'reverse'
-    }
-    return r < 0.75 ? 'meaning' : 'listen'
-  }
+  const on = ALL_QTYPES.filter((t) => (opts.types?.length ? opts.types : ALL_QTYPES).includes(t))
+  // 이 단어로 낼 수 있는 종류 (스펠링·빈칸은 안 되는 단어가 있음)
+  const can = on.filter((t) => (t === 'spell' ? canSpell(word) : t === 'blank' ? blankable(post) : true))
+  const usable = can.length ? can : on
+  if (attempt > 0) return usable[0] // 다시 나온 문제는 켜 둔 것 중 가장 쉬운 종류로
+  if (mode === 'day') return usable[Math.floor(Math.random() * usable.length)]
+  const t = byStage(opts)
+  return usable.includes(t) ? t : usable[Math.floor(Math.random() * usable.length)]
+}
+
+/** 복습: 단계가 오를수록 어려운 종류 */
+function byStage({ word, card, post }: { word: Word; card?: Card; post?: Post }): QType {
+  const r = Math.random()
   const stage = card?.stage ?? 1
   const leech = (card?.lapses ?? 0) >= 3
   if (leech) return canSpell(word) && r < 0.5 ? 'spell' : 'listen'

@@ -3,6 +3,7 @@ import { addDays, diffDays, todayStr, weekKey } from './date'
 import { DAYS, LAST_DAY, WORD, wordsOfDay } from './data'
 import { grade, isDue, isLeech, newCard, type Card } from './srs'
 import { hash, rng, shuffle } from './rand'
+import { ALL_QTYPES, type QType } from './quiz'
 
 export type Phase = 'p1' | 'p2' | 'p3' | 'quiz' | 'done'
 
@@ -40,7 +41,16 @@ export type State = {
   log: Record<string, { rev: number; ok: number; nw: number }>
   wrong: { d: string; id: string }[]
   boss: { week?: string; best: number; last?: number }
-  settings: { autoSpeak: boolean; rate: number; dateOffset: number; theme: 'dark' | 'light' | 'system' }
+  settings: {
+    autoSpeak: boolean
+    rate: number
+    dateOffset: number
+    theme: 'dark' | 'light' | 'system'
+    /** 퀴즈에 낼 문제 종류 (최소 1개) */
+    quizTypes: QType[]
+    /** 퀴즈 제한 시간(초). 0이면 제한 없음. 떠올리기·고르기에 각각 적용, 스펠링은 항상 제한 없음 */
+    quizTime: 0 | 3 | 5 | 7
+  }
 }
 
 const REAL_KEY = 'voca-timeline-v1'
@@ -62,7 +72,7 @@ function fresh(): State {
     log: {},
     wrong: [],
     boss: { best: 0 },
-    settings: { autoSpeak: true, rate: 0.95, dateOffset: 0, theme: 'dark' },
+    settings: { autoSpeak: true, rate: 0.95, dateOffset: 0, theme: 'dark', quizTypes: [...ALL_QTYPES], quizTime: 0 },
   }
 }
 

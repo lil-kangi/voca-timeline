@@ -73,9 +73,9 @@ function ReviewQuiz() {
   const post = id ? getPost(id) : undefined
   const q = useMemo(() => {
     if (!id || !post) return null
-    return makeQuestion(id, pickType({ mode: 'review', word: WORD.get(id)!, attempt, card: cards[id], post }), post)
+    return makeQuestion(id, pickType({ mode: 'review', word: WORD.get(id)!, attempt, card: cards[id], post, types: settings.quizTypes }), post)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, attempt, !!post, forcedQType()])
+  }, [id, attempt, !!post, forcedQType(), settings.quizTypes.join()])
 
   if (!review || review.date !== todayStr) return null
   if (id && !q) return null // 트윗 문장 불러오는 중
@@ -104,7 +104,7 @@ function ReviewQuiz() {
         복습 멘션 {done + 1} / {review.total}
         {review.combo >= 2 && <span style={{ color: 'var(--like)', marginLeft: 'auto' }}>🔥 {review.combo}연속</span>}
       </div>
-      <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
+      <MentionQuiz key={`${id}-${attempt}-${q.type}`} q={q} limit={settings.quizTime} post={post} autoSpeak={settings.autoSpeak} rate={settings.rate} combo={review.combo} when={when} onDone={(ok) => answerReview(id, ok, attempt)} />
     </>
   )
 }
