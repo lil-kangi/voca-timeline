@@ -14,7 +14,8 @@
   "d04-c03": {
     "en": "The **reception** will begin at six.",
     "ko": "**환영회**는 6시에 시작될 것이다.",
-    "tw": "호텔 **reception** 직원이 체크인 안된다고 함 예약 날짜 내가 틀림ㅋㅋ"
+    "tw": "호텔 **reception** 직원이 체크인 안된다고 함 예약 날짜 내가 틀림ㅋㅋ",
+    "tip": "동의어: front desk 접수처"
   },
   "d04-c04": {
     "en": "You should **consult** your supervisor first.",
@@ -31,7 +32,8 @@
   "d04-c06": {
     "en": "It was a **challenging** project.",
     "ko": "그것은 **힘든** 프로젝트였다.",
-    "tw": "토익 파트7 진짜 **challenging** 함 지문 읽다가 점심시간 됨ㅋㅋ"
+    "tw": "토익 파트7 진짜 **challenging** 함 지문 읽다가 점심시간 됨ㅋㅋ",
+    "tip": "동의어: demanding 힘든"
   },
   "d04-c07": {
     "en": "We have **run out of** paper again.",
@@ -48,7 +50,8 @@
   "d04-c09": {
     "en": "Please send me the **invoice** by Friday.",
     "ko": "금요일까지 **청구서**를 보내 주세요.",
-    "tw": "프리랜서 **invoice** 보냈는데 입금 2달째 안됨 나 이러다 굶겠음"
+    "tw": "프리랜서 **invoice** 보냈는데 입금 2달째 안됨 나 이러다 굶겠음",
+    "tip": "동의어: bill 청구서"
   },
   "d04-c10": {
     "en": "We **celebrated** the company's 20th anniversary.",
@@ -76,7 +79,8 @@
   "d04-c14": {
     "en": "Read the **manual** before use.",
     "ko": "사용 전에 **설명서**를 읽어 보세요.",
-    "tw": "가구 조립 **manual** 안보고 했다가 서랍이 거꾸로 달림ㅋㅋ 다시 분해"
+    "tw": "가구 조립 **manual** 안보고 했다가 서랍이 거꾸로 달림ㅋㅋ 다시 분해",
+    "tip": "동의어: handbook 안내서"
   },
   "d04-c15": {
     "en": "This road **leads** to the airport.",
@@ -87,7 +91,8 @@
   "d04-c16": {
     "en": "The **monitor** on my desk is broken.",
     "ko": "내 책상의 **모니터**가 고장 났다.",
-    "tw": "**monitor** 하나 더 샀더니 일이 두배로 보임 이게 맞나…"
+    "tw": "**monitor** 하나 더 샀더니 일이 두배로 보임 이게 맞나…",
+    "tip": "동의어: oversee 감독하다"
   },
   "d04-c17": {
     "en": "We do an **inventory** check every month.",
@@ -116,7 +121,8 @@
   "d04-c21": {
     "en": "**Go ahead** and start the presentation.",
     "ko": "**어서** 발표를 시작하세요.",
-    "tw": "**go ahead** 하라길래 먼저 먹었는데 눈치 주심.. 어쩌라는거임 이왜진"
+    "tw": "**go ahead** 하라길래 먼저 먹었는데 눈치 주심.. 어쩌라는거임 이왜진",
+    "tip": "동의어: proceed 진행하다"
   },
   "d04-c22": {
     "en": "This file **belongs to** the sales team.",
@@ -126,7 +132,8 @@
   "d04-c23": {
     "en": "Please **make sure** the door is locked.",
     "ko": "문이 잠겼는지 **확인해** 주세요.",
-    "tw": "외출전에 가스불 껐는지 **make sure** 하러 다시 올라옴 3번째임ㅋㅋ"
+    "tw": "외출전에 가스불 껐는지 **make sure** 하러 다시 올라옴 3번째임ㅋㅋ",
+    "tip": "동의어: ensure 확실하게 하다"
   },
   "d04-c24": {
     "en": "The firm **donated** books to the library.",
@@ -137,7 +144,8 @@
   "d04-c25": {
     "en": "The store **lowered** its prices.",
     "ko": "가게는 가격을 **낮췄다**.",
-    "tw": "에어컨 온도 **lower** 하자마자 옆자리 분이 춥다고 다시 올림…"
+    "tw": "에어컨 온도 **lower** 하자마자 옆자리 분이 춥다고 다시 올림…",
+    "tip": "동의어: reduce 줄이다"
   },
   "d04-c26": {
     "en": "The **branch** will open next month.",
@@ -154,7 +162,8 @@
   "d04-c28": {
     "en": "You should **ask for** a receipt.",
     "ko": "영수증을 **요청해야** 한다.",
-    "tw": "월차 **ask for** 했더니 팀장님이 그날 바쁘지 않냐며 눈치줌.. 월차 쓰기 이렇게 힘듦?"
+    "tw": "월차 **ask for** 했더니 팀장님이 그날 바쁘지 않냐며 눈치줌.. 월차 쓰기 이렇게 힘듦?",
+    "tip": "동의어: request 요청하다"
   },
   "d04-c29": {
     "en": "The package was **delivered** this morning.",
@@ -171,7 +180,8 @@
   "d04-c31": {
     "en": "I made a large **purchase** yesterday.",
     "ko": "나는 어제 큰 **구매**를 했다.",
-    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅜㅜ"
+    "tw": "충동 **purchase** 한 에어프라이어 3일만에 방구석 신세 ㅜㅜ",
+    "tip": "동의어: buy 사다"
   },
   "d04-c32": {
     "en": "She **heads** the marketing department.",
@@ -205,12 +215,14 @@
   "d04-c37": {
     "en": "Sales have **improved** this quarter.",
     "ko": "이번 분기 매출이 **개선되었다**.",
-    "tw": "토익 점수 **improve** 하려고 단어장 샀는데 표지만 닳음 진심 ㅜㅜ"
+    "tw": "토익 점수 **improve** 하려고 단어장 샀는데 표지만 닳음 진심 ㅜㅜ",
+    "tip": "동의어: enhance 향상시키다"
   },
   "d04-c38": {
     "en": "The office is located **downtown**.",
     "ko": "사무실은 **시내에** 위치해 있다.",
-    "tw": "**downtown** 가면 지갑이 순삭됨 커피 한잔에 6천원 이게 맞음?"
+    "tw": "**downtown** 가면 지갑이 순삭됨 커피 한잔에 6천원 이게 맞음?",
+    "tip": "동의어: city center 도심"
   },
   "d04-c39": {
     "en": "This job **requires** two years of experience.",
@@ -232,7 +244,8 @@
   "d04-c42": {
     "en": "Submit it **no later than** noon.",
     "ko": "**늦어도** 정오까지는 제출하세요.",
-    "tw": "**no later than** 오늘 6시 넘기면 안된다는데 지금 5시 59분이다 도와줘"
+    "tw": "**no later than** 오늘 6시 넘기면 안된다는데 지금 5시 59분이다 도와줘",
+    "tip": "동의어: by ~까지"
   },
   "d04-c43": {
     "en": "I don't like **either** of them.",
@@ -254,7 +267,8 @@
   "d04-c46": {
     "en": "She **deserves** a promotion.",
     "ko": "그녀는 승진을 **받을 만하다**.",
-    "tw": "오늘 야근 고생한 나 치킨 **deserve** 함 ㄹㅇ 인정?"
+    "tw": "오늘 야근 고생한 나 치킨 **deserve** 함 ㄹㅇ 인정?",
+    "tip": "동의어: be worthy of ~을 받을 만하다"
   },
   "d04-c47": {
     "en": "The city **council** approved the plan.",
@@ -271,7 +285,8 @@
   "d04-c49": {
     "en": "You are **supposed to** wear a uniform.",
     "ko": "당신은 유니폼을 입**기로 되어 있다**.",
-    "tw": "오늘 퇴근후 운동 **be supposed to** 했는데 침대랑 합체해서 못감ㅋㅋ"
+    "tw": "오늘 퇴근후 운동 **be supposed to** 했는데 침대랑 합체해서 못감ㅋㅋ",
+    "tip": "동의어: be expected to ~하기로 되어 있다"
   },
   "d04-e01": {
     "en": "Check the **lost and found** for your umbrella.",
@@ -281,12 +296,14 @@
   "d04-e02": {
     "en": "Take this **medication** twice a day.",
     "ko": "이 **약**을 하루 두 번 복용하세요.",
-    "tw": "**medication** 먹고 졸려서 출근길 지하철에서 두 정거장 지나침"
+    "tw": "**medication** 먹고 졸려서 출근길 지하철에서 두 정거장 지나침",
+    "tip": "동의어: medicine 약"
   },
   "d04-e03": {
     "en": "His desk is always **messy**.",
     "ko": "그의 책상은 항상 **지저분하다**.",
-    "tw": "내 방 **messy** 한데 나는 어디 뭐있는지 다 안다는 이 확신 나만 그럼?"
+    "tw": "내 방 **messy** 한데 나는 어디 뭐있는지 다 안다는 이 확신 나만 그럼?",
+    "tip": "동의어: untidy 지저분한"
   },
   "d04-e04": {
     "en": "She is taking an **advanced** English course.",
@@ -296,7 +313,8 @@
   "d04-e05": {
     "en": "The library has a large **fiction** section.",
     "ko": "도서관에는 큰 **소설** 코너가 있다.",
-    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 책 속 세상이 훨씬 재밌음 ㄹㅇ"
+    "tw": "**fiction** 읽다가 지하철 못내릴뻔 현실보다 책 속 세상이 훨씬 재밌음 ㄹㅇ",
+    "tip": "동의어: novel 소설"
   },
   "d04-e06": {
     "en": "She works at a hair **salon**.",
@@ -306,7 +324,8 @@
   "d04-e07": {
     "en": "The **highway** was closed for repairs.",
     "ko": "**고속도로**는 수리 때문에 폐쇄되었다.",
-    "tw": "명절 **highway** 에서 6시간 갇힘 이정도면 걸어가는게 빠름"
+    "tw": "명절 **highway** 에서 6시간 갇힘 이정도면 걸어가는게 빠름",
+    "tip": "동의어: expressway 고속도로"
   },
   "d04-e08": {
     "en": "The **cashier** gave me the receipt.",
@@ -316,7 +335,8 @@
   "d04-e09": {
     "en": "You can park here **as long as** you pay.",
     "ko": "돈을 **내는 한** 여기에 주차할 수 있다.",
-    "tw": "**as long as** 맛있기만 하면 줄 서도 괜찮음 오늘 웨이팅 1시간 함"
+    "tw": "**as long as** 맛있기만 하면 줄 서도 괜찮음 오늘 웨이팅 1시간 함",
+    "tip": "동의어: provided that ~라면"
   },
   "d04-e10": {
     "en": "The manager's office is **upstairs**.",
@@ -346,7 +366,8 @@
   "d04-e15": {
     "en": "I received a **gift certificate** for my birthday.",
     "ko": "나는 생일 선물로 **상품권**을 받았다.",
-    "tw": "**gift certificate** 받았는데 쓸데가 없어서 3개월째 지갑속임…"
+    "tw": "**gift certificate** 받았는데 쓸데가 없어서 3개월째 지갑속임…",
+    "tip": "동의어: voucher 상품권"
   },
   "d04-e16": {
     "en": "Put the letter in an **envelope**.",
@@ -361,17 +382,20 @@
   "d04-e18": {
     "en": "The dress code is **casual** on Fridays.",
     "ko": "금요일은 **편한** 복장이다.",
-    "tw": "**casual** 하게 입으래서 후드티 입었는데 다들 정장임 말좀 해줘"
+    "tw": "**casual** 하게 입으래서 후드티 입었는데 다들 정장임 말좀 해줘",
+    "tip": "동의어: informal 격식을 차리지 않는"
   },
   "d04-e19": {
     "en": "The office is closed on **national holidays**.",
     "ko": "사무실은 **국경일**에 쉰다.",
-    "tw": "**national holiday** 인데 일요일이랑 겹침 이거 ㄹㅇ 손해임 슬픔…"
+    "tw": "**national holiday** 인데 일요일이랑 겹침 이거 ㄹㅇ 손해임 슬픔…",
+    "tip": "동의어: public holiday 공휴일"
   },
   "d04-e20": {
     "en": "I'm **stuck in traffic**.",
     "ko": "나는 **교통 체증에 갇혀** 있다.",
-    "tw": "출근길 **stuck in traffic** 40분째 이러다 퇴근시간 되겠다 ㅜㅜ"
+    "tw": "출근길 **stuck in traffic** 40분째 이러다 퇴근시간 되겠다 ㅜㅜ",
+    "tip": "동의어: caught in traffic 차가 막힌"
   },
   "d04-e21": {
     "en": "The store sells **stationery** and gifts.",
@@ -407,7 +431,8 @@
   "d04-e27": {
     "en": "Coffee is available in **instant** form.",
     "ko": "커피는 **즉석** 형태로도 구할 수 있다.",
-    "tw": "**instant** 라면 3분 기다리는것도 길게 느껴짐 이게 현대인임;;"
+    "tw": "**instant** 라면 3분 기다리는것도 길게 느껴짐 이게 현대인임;;",
+    "tip": "동의어: prompt 즉각적인"
   },
   "d04-e28": {
     "en": "The **screening** starts at eight.",
@@ -427,12 +452,14 @@
   "d04-e31": {
     "en": "The store sells **dairy products**.",
     "ko": "그 가게는 **유제품**을 판다.",
-    "tw": "**dairy product** 들 유통기한 임박 세일 하길래 우유만 6개 사옴ㅋㅋ"
+    "tw": "**dairy product** 들 유통기한 임박 세일 하길래 우유만 6개 사옴ㅋㅋ",
+    "tip": "헷갈림: diary 일기"
   },
   "d04-e32": {
     "en": "We were **halfway through** the meeting.",
     "ko": "우리는 회의의 **중간쯤**에 있었다.",
-    "tw": "영화 **halfway through** 인데 벌써 졸음 폭발 팝콘만 먹다 끝남"
+    "tw": "영화 **halfway through** 인데 벌써 졸음 폭발 팝콘만 먹다 끝남",
+    "tip": "동의어: in the middle of ~의 중간에"
   },
   "d04-e33": {
     "en": "These gloves are **heat-resistant**.",
@@ -447,7 +474,8 @@
   "d04-e35": {
     "en": "I have a **prior engagement** that evening.",
     "ko": "그날 저녁엔 **선약**이 있다.",
-    "tw": "**prior engagement** 있다고 회식 빠졌음 사실 계획은 집에서 누워있기 ㅎㅎ"
+    "tw": "**prior engagement** 있다고 회식 빠졌음 사실 계획은 집에서 누워있기 ㅎㅎ",
+    "tip": "동의어: previous commitment 선약"
   },
   "d04-e36": {
     "en": "There is a **scheduling conflict** on Friday.",
@@ -457,7 +485,8 @@
   "d04-e37": {
     "en": "The store is on the main **boulevard**.",
     "ko": "그 가게는 중심 **대로**에 있다.",
-    "tw": "벚꽃 핀 **boulevard** 걸으니까 출근도 낭만있음 월요일만 아니면"
+    "tw": "벚꽃 핀 **boulevard** 걸으니까 출근도 낭만있음 월요일만 아니면",
+    "tip": "동의어: avenue 대로"
   },
   "d04-e38": {
     "en": "I bought a **paperback** novel.",
@@ -487,7 +516,8 @@
   "d04-e43": {
     "en": "Which **carrier** are you flying with?",
     "ko": "어느 **항공사**로 가시나요?",
-    "tw": "저가 **carrier** 타고 가는데 수하물 비용이 티켓값보다 비쌈"
+    "tw": "저가 **carrier** 타고 가는데 수하물 비용이 티켓값보다 비쌈",
+    "tip": "동의어: airline 항공사"
   },
   "d04-e44": {
     "en": "He works at a **hardware store**.",
@@ -502,7 +532,8 @@
   "d04-e46": {
     "en": "Let's **take turns** driving.",
     "ko": "**교대로** 운전하자.",
-    "tw": "룸메랑 설거지 **take turns** 하기로 했는데 내 차례만 영원히 옴…"
+    "tw": "룸메랑 설거지 **take turns** 하기로 했는데 내 차례만 영원히 옴…",
+    "tip": "동의어: alternate 번갈아 하다"
   },
   "d04-e47": {
     "en": "The **caterer** will bring the food.",
@@ -513,7 +544,8 @@
   "d04-e48": {
     "en": "The kitchen **faucet** is leaking.",
     "ko": "부엌 **수도꼭지**에서 물이 샌다.",
-    "tw": "**faucet** 에서 물이 똑똑 새는 소리에 밤새 못잠 집주인 연락좀 받아 ㅜ"
+    "tw": "**faucet** 에서 물이 똑똑 새는 소리에 밤새 못잠 집주인 연락좀 받아 ㅜ",
+    "tip": "동의어: tap 수도꼭지"
   },
   "d04-e49": {
     "en": "The room is fifty **square meters**.",

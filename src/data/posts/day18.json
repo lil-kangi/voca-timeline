@@ -26,7 +26,8 @@
   "d18-c05": {
     "en": "A machine **malfunction** stopped the assembly line.",
     "ko": "기계 **고장**으로 조립 라인이 멈췄다.",
-    "tw": "아침부터 프린터 **malfunction** 남.. 걔는 내가 급할때만 말썽부리는 특기가 있음"
+    "tw": "아침부터 프린터 **malfunction** 남.. 걔는 내가 급할때만 말썽부리는 특기가 있음",
+    "tip": "동의어: failure 고장"
   },
   "d18-c06": {
     "en": "The **distribution** of the new catalog begins today.",
@@ -54,7 +55,8 @@
   "d18-c10": {
     "en": "Our main **competitor** cut its prices.",
     "ko": "우리의 주요 **경쟁사**가 가격을 내렸다.",
-    "tw": "옆집 치킨집 **competitor** 가 오픈함 사장님 눈에서 불 나옴 ㅋㅋㅋㅋ"
+    "tw": "옆집 치킨집 **competitor** 가 오픈함 사장님 눈에서 불 나옴 ㅋㅋㅋㅋ",
+    "tip": "동의어: rival 경쟁자"
   },
   "d18-c11": {
     "en": "**Demand** for electric cars keeps growing.",
@@ -120,12 +122,14 @@
   "d18-c22": {
     "en": "The restaurant is in a busy **area** of town.",
     "ko": "그 식당은 시내의 번화한 **지역**에 있다.",
-    "tw": "우리 동네 이 **area** 는 맛집 천국인데 월세도 천국급 가격이라 슬픔"
+    "tw": "우리 동네 이 **area** 는 맛집 천국인데 월세도 천국급 가격이라 슬픔",
+    "tip": "동의어: region 지역"
   },
   "d18-c23": {
     "en": "Here is a brief **overview** of the project.",
     "ko": "여기 프로젝트의 간단한 **개요**가 있다.",
-    "tw": "책 **overview** 만 읽고 다 읽은 척 하다가 질문 받으면 침묵 ㅋㅋㅋㅋ"
+    "tw": "책 **overview** 만 읽고 다 읽은 척 하다가 질문 받으면 침묵 ㅋㅋㅋㅋ",
+    "tip": "동의어: summary 개요"
   },
   "d18-c24": {
     "en": "Customers have **confidence** in our brand.",
@@ -136,12 +140,14 @@
   "d18-c25": {
     "en": "The driver paid a **fine** for illegal parking.",
     "ko": "운전자는 불법 주차로 **벌금**을 냈다.",
-    "tw": "주차 **fine** 5만원 뜸ㅠㅠ 딱 5분 댔는데 이게 무슨 일이야 트친들 어케 함"
+    "tw": "주차 **fine** 5만원 뜸ㅠㅠ 딱 5분 댔는데 이게 무슨 일이야 트친들 어케 함",
+    "tip": "동의어: penalty 벌금"
   },
   "d18-c26": {
     "en": "The storm caused serious **damage** to the roof.",
     "ko": "폭풍은 지붕에 심각한 **피해**를 입혔다.",
-    "tw": "폰 액정 **damage** 입음.. 떨어뜨린 건 폰인데 내 마음도 같이 깨짐"
+    "tw": "폰 액정 **damage** 입음.. 떨어뜨린 건 폰인데 내 마음도 같이 깨짐",
+    "tip": "동의어: harm 피해"
   },
   "d18-c27": {
     "en": "Our marketing **strategy** focuses on social media.",
@@ -151,7 +157,8 @@
   "d18-c28": {
     "en": "The company tried a new **method** of training.",
     "ko": "회사는 새로운 교육 **방식**을 시도했다.",
-    "tw": "요리 **method** 은 유튜브 영상 틀어놓고 정지 눌러가며 하는중ㅋㅋ"
+    "tw": "요리 **method** 은 유튜브 영상 틀어놓고 정지 눌러가며 하는중ㅋㅋ",
+    "tip": "동의어: approach 방식"
   },
   "d18-c29": {
     "en": "The tourism **industry** is recovering.",
@@ -186,7 +193,8 @@
   "d18-c34": {
     "en": "Our main **objective** is to increase sales.",
     "ko": "우리의 주된 **목표**는 매출을 늘리는 것이다.",
-    "tw": "올해 **objective** 는 한달에 책 한권 읽기였음 지금 2월인데 이미 실패함 ㅋㅋ"
+    "tw": "올해 **objective** 는 한달에 책 한권 읽기였음 지금 2월인데 이미 실패함 ㅋㅋ",
+    "tip": "동의어: goal 목표"
   },
   "d18-c35": {
     "en": "The tower is the city's main tourist **attraction**.",
@@ -224,17 +232,20 @@
   "d18-c41": {
     "en": "She overcame **adversity** to start her business.",
     "ko": "그녀는 **역경**을 이겨내고 사업을 시작했다.",
-    "tw": "야근 폭탄에 **adversity** 이라니 이번 위기만 넘기면 나도 성장하겠지 제발"
+    "tw": "야근 폭탄에 **adversity** 이라니 이번 위기만 넘기면 나도 성장하겠지 제발",
+    "tip": "동의어: hardship 역경"
   },
   "d18-c42": {
     "en": "Her **nomination** for the award surprised her.",
     "ko": "상 후보 **추천**은 그녀를 놀라게 했다.",
-    "tw": "팀 회식 장소 **nomination** 했는데 아무도 안 호응해줌 ㅋㅋ 난 맛집이라 생각했는데"
+    "tw": "팀 회식 장소 **nomination** 했는데 아무도 안 호응해줌 ㅋㅋ 난 맛집이라 생각했는데",
+    "tip": "동의어: appointment 지명"
   },
   "d18-c43": {
     "en": "After long **deliberation**, the jury reached a verdict.",
     "ko": "오랜 **숙고** 끝에 배심원단은 평결에 도달했다.",
-    "tw": "점심 메뉴 **deliberation** 이 10분 넘어가면 그냥 김밥 먹는거임 법칙 진심"
+    "tw": "점심 메뉴 **deliberation** 이 10분 넘어가면 그냥 김밥 먹는거임 법칙 진심",
+    "tip": "동의어: consideration 고려"
   },
   "d18-c44": {
     "en": "Managers have the **discretion** to approve small expenses.",
@@ -285,7 +296,8 @@
   "d18-c52": {
     "en": "The firm hired a **consultant** to cut costs.",
     "ko": "회사는 비용을 줄이려고 **컨설턴트**를 고용했다.",
-    "tw": "퇴사 고민 말했더니 **consultant** 가 되는 친구가 많은데 다 말이 달라 ㅠㅠ"
+    "tw": "퇴사 고민 말했더니 **consultant** 가 되는 친구가 많은데 다 말이 달라 ㅠㅠ",
+    "tip": "동의어: adviser 고문"
   },
   "d18-c53": {
     "en": "She earned a **certification** in project management.",
@@ -306,17 +318,20 @@
   "d18-e02": {
     "en": "She learned a new sales **technique**.",
     "ko": "그녀는 새로운 판매 **기법**을 배웠다.",
-    "tw": "공부 **technique** 은 많은데 결국 안 하면 소용없음 이게 진리임 ㄹㅇ"
+    "tw": "공부 **technique** 은 많은데 결국 안 하면 소용없음 이게 진리임 ㄹㅇ",
+    "tip": "동의어: method 방식"
   },
   "d18-e03": {
     "en": "Enter a four-**digit** security code.",
     "ko": "네 자리 **숫자** 보안 코드를 입력하세요.",
-    "tw": "로또 번호 6개 **digit** 다 틀려서 일주일 인생 또 연장됨 ㅠㅠ"
+    "tw": "로또 번호 6개 **digit** 다 틀려서 일주일 인생 또 연장됨 ㅠㅠ",
+    "tip": "동의어: number 숫자"
   },
   "d18-e04": {
     "en": "The banking **sector** is hiring again.",
     "ko": "은행 **부문**이 다시 채용을 하고 있다.",
-    "tw": "이 **sector** 는 월급이 최고인데 나는 매일 야근임 ㅋㅋ 이왜진"
+    "tw": "이 **sector** 는 월급이 최고인데 나는 매일 야근임 ㅋㅋ 이왜진",
+    "tip": "동의어: field 분야"
   },
   "d18-e05": {
     "en": "International **trade** has increased this year.",
@@ -342,7 +357,8 @@
   "d18-e09": {
     "en": "The report outlines the **merits** of the plan.",
     "ko": "보고서는 그 계획의 **장점**을 개략적으로 서술한다.",
-    "tw": "이 카페 **merit** 은 케이크 하나인데 그거 하나로 먹고 사는게 대단함"
+    "tw": "이 카페 **merit** 은 케이크 하나인데 그거 하나로 먹고 사는게 대단함",
+    "tip": "동의어: advantage 이점"
   },
   "d18-e10": {
     "en": "The meeting will be held in the **boardroom**.",
@@ -352,22 +368,26 @@
   "d18-e11": {
     "en": "He works with great **passion**.",
     "ko": "그는 대단한 **열정**을 갖고 일한다.",
-    "tw": "덕질에 쏟는 **passion** 으로 공부했으면 서울대 갔음 진심 ㄹㅇ"
+    "tw": "덕질에 쏟는 **passion** 으로 공부했으면 서울대 갔음 진심 ㄹㅇ",
+    "tip": "동의어: enthusiasm 열정"
   },
   "d18-e12": {
     "en": "Staff may request **time-off** with notice.",
     "ko": "직원은 사전 통지로 **휴식**을 신청할 수 있다.",
-    "tw": "연차 쓰고 **time-off** 즐기려는데 팀장님 카톡이 5개 와있음 ㅠㅠ 이게 쉬는거임?"
+    "tw": "연차 쓰고 **time-off** 즐기려는데 팀장님 카톡이 5개 와있음 ㅠㅠ 이게 쉬는거임?",
+    "tip": "동의어: leave 휴가"
   },
   "d18-e13": {
     "en": "The company has a plan for any natural **disaster**.",
     "ko": "회사는 모든 자연 **재해**에 대한 대책이 있다.",
-    "tw": "월요일 아침 지하철은 **disaster** 임 내 몸이 압축 파일이 되는 중"
+    "tw": "월요일 아침 지하철은 **disaster** 임 내 몸이 압축 파일이 되는 중",
+    "tip": "동의어: catastrophe 재난"
   },
   "d18-e14": {
     "en": "The **merchant** sells silk at the market.",
     "ko": "그 **상인**은 시장에서 비단을 판다.",
-    "tw": "시장 **merchant** 아주머니가 서비스 많이 줘서 오늘 장바구니 무거움 ㅋㅋ"
+    "tw": "시장 **merchant** 아주머니가 서비스 많이 줘서 오늘 장바구니 무거움 ㅋㅋ",
+    "tip": "동의어: trader 상인"
   },
   "d18-e15": {
     "en": "Scientists ran an **experiment** on the new material.",
@@ -403,12 +423,14 @@
   "d18-e21": {
     "en": "Each **shareholder** receives an annual report.",
     "ko": "모든 **주주**는 연간 보고서를 받는다.",
-    "tw": "우리 회사 **shareholder** 총회 열리는데 간식만 먹고 나옴 안건이 뭐였더라"
+    "tw": "우리 회사 **shareholder** 총회 열리는데 간식만 먹고 나옴 안건이 뭐였더라",
+    "tip": "동의어: stockholder 주주"
   },
   "d18-e22": {
     "en": "The company is in **transition** to a new system.",
     "ko": "회사는 새 시스템으로 **이행** 중이다.",
-    "tw": "학생에서 직장인으로 **transition** 과정 중인데 잠이 부족해서 힘듦 ㅠㅠ"
+    "tw": "학생에서 직장인으로 **transition** 과정 중인데 잠이 부족해서 힘듦 ㅠㅠ",
+    "tip": "동의어: shift 변화"
   },
   "d18-e23": {
     "en": "The firm has a competitive **edge** in pricing.",
@@ -419,17 +441,20 @@
   "d18-e24": {
     "en": "The **opposition** to the plan was strong.",
     "ko": "그 계획에 대한 **반대**는 강했다.",
-    "tw": "내 의견에 **opposition** 이 3명이나 있어서 회의 때 땀 흘림.. 일단 웃음"
+    "tw": "내 의견에 **opposition** 이 3명이나 있어서 회의 때 땀 흘림.. 일단 웃음",
+    "tip": "동의어: objection 반대"
   },
   "d18-e25": {
     "en": "Each **contestant** has three minutes.",
     "ko": "각 **출전자**는 3분의 시간이 있다.",
-    "tw": "오디션 프로 **contestant** 한 친구가 1차에서 떨어짐 근데 용기가 멋짐 트친들 응원"
+    "tw": "오디션 프로 **contestant** 한 친구가 1차에서 떨어짐 근데 용기가 멋짐 트친들 응원",
+    "tip": "동의어: competitor 경쟁자"
   },
   "d18-e26": {
     "en": "She has an **inclination** toward art.",
     "ko": "그녀는 예술에 대한 **성향**이 있다.",
-    "tw": "나는 아침형 인간이 아니라 올빼미 **inclination** 이 강함 새벽 3시가 제일 쌩쌩함"
+    "tw": "나는 아침형 인간이 아니라 올빼미 **inclination** 이 강함 새벽 3시가 제일 쌩쌩함",
+    "tip": "동의어: tendency 경향"
   },
   "d18-e27": {
     "en": "The campaign is gaining **momentum**.",
@@ -445,17 +470,20 @@
   "d18-e29": {
     "en": "The **memorial** honors the war's victims.",
     "ko": "그 **기념관**은 전쟁 희생자를 기린다.",
-    "tw": "서울 **memorial** 에 가보니까 사람이 너무 많아서 정작 볼 건 사람 뒤통수뿐임 ㅋㅋ"
+    "tw": "서울 **memorial** 에 가보니까 사람이 너무 많아서 정작 볼 건 사람 뒤통수뿐임 ㅋㅋ",
+    "tip": "동의어: monument 기념물"
   },
   "d18-e30": {
     "en": "The **allotment** of seats was fair.",
     "ko": "좌석 **할당**은 공정했다.",
-    "tw": "회식 메뉴 **allotment** 이 안 맞아서 누구는 많이 먹고 누구는 못 먹음 ㅠㅠ"
+    "tw": "회식 메뉴 **allotment** 이 안 맞아서 누구는 많이 먹고 누구는 못 먹음 ㅠㅠ",
+    "tip": "동의어: allocation 할당"
   },
   "d18-e31": {
     "en": "The **procurement** team orders all office supplies.",
     "ko": "**조달** 팀이 모든 사무용품을 주문한다.",
-    "tw": "야근 후 간식 **procurement** 은 내 몫이라서 지갑이 슬픔 오늘의 편의점 신상은 뭐임"
+    "tw": "야근 후 간식 **procurement** 은 내 몫이라서 지갑이 슬픔 오늘의 편의점 신상은 뭐임",
+    "tip": "동의어: acquisition 획득"
   },
   "d18-e32": {
     "en": "The hotel **concierge** booked us a taxi.",
@@ -465,12 +493,14 @@
   "d18-e33": {
     "en": "The scandal put the firm's future in **jeopardy**.",
     "ko": "그 스캔들은 회사의 미래를 **위험**에 빠뜨렸다.",
-    "tw": "앱 업뎃 안 하다가 내 폰 **jeopardy** 에 빠짐ㅋㅋ 해킹 걱정돼서 비번 다 바꿈"
+    "tw": "앱 업뎃 안 하다가 내 폰 **jeopardy** 에 빠짐ㅋㅋ 해킹 걱정돼서 비번 다 바꿈",
+    "tip": "동의어: risk 위험"
   },
   "d18-e34": {
     "en": "The bank asked for **collateral** for the loan.",
     "ko": "은행은 대출에 **담보물**을 요구했다.",
-    "tw": "대출 받을때 **collateral** 로 내 자취방 보증금 걸었는데 불안해 죽겠음 ㅠㅠ"
+    "tw": "대출 받을때 **collateral** 로 내 자취방 보증금 걸었는데 불안해 죽겠음 ㅠㅠ",
+    "tip": "동의어: security 담보"
   },
   "d18-e35": {
     "en": "A **stagehand** moved the set pieces.",
@@ -486,12 +516,14 @@
   "d18-e37": {
     "en": "She has a **flair** for design.",
     "ko": "그녀는 디자인에 **재능**이 있다.",
-    "tw": "내 친구는 요리에 **flair** 가 있어서 라면 끓여도 밀푀유 처럼 만듬 대박"
+    "tw": "내 친구는 요리에 **flair** 가 있어서 라면 끓여도 밀푀유 처럼 만듬 대박",
+    "tip": "동의어: talent 재능"
   },
   "d18-e38": {
     "en": "The **bookkeeper** records every payment.",
     "ko": "**경리 사원**은 모든 지급을 기록한다.",
-    "tw": "우리 회사 **bookkeeper** 님이 영수증 하나 빠져도 귀신같이 찾아냄 소름 ㅋㅋ"
+    "tw": "우리 회사 **bookkeeper** 님이 영수증 하나 빠져도 귀신같이 찾아냄 소름 ㅋㅋ",
+    "tip": "동의어: accountant 회계원"
   },
   "d18-e39": {
     "en": "Her **persistence** paid off.",
@@ -518,12 +550,14 @@
   "d18-e43": {
     "en": "Funding is the biggest **hurdle** for the startup.",
     "ko": "자금은 그 스타트업의 가장 큰 **장애물**이다.",
-    "tw": "가장 큰 **hurdle** 은 아침에 일어나는거임 알람 5개로도 못 넘음 ㅋㅋ"
+    "tw": "가장 큰 **hurdle** 은 아침에 일어나는거임 알람 5개로도 못 넘음 ㅋㅋ",
+    "tip": "동의어: obstacle 장애물"
   },
   "d18-e44": {
     "en": "**Reproduction** of this document is prohibited.",
     "ko": "이 문서의 **복제**는 금지되어 있다.",
-    "tw": "이 가방 **reproduction** 인데 진품이랑 구분 안돼서 소름 ㅋㅋ 근데 가격은 개착함"
+    "tw": "이 가방 **reproduction** 인데 진품이랑 구분 안돼서 소름 ㅋㅋ 근데 가격은 개착함",
+    "tip": "동의어: copy 복제품"
   },
   "d18-e45": {
     "en": "Only a **fraction** of the staff attended.",
@@ -539,7 +573,8 @@
   "d18-e47": {
     "en": "The author included a **citation** from the report.",
     "ko": "저자는 보고서에서 **인용**을 넣었다.",
-    "tw": "논문에 **citation** 100개 달았는데 교수님이 형식 틀렸다고 다시 하래 ㅠㅠ"
+    "tw": "논문에 **citation** 100개 달았는데 교수님이 형식 틀렸다고 다시 하래 ㅠㅠ",
+    "tip": "동의어: quotation 인용"
   },
   "d18-e48": {
     "en": "Workers voted to go on **strike**.",
@@ -550,7 +585,8 @@
   "d18-e49": {
     "en": "A **remnant** of the old wall still stands.",
     "ko": "옛 성벽의 **잔재**가 여전히 서 있다.",
-    "tw": "치킨 먹고 남은 **remnant** 는 무 3조각임 이걸 어떻게 버려 아까워 ㅠㅠ"
+    "tw": "치킨 먹고 남은 **remnant** 는 무 3조각임 이걸 어떻게 버려 아까워 ㅠㅠ",
+    "tip": "동의어: remainder 나머지"
   },
   "d18-e50": {
     "en": "An **influx** of tourists filled the hotels.",

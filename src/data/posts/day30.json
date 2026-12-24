@@ -13,7 +13,8 @@
   "d30-c03": {
     "en": "An online **poll** asked users about the new design.",
     "ko": "온라인 **여론조사**는 새 디자인에 대해 사용자들에게 물었다.",
-    "tw": "트친들 점심 **poll** 투표좀 김치찌개 vs 돈까스 나 결정장애임 ㅠㅠ"
+    "tw": "트친들 점심 **poll** 투표좀 김치찌개 vs 돈까스 나 결정장애임 ㅠㅠ",
+    "tip": "동의어: survey 설문 조사"
   },
   "d30-c04": {
     "en": "Fill out the **electronic form** below.",
@@ -29,7 +30,8 @@
   "d30-c06": {
     "en": "The ad gave a **compelling** reason to buy.",
     "ko": "광고는 구매해야 할 **설득력 있는** 이유를 제시했다.",
-    "tw": "친구가 **compelling** 하게 설득해서 결국 헬스장 등록함 근데 안가요 ㅋㅋ"
+    "tw": "친구가 **compelling** 하게 설득해서 결국 헬스장 등록함 근데 안가요 ㅋㅋ",
+    "tip": "동의어: persuasive 설득력 있는"
   },
   "d30-c07": {
     "en": "Winners will be chosen in a prize **drawing**.",
@@ -80,7 +82,8 @@
   "d30-c15": {
     "en": "Your name will **appear** on the confirmation page.",
     "ko": "확인 페이지에 이름이 **나타날** 것이다.",
-    "tw": "내 눈앞에 갑자기 바퀴벌레 **appear** 해서 소리 지르고 이사 고민중ㅠㅠ"
+    "tw": "내 눈앞에 갑자기 바퀴벌레 **appear** 해서 소리 지르고 이사 고민중ㅠㅠ",
+    "tip": "동의어: show up 나타나다"
   },
   "d30-c16": {
     "en": "Rate your experience on a **scale** of one to five.",
@@ -91,7 +94,8 @@
   "d30-c17": {
     "en": "Financial **aid** is available for students.",
     "ko": "학생들은 재정 **지원**을 받을 수 있다.",
-    "tw": "친구한테 이사 **aid** 해주러 갔다가 짐꾼으로 전락 점심은 짜장면임 ㅋㅋ"
+    "tw": "친구한테 이사 **aid** 해주러 갔다가 짐꾼으로 전락 점심은 짜장면임 ㅋㅋ",
+    "tip": "동의어: assist 돕다"
   },
   "d30-c18": {
     "en": "The sign warns of a safety **hazard**.",
@@ -118,7 +122,8 @@
   "d30-c22": {
     "en": "The fabric may **shrink** after washing.",
     "ko": "그 천은 세탁 후 **줄어들** 수 있다.",
-    "tw": "빨래 돌렸더니 니트 **shrink** 됨 이제 우리 고양이 옷이 되엇다 ㅠㅠ"
+    "tw": "빨래 돌렸더니 니트 **shrink** 됨 이제 우리 고양이 옷이 되엇다 ㅠㅠ",
+    "tip": "동의어: decrease 줄어들다"
   },
   "d30-c23": {
     "en": "Staff should not **mishandle** the equipment.",
@@ -155,7 +160,8 @@
   "d30-c29": {
     "en": "Please reduce **waste** by recycling.",
     "ko": "재활용으로 **쓰레기**를 줄여 주세요.",
-    "tw": "오늘 분리수거 **waste** 양 실화냐 배달 용기만 산이 됨 반성중임 ㅠㅠ"
+    "tw": "오늘 분리수거 **waste** 양 실화냐 배달 용기만 산이 됨 반성중임 ㅠㅠ",
+    "tip": "동의어: trash 쓰레기"
   },
   "d30-c30": {
     "en": "The city plans to close the **landfill**.",
@@ -181,7 +187,8 @@
   "d30-c34": {
     "en": "She is known for her **advocacy** of clean air.",
     "ko": "그녀는 깨끗한 공기에 대한 **옹호**로 유명하다.",
-    "tw": "환경 **advocacy** 한다고 텀블러 샀는데 컬렉션 20개째임 이게 환경 보호?"
+    "tw": "환경 **advocacy** 한다고 텀블러 샀는데 컬렉션 20개째임 이게 환경 보호?",
+    "tip": "동의어: support 지지"
   },
   "d30-c35": {
     "en": "Our **sightseeing** tours start at 9 a.m.",
@@ -226,17 +233,20 @@
   "d30-c43": {
     "en": "The hotel has **stunning** views of the sea.",
     "ko": "호텔은 바다의 **놀랄 만큼 멋진** 전망을 가졌다.",
-    "tw": "**stunning** 한 야경 보고 입 벌림 근데 사진엔 안담겨서 아쉽 ㅠㅠ"
+    "tw": "**stunning** 한 야경 보고 입 벌림 근데 사진엔 안담겨서 아쉽 ㅠㅠ",
+    "tip": "동의어: spectacular 장관인"
   },
   "d30-c44": {
     "en": "The area has many **dining establishments**.",
     "ko": "그 지역에는 **식당**이 많다.",
-    "tw": "**dining establishment** 갔다 밥값 보고 놀람 이 가격이면 집에서 해먹는게 낫겟음"
+    "tw": "**dining establishment** 갔다 밥값 보고 놀람 이 가격이면 집에서 해먹는게 낫겟음",
+    "tip": "동의어: eatery 식당"
   },
   "d30-c45": {
     "en": "The spa is a great place to **unwind**.",
     "ko": "스파는 **긴장을 풀기에** 좋은 장소이다.",
-    "tw": "퇴근하고 **unwind** 하려고 맥주 한캔 근데 오늘도 새벽 2시 ㅋㅋ"
+    "tw": "퇴근하고 **unwind** 하려고 맥주 한캔 근데 오늘도 새벽 2시 ㅋㅋ",
+    "tip": "동의어: relax 긴장을 풀다"
   },
   "d30-c46": {
     "en": "**Seasonality** affects hotel prices.",
@@ -261,7 +271,8 @@
   "d30-c50": {
     "en": "Check in **via** our mobile app.",
     "ko": "저희 모바일 앱**을 통해** 체크인하세요.",
-    "tw": "서울에서 부산 **via** 대전으로 가는 기차 탔더니 왜 이렇게 오래걸림 ㅠㅠ"
+    "tw": "서울에서 부산 **via** 대전으로 가는 기차 탔더니 왜 이렇게 오래걸림 ㅠㅠ",
+    "tip": "동의어: by way of ~를 경유하여"
   },
   "d30-c51": {
     "en": "The mountain road is **inaccessible** in winter.",
@@ -271,7 +282,8 @@
   "d30-c52": {
     "en": "Heavy rain **impeded** traffic.",
     "ko": "폭우가 교통을 **방해했다**.",
-    "tw": "밥먹고 나면 졸음이 몰려와서 오후 업무 **impede** 함 점심 후 잠은 인간의 본능임"
+    "tw": "밥먹고 나면 졸음이 몰려와서 오후 업무 **impede** 함 점심 후 잠은 인간의 본능임",
+    "tip": "동의어: hinder 방해하다"
   },
   "d30-c53": {
     "en": "Guests are invited to a film **preview**.",
@@ -281,7 +293,8 @@
   "d30-c54": {
     "en": "The singer will **autograph** posters after the show.",
     "ko": "가수는 공연 후 포스터에 **서명할** 것이다.",
-    "tw": "배우 **autograph** 받음!! 이 사인 평생 보관할거임 코팅할까 고민중 ㅋㅋ"
+    "tw": "배우 **autograph** 받음!! 이 사인 평생 보관할거임 코팅할까 고민중 ㅋㅋ",
+    "tip": "동의어: signature 서명"
   },
   "d30-c55": {
     "en": "The **composer** wrote a famous opera.",
@@ -302,12 +315,14 @@
   "d30-c58": {
     "en": "Members **are entitled to** free parking.",
     "ko": "회원은 무료 주차를 **받을 자격이 있다**.",
-    "tw": "환불 **be entitled to** 한다는 말 믿고 샀는데 막상 조건이 더 많았음 ㅋㅋ"
+    "tw": "환불 **be entitled to** 한다는 말 믿고 샀는데 막상 조건이 더 많았음 ㅋㅋ",
+    "tip": "동의어: be eligible for ~할 자격이 있다"
   },
   "d30-c59": {
     "en": "There will be a 15-minute **intermission**.",
     "ko": "15분의 **중간 휴식 시간**이 있을 것이다.",
-    "tw": "뮤지컬 **intermission** 에 화장실 줄 40분임 2막 놓칠뻔했음 ㅠㅠ"
+    "tw": "뮤지컬 **intermission** 에 화장실 줄 40분임 2막 놓칠뻔했음 ㅠㅠ",
+    "tip": "동의어: break 휴식 시간"
   },
   "d30-c60": {
     "en": "The dance **troupe** will tour Asia.",
@@ -329,7 +344,8 @@
   "d30-c63": {
     "en": "The museum shows **an array of** modern art.",
     "ko": "박물관은 **다양한** 현대 미술을 전시한다.",
-    "tw": "**an array of** 메뉴 앞에서 결정장애 발동 20분째 고민중 사장님 죄송해요 ㅠㅠ"
+    "tw": "**an array of** 메뉴 앞에서 결정장애 발동 20분째 고민중 사장님 죄송해요 ㅠㅠ",
+    "tip": "동의어: a variety of 다양한"
   },
   "d30-c64": {
     "en": "The school **choir** will sing on Friday.",
@@ -345,7 +361,8 @@
   "d30-c66": {
     "en": "The **venue** can hold 500 guests.",
     "ko": "그 **장소**는 500명을 수용할 수 있다.",
-    "tw": "콘서트 **venue** 위치 보고 절망 집에서 3시간 거리임 근데 가야지 ㅠㅠ"
+    "tw": "콘서트 **venue** 위치 보고 절망 집에서 3시간 거리임 근데 가야지 ㅠㅠ",
+    "tip": "동의어: location 장소"
   },
   "d30-c67": {
     "en": "You are **cordially** invited to our opening.",
@@ -366,7 +383,8 @@
   "d30-c70": {
     "en": "The gallery will **showcase** local artists.",
     "ko": "갤러리는 지역 예술가들을 **소개할** 것이다.",
-    "tw": "내 최애를 **showcase** 하는 무대 보고 눈물 흘림 이 맛에 덕질함 ㅠㅠ"
+    "tw": "내 최애를 **showcase** 하는 무대 보고 눈물 흘림 이 맛에 덕질함 ㅠㅠ",
+    "tip": "동의어: display 전시하다"
   },
   "d30-e01": {
     "en": "The **unit price** is listed on the invoice.",
@@ -386,7 +404,8 @@
   "d30-e04": {
     "en": "Our team will **fix the problem** today.",
     "ko": "우리 팀이 오늘 **문제를 해결할** 것이다.",
-    "tw": "**fix the problem** 하려고 재부팅했더니 문제가 더 커짐 컴퓨터야 왜그래 ㅠㅠ"
+    "tw": "**fix the problem** 하려고 재부팅했더니 문제가 더 커짐 컴퓨터야 왜그래 ㅠㅠ",
+    "tip": "동의어: resolve 해결하다"
   },
   "d30-e05": {
     "en": "Please **call for assistance** if you are lost.",
@@ -411,7 +430,8 @@
   "d30-e09": {
     "en": "The project is **on track** for July.",
     "ko": "프로젝트는 7월에 맞춰 **제대로 진행되고 있다**.",
-    "tw": "야근했더니 프로젝트 **on track** 임 그 대신 내 건강은 탈선"
+    "tw": "야근했더니 프로젝트 **on track** 임 그 대신 내 건강은 탈선",
+    "tip": "동의어: on schedule 예정대로"
   },
   "d30-e10": {
     "en": "Please confirm the **estimated date** of arrival.",
@@ -446,12 +466,14 @@
   "d30-e16": {
     "en": "We had a two-hour **stopover** in Dubai.",
     "ko": "우리는 두바이에서 두 시간 **경유**했다.",
-    "tw": "**stopover** 8시간이라 시내 구경하려했는데 공항에서 잠만 잠 ㅋㅋ"
+    "tw": "**stopover** 8시간이라 시내 구경하려했는데 공항에서 잠만 잠 ㅋㅋ",
+    "tip": "동의어: layover 경유"
   },
   "d30-e17": {
     "en": "Please place bags in the **overhead compartment**.",
     "ko": "가방은 **머리 위 짐칸**에 넣어 주세요.",
-    "tw": "**overhead compartment** 이 다 차서 내 가방은 발밑에 둠 다리 아파 ㅠㅠ"
+    "tw": "**overhead compartment** 이 다 차서 내 가방은 발밑에 둠 다리 아파 ㅠㅠ",
+    "tip": "동의어: overhead bin 머리 위 짐칸"
   },
   "d30-e18": {
     "en": "**Frequent flyers** get free lounge access.",
@@ -471,7 +493,8 @@
   "d30-e21": {
     "en": "We visited the ancient **ruins** on foot.",
     "ko": "우리는 고대 **유적**을 걸어서 방문했다.",
-    "tw": "로마 **ruins** 가면 옛날 사람들이 어떻게 이런걸 지었는지 경외감 들더라 진심"
+    "tw": "로마 **ruins** 가면 옛날 사람들이 어떻게 이런걸 지었는지 경외감 들더라 진심",
+    "tip": "동의어: remains 유적"
   },
   "d30-e22": {
     "en": "She received a prize **in recognition of** her work.",
@@ -481,7 +504,8 @@
   "d30-e23": {
     "en": "The **seating plan** is posted at the door.",
     "ko": "**좌석 배치도**는 문에 게시되어 있다.",
-    "tw": "결혼식 **seating plan** 짜는데 친척들 사이가 안좋아서 퍼즐임 머리 아파ㅠㅠ"
+    "tw": "결혼식 **seating plan** 짜는데 친척들 사이가 안좋아서 퍼즐임 머리 아파ㅠㅠ",
+    "tip": "동의어: seating chart 좌석 배치도"
   },
   "d30-e24": {
     "en": "The **conclusion** of the movie surprised everyone.",
@@ -501,12 +525,14 @@
   "d30-e27": {
     "en": "The report lists the **pros and cons** of the plan.",
     "ko": "보고서는 계획의 **장단점**을 나열한다.",
-    "tw": "이직할지 **pros and cons** 적어봤는데 단점 칸이 더 길음 현타 옴"
+    "tw": "이직할지 **pros and cons** 적어봤는데 단점 칸이 더 길음 현타 옴",
+    "tip": "동의어: advantages and disadvantages 장단점"
   },
   "d30-e28": {
     "en": "The insurance covers **breakage** during shipping.",
     "ko": "보험은 배송 중 **파손**을 보장한다.",
-    "tw": "택배 **breakage** 때문에 반품했더니 이번엔 반품 중에 또 깨짐 이게 무슨 일임 ㅠㅠ"
+    "tw": "택배 **breakage** 때문에 반품했더니 이번엔 반품 중에 또 깨짐 이게 무슨 일임 ㅠㅠ",
+    "tip": "동의어: damage 손상"
   },
   "d30-e29": {
     "en": "The old bridge may **collapse** soon.",
@@ -526,7 +552,8 @@
   "d30-e32": {
     "en": "The new model shows great **adaptability**.",
     "ko": "새 모델은 뛰어난 **적응성**을 보여준다.",
-    "tw": "**adaptability** 가 직장인 필수 스킬 나는 월요일에도 적응 못함 ㅋㅋ"
+    "tw": "**adaptability** 가 직장인 필수 스킬 나는 월요일에도 적응 못함 ㅋㅋ",
+    "tip": "동의어: flexibility 유연성"
   },
   "d30-e33": {
     "en": "The plant reduced its **emissions** by 20 percent.",
@@ -542,7 +569,8 @@
   "d30-e35": {
     "en": "Water **scarcity** is a growing problem.",
     "ko": "물 **부족**은 커지는 문제이다.",
-    "tw": "**scarcity** 마케팅 한정판이라니까 바로 삼 나 호구임 ㅋㅋ 알면서도 당함"
+    "tw": "**scarcity** 마케팅 한정판이라니까 바로 삼 나 호구임 ㅋㅋ 알면서도 당함",
+    "tip": "동의어: shortage 부족"
   },
   "d30-e36": {
     "en": "The plant can **purify** drinking water.",
@@ -552,7 +580,8 @@
   "d30-e37": {
     "en": "The storm **devastated** the coastal town.",
     "ko": "폭풍은 해안 마을을 **황폐하게 했다**.",
-    "tw": "태풍이 우리 동네 **devastate** 해서 어제 하루종일 복구 작업함 ㅠㅠ 다들 괜찮아?"
+    "tw": "태풍이 우리 동네 **devastate** 해서 어제 하루종일 복구 작업함 ㅠㅠ 다들 괜찮아?",
+    "tip": "동의어: destroy 파괴하다"
   },
   "d30-e38": {
     "en": "The campaign promotes **energy conservation**.",
@@ -590,7 +619,8 @@
   "d30-e44": {
     "en": "Factories release harmful **pollutants**.",
     "ko": "공장은 해로운 **오염 물질**을 배출한다.",
-    "tw": "**pollutant** 가득한 지하철 공기 마시며 출근중 내 폐는 오늘도 일함 ㅋㅋ"
+    "tw": "**pollutant** 가득한 지하철 공기 마시며 출근중 내 폐는 오늘도 일함 ㅋㅋ",
+    "tip": "동의어: contaminant 오염 물질"
   },
   "d30-e45": {
     "en": "The country is cutting its use of **fossil fuels**.",
@@ -600,7 +630,8 @@
   "d30-e46": {
     "en": "He enjoyed a short **sojourn** in Italy.",
     "ko": "그는 이탈리아에서 짧은 **체류**를 즐겼다.",
-    "tw": "제주 **sojourn** 일주일 계획했는데 비가 6일 옴 그냥 숙소에서 넷플 봄 ㅋㅋ"
+    "tw": "제주 **sojourn** 일주일 계획했는데 비가 6일 옴 그냥 숙소에서 넷플 봄 ㅋㅋ",
+    "tip": "동의어: stay 체류"
   },
   "d30-e47": {
     "en": "The film faced **censorship** in some countries.",
@@ -610,7 +641,8 @@
   "d30-e48": {
     "en": "The marketing **tactics** boosted sales.",
     "ko": "마케팅 **전략**이 매출을 끌어올렸다.",
-    "tw": "면접 **tactics** 로 일단 웃기만 하는중 결과는 내일 나옴 떨림 ㅠㅠ"
+    "tw": "면접 **tactics** 로 일단 웃기만 하는중 결과는 내일 나옴 떨림 ㅠㅠ",
+    "tip": "동의어: strategy 전략"
   },
   "d30-e49": {
     "en": "The film's **premiere** will be held in Seoul.",

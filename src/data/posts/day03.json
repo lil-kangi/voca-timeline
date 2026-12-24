@@ -26,7 +26,8 @@
   "d03-c05": {
     "en": "The hotel **offers** free breakfast.",
     "ko": "그 호텔은 무료 아침 식사를 **제공한다**.",
-    "tw": "트친들 알바 사장님이 시급 올려준다고 **offer** 하심 이거 진짜임?"
+    "tw": "트친들 알바 사장님이 시급 올려준다고 **offer** 하심 이거 진짜임?",
+    "tip": "동의어: provide 제공하다"
   },
   "d03-c06": {
     "en": "What is the **status** of my order?",
@@ -67,7 +68,8 @@
   "d03-c12": {
     "en": "Would you like to **join** our team?",
     "ko": "저희 팀에 **합류하시겠어요**?",
-    "tw": "새해라 헬스장 **join** 함 오늘까지 간 횟수 0회 회원카드만 지갑에서 운동중"
+    "tw": "새해라 헬스장 **join** 함 오늘까지 간 횟수 0회 회원카드만 지갑에서 운동중",
+    "tip": "동의어: sign up 등록하다"
   },
   "d03-c13": {
     "en": "Can I **borrow** your stapler?",
@@ -130,17 +132,20 @@
   "d03-c23": {
     "en": "The electricity **bill** arrives monthly.",
     "ko": "전기 요금 **고지서**는 매달 도착한다.",
-    "tw": "우편함에 **bill** 이 가득.. 월급날 다음날 통장 잔고 이렇게 비는거 맞음?"
+    "tw": "우편함에 **bill** 이 가득.. 월급날 다음날 통장 잔고 이렇게 비는거 맞음?",
+    "tip": "동의어: invoice 청구서"
   },
   "d03-c24": {
     "en": "My **colleague** will help you.",
     "ko": "제 **동료**가 도와드릴 겁니다.",
-    "tw": "옆자리 **colleague** 점심 메뉴 고르는 패턴 파악 완료 이제 내가 먼저 맞힘"
+    "tw": "옆자리 **colleague** 점심 메뉴 고르는 패턴 파악 완료 이제 내가 먼저 맞힘",
+    "tip": "동의어: coworker 동료"
   },
   "d03-c25": {
     "en": "Please **review** the report before the meeting.",
     "ko": "회의 전에 보고서를 **검토해** 주세요.",
-    "tw": "맛집 **review** 믿고 갔다가 줄만 1시간 섰음 내 별점은 1점…"
+    "tw": "맛집 **review** 믿고 갔다가 줄만 1시간 섰음 내 별점은 1점…",
+    "tip": "동의어: examine 검토하다"
   },
   "d03-c26": {
     "en": "The repairs will **cost** about 500 dollars.",
@@ -150,7 +155,8 @@
   "d03-c27": {
     "en": "I'm afraid I can't **make it** to the meeting.",
     "ko": "죄송하지만 회의에 **참석할** 수 없을 것 같아요.",
-    "tw": "오늘 번개모임 **make it** 하려고 야근 접고 뛰는중임 트친들 기다려줘"
+    "tw": "오늘 번개모임 **make it** 하려고 야근 접고 뛰는중임 트친들 기다려줘",
+    "tip": "동의어: attend 참석하다"
   },
   "d03-c28": {
     "en": "Could you **proofread** this letter for me?",
@@ -171,7 +177,8 @@
   "d03-c31": {
     "en": "We handed out **flyers** at the station.",
     "ko": "우리는 역에서 **전단**을 나눠 주었다.",
-    "tw": "지하철역 앞에서 **flyer** 안받고 지나치면 마음 아파서 결국 다 받음.."
+    "tw": "지하철역 앞에서 **flyer** 안받고 지나치면 마음 아파서 결국 다 받음..",
+    "tip": "동의어: leaflet 전단"
   },
   "d03-c32": {
     "en": "The **deadline** is next Friday.",
@@ -188,12 +195,14 @@
   "d03-c34": {
     "en": "Mr. Han will **take over** the project.",
     "ko": "한 씨가 그 프로젝트를 **인계받을** 것이다.",
-    "tw": "선배가 퇴사하면서 업무 **take over** 했는데 설명서가 한 줄임"
+    "tw": "선배가 퇴사하면서 업무 **take over** 했는데 설명서가 한 줄임",
+    "tip": "동의어: assume (책임을) 떠맡다"
   },
   "d03-c35": {
     "en": "When did you **get to** the office?",
     "ko": "사무실에 언제 **도착했나요**?",
-    "tw": "회사 **get to** 했는데 지갑을 두고 옴 오늘 점심 굶는날 ㅎㅎ"
+    "tw": "회사 **get to** 했는데 지갑을 두고 옴 오늘 점심 굶는날 ㅎㅎ",
+    "tip": "동의어: reach ~에 도착하다"
   },
   "d03-c36": {
     "en": "Please **return** the books by Friday.",
@@ -244,7 +253,8 @@
   "d03-c44": {
     "en": "I'll **find out** when the next train leaves.",
     "ko": "다음 열차가 언제 떠나는지 **알아볼게요**.",
-    "tw": "걔가 나 좋아하는지 **find out** 하려고 걔 SNS 정주행중임 도와줘"
+    "tw": "걔가 나 좋아하는지 **find out** 하려고 걔 SNS 정주행중임 도와줘",
+    "tip": "동의어: discover 알아내다"
   },
   "d03-c45": {
     "en": "Both sides signed the **agreement**.",
@@ -255,7 +265,8 @@
   "d03-c46": {
     "en": "A **formal** dress code is required.",
     "ko": "**격식을 갖춘** 복장이 요구된다.",
-    "tw": "**formal** 한 자리라고 해서 정장입고 갔는데 나만 정장이었음 개민망"
+    "tw": "**formal** 한 자리라고 해서 정장입고 갔는데 나만 정장이었음 개민망",
+    "tip": "동의어: official 공식적인"
   },
   "d03-c47": {
     "en": "The annual **banquet** is held in December.",
@@ -293,7 +304,8 @@
   "d03-e04": {
     "en": "The files are kept in the **storeroom**.",
     "ko": "파일들은 **저장실**에 보관되어 있다.",
-    "tw": "**storeroom** 정리하다 5년전 크리스마스 장식 발견함 시간여행임"
+    "tw": "**storeroom** 정리하다 5년전 크리스마스 장식 발견함 시간여행임",
+    "tip": "동의어: stockroom 창고"
   },
   "d03-e05": {
     "en": "The doors open **automatically**.",
@@ -328,7 +340,8 @@
   "d03-e11": {
     "en": "Please wear your **name tag** at all times.",
     "ko": "항상 **명찰**을 착용해 주세요.",
-    "tw": "행사장에서 **name tag** 거꾸로 달고 하루종일 돌아다님.. 아무도 말 안 해줌"
+    "tw": "행사장에서 **name tag** 거꾸로 달고 하루종일 돌아다님.. 아무도 말 안 해줌",
+    "tip": "동의어: badge 명찰"
   },
   "d03-e12": {
     "en": "The architect showed us the **blueprint**.",
@@ -353,7 +366,8 @@
   "d03-e16": {
     "en": "The **crew** finished the job early.",
     "ko": "**작업반**이 일을 일찍 끝냈다.",
-    "tw": "드디어 우리 **crew** 모여서 야간 작업 시작함 편의점 커피 필수"
+    "tw": "드디어 우리 **crew** 모여서 야간 작업 시작함 편의점 커피 필수",
+    "tip": "동의어: team 팀"
   },
   "d03-e17": {
     "en": "A large **banner** hangs over the entrance.",
@@ -363,17 +377,20 @@
   "d03-e18": {
     "en": "The **attorney** reviewed the contract.",
     "ko": "**변호사**가 계약서를 검토했다.",
-    "tw": "법정 드라마 보고 **attorney** 되고싶다 했는데 법전 두께 보고 바로 포기함"
+    "tw": "법정 드라마 보고 **attorney** 되고싶다 했는데 법전 두께 보고 바로 포기함",
+    "tip": "동의어: lawyer 변호사"
   },
   "d03-e19": {
     "en": "We will **look into** the problem.",
     "ko": "저희가 그 문제를 **조사해** 보겠습니다.",
-    "tw": "팀장님이 이 실수 **look into** 하라는데 내가 범인인것 같은 불안감…"
+    "tw": "팀장님이 이 실수 **look into** 하라는데 내가 범인인것 같은 불안감…",
+    "tip": "동의어: investigate 조사하다"
   },
   "d03-e20": {
     "en": "Employees take breaks in the **staff lounge**.",
     "ko": "직원들은 **직원 휴게실**에서 쉰다.",
-    "tw": "회사 **staff lounge** 안마의자 쟁탈전 개치열함 점심시간은 전쟁임"
+    "tw": "회사 **staff lounge** 안마의자 쟁탈전 개치열함 점심시간은 전쟁임",
+    "tip": "동의어: break room 휴게실"
   },
   "d03-e21": {
     "en": "Files are arranged **in alphabetical order**.",
@@ -383,17 +400,20 @@
   "d03-e22": {
     "en": "Our **business hours** are nine to six.",
     "ko": "저희 **영업시간**은 9시부터 6시까지입니다.",
-    "tw": "병원 **business hours** 확인 안하고 갔다가 문닫음.. 오늘도 헛걸음"
+    "tw": "병원 **business hours** 확인 안하고 갔다가 문닫음.. 오늘도 헛걸음",
+    "tip": "동의어: opening hours 영업시간"
   },
   "d03-e23": {
     "en": "Could you **give me a hand** with these boxes?",
     "ko": "이 상자들 옮기는 걸 **도와주시겠어요**?",
-    "tw": "이사날 친구가 **give a hand** 해준다더니 치킨만 먹고 감ㅋㅋ 짐은 내가 다 옮김"
+    "tw": "이사날 친구가 **give a hand** 해준다더니 치킨만 먹고 감ㅋㅋ 짐은 내가 다 옮김",
+    "tip": "동의어: assist 돕다"
   },
   "d03-e24": {
     "en": "I'm taking a **day off** tomorrow.",
     "ko": "나는 내일 **하루 쉰다**.",
-    "tw": "**day off** 인데 눈이 6시에 떠짐 몸이 이미 회사 노예임…"
+    "tw": "**day off** 인데 눈이 6시에 떠짐 몸이 이미 회사 노예임…",
+    "tip": "동의어: time off 휴가"
   },
   "d03-e25": {
     "en": "The seminar was **well attended**.",
@@ -403,12 +423,14 @@
   "d03-e26": {
     "en": "A **sales associate** will help you.",
     "ko": "**영업 사원**이 도와드릴 것이다.",
-    "tw": "전자매장 **sales associate** 분이 너무 친절하셔서 나도 모르게 결제함"
+    "tw": "전자매장 **sales associate** 분이 너무 친절하셔서 나도 모르게 결제함",
+    "tip": "동의어: salesperson 판매원"
   },
   "d03-e27": {
     "en": "We prefer a **face-to-face** meeting.",
     "ko": "우리는 **대면** 회의를 선호한다.",
-    "tw": "**face-to-face** 미팅이 오랜만이라 말 어떻게하는지 까먹음…"
+    "tw": "**face-to-face** 미팅이 오랜만이라 말 어떻게하는지 까먹음…",
+    "tip": "동의어: in person 직접 만나서"
   },
   "d03-e28": {
     "en": "Trucks are waiting at the **loading dock**.",
@@ -418,7 +440,8 @@
   "d03-e29": {
     "en": "The company **outsources** its customer service.",
     "ko": "그 회사는 고객 서비스를 **외부에 위탁한다**.",
-    "tw": "우리 팀 일을 다른 회사에 **outsource** 한다는데 내 일자리는 안녕이냐…"
+    "tw": "우리 팀 일을 다른 회사에 **outsource** 한다는데 내 일자리는 안녕이냐…",
+    "tip": "동의어: contract out 외부에 맡기다"
   },
   "d03-e30": {
     "en": "Join our **webinar** on Friday.",
@@ -433,17 +456,20 @@
   "d03-e32": {
     "en": "The **company retreat** will be in May.",
     "ko": "**회사 야유회**는 5월에 있을 것이다.",
-    "tw": "**company retreat** 가서도 결국 업무얘기만 함 이게 쉬는거 맞나요"
+    "tw": "**company retreat** 가서도 결국 업무얘기만 함 이게 쉬는거 맞나요",
+    "tip": "동의어: outing 야유회"
   },
   "d03-e33": {
     "en": "She has all the necessary **credentials**.",
     "ko": "그녀는 필요한 **자격증**을 모두 갖고 있다.",
-    "tw": "토익 **credential** 따려고 공부중인데 오늘도 단어 5개 외우고 졸았음"
+    "tw": "토익 **credential** 따려고 공부중인데 오늘도 단어 5개 외우고 졸았음",
+    "tip": "동의어: qualification 자격"
   },
   "d03-e34": {
     "en": "Her **field of expertise** is marketing.",
     "ko": "그녀의 **전문 분야**는 마케팅이다.",
-    "tw": "내 **field of expertise** 는 침대에서 안일어나기 자격증 있음 ㅋㅋ"
+    "tw": "내 **field of expertise** 는 침대에서 안일어나기 자격증 있음 ㅋㅋ",
+    "tip": "동의어: specialty 전문 분야"
   },
   "d03-e35": {
     "en": "**Business attire** is required.",
@@ -458,7 +484,8 @@
   "d03-e37": {
     "en": "Each **segment** of the show lasts ten minutes.",
     "ko": "쇼의 각 **부분**은 10분간 이어진다.",
-    "tw": "오늘 업무중 이 **segment** 만 내가 담당인데 왜 다 내 책임이 됨?"
+    "tw": "오늘 업무중 이 **segment** 만 내가 담당인데 왜 다 내 책임이 됨?",
+    "tip": "동의어: section 부분"
   },
   "d03-e38": {
     "en": "He can **troubleshoot** computer problems.",
@@ -468,12 +495,14 @@
   "d03-e39": {
     "en": "The **diagram** shows the process.",
     "ko": "**도표**가 과정을 보여 준다.",
-    "tw": "보고서에 **diagram** 하나 넣었더니 팀장님이 이거 뭔소린지 모르겟대;;"
+    "tw": "보고서에 **diagram** 하나 넣었더니 팀장님이 이거 뭔소린지 모르겟대;;",
+    "tip": "동의어: chart 도표"
   },
   "d03-e40": {
     "en": "Experts spoke at the **symposium**.",
     "ko": "전문가들이 **심포지엄**에서 발언했다.",
-    "tw": "대학 **symposium** 갔다가 발표 내용 하나도 이해못함 간식만 챙김ㅋㅋ"
+    "tw": "대학 **symposium** 갔다가 발표 내용 하나도 이해못함 간식만 챙김ㅋㅋ",
+    "tip": "동의어: conference 회의"
   },
   "d03-e41": {
     "en": "The brand uses a bright **color scheme**.",
@@ -493,12 +522,14 @@
   "d03-e44": {
     "en": "The department is **short-staffed**.",
     "ko": "그 부서는 **직원이 부족하다**.",
-    "tw": "오늘 팀이 **short-staffed** 라서 나 점심 오후 3시에 먹음 배고파 죽는줄"
+    "tw": "오늘 팀이 **short-staffed** 라서 나 점심 오후 3시에 먹음 배고파 죽는줄",
+    "tip": "동의어: understaffed 직원이 부족한"
   },
   "d03-e45": {
     "en": "The directors met in the **boardroom**.",
     "ko": "이사들은 **중역 회의실**에서 만났다.",
-    "tw": "**boardroom** 에 불려가서 고개만 끄덕임.. 높으신 분들 앞에선 말못함"
+    "tw": "**boardroom** 에 불려가서 고개만 끄덕임.. 높으신 분들 앞에선 말못함",
+    "tip": "동의어: conference room 회의실"
   },
   "d03-e46": {
     "en": "We held a **videoconference** with Tokyo.",
@@ -508,7 +539,8 @@
   "d03-e47": {
     "en": "Thousands attended the **convention**.",
     "ko": "수천 명이 **총회**에 참석했다.",
-    "tw": "우리 동네 **convention** 센터에서 덕질 행사함 월급 다 털려서 옴"
+    "tw": "우리 동네 **convention** 센터에서 덕질 행사함 월급 다 털려서 옴",
+    "tip": "동의어: conference 회의, 총회"
   },
   "d03-e48": {
     "en": "You need **authorization** to enter.",

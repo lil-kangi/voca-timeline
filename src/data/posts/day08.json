@@ -20,7 +20,8 @@
     "en": "The radio station will **broadcast** the game live.",
     "ko": "라디오 방송국은 그 경기를 생중계로 **방송할** 것이다.",
     "tw": "사내 **broadcast** 끝난 줄 알고 진행 맡은 동기가 \"아 떨렸다\" 함. 마이크 켜져 있었음 ㅋㅋ",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: air 방송하다"
   },
   "d08-c05": {
     "en": "A sales **representative** will contact you shortly.",
@@ -37,7 +38,8 @@
   "d08-c07": {
     "en": "She attended a **culinary** school in Paris.",
     "ko": "그녀는 파리의 **요리** 학교에 다녔다.",
-    "tw": "**culinary** 학원 다닌 지 한 달인데 아직 칼질만 배워서 집에선 라면 먹음 ㅋㅋ"
+    "tw": "**culinary** 학원 다닌 지 한 달인데 아직 칼질만 배워서 집에선 라면 먹음 ㅋㅋ",
+    "tip": "동의어: cooking 요리의"
   },
   "d08-c08": {
     "en": "Please do not **hesitate** to call us.",
@@ -73,7 +75,8 @@
   "d08-c13": {
     "en": "The theater thanked its **patrons** for their support.",
     "ko": "극장은 **후원자**들의 성원에 감사를 전했다.",
-    "tw": "카페 **patron** 인증 하려고 스탬프 열개 다 채움 ㅎㅎ"
+    "tw": "카페 **patron** 인증 하려고 스탬프 열개 다 채움 ㅎㅎ",
+    "tip": "동의어: customer 고객"
   },
   "d08-c14": {
     "en": "She has been a **loyal** customer for ten years.",
@@ -84,7 +87,8 @@
   "d08-c15": {
     "en": "The speaker received warm **applause** from the audience.",
     "ko": "연설자는 청중에게서 따뜻한 **박수**를 받았다.",
-    "tw": "발표 끝나고 **applause** 는 나왔는데 질문은 하나도 없음. 다들 듣긴 한 거 맞지?"
+    "tw": "발표 끝나고 **applause** 는 나왔는데 질문은 하나도 없음. 다들 듣긴 한 거 맞지?",
+    "tip": "동의어: clapping 박수"
   },
   "d08-c16": {
     "en": "The restaurant has a good **reputation** for its service.",
@@ -95,7 +99,8 @@
   "d08-c17": {
     "en": "The **outgoing** manager gave a farewell speech.",
     "ko": "**퇴임하는** 매니저가 송별 연설을 했다.",
-    "tw": "**outgoing** 한 성격인척 했는데 첫 모임부터 배터리 방전"
+    "tw": "**outgoing** 한 성격인척 했는데 첫 모임부터 배터리 방전",
+    "tip": "동의어: sociable 사교적인"
   },
   "d08-c18": {
     "en": "The company offers a **comprehensive** health plan.",
@@ -112,12 +117,14 @@
   "d08-c20": {
     "en": "The mayor will **host** the opening ceremony.",
     "ko": "시장이 개막식을 **주최할** 것이다.",
-    "tw": "이번 집들이 내가 **host** 하는데 청소만 3시간째 ㅜㅜ 힘들다"
+    "tw": "이번 집들이 내가 **host** 하는데 청소만 3시간째 ㅜㅜ 힘들다",
+    "tip": "동의어: hold 개최하다"
   },
   "d08-c21": {
     "en": "The company hired many **talented** young designers.",
     "ko": "회사는 많은 **재능 있는** 젊은 디자이너를 채용했다.",
-    "tw": "우리 팀 막내 너무 **talented** 해서 부러움. 질투 인정"
+    "tw": "우리 팀 막내 너무 **talented** 해서 부러움. 질투 인정",
+    "tip": "동의어: gifted 재능 있는"
   },
   "d08-c22": {
     "en": "The team made **remarkable** progress this year.",
@@ -174,7 +181,8 @@
   "d08-c31": {
     "en": "The training session will **last** two hours.",
     "ko": "교육은 두 시간 동안 **지속될** 것이다.",
-    "tw": "이 연휴 **last** 하게 해주세요 제발... 월요일 오지마 ㅜㅜㅜ"
+    "tw": "이 연휴 **last** 하게 해주세요 제발... 월요일 오지마 ㅜㅜㅜ",
+    "tip": "동의어: continue 지속되다"
   },
   "d08-c32": {
     "en": "Please **note** that the office will close early today.",
@@ -185,7 +193,8 @@
   "d08-c33": {
     "en": "**Refreshments** will be served after the meeting.",
     "ko": "회의 후 **다과**가 제공될 것이다.",
-    "tw": "행사 **refreshments** 코너에서 쿠키 쓸어담는 나 발견ㅋㅋ 부끄"
+    "tw": "행사 **refreshments** 코너에서 쿠키 쓸어담는 나 발견ㅋㅋ 부끄",
+    "tip": "동의어: snacks 간식"
   },
   "d08-c34": {
     "en": "This photo **reminds** me of our first project.",
@@ -197,7 +206,8 @@
     "en": "She works for a non-profit **organization**.",
     "ko": "그녀는 비영리 **단체**에서 일한다.",
     "tw": "우리 **organization** 신입 환영회인데 선배들 눈빛이 심사위원임",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: institution 기관"
   },
   "d08-c36": {
     "en": "**Construction** on the new bridge will begin in June.",
@@ -221,18 +231,21 @@
     "en": "The old computers are **outdated** and slow.",
     "ko": "오래된 컴퓨터는 **구식**이고 느리다.",
     "tw": "우리 회사 컴퓨터가 너무 **outdated** 해서 엑셀 하나 켜는 데 5분 걸림 이거 실화?",
-    "p": "monday_sick"
+    "p": "monday_sick",
+    "tip": "동의어: obsolete 구식의"
   },
   "d08-c40": {
     "en": "The speaker **highlighted** the main points of the plan.",
     "ko": "연설자는 계획의 요점을 **강조했다**.",
-    "tw": "형광펜으로 **highlight** 하다가 책 전체가 노랗게 됨ㅋㅋ 의미없음"
+    "tw": "형광펜으로 **highlight** 하다가 책 전체가 노랗게 됨ㅋㅋ 의미없음",
+    "tip": "동의어: emphasize 강조하다"
   },
   "d08-c41": {
     "en": "He graduated from a **prestigious** university.",
     "ko": "그는 **명성 있는** 대학을 졸업했다.",
     "tw": "**prestigious** 한 학교 다니는 친구도 시험기간엔 나랑 똑같이 라면만 먹음. 위로됨",
-    "p": "freshman_26"
+    "p": "freshman_26",
+    "tip": "동의어: renowned 유명한"
   },
   "d08-c42": {
     "en": "The company will **mark** its 50th year with a party.",
@@ -261,7 +274,8 @@
   "d08-c46": {
     "en": "Each team member has a different **task**.",
     "ko": "각 팀원은 서로 다른 **업무**를 맡고 있다.",
-    "tw": "오늘 **task** 리스트 20개 중 완료 1개.. 심지어 커피 타기임 ㅋㅋ"
+    "tw": "오늘 **task** 리스트 20개 중 완료 1개.. 심지어 커피 타기임 ㅋㅋ",
+    "tip": "동의어: assignment 업무"
   },
   "d08-c47": {
     "en": "May I have your **attention**, please?",
@@ -279,7 +293,8 @@
   "d08-c49": {
     "en": "The store sells office **furnishings** at low prices.",
     "ko": "그 가게는 사무용 **비품**을 저렴하게 판다.",
-    "tw": "신혼집 **furnishings** 고르다 싸움남.. 소파 색이 이혼 사유될듯 ㅋㅋ"
+    "tw": "신혼집 **furnishings** 고르다 싸움남.. 소파 색이 이혼 사유될듯 ㅋㅋ",
+    "tip": "동의어: furniture 가구"
   },
   "d08-c50": {
     "en": "Please **feel free to** ask questions at any time.",
@@ -302,12 +317,14 @@
     "en": "Please **pass on** the message to the team.",
     "ko": "그 메시지를 팀에 **전달해** 주세요.",
     "tw": "팀장님 말씀 **pass on** 하라는데 내가 이걸 어떻게 말함 ㅜㅜ",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: convey 전달하다"
   },
   "d08-e04": {
     "en": "A **power outage** shut down the whole building.",
     "ko": "**정전**으로 건물 전체가 멈췄다.",
-    "tw": "**power outage** 로 퇴근 직전 PC 꺼짐;; 작업 저장 안함... 아.."
+    "tw": "**power outage** 로 퇴근 직전 PC 꺼짐;; 작업 저장 안함... 아..",
+    "tip": "동의어: blackout 정전"
   },
   "d08-e05": {
     "en": "The railway will **shut down** the line for repairs.",
@@ -328,28 +345,33 @@
   "d08-e08": {
     "en": "A small **gathering** will be held after the ceremony.",
     "ko": "행사 후에 작은 **모임**이 열릴 것이다.",
-    "tw": "내일 **gathering** 있는데 갑자기 아픈척 하고싶다 나만 그럼?"
+    "tw": "내일 **gathering** 있는데 갑자기 아픈척 하고싶다 나만 그럼?",
+    "tip": "동의어: get-together 모임"
   },
   "d08-e09": {
     "en": "**In the meantime**, please take a seat in the lobby.",
     "ko": "**그동안**, 로비에 앉아 계세요.",
-    "tw": "라면 물 올려놓고 **in the meantime** SNS 봤는데 정신차리니 30분 지남"
+    "tw": "라면 물 올려놓고 **in the meantime** SNS 봤는데 정신차리니 30분 지남",
+    "tip": "동의어: meanwhile 그동안에"
   },
   "d08-e10": {
     "en": "The **entire** staff attended the training.",
     "ko": "**전** 직원이 교육에 참석했다.",
-    "tw": "**entire** 하루를 침대에서 보냈는데 하나도 안쉰 느낌 이왜진"
+    "tw": "**entire** 하루를 침대에서 보냈는데 하나도 안쉰 느낌 이왜진",
+    "tip": "동의어: whole 전체의"
   },
   "d08-e11": {
     "en": "Loud music can **distract** drivers.",
     "ko": "시끄러운 음악은 운전자를 **산만하게** 할 수 있다.",
-    "tw": "공부하려는데 폰이 자꾸 **distract** 해서 거실에 두고 옴. 1분 만에 다시 가지러 감 ㅋㅋ"
+    "tw": "공부하려는데 폰이 자꾸 **distract** 해서 거실에 두고 옴. 1분 만에 다시 가지러 감 ㅋㅋ",
+    "tip": "헷갈림: detract 가치를 떨어뜨리다"
   },
   "d08-e12": {
     "en": "The agency will **publicize** the event online.",
     "ko": "대행사는 온라인에서 행사를 **홍보할** 것이다.",
     "tw": "신메뉴 **publicize** 하려고 사장님이 SNS 맡기심.. 알티 부탁 ㅜㅜ",
-    "p": "sleepy_parttime"
+    "p": "sleepy_parttime",
+    "tip": "동의어: promote 홍보하다"
   },
   "d08-e13": {
     "en": "The photo **shoot** will take place on Monday.",
@@ -359,22 +381,26 @@
   "d08-e14": {
     "en": "The team members **rotate** shifts every week.",
     "ko": "팀원들은 매주 근무 조를 **교대한다**.",
-    "tw": "점심 메뉴 고르기 귀찮아서 팀에서 한식 중식 양식 순서로 **rotate** 하기로 함 오늘 양식인데 다들 김치찌개 먹고 싶은 얼굴임"
+    "tw": "점심 메뉴 고르기 귀찮아서 팀에서 한식 중식 양식 순서로 **rotate** 하기로 함 오늘 양식인데 다들 김치찌개 먹고 싶은 얼굴임",
+    "tip": "동의어: take turns 교대로 하다"
   },
   "d08-e15": {
     "en": "Please **double-check** the numbers before sending.",
     "ko": "보내기 전에 수치를 **재확인해** 주세요.",
-    "tw": "메일 보내기 전 **double-check** 했는데도 오타 발견. 인생이 오타임"
+    "tw": "메일 보내기 전 **double-check** 했는데도 오타 발견. 인생이 오타임",
+    "tip": "동의어: verify 확인하다"
   },
   "d08-e16": {
     "en": "I signed up for the **introductory class** in yoga.",
     "ko": "나는 요가 **입문반**에 등록했다.",
-    "tw": "수영 **introductory class** 갔는데 나만 킥판 놓으면 가라앉음 ㅋㅋ"
+    "tw": "수영 **introductory class** 갔는데 나만 킥판 놓으면 가라앉음 ㅋㅋ",
+    "tip": "동의어: beginner class 초급반"
   },
   "d08-e17": {
     "en": "Employees must wear ID badges **at all times**.",
     "ko": "직원은 **항상** 신분증을 착용해야 한다.",
-    "tw": "우리 엄마는 **at all times** 내 걱정임. 나 30살인데 아직도 밥은 먹었냐고 물어봄 ㅜㅜ"
+    "tw": "우리 엄마는 **at all times** 내 걱정임. 나 30살인데 아직도 밥은 먹었냐고 물어봄 ㅜㅜ",
+    "tip": "동의어: always 항상"
   },
   "d08-e18": {
     "en": "The manager offered **guidance** to the new staff.",
@@ -385,7 +411,8 @@
   "d08-e19": {
     "en": "We will hold a **teleconference** with the Tokyo office.",
     "ko": "우리는 도쿄 지사와 **화상 회의**를 열 것이다.",
-    "tw": "**teleconference** 중에 음소거 풀고 한숨쉼 ㅜㅜ 다 들렸음"
+    "tw": "**teleconference** 중에 음소거 풀고 한숨쉼 ㅜㅜ 다 들렸음",
+    "tip": "동의어: videoconference 화상 회의"
   },
   "d08-e20": {
     "en": "It is one of the **fastest-growing** companies in Asia.",
@@ -396,17 +423,20 @@
   "d08-e21": {
     "en": "We welcome your **input** on the new design.",
     "ko": "새 디자인에 대한 여러분의 **의견**을 환영합니다.",
-    "tw": "회의에서 **input** 달라는데 아무도 말안함. 침묵의 향연"
+    "tw": "회의에서 **input** 달라는데 아무도 말안함. 침묵의 향연",
+    "tip": "동의어: feedback 의견"
   },
   "d08-e22": {
     "en": "The factory increased its **output** by 20 percent.",
     "ko": "공장은 **생산량**을 20퍼센트 늘렸다.",
-    "tw": "이번 달 **output** 이 쓰레기라서 팀장님 눈 못마주침 ㅜㅜ"
+    "tw": "이번 달 **output** 이 쓰레기라서 팀장님 눈 못마주침 ㅜㅜ",
+    "tip": "동의어: production 생산량"
   },
   "d08-e23": {
     "en": "Teaching is a very **rewarding** career.",
     "ko": "가르치는 일은 매우 **보람 있는** 직업이다.",
-    "tw": "봉사활동 가니까 **rewarding** 하긴한데 허리는 부러질거 같음"
+    "tw": "봉사활동 가니까 **rewarding** 하긴한데 허리는 부러질거 같음",
+    "tip": "동의어: fulfilling 보람 있는"
   },
   "d08-e24": {
     "en": "We discussed every **aspect** of the plan.",
@@ -422,17 +452,20 @@
     "en": "Can you **fill in for** me on Friday?",
     "ko": "금요일에 저를 **대신해** 줄 수 있나요?",
     "tw": "아픈 동료 **fill in for** 해줬는데 월급은 그대로임",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: cover for 대신하다"
   },
   "d08-e27": {
     "en": "Let's **wrap up** the meeting and go to lunch.",
     "ko": "회의를 **마무리하고** 점심 먹으러 갑시다.",
-    "tw": "회의 **wrap up** 하려는데 팀장님이 \"마지막으로\" 를 5번 말하심 ㅜㅜ"
+    "tw": "회의 **wrap up** 하려는데 팀장님이 \"마지막으로\" 를 5번 말하심 ㅜㅜ",
+    "tip": "동의어: conclude 마무리하다"
   },
   "d08-e28": {
     "en": "The company will **unveil** its new car next week.",
     "ko": "회사는 다음 주 신형 자동차를 **발표할** 것이다.",
-    "tw": "최애 브랜드 신제품 **unveil** 됐는데 내 통장 또 위험해짐"
+    "tw": "최애 브랜드 신제품 **unveil** 됐는데 내 통장 또 위험해짐",
+    "tip": "동의어: reveal 공개하다"
   },
   "d08-e29": {
     "en": "High fees may **deter** customers from buying.",
@@ -444,18 +477,21 @@
     "en": "The new safety rules are now **in effect**.",
     "ko": "새로운 안전 규정이 지금 **시행 중**이다.",
     "tw": "다음 달부터 주4일제 **in effect** 래. 근데 월급도 4일치면 어떡함?",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: in force 시행 중인"
   },
   "d08-e31": {
     "en": "Dealing with long forms is a real **hassle**.",
     "ko": "긴 양식을 처리하는 것은 정말 **성가신 일**이다.",
-    "tw": "택배 반품이 **hassle** 이라 색깔 맘에 안 드는데 그냥 쓰기로 함"
+    "tw": "택배 반품이 **hassle** 이라 색깔 맘에 안 드는데 그냥 쓰기로 함",
+    "tip": "동의어: inconvenience 불편"
   },
   "d08-e32": {
     "en": "Thanks for the **heads-up** about the schedule change.",
     "ko": "일정 변경에 대해 **알려** 줘서 고맙습니다.",
     "tw": "동기가 **heads-up** 줘서 팀장님 오는 거 알고 폰 숨김. 땡큐",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: notice 알림"
   },
   "d08-e33": {
     "en": "The **disposal** of old computers requires special care.",
@@ -467,7 +503,8 @@
     "en": "The job requires a lot of **patience**.",
     "ko": "그 일은 많은 **인내심**을 요구한다.",
     "tw": "알바 진상 앞에서 **patience** 가 바닥남.. 웃는 얼굴이 안됨 ㅜㅜ",
-    "p": "sleepy_parttime"
+    "p": "sleepy_parttime",
+    "tip": "헷갈림: patients 환자들"
   },
   "d08-e35": {
     "en": "Please **reissue** my ticket with a new date.",
@@ -493,12 +530,14 @@
   "d08-e39": {
     "en": "Please **discard** any damaged items.",
     "ko": "손상된 물품은 **폐기해** 주세요.",
-    "tw": "옷장 정리하다 **discard** 하려는데 추억 때문에 다시 넣음"
+    "tw": "옷장 정리하다 **discard** 하려는데 추억 때문에 다시 넣음",
+    "tip": "동의어: throw away 버리다"
   },
   "d08-e40": {
     "en": "The chef prepared a **delectable** dessert.",
     "ko": "요리사는 **아주 맛있는** 디저트를 준비했다.",
-    "tw": "엄마가 해준 갈비찜 **delectable** 해서 밥 세 공기 먹음 ㅜㅜ 다이어트 내일부터"
+    "tw": "엄마가 해준 갈비찜 **delectable** 해서 밥 세 공기 먹음 ㅜㅜ 다이어트 내일부터",
+    "tip": "동의어: delicious 맛있는"
   },
   "d08-e41": {
     "en": "Passengers can collect their bags at the **baggage carousel**.",
@@ -523,12 +562,14 @@
   "d08-e45": {
     "en": "**To that end**, we have hired two new designers.",
     "ko": "**그러한 목적을 위해**, 우리는 디자이너 두 명을 새로 채용했다.",
-    "tw": "다이어트 시작함. **to that end** 오늘 점심은 샐러드로 선택했다(치킨 예정)"
+    "tw": "다이어트 시작함. **to that end** 오늘 점심은 샐러드로 선택했다(치킨 예정)",
+    "tip": "동의어: for that purpose 그 목적을 위해"
   },
   "d08-e46": {
     "en": "Please **identify** the source of the error.",
     "ko": "오류의 원인을 **확인해** 주세요.",
-    "tw": "단톡방에서 **identify** 안되는 사람 있음.. 프사가 풍경사진임"
+    "tw": "단톡방에서 **identify** 안되는 사람 있음.. 프사가 풍경사진임",
+    "tip": "동의어: recognize 알아보다"
   },
   "d08-e47": {
     "en": "Please attach a **breakdown** of the costs.",
@@ -538,12 +579,14 @@
   "d08-e48": {
     "en": "The company will **pilot** the new system in March.",
     "ko": "회사는 3월에 새 시스템을 **시험 사용할** 것이다.",
-    "tw": "우리 회사 재택근무 **pilot** 한다는데 곧 끝날듯한 불길한 예감"
+    "tw": "우리 회사 재택근무 **pilot** 한다는데 곧 끝날듯한 불길한 예감",
+    "tip": "동의어: test 시험해 보다"
   },
   "d08-e49": {
     "en": "Teamwork is **crucial** to the success of the project.",
     "ko": "팀워크는 프로젝트의 성공에 **중대하다**.",
-    "tw": "**crucial** 한 발표 날인데 목이 쉼... 하늘도 무심하다 ㅜㅜ"
+    "tw": "**crucial** 한 발표 날인데 목이 쉼... 하늘도 무심하다 ㅜㅜ",
+    "tip": "동의어: critical 결정적인"
   },
   "d08-e50": {
     "en": "The firm offers **consistent** quality and service.",
@@ -566,11 +609,13 @@
     "en": "The restaurant is popular with a young **clientele**.",
     "ko": "그 식당은 젊은 **고객층**에게 인기가 있다.",
     "tw": "우리 가게 **clientele** 가 전부 SNS 안 하는 분들이라 온라인 홍보 의미없음",
-    "p": "shop_owner"
+    "p": "shop_owner",
+    "tip": "동의어: customer base 고객층"
   },
   "d08-e54": {
     "en": "We must **take into consideration** the customers' feedback.",
     "ko": "우리는 고객의 의견을 **고려해야** 한다.",
-    "tw": "친구 사정 **take into consideration** 해서 약속 늦춰줬더니 또 늦음 ㅜ"
+    "tw": "친구 사정 **take into consideration** 해서 약속 늦춰줬더니 또 늦음 ㅜ",
+    "tip": "동의어: take into account 고려하다"
   }
 }

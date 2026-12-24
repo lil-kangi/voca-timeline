@@ -55,17 +55,20 @@
   "d23-c10": {
     "en": "We plan to upgrade the **existing** system.",
     "ko": "우리는 **기존** 시스템을 업그레이드할 계획이다.",
-    "tw": "**existing** 앱도 쓰기 바쁜데 또 새 앱 깔라는 회사 이왜진"
+    "tw": "**existing** 앱도 쓰기 바쁜데 또 새 앱 깔라는 회사 이왜진",
+    "tip": "동의어: current 현재의"
   },
   "d23-c11": {
     "en": "She took a **temporary** job in sales.",
     "ko": "그녀는 영업 분야의 **임시** 일을 얻었다.",
-    "tw": "**temporary** 알바인데 3년째 하는중 잠깐이 잠깐이 아님ㅋㅋ"
+    "tw": "**temporary** 알바인데 3년째 하는중 잠깐이 잠깐이 아님ㅋㅋ",
+    "tip": "동의어: short-term 단기의"
   },
   "d23-c12": {
     "en": "Please read the **revised** guidelines carefully.",
     "ko": "**개정된** 지침을 주의 깊게 읽으세요.",
-    "tw": "보고서 **revised** 버전 12번째... 최종_진짜최종_final 다 있음"
+    "tw": "보고서 **revised** 버전 12번째... 최종_진짜최종_final 다 있음",
+    "tip": "동의어: amended 수정된"
   },
   "d23-c13": {
     "en": "She is **capable** of managing a large team.",
@@ -81,12 +84,14 @@
   "d23-c15": {
     "en": "The delay was **unavoidable** due to the storm.",
     "ko": "폭풍 때문에 지연은 **피할 수 없었다**.",
-    "tw": "월요일 출근은 **unavoidable** 이다 도망쳐도 일요일은 온다"
+    "tw": "월요일 출근은 **unavoidable** 이다 도망쳐도 일요일은 온다",
+    "tip": "동의어: inevitable 불가피한"
   },
   "d23-c16": {
     "en": "It is **improper** to use company funds for gifts.",
     "ko": "회사 자금을 선물에 쓰는 것은 **부적절하다**.",
-    "tw": "회사에 **improper** 한 복장으로 갔다가 팀장님 눈빛 받음"
+    "tw": "회사에 **improper** 한 복장으로 갔다가 팀장님 눈빛 받음",
+    "tip": "동의어: inappropriate 부적절한"
   },
   "d23-c17": {
     "en": "We buy paper in **bulk** to save money.",
@@ -121,7 +126,8 @@
   "d23-c22": {
     "en": "She is an **accomplished** pianist and teacher.",
     "ko": "그녀는 **뛰어난** 피아니스트이자 교사이다.",
-    "tw": "우리 팀 선배 **accomplished** 한 사람인데 퇴근 시간 정확함ㅋㅋ"
+    "tw": "우리 팀 선배 **accomplished** 한 사람인데 퇴근 시간 정확함ㅋㅋ",
+    "tip": "동의어: skilled 숙련된"
   },
   "d23-c23": {
     "en": "We hired **skilled** workers for the renovation.",
@@ -138,7 +144,8 @@
   "d23-c25": {
     "en": "There was a **significant** rise in prices.",
     "ko": "가격이 **상당히** 올랐다.",
-    "tw": "**significant** 한 사실 발견함 내 월급은 남들보다 적음 ㅋㅋ"
+    "tw": "**significant** 한 사실 발견함 내 월급은 남들보다 적음 ㅋㅋ",
+    "tip": "동의어: substantial 상당한"
   },
   "d23-c26": {
     "en": "She is taking an **advanced** accounting course.",
@@ -199,7 +206,8 @@
   "d23-c36": {
     "en": "He showed **unwavering** loyalty to the company.",
     "ko": "그는 회사에 **변함없는** 충성심을 보였다.",
-    "tw": "**unwavering** 한 내 덕질 10년째 변함없음 최애 사랑해"
+    "tw": "**unwavering** 한 내 덕질 10년째 변함없음 최애 사랑해",
+    "tip": "동의어: steadfast 확고한"
   },
   "d23-c37": {
     "en": "The offer is **contingent** on board approval.",
@@ -215,12 +223,14 @@
   "d23-c39": {
     "en": "Her English is **impeccable**.",
     "ko": "그녀의 영어는 **흠잡을 데가 없다**.",
-    "tw": "**impeccable** 한 화장 하고 출근했는데 마스크 쓰면 의미없음ㅋㅋ"
+    "tw": "**impeccable** 한 화장 하고 출근했는데 마스크 쓰면 의미없음ㅋㅋ",
+    "tip": "동의어: flawless 결점이 없는"
   },
   "d23-c40": {
     "en": "We did a **preliminary** survey of customers.",
     "ko": "우리는 고객 **예비** 조사를 실시했다.",
-    "tw": "**preliminary** 결과 나옴 합격 가능성 보임 최종까지 떨림 ㅠ"
+    "tw": "**preliminary** 결과 나옴 합격 가능성 보임 최종까지 떨림 ㅠ",
+    "tip": "동의어: preparatory 예비의"
   },
   "d23-c41": {
     "en": "The bonus is **proportional** to your sales.",
@@ -237,7 +247,8 @@
   "d23-c43": {
     "en": "The hotel is in a **picturesque** village.",
     "ko": "그 호텔은 **그림 같은** 마을에 있다.",
-    "tw": "**picturesque** 한 풍경에 감탄 근데 사진은 왜 별로임?"
+    "tw": "**picturesque** 한 풍경에 감탄 근데 사진은 왜 별로임?",
+    "tip": "동의어: scenic 경치가 좋은"
   },
   "d23-c44": {
     "en": "Sales fell for three **consecutive** months.",
@@ -248,7 +259,8 @@
   "d23-c45": {
     "en": "The company has **stringent** safety rules.",
     "ko": "회사는 **엄격한** 안전 수칙을 갖고 있다.",
-    "tw": "**stringent** 한 마감 규정 때문에 1분 늦었다고 반려됨 ㅋㅋ"
+    "tw": "**stringent** 한 마감 규정 때문에 1분 늦었다고 반려됨 ㅋㅋ",
+    "tip": "동의어: strict 엄격한"
   },
   "d23-c46": {
     "en": "She is an **exemplary** employee.",
@@ -268,17 +280,20 @@
   "d23-c49": {
     "en": "Is the plan **feasible** within the budget?",
     "ko": "그 계획이 예산 내에서 **실현 가능한가**?",
-    "tw": "이 계획 **feasible** 해? 될만한거 맞음? 트친들 의견좀"
+    "tw": "이 계획 **feasible** 해? 될만한거 맞음? 트친들 의견좀",
+    "tip": "동의어: viable 실행 가능한"
   },
   "d23-c50": {
     "en": "Mobile ads are the **predominant** form of marketing.",
     "ko": "모바일 광고는 **지배적인** 마케팅 형태이다.",
-    "tw": "우리 동네 **predominant** 한 가게는 편의점 한집 건너 하나임"
+    "tw": "우리 동네 **predominant** 한 가게는 편의점 한집 건너 하나임",
+    "tip": "동의어: prevailing 우세한"
   },
   "d23-c51": {
     "en": "What is your **current** address?",
     "ko": "**현재** 주소가 어떻게 되시나요?",
-    "tw": "**current** 내 상태 방전 0퍼 충전기 어디감 ㅠㅠ"
+    "tw": "**current** 내 상태 방전 0퍼 충전기 어디감 ㅠㅠ",
+    "tip": "동의어: present 현재의"
   },
   "d23-c52": {
     "en": "Please include only information **pertinent** to the case.",
@@ -311,12 +326,14 @@
   "d23-e01": {
     "en": "The company owns a **vast** amount of land.",
     "ko": "그 회사는 **방대한** 땅을 소유하고 있다.",
-    "tw": "**vast** 한 서점에서 길 잃음 책만 100권 사고 나옴ㅋㅋ"
+    "tw": "**vast** 한 서점에서 길 잃음 책만 100권 사고 나옴ㅋㅋ",
+    "tip": "동의어: enormous 거대한"
   },
   "d23-e02": {
     "en": "He is a **faithful** customer of our shop.",
     "ko": "그는 우리 가게의 **충실한** 단골이다.",
-    "tw": "우리집 강아지 **faithful** 해서 현관앞에서 기다림 눈물난다"
+    "tw": "우리집 강아지 **faithful** 해서 현관앞에서 기다림 눈물난다",
+    "tip": "동의어: loyal 충성스러운"
   },
   "d23-e03": {
     "en": "The **former** manager now works at a bank.",
@@ -337,7 +354,8 @@
   "d23-e06": {
     "en": "The **entire** office was closed for the holiday.",
     "ko": "**사무실 전체**가 휴일로 문을 닫았다.",
-    "tw": "**entire** 주말 잠만 잤다 월요일 어떡해 ㅠㅠ 시간 삭제됨"
+    "tw": "**entire** 주말 잠만 잤다 월요일 어떡해 ㅠㅠ 시간 삭제됨",
+    "tip": "동의어: whole 전체의"
   },
   "d23-e07": {
     "en": "Thank you for your **prompt** reply.",
@@ -348,7 +366,8 @@
   "d23-e08": {
     "en": "She is an **energetic** sales representative.",
     "ko": "그녀는 **활기 넘치는** 영업 사원이다.",
-    "tw": "오늘따라 **energetic** 한데 이유가 뭘까 커피 4잔 마심ㅋㅋ"
+    "tw": "오늘따라 **energetic** 한데 이유가 뭘까 커피 4잔 마심ㅋㅋ",
+    "tip": "동의어: lively 활발한"
   },
   "d23-e09": {
     "en": "It is **unlikely** that the flight will be on time.",
@@ -371,12 +390,14 @@
   "d23-e12": {
     "en": "He is a **trustworthy** accountant.",
     "ko": "그는 **믿을 수 있는** 회계사이다.",
-    "tw": "**trustworthy** 한 후기만 믿고 샀는데 알고보니 광고였음 ㅠ"
+    "tw": "**trustworthy** 한 후기만 믿고 샀는데 알고보니 광고였음 ㅠ",
+    "tip": "동의어: reliable 믿을 만한"
   },
   "d23-e13": {
     "en": "The singer gave a **flawless** performance.",
     "ko": "그 가수는 **흠 없는** 공연을 선보였다.",
-    "tw": "**flawless** 한 피부 보정앱 덕분임 현실 피부는 울퉁불퉁"
+    "tw": "**flawless** 한 피부 보정앱 덕분임 현실 피부는 울퉁불퉁",
+    "tip": "동의어: impeccable 흠 잡을 데 없는"
   },
   "d23-e14": {
     "en": "She is an **influential** member of the board.",
@@ -391,12 +412,14 @@
   "d23-e16": {
     "en": "The files are kept in an **orderly** way.",
     "ko": "파일들은 **정돈된** 방식으로 보관된다.",
-    "tw": "책상 **orderly** 정리했는데 3일 뒤면 원상복구임 ㅋㅋ"
+    "tw": "책상 **orderly** 정리했는데 3일 뒤면 원상복구임 ㅋㅋ",
+    "tip": "동의어: organized 정돈된"
   },
   "d23-e17": {
     "en": "The host gave an **amusing** toast.",
     "ko": "사회자는 **재미있는** 건배사를 했다.",
-    "tw": "**amusing** 한 영상 봐서 지하철에서 혼자 웃음 민망"
+    "tw": "**amusing** 한 영상 봐서 지하철에서 혼자 웃음 민망",
+    "tip": "동의어: entertaining 재미있는"
   },
   "d23-e18": {
     "en": "All employees have **equal** rights.",
@@ -423,12 +446,14 @@
   "d23-e22": {
     "en": "Please give us **specific** examples.",
     "ko": "**구체적인** 예를 들어 주세요.",
-    "tw": "**specific** 하게 말해줘 그냥 알아서 해라 하지 말고 ㅠ"
+    "tw": "**specific** 하게 말해줘 그냥 알아서 해라 하지 말고 ㅠ",
+    "tip": "동의어: particular 특정한"
   },
   "d23-e23": {
     "en": "The receptionist was very **polite** to guests.",
     "ko": "접수원은 손님들에게 매우 **예의 발랐다**.",
-    "tw": "**polite** 한 배달 기사님 덕에 하루 기분 좋아짐 ㅎㅎ"
+    "tw": "**polite** 한 배달 기사님 덕에 하루 기분 좋아짐 ㅎㅎ",
+    "tip": "동의어: courteous 예의 바른"
   },
   "d23-e24": {
     "en": "**Frequent** flyers receive free upgrades.",
@@ -444,7 +469,8 @@
   "d23-e26": {
     "en": "The tax rules are **complex**.",
     "ko": "세금 규정은 **복잡하다**.",
-    "tw": "연애는 **complex** 하고 월세는 비쌈 인생 난이도 ㄹㅇ 지옥"
+    "tw": "연애는 **complex** 하고 월세는 비쌈 인생 난이도 ㄹㅇ 지옥",
+    "tip": "동의어: complicated 복잡한"
   },
   "d23-e27": {
     "en": "The report must be **factual** and accurate.",
@@ -465,7 +491,8 @@
   "d23-e30": {
     "en": "The spa offers a **restful** weekend retreat.",
     "ko": "그 스파는 **평온한** 주말 휴양을 제공한다.",
-    "tw": "**restful** 한 주말 보냄 아무것도 안한게 포인트임 ㅇㅇ"
+    "tw": "**restful** 한 주말 보냄 아무것도 안한게 포인트임 ㅇㅇ",
+    "tip": "동의어: relaxing 편안한"
   },
   "d23-e31": {
     "en": "The steak was **tender** and juicy.",
@@ -475,7 +502,8 @@
   "d23-e32": {
     "en": "The **eventual** goal is to open ten stores.",
     "ko": "**궁극적인** 목표는 열 개의 매장을 여는 것이다.",
-    "tw": "**eventual** 결과는 합격이길... 지금은 과정이 너무 힘듦 ㅠ"
+    "tw": "**eventual** 결과는 합격이길... 지금은 과정이 너무 힘듦 ㅠ",
+    "tip": "동의어: final 최종의"
   },
   "d23-e33": {
     "en": "He is **assertive** but never rude.",
@@ -485,7 +513,8 @@
   "d23-e34": {
     "en": "The ad made **exaggerated** claims about the product.",
     "ko": "그 광고는 제품에 대해 **과장된** 주장을 했다.",
-    "tw": "후기 **exaggerated** 됐네 사진이랑 실물 차이 개큼 속음"
+    "tw": "후기 **exaggerated** 됐네 사진이랑 실물 차이 개큼 속음",
+    "tip": "동의어: overstated 과장된"
   },
   "d23-e35": {
     "en": "It is the **dominant** brand in the market.",
@@ -495,7 +524,8 @@
   "d23-e36": {
     "en": "The hotel hosted a **lavish** wedding reception.",
     "ko": "그 호텔은 **호화로운** 결혼식 피로연을 열었다.",
-    "tw": "결혼식 뷔페 **lavish** 해서 접시 3번 채움 축의금 뽕뽑음"
+    "tw": "결혼식 뷔페 **lavish** 해서 접시 3번 채움 축의금 뽕뽑음",
+    "tip": "동의어: luxurious 호화로운"
   },
   "d23-e37": {
     "en": "The restaurant serves **exotic** fruit juices.",
@@ -505,12 +535,14 @@
   "d23-e38": {
     "en": "This is a **genuine** leather bag.",
     "ko": "이것은 **진짜** 가죽 가방이다.",
-    "tw": "**genuine** 가죽이래서 샀는데 냄새가 이상함 가짜 같아 ㅠ"
+    "tw": "**genuine** 가죽이래서 샀는데 냄새가 이상함 가짜 같아 ㅠ",
+    "tip": "동의어: authentic 진품인"
   },
   "d23-e39": {
     "en": "The magazine ran an **in-depth** article on retail.",
     "ko": "그 잡지는 소매업에 대한 **심층** 기사를 실었다.",
-    "tw": "**in-depth** 분석 하랬는데 3시간째 첫 장도 못씀 이왜진"
+    "tw": "**in-depth** 분석 하랬는데 3시간째 첫 장도 못씀 이왜진",
+    "tip": "동의어: detailed 자세한"
   },
   "d23-e40": {
     "en": "She was **instrumental** in closing the deal.",
@@ -521,12 +553,14 @@
   "d23-e41": {
     "en": "The brand has a **distinctive** logo.",
     "ko": "그 브랜드는 **독특한** 로고를 갖고 있다.",
-    "tw": "**distinctive** 한 향수 뿌렸더니 엘베에서 다 쳐다봄 ㅋㅋ"
+    "tw": "**distinctive** 한 향수 뿌렸더니 엘베에서 다 쳐다봄 ㅋㅋ",
+    "tip": "동의어: unique 독특한"
   },
   "d23-e42": {
     "en": "Their service is **unrivaled** in the region.",
     "ko": "그들의 서비스는 그 지역에서 **비길 데가 없다**.",
-    "tw": "**unrivaled** 한 맛임 이 집 떡볶이 넘볼 자 없다 ㄹㅇ"
+    "tw": "**unrivaled** 한 맛임 이 집 떡볶이 넘볼 자 없다 ㄹㅇ",
+    "tip": "동의어: unmatched 비길 데 없는"
   },
   "d23-e43": {
     "en": "In the **succeeding** weeks, sales improved.",
@@ -568,6 +602,7 @@
   "d23-e50": {
     "en": "Please see the **supplementary** materials attached.",
     "ko": "첨부된 **보충** 자료를 참고하세요.",
-    "tw": "**supplementary** 자료 더 달라는 팀장님 ㅠ 또 야근임"
+    "tw": "**supplementary** 자료 더 달라는 팀장님 ㅠ 또 야근임",
+    "tip": "동의어: additional 추가의"
   }
 }

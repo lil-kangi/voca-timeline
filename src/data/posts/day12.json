@@ -56,7 +56,8 @@
   "d12-c10": {
     "en": "The report **revealed** serious safety problems.",
     "ko": "보고서는 심각한 안전 문제를 **드러냈다**.",
-    "tw": "이번 앨범 티저 **reveal** 됐는데 심장 터짐 ㄹㅇ 덕질 인생 최고"
+    "tw": "이번 앨범 티저 **reveal** 됐는데 심장 터짐 ㄹㅇ 덕질 인생 최고",
+    "tip": "동의어: disclose 밝히다"
   },
   "d12-c11": {
     "en": "The manager will **evaluate** each employee in December.",
@@ -161,7 +162,8 @@
   "d12-c28": {
     "en": "The committee will **decide** on the issue tomorrow.",
     "ko": "위원회는 내일 그 문제를 **결정할** 것이다.",
-    "tw": "짜장 짬뽕 **decide** 못해서 30분째 폰만 보는중 도와줘 트친들"
+    "tw": "짜장 짬뽕 **decide** 못해서 30분째 폰만 보는중 도와줘 트친들",
+    "tip": "동의어: determine 결정하다"
   },
   "d12-c29": {
     "en": "Work will **resume** after the lunch break.",
@@ -201,7 +203,8 @@
   "d12-c35": {
     "en": "The ad is designed to **convey** a sense of trust.",
     "ko": "그 광고는 신뢰감을 **전달하도록** 만들어졌다.",
-    "tw": "고마운 마음 **convey** 하려고 카톡 썼다 지웠다 10번째임ㅋㅋ"
+    "tw": "고마운 마음 **convey** 하려고 카톡 썼다 지웠다 10번째임ㅋㅋ",
+    "tip": "동의어: communicate 전달하다"
   },
   "d12-c36": {
     "en": "Please **duplicate** this form for each attendee.",
@@ -218,7 +221,8 @@
   "d12-c38": {
     "en": "The sale was meant to **lure** new customers.",
     "ko": "그 세일은 신규 고객을 **유인하기** 위한 것이었다.",
-    "tw": "마트 시식코너가 날 **lure** 함ㅋㅋ 결국 만두 두봉지 삼"
+    "tw": "마트 시식코너가 날 **lure** 함ㅋㅋ 결국 만두 두봉지 삼",
+    "tip": "동의어: attract 끌어들이다"
   },
   "d12-c39": {
     "en": "The firm wants to **diversify** its product line.",
@@ -229,7 +233,8 @@
   "d12-c40": {
     "en": "She **compiled** a list of potential clients.",
     "ko": "그녀는 잠재 고객 목록을 **엮었다**.",
-    "tw": "시험 정리본 **compile** 하다 날샘.. 이걸 누가 봐줌"
+    "tw": "시험 정리본 **compile** 하다 날샘.. 이걸 누가 봐줌",
+    "tip": "동의어: put together 엮다"
   },
   "d12-c41": {
     "en": "A famous actor will **endorse** our new product.",
@@ -264,7 +269,8 @@
   "d12-c46": {
     "en": "The device will **transmit** data to the main server.",
     "ko": "그 장치는 메인 서버로 데이터를 **전송할** 것이다.",
-    "tw": "메일 **transmit** 중..이라며 로딩 20분째 퇴근 못함 개피곤"
+    "tw": "메일 **transmit** 중..이라며 로딩 20분째 퇴근 못함 개피곤",
+    "tip": "동의어: send 보내다"
   },
   "d12-c47": {
     "en": "The party will **commemorate** the company's 20th year.",
@@ -287,17 +293,20 @@
   "d12-c50": {
     "en": "The board will **convene** at nine on Monday.",
     "ko": "이사회는 월요일 아홉 시에 **소집될** 것이다.",
-    "tw": "팀 회의 **convene** 한다는 공지에 벌써 퇴근하고 싶음 ㅠㅠ"
+    "tw": "팀 회의 **convene** 한다는 공지에 벌써 퇴근하고 싶음 ㅠㅠ",
+    "tip": "동의어: assemble 모이다"
   },
   "d12-e01": {
     "en": "Workers had to **endure** the heat in the factory.",
     "ko": "노동자들은 공장의 더위를 **견뎌야** 했다.",
-    "tw": "만원 지하철에서 40분 **endure** 하고 출근함 이것도 수련임"
+    "tw": "만원 지하철에서 40분 **endure** 하고 출근함 이것도 수련임",
+    "tip": "동의어: tolerate 참다"
   },
   "d12-e02": {
     "en": "Please **try** the new software before the launch.",
     "ko": "출시 전에 새 소프트웨어를 **써 보세요**.",
-    "tw": "다이어트 식단 **try** 했는데 3일만에 치킨 영접햇다 ㅋㅋ"
+    "tw": "다이어트 식단 **try** 했는데 3일만에 치킨 영접햇다 ㅋㅋ",
+    "tip": "동의어: attempt 시도하다"
   },
   "d12-e03": {
     "en": "Many guests **await** their luggage at the carousel.",
@@ -314,12 +323,14 @@
   "d12-e05": {
     "en": "The company will not **tolerate** late arrivals.",
     "ko": "회사는 지각을 **용인하지** 않을 것이다.",
-    "tw": "룸메 양말 아무데나 두는거 **tolerate** 하는중 내 인내심 레전드"
+    "tw": "룸메 양말 아무데나 두는거 **tolerate** 하는중 내 인내심 레전드",
+    "tip": "동의어: put up with 참다"
   },
   "d12-e06": {
     "en": "The restaurant had to **close down** after the flood.",
     "ko": "그 식당은 홍수 후 **폐업해야** 했다.",
-    "tw": "단골 국밥집 **close down** 했다 ㅠㅠ 나 이제 어디서 먹음?"
+    "tw": "단골 국밥집 **close down** 했다 ㅠㅠ 나 이제 어디서 먹음?",
+    "tip": "동의어: shut down 폐쇄하다"
   },
   "d12-e07": {
     "en": "The firm **denied** any wrongdoing.",
@@ -335,12 +346,14 @@
   "d12-e09": {
     "en": "The team worked hard to **overcome** the crisis.",
     "ko": "팀은 위기를 **극복하기** 위해 열심히 일했다.",
-    "tw": "월요병 **overcome** 하는법 아는 트친 있음?? 알티 부탁"
+    "tw": "월요병 **overcome** 하는법 아는 트친 있음?? 알티 부탁",
+    "tip": "동의어: get over 극복하다"
   },
   "d12-e10": {
     "en": "The airport plans to **lengthen** its main runway.",
     "ko": "공항은 주 활주로를 **연장할** 계획이다.",
-    "tw": "점심시간 **lengthen** 해주세요 30분은 밥먹다 끝남 ㅠㅠ"
+    "tw": "점심시간 **lengthen** 해주세요 30분은 밥먹다 끝남 ㅠㅠ",
+    "tip": "동의어: prolong 연장하다"
   },
   "d12-e11": {
     "en": "Our sales team will **visit** the client next week.",
@@ -356,17 +369,20 @@
   "d12-e13": {
     "en": "The company will **punish** employees who break the rules.",
     "ko": "회사는 규칙을 어기는 직원을 **처벌할** 것이다.",
-    "tw": "숙제 안한 나를 **punish** 하듯 선생님이 교무실로 부르심 ㅋㅋ"
+    "tw": "숙제 안한 나를 **punish** 하듯 선생님이 교무실로 부르심 ㅋㅋ",
+    "tip": "동의어: penalize 처벌하다"
   },
   "d12-e14": {
     "en": "They had to **call off** the outdoor concert.",
     "ko": "그들은 야외 콘서트를 **취소해야** 했다.",
-    "tw": "비와서 소개팅 **call off** 됐다 ㅠㅠ 사실 좀 기쁨 (이왜진)"
+    "tw": "비와서 소개팅 **call off** 됐다 ㅠㅠ 사실 좀 기쁨 (이왜진)",
+    "tip": "동의어: cancel 취소하다"
   },
   "d12-e15": {
     "en": "Sorry to **bother** you, but do you have a minute?",
     "ko": "**방해해서** 죄송하지만 잠시 시간 있으세요?",
-    "tw": "자꾸 **bother** 하는 모기땜에 잠 못잠 새벽 4시 모기와 전쟁중"
+    "tw": "자꾸 **bother** 하는 모기땜에 잠 못잠 새벽 4시 모기와 전쟁중",
+    "tip": "동의어: disturb 방해하다"
   },
   "d12-e16": {
     "en": "A guest **spilled** coffee on the front desk.",
@@ -376,17 +392,20 @@
   "d12-e17": {
     "en": "The two managers agreed to **swap** their shifts.",
     "ko": "두 매니저는 근무 시간을 **맞바꾸기로** 합의했다.",
-    "tw": "룸메랑 방 **swap** 했는데 햇빛 드는 방이 최고네 후회중ㅋㅋ"
+    "tw": "룸메랑 방 **swap** 했는데 햇빛 드는 방이 최고네 후회중ㅋㅋ",
+    "tip": "동의어: exchange 교환하다"
   },
   "d12-e18": {
     "en": "Discounts **stimulate** consumer spending.",
     "ko": "할인은 소비자 지출을 **자극한다**.",
-    "tw": "아이돌 무대 영상이 내 덕심을 **stimulate** 함 굿즈 지르러 감"
+    "tw": "아이돌 무대 영상이 내 덕심을 **stimulate** 함 굿즈 지르러 감",
+    "tip": "동의어: boost 촉진하다"
   },
   "d12-e19": {
     "en": "Managers must **cope with** constant change.",
     "ko": "관리자들은 끊임없는 변화에 **대처해야** 한다.",
-    "tw": "월요일 업무폭탄 **cope with** 하는 중.. 커피 3잔째임"
+    "tw": "월요일 업무폭탄 **cope with** 하는 중.. 커피 3잔째임",
+    "tip": "동의어: deal with 대처하다"
   },
   "d12-e20": {
     "en": "Please **upload** your report to the shared folder.",
@@ -402,27 +421,32 @@
   "d12-e22": {
     "en": "New employees **go through** a week of training.",
     "ko": "신입 사원은 일주일간 교육을 **거친다**.",
-    "tw": "이별 **go through** 하는중.. 노래 가사가 다 내얘기 같음"
+    "tw": "이별 **go through** 하는중.. 노래 가사가 다 내얘기 같음",
+    "tip": "동의어: undergo 겪다"
   },
   "d12-e23": {
     "en": "I **came across** an old file on the server.",
     "ko": "나는 서버에서 오래된 파일을 **우연히 발견했다**.",
-    "tw": "서랍에서 옛날 만원 **come across** 했다 오늘 운수 좋은 날!"
+    "tw": "서랍에서 옛날 만원 **come across** 했다 오늘 운수 좋은 날!",
+    "tip": "동의어: run into 우연히 만나다"
   },
   "d12-e24": {
     "en": "We worked late to **make up for** the lost time.",
     "ko": "우리는 잃어버린 시간을 **만회하려고** 늦게까지 일했다.",
-    "tw": "어제 지각한거 **make up for** 하려고 오늘 30분 일찍 출근함 ㅋㅋ"
+    "tw": "어제 지각한거 **make up for** 하려고 오늘 30분 일찍 출근함 ㅋㅋ",
+    "tip": "동의어: compensate for 보상하다"
   },
   "d12-e25": {
     "en": "The author **cited** several studies in her report.",
     "ko": "저자는 보고서에서 여러 연구를 **인용했다**.",
-    "tw": "논문에 출처 **cite** 하다가 각주만 100개 됐음 ㅠㅠ"
+    "tw": "논문에 출처 **cite** 하다가 각주만 100개 됐음 ㅠㅠ",
+    "tip": "헷갈림: site 현장, 부지"
   },
   "d12-e26": {
     "en": "The union will **stand up for** its members.",
     "ko": "노조는 조합원들을 **옹호할** 것이다.",
-    "tw": "친구가 무시당하길래 **stand up for** 해줬음 나 좀 멋있었다 ㅋㅋ"
+    "tw": "친구가 무시당하길래 **stand up for** 해줬음 나 좀 멋있었다 ㅋㅋ",
+    "tip": "동의어: support 지지하다"
   },
   "d12-e27": {
     "en": "The store needs to **replenish** its stock before Friday.",
@@ -444,7 +468,8 @@
   "d12-e30": {
     "en": "The clinic must **sterilize** all tools after use.",
     "ko": "그 병원은 사용 후 모든 도구를 **소독해야** 한다.",
-    "tw": "코로나 이후로 손 **sterilize** 하는 버릇 생겨서 손 다 텃음"
+    "tw": "코로나 이후로 손 **sterilize** 하는 버릇 생겨서 손 다 텃음",
+    "tip": "동의어: disinfect 소독하다"
   },
   "d12-e31": {
     "en": "Her colleagues **esteem** her honesty.",
@@ -465,12 +490,14 @@
   "d12-e34": {
     "en": "Please **condense** your report into one page.",
     "ko": "보고서를 한 페이지로 **요약해** 주세요.",
-    "tw": "3장짜리 보고서 한줄로 **condense** 하라는 팀장님 이왜진"
+    "tw": "3장짜리 보고서 한줄로 **condense** 하라는 팀장님 이왜진",
+    "tip": "동의어: summarize 요약하다"
   },
   "d12-e35": {
     "en": "All members must **abide by** the club rules.",
     "ko": "모든 회원은 클럽 규칙을 **준수해야** 한다.",
-    "tw": "사내 규정 **abide by** 하라는데 점심시간 12시 땡 지키는건 나뿐"
+    "tw": "사내 규정 **abide by** 하라는데 점심시간 12시 땡 지키는건 나뿐",
+    "tip": "동의어: comply with 준수하다"
   },
   "d12-e36": {
     "en": "His remarks **offended** several customers.",
@@ -480,7 +507,8 @@
   "d12-e37": {
     "en": "The new menu should **gratify** even picky customers.",
     "ko": "새 메뉴는 까다로운 고객도 **만족시킬** 것이다.",
-    "tw": "맛있는 디저트가 내 입맛 **gratify** 해줌 오늘 월급날 보상임"
+    "tw": "맛있는 디저트가 내 입맛 **gratify** 해줌 오늘 월급날 보상임",
+    "tip": "동의어: satisfy 만족시키다"
   },
   "d12-e38": {
     "en": "The agent **reassured** the nervous traveler.",
@@ -490,12 +518,14 @@
   "d12-e39": {
     "en": "She **contrived** to finish the report before noon.",
     "ko": "그녀는 어떻게든 정오 전에 보고서를 끝**냈다**.",
-    "tw": "월급 루팡 하려고 별 핑계 **contrive** 해냄 근데 들킴ㅋㅋ"
+    "tw": "월급 루팡 하려고 별 핑계 **contrive** 해냄 근데 들킴ㅋㅋ",
+    "tip": "동의어: devise 고안하다"
   },
   "d12-e40": {
     "en": "Passengers began to **disembark** from the ferry.",
     "ko": "승객들이 페리에서 **내리기** 시작했다.",
-    "tw": "비행기에서 **disembark** 하자마자 와이파이부터 찾음 ㅋㅋ"
+    "tw": "비행기에서 **disembark** 하자마자 와이파이부터 찾음 ㅋㅋ",
+    "tip": "동의어: get off 내리다"
   },
   "d12-e41": {
     "en": "The university will **confer** an honorary degree on him.",
@@ -511,7 +541,8 @@
   "d12-e43": {
     "en": "We have **accumulated** a lot of unused vacation days.",
     "ko": "우리는 많은 미사용 휴가를 **쌓아 두었다**.",
-    "tw": "통장에 잔고 **accumulate** 되길 바랬는데 빚만 쌓임 ㅋㅋ"
+    "tw": "통장에 잔고 **accumulate** 되길 바랬는데 빚만 쌓임 ㅋㅋ",
+    "tip": "동의어: gather 모으다"
   },
   "d12-e44": {
     "en": "We **have yet to** receive the payment.",
@@ -527,7 +558,8 @@
   "d12-e46": {
     "en": "The company logo is **engraved** on every pen.",
     "ko": "회사 로고가 모든 펜에 **새겨져** 있다.",
-    "tw": "커플링에 이니셜 **engrave** 했는데 헤어짐.. 환불 되나요ㅋㅋ"
+    "tw": "커플링에 이니셜 **engrave** 했는데 헤어짐.. 환불 되나요ㅋㅋ",
+    "tip": "동의어: carve 새기다"
   },
   "d12-e47": {
     "en": "The business plan **revolves** around online sales.",
@@ -538,7 +570,8 @@
   "d12-e48": {
     "en": "The technician had to **take apart** the machine.",
     "ko": "기술자는 기계를 **분해해야** 했다.",
-    "tw": "고장난 노트북 **take apart** 했다가 나사 하나 남음 ㅠㅠ"
+    "tw": "고장난 노트북 **take apart** 했다가 나사 하나 남음 ㅠㅠ",
+    "tip": "동의어: disassemble 분해하다"
   },
   "d12-e49": {
     "en": "Years of effort **culminated in** a successful launch.",
@@ -554,7 +587,8 @@
   "d12-e51": {
     "en": "The firm hopes to **harness** solar energy.",
     "ko": "그 회사는 태양 에너지를 **이용하기를** 바란다.",
-    "tw": "쉬는 날 **harness** 해서 밀린 빨래 몰아서 끝냄 보람 ㅠㅠ"
+    "tw": "쉬는 날 **harness** 해서 밀린 빨래 몰아서 끝냄 보람 ㅠㅠ",
+    "tip": "동의어: utilize 활용하다"
   },
   "d12-e52": {
     "en": "The program **nourishes** creativity in young staff.",

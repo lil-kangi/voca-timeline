@@ -19,22 +19,26 @@
   "d21-c04": {
     "en": "We have **sufficient** funds to finish the project.",
     "ko": "우리는 프로젝트를 끝내기에 **충분한** 자금이 있다.",
-    "tw": "잠이 **sufficient** 하지 않아서 월요일부터 비몽사몽 ㅠㅠ 커피로 버티는 중"
+    "tw": "잠이 **sufficient** 하지 않아서 월요일부터 비몽사몽 ㅠㅠ 커피로 버티는 중",
+    "tip": "동의어: ample 충분한"
   },
   "d21-c05": {
     "en": "She is a **professional** photographer.",
     "ko": "그녀는 **전문** 사진작가이다.",
-    "tw": "**professional** 한 척 말하는데 사실 검색한 거임ㅋㅋ 트친들 비밀임"
+    "tw": "**professional** 한 척 말하는데 사실 검색한 거임ㅋㅋ 트친들 비밀임",
+    "tip": "동의어: expert 전문가"
   },
   "d21-c06": {
     "en": "The new copier is fully **functional** now.",
     "ko": "새 복사기는 이제 완전히 **작동한다**.",
-    "tw": "새 노트북 **functional** 해서 좋은데 키보드가 너무 딱딱해서 손가락 아픔 ㅠㅠ"
+    "tw": "새 노트북 **functional** 해서 좋은데 키보드가 너무 딱딱해서 손가락 아픔 ㅠㅠ",
+    "tip": "동의어: operational 가동되는"
   },
   "d21-c07": {
     "en": "The staff received **adequate** training before the launch.",
     "ko": "직원들은 출시 전에 **적절한** 교육을 받았다.",
-    "tw": "**adequate** 한 수면은 7시간이라는데 내 수면은 3시간임 진심 불면증임"
+    "tw": "**adequate** 한 수면은 7시간이라는데 내 수면은 3시간임 진심 불면증임",
+    "tip": "동의어: sufficient 충분한"
   },
   "d21-c08": {
     "en": "Please do not leave luggage **unattended** in the lobby.",
@@ -56,12 +60,14 @@
   "d21-c11": {
     "en": "She was promoted to a **managerial** position last year.",
     "ko": "그녀는 작년에 **관리직**으로 승진했다.",
-    "tw": "**managerial** 능력 있는 팀장님이 우리 팀 맡으니까 야근 늘었다 ㅠㅠ 이게 맞음?"
+    "tw": "**managerial** 능력 있는 팀장님이 우리 팀 맡으니까 야근 늘었다 ㅠㅠ 이게 맞음?",
+    "tip": "동의어: administrative 관리의"
   },
   "d21-c12": {
     "en": "The lobby uses **artificial** plants to save on maintenance.",
     "ko": "로비는 관리비 절감을 위해 **인공** 식물을 쓴다.",
-    "tw": "**artificial** 감미료 넣은 제로콜라가 맛있어서 매일 마심 몸은 모르겠음ㅋㅋ"
+    "tw": "**artificial** 감미료 넣은 제로콜라가 맛있어서 매일 마심 몸은 모르겠음ㅋㅋ",
+    "tip": "동의어: synthetic 합성의"
   },
   "d21-c13": {
     "en": "Workers must wear **protective** gear on the site.",
@@ -72,12 +78,14 @@
   "d21-c14": {
     "en": "The firm reported **steady** growth this quarter.",
     "ko": "그 회사는 이번 분기에 **꾸준한** 성장을 보고했다.",
-    "tw": "**steady** 한 월급이 좋은데 안 오르는게 문제임 20년째 똑같다는 소리 들음"
+    "tw": "**steady** 한 월급이 좋은데 안 오르는게 문제임 20년째 똑같다는 소리 들음",
+    "tip": "동의어: stable 안정적인"
   },
   "d21-c15": {
     "en": "The company made a **sizable** donation to the charity.",
     "ko": "그 회사는 자선단체에 **상당한** 금액을 기부했다.",
-    "tw": "**sizable** 한 치킨을 시켰는데 둘이 먹으니 간에 기별도 안감ㅋㅋ"
+    "tw": "**sizable** 한 치킨을 시켰는데 둘이 먹으니 간에 기별도 안감ㅋㅋ",
+    "tip": "동의어: substantial 상당한"
   },
   "d21-c16": {
     "en": "We are looking for an **experienced** chef.",
@@ -88,7 +96,8 @@
   "d21-c17": {
     "en": "There was a **noticeable** improvement in sales.",
     "ko": "매출에 **뚜렷한** 개선이 있었다.",
-    "tw": "눈에 **noticeable** 하게 살쪘는데 거울 안보는중.. 눈 감고 살고싶음 ㅠㅠ"
+    "tw": "눈에 **noticeable** 하게 살쪘는데 거울 안보는중.. 눈 감고 살고싶음 ㅠㅠ",
+    "tip": "헷갈림: notable 주목할 만한"
   },
   "d21-c18": {
     "en": "Customer data is **sensitive** and must be protected.",
@@ -99,7 +108,8 @@
   "d21-c19": {
     "en": "Her presentation was truly **impressive**.",
     "ko": "그녀의 발표는 정말 **인상적이었다**.",
-    "tw": "어제 본 영화 **impressive** 이었음 엔딩에서 눈물 줄줄 흘렀더니 옆사람이 쳐다봄"
+    "tw": "어제 본 영화 **impressive** 이었음 엔딩에서 눈물 줄줄 흘렀더니 옆사람이 쳐다봄",
+    "tip": "동의어: remarkable 훌륭한"
   },
   "d21-c20": {
     "en": "The company has an **outstanding** invoice from March.",
@@ -110,17 +120,20 @@
   "d21-c21": {
     "en": "Remote work has become **widespread** across the industry.",
     "ko": "원격 근무는 업계 전반에 **널리 퍼졌다**.",
-    "tw": "감기가 **widespread** 해서 사무실 절반이 마스크 쓰는데 나도 곧 걸릴듯"
+    "tw": "감기가 **widespread** 해서 사무실 절반이 마스크 쓰는데 나도 곧 걸릴듯",
+    "tip": "동의어: prevalent 널리 퍼진"
   },
   "d21-c22": {
     "en": "The exit sign should be clearly **visible**.",
     "ko": "비상구 표지는 분명히 **보여야** 한다.",
-    "tw": "눈에 **visible** 한 여드름 때문에 오늘 마스크 필수임 집밖은 마스크로 지키는중"
+    "tw": "눈에 **visible** 한 여드름 때문에 오늘 마스크 필수임 집밖은 마스크로 지키는중",
+    "tip": "동의어: noticeable 뚜렷한"
   },
   "d21-c23": {
     "en": "Our team showed **exceptional** skill during the audit.",
     "ko": "우리 팀은 감사 중 **뛰어난** 실력을 보였다.",
-    "tw": "**exceptional** 한 사정이라 지각해도 된다고 해줬는데 이유는 아직도 비밀 ㅋㅋ"
+    "tw": "**exceptional** 한 사정이라 지각해도 된다고 해줬는데 이유는 아직도 비밀 ㅋㅋ",
+    "tip": "동의어: outstanding 뛰어난"
   },
   "d21-c24": {
     "en": "Please do not make **personal** calls during meetings.",
@@ -131,7 +144,8 @@
   "d21-c25": {
     "en": "The hotel offers **superb** views of the harbor.",
     "ko": "그 호텔은 항구의 **최고의** 전망을 제공한다.",
-    "tw": "어제 먹은 마라탕 **superb** 이었음 인생 맛집 등극 트친들 같이 가자"
+    "tw": "어제 먹은 마라탕 **superb** 이었음 인생 맛집 등극 트친들 같이 가자",
+    "tip": "동의어: excellent 훌륭한"
   },
   "d21-c26": {
     "en": "Please see the **enclosed** brochure for details.",
@@ -148,7 +162,8 @@
   "d21-c28": {
     "en": "The cover is **removable** for easy cleaning.",
     "ko": "커버는 청소하기 쉽게 **떼어낼 수 있다**.",
-    "tw": "**removable** 한 커버 샀는데 세탁하기 편해서 개좋음 이건 인생템임 ㅋㅋ"
+    "tw": "**removable** 한 커버 샀는데 세탁하기 편해서 개좋음 이건 인생템임 ㅋㅋ",
+    "tip": "동의어: detachable 분리할 수 있는"
   },
   "d21-c29": {
     "en": "We received **positive** feedback from the clients.",
@@ -164,7 +179,8 @@
   "d21-c31": {
     "en": "Please refer to the **previous** email for details.",
     "ko": "자세한 내용은 **이전** 이메일을 참고하세요.",
-    "tw": "**previous** 직장 상사들은 다 나보다 일 잘하심.. 지금 팀장님만 빼고?? ㅋㅋ"
+    "tw": "**previous** 직장 상사들은 다 나보다 일 잘하심.. 지금 팀장님만 빼고?? ㅋㅋ",
+    "tip": "동의어: prior 이전의"
   },
   "d21-c32": {
     "en": "The package is **likely** to arrive tomorrow.",
@@ -186,32 +202,38 @@
   "d21-c35": {
     "en": "The region has **abundant** natural resources.",
     "ko": "그 지역은 **풍부한** 천연자원을 갖고 있다.",
-    "tw": "**abundant** 한 간식이 있어서 야근 중에도 행복함 편의점 신상이 이렇게 중요함"
+    "tw": "**abundant** 한 간식이 있어서 야근 중에도 행복함 편의점 신상이 이렇게 중요함",
+    "tip": "동의어: plentiful 풍부한"
   },
   "d21-c36": {
     "en": "The company has **rigorous** quality standards.",
     "ko": "그 회사는 **엄격한** 품질 기준을 갖고 있다.",
-    "tw": "**rigorous** 한 면접이었음 질문 15개 나오고 압박 면접까지 했는데 떨어짐 ㅠㅠ"
+    "tw": "**rigorous** 한 면접이었음 질문 15개 나오고 압박 면접까지 했는데 떨어짐 ㅠㅠ",
+    "tip": "헷갈림: vigorous 활발한"
   },
   "d21-c37": {
     "en": "We made a **tentative** plan for the conference.",
     "ko": "우리는 회의를 위한 **잠정적인** 계획을 세웠다.",
-    "tw": "**tentative** 일정이라는데 이게 확정 되는 날이 없음.. 영원히 보류임 ㅋㅋ"
+    "tw": "**tentative** 일정이라는데 이게 확정 되는 날이 없음.. 영원히 보류임 ㅋㅋ",
+    "tip": "동의어: provisional 임시의"
   },
   "d21-c38": {
     "en": "The firm hires staff from **diverse** backgrounds.",
     "ko": "그 회사는 **다양한** 배경의 직원을 채용한다.",
-    "tw": "취향이 **diverse** 한 친구들 덕에 맛집 지도가 풍성해짐 내 위장은 행복"
+    "tw": "취향이 **diverse** 한 친구들 덕에 맛집 지도가 풍성해짐 내 위장은 행복",
+    "tip": "동의어: various 다양한"
   },
   "d21-c39": {
     "en": "There is **ample** parking behind the building.",
     "ko": "건물 뒤에 **충분한** 주차 공간이 있다.",
-    "tw": "**ample** 한 공간 덕분에 새 책상 두고 침대 놔도 널널함 이사 가고싶다 ㅠㅠ"
+    "tw": "**ample** 한 공간 덕분에 새 책상 두고 침대 놔도 널널함 이사 가고싶다 ㅠㅠ",
+    "tip": "동의어: abundant 풍부한"
   },
   "d21-c40": {
     "en": "The deal proved highly **lucrative** for investors.",
     "ko": "그 거래는 투자자들에게 매우 **수익성이 좋았다**.",
-    "tw": "**lucrative** 한 투자 있으면 알려줘.. 나도 부자되고 싶음 트친들 진짜 ㅠㅠ"
+    "tw": "**lucrative** 한 투자 있으면 알려줘.. 나도 부자되고 싶음 트친들 진짜 ㅠㅠ",
+    "tip": "동의어: profitable 수익성 있는"
   },
   "d21-c41": {
     "en": "The guide was very **knowledgeable** about local history.",
@@ -234,7 +256,8 @@
   "d21-c44": {
     "en": "The comedian gave an **entertaining** speech at the dinner.",
     "ko": "코미디언이 만찬에서 **재미있는** 연설을 했다.",
-    "tw": "**entertaining** 한 영화 보고 싶은데 평점은 낮고 내 취향은 이상함 ㅋㅋ"
+    "tw": "**entertaining** 한 영화 보고 싶은데 평점은 낮고 내 취향은 이상함 ㅋㅋ",
+    "tip": "동의어: amusing 재미있는"
   },
   "d21-c45": {
     "en": "**Perishable** goods must be kept refrigerated.",
@@ -244,7 +267,8 @@
   "d21-c46": {
     "en": "The new manager is **competent** and calm.",
     "ko": "새 매니저는 **유능하고** 침착하다.",
-    "tw": "**competent** 한 사람은 일을 3시간 일 30분에 끝냄 부럽다 진짜"
+    "tw": "**competent** 한 사람은 일을 3시간 일 30분에 끝냄 부럽다 진짜",
+    "tip": "동의어: capable 능력 있는"
   },
   "d21-c47": {
     "en": "It is **imperative** that we meet the deadline.",
@@ -288,7 +312,8 @@
   "d21-e03": {
     "en": "It was an **enjoyable** evening with our clients.",
     "ko": "고객들과의 **즐거운** 저녁이었다.",
-    "tw": "**enjoyable** 한 주말 보내고 월요일이 되니 심장이 철렁함 ㅠㅠ"
+    "tw": "**enjoyable** 한 주말 보내고 월요일이 되니 심장이 철렁함 ㅠㅠ",
+    "tip": "동의어: pleasant 즐거운"
   },
   "d21-e04": {
     "en": "The staff were **excited** about the new office.",
@@ -304,12 +329,14 @@
   "d21-e06": {
     "en": "The project requires an **enormous** budget.",
     "ko": "그 프로젝트는 **엄청난** 예산이 필요하다.",
-    "tw": "**enormous** 한 쓰레기가 있어서 분리수거에 반나절 쓴 건에 대하여ㅋㅋ"
+    "tw": "**enormous** 한 쓰레기가 있어서 분리수거에 반나절 쓴 건에 대하여ㅋㅋ",
+    "tip": "동의어: immense 거대한"
   },
   "d21-e07": {
     "en": "The school offers an **elementary** English course.",
     "ko": "그 학원은 **초급** 영어 과정을 제공한다.",
-    "tw": "**elementary** 수준 영어부터 다시 시작하는중 알파벳부터 시작하는건 아님.."
+    "tw": "**elementary** 수준 영어부터 다시 시작하는중 알파벳부터 시작하는건 아님..",
+    "tip": "동의어: introductory 입문의"
   },
   "d21-e08": {
     "en": "She is a **valued** member of our team.",
@@ -319,7 +346,8 @@
   "d21-e09": {
     "en": "The **gifted** designer won an international award.",
     "ko": "그 **재능 있는** 디자이너는 국제상을 받았다.",
-    "tw": "나 **gifted** 가 있다고 착각하는중 친구들은 그냥 웃어줌 ㅋㅋ"
+    "tw": "나 **gifted** 가 있다고 착각하는중 친구들은 그냥 웃어줌 ㅋㅋ",
+    "tip": "동의어: talented 재능 있는"
   },
   "d21-e10": {
     "en": "The lobby has a large **wooden** desk.",
@@ -329,7 +357,8 @@
   "d21-e11": {
     "en": "We moved into a **modern** office downtown.",
     "ko": "우리는 시내의 **현대적인** 사무실로 이사했다.",
-    "tw": "**modern** 취향이라 하는데 내 취향이 옛날 같음 ㅋㅋ 80년대 노래만 들음"
+    "tw": "**modern** 취향이라 하는데 내 취향이 옛날 같음 ㅋㅋ 80년대 노래만 들음",
+    "tip": "동의어: contemporary 현대의"
   },
   "d21-e12": {
     "en": "Our new model is **different** from the old one.",
@@ -350,7 +379,8 @@
   "d21-e15": {
     "en": "The new software is very **user-friendly**.",
     "ko": "새 소프트웨어는 매우 **다루기 쉽다**.",
-    "tw": "**user-friendly** 앱이라더니 처음 쓰는 사람은 다 헤맴 ㅋㅋ 이게 뭐가 쉬움??"
+    "tw": "**user-friendly** 앱이라더니 처음 쓰는 사람은 다 헤맴 ㅋㅋ 이게 뭐가 쉬움??",
+    "tip": "동의어: easy to use 사용하기 쉬운"
   },
   "d21-e16": {
     "en": "Prices will stay stable for the **foreseeable** future.",
@@ -390,12 +420,14 @@
   "d21-e22": {
     "en": "It was **obvious** that the plan would fail.",
     "ko": "그 계획이 실패하리라는 것은 **명백했다**.",
-    "tw": "**obvious** 한 사실인데 팀장님만 모르고 계심 ㅋㅋ 말해줘야 되나"
+    "tw": "**obvious** 한 사실인데 팀장님만 모르고 계심 ㅋㅋ 말해줘야 되나",
+    "tip": "동의어: evident 명백한"
   },
   "d21-e23": {
     "en": "The **corporate** office is located in Chicago.",
     "ko": "**기업** 본사는 시카고에 있다.",
-    "tw": "**corporate** 문화가 뭔진 모르겠지만 회식은 늘 삼겹살임 ㅋㅋㅋ"
+    "tw": "**corporate** 문화가 뭔진 모르겠지만 회식은 늘 삼겹살임 ㅋㅋㅋ",
+    "tip": "헷갈림: cooperate 협력하다"
   },
   "d21-e24": {
     "en": "Please tell us about any **dietary** restrictions.",
@@ -405,7 +437,8 @@
   "d21-e25": {
     "en": "The mediator stayed **neutral** during the dispute.",
     "ko": "중재자는 분쟁 중 **중립적인** 입장을 유지했다.",
-    "tw": "**neutral** 입장이라 이쪽저쪽 다 눈치보임 직장생활 이런거 맞음?"
+    "tw": "**neutral** 입장이라 이쪽저쪽 다 눈치보임 직장생활 이런거 맞음?",
+    "tip": "동의어: unbiased 편견 없는"
   },
   "d21-e26": {
     "en": "The storm is **imminent**, so please close up early.",
@@ -416,7 +449,8 @@
   "d21-e27": {
     "en": "He is tired of his **mundane** office tasks.",
     "ko": "그는 **평범한** 사무 업무에 질려 있다.",
-    "tw": "**mundane** 한 하루였음 출근 업무 퇴근 반복.. 인생 무한 루프임 ㅠㅠ"
+    "tw": "**mundane** 한 하루였음 출근 업무 퇴근 반복.. 인생 무한 루프임 ㅠㅠ",
+    "tip": "동의어: commonplace 평범한"
   },
   "d21-e28": {
     "en": "The **custodial** staff clean the building at night.",
@@ -431,22 +465,26 @@
   "d21-e30": {
     "en": "The panel gave an **unbiased** review of the proposals.",
     "ko": "심사단은 제안서를 **편견 없이** 평가했다.",
-    "tw": "**unbiased** 한 의견 듣고 싶어서 물어봤는데 다들 내 편만 들어줌 ㅋㅋ"
+    "tw": "**unbiased** 한 의견 듣고 싶어서 물어봤는데 다들 내 편만 들어줌 ㅋㅋ",
+    "tip": "동의어: impartial 공정한"
   },
   "d21-e31": {
     "en": "The change had only a **marginal** effect on sales.",
     "ko": "그 변화는 매출에 **미미한** 영향만 주었다.",
-    "tw": "**marginal** 한 문제라 무시하려는데 점수에서는 큰 부분임 ㅠㅠ 진심"
+    "tw": "**marginal** 한 문제라 무시하려는데 점수에서는 큰 부분임 ㅠㅠ 진심",
+    "tip": "동의어: minor 사소한"
   },
   "d21-e32": {
     "en": "We need a **definitive** answer by noon.",
     "ko": "우리는 정오까지 **확정적인** 답이 필요하다.",
-    "tw": "**definitive** 결정이 나기 전엔 일단 대기해야 함 월급날 같은 소식 좀 알려줘"
+    "tw": "**definitive** 결정이 나기 전엔 일단 대기해야 함 월급날 같은 소식 좀 알려줘",
+    "tip": "헷갈림: definite 확실한"
   },
   "d21-e33": {
     "en": "His analysis of the market was rather **shallow**.",
     "ko": "시장에 대한 그의 분석은 꽤 **피상적이었다**.",
-    "tw": "**shallow** 한 지식으로 아는척 했다가 질문 들어오면 우물쭈물함 ㅋㅋ"
+    "tw": "**shallow** 한 지식으로 아는척 했다가 질문 들어오면 우물쭈물함 ㅋㅋ",
+    "tip": "동의어: superficial 피상적인"
   },
   "d21-e34": {
     "en": "The merger had a **profound** impact on staff.",
@@ -461,7 +499,8 @@
   "d21-e36": {
     "en": "The firm carried out an **exhaustive** safety inspection.",
     "ko": "회사는 **철저한** 안전 점검을 실시했다.",
-    "tw": "**exhaustive** 한 자료조사 했더니 100페이지 나옴 팀장님 이걸 다 읽는다고요?"
+    "tw": "**exhaustive** 한 자료조사 했더니 100페이지 나옴 팀장님 이걸 다 읽는다고요?",
+    "tip": "동의어: comprehensive 포괄적인"
   },
   "d21-e37": {
     "en": "It was **sheer** luck that we won the contract.",
@@ -487,7 +526,8 @@
   "d21-e41": {
     "en": "She prefers **contemporary** art to classical works.",
     "ko": "그녀는 고전 작품보다 **현대** 미술을 선호한다.",
-    "tw": "**contemporary** 가수 중에 내 최애가 있어서 오늘도 덕질 중 삶의 이유임 ㄹㅇ"
+    "tw": "**contemporary** 가수 중에 내 최애가 있어서 오늘도 덕질 중 삶의 이유임 ㄹㅇ",
+    "tip": "동의어: modern 현대의"
   },
   "d21-e42": {
     "en": "The company promised a **transparent** hiring process.",
@@ -508,7 +548,8 @@
   "d21-e45": {
     "en": "The shop sells **indigenous** crafts from the region.",
     "ko": "그 가게는 그 지역의 **토착** 공예품을 판다.",
-    "tw": "**indigenous** 문화 체험했는데 다들 친절해서 감동받음 ㅠㅠ 여행 또 가고 싶다"
+    "tw": "**indigenous** 문화 체험했는데 다들 친절해서 감동받음 ㅠㅠ 여행 또 가고 싶다",
+    "tip": "동의어: native 토착의"
   },
   "d21-e46": {
     "en": "Seniors are **susceptible** to scam calls.",
@@ -524,12 +565,14 @@
   "d21-e48": {
     "en": "Please keep your report **succinct**.",
     "ko": "보고서는 **간결하게** 유지해 주세요.",
-    "tw": "**succinct** 한 보고서라서 팀장님이 처음으로 칭찬해줌 소름 ㅋㅋㅋ 알티 부탁"
+    "tw": "**succinct** 한 보고서라서 팀장님이 처음으로 칭찬해줌 소름 ㅋㅋㅋ 알티 부탁",
+    "tip": "동의어: concise 간결한"
   },
   "d21-e49": {
     "en": "The machine made a **perpetual** humming noise.",
     "ko": "그 기계는 **끊임없이** 웅웅거리는 소리를 냈다.",
-    "tw": "**perpetual** 한 고민이라 새벽 3시에도 머릿속에서 안 사라짐 ㅠㅠ 잠 좀 자자"
+    "tw": "**perpetual** 한 고민이라 새벽 3시에도 머릿속에서 안 사라짐 ㅠㅠ 잠 좀 자자",
+    "tip": "동의어: constant 끊임없는"
   },
   "d21-e50": {
     "en": "The launch was **premature** since testing wasn't done.",

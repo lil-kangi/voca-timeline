@@ -13,7 +13,8 @@
   "d19-c03": {
     "en": "It is a **matter** of safety.",
     "ko": "그것은 안전의 **문제**이다.",
-    "tw": "별일 아닌 **matter** 인데 왜 나만 3일째 신경쓰는거임? 나만 그럼?"
+    "tw": "별일 아닌 **matter** 인데 왜 나만 3일째 신경쓰는거임? 나만 그럼?",
+    "tip": "동의어: issue 문제"
   },
   "d19-c04": {
     "en": "Prices will **increase** in January.",
@@ -42,12 +43,14 @@
   "d19-c08": {
     "en": "The study requires great **concentration**.",
     "ko": "그 연구는 높은 **집중력**을 요구한다.",
-    "tw": "시험 전날 **concentration** 안돼서 책상 정리만 3시간함 인생 이런거임?"
+    "tw": "시험 전날 **concentration** 안돼서 책상 정리만 3시간함 인생 이런거임?",
+    "tip": "동의어: focus 집중"
   },
   "d19-c09": {
     "en": "The hotel provides free **accommodation** for staff.",
     "ko": "호텔은 직원에게 무료 **숙박 시설**을 제공한다.",
-    "tw": "호텔 **accommodation** 예약했는데 막상 가니 방 사진이랑 다름 이왜진ㅋㅋㅋ"
+    "tw": "호텔 **accommodation** 예약했는데 막상 가니 방 사진이랑 다름 이왜진ㅋㅋㅋ",
+    "tip": "동의어: lodging 숙박"
   },
   "d19-c10": {
     "en": "The best **entry** won a trophy.",
@@ -75,7 +78,8 @@
   "d19-c14": {
     "en": "This **component** is made in Korea.",
     "ko": "이 **부품**은 한국에서 만들어졌다.",
-    "tw": "노트북 **component** 하나 고장나면 수리비가 새 거랑 비슷함 이게 맞음?"
+    "tw": "노트북 **component** 하나 고장나면 수리비가 새 거랑 비슷함 이게 맞음?",
+    "tip": "동의어: part 부품"
   },
   "d19-c15": {
     "en": "The **appearance** of the lobby impresses visitors.",
@@ -119,7 +123,8 @@
   "d19-c22": {
     "en": "Finishing the project was a major **accomplishment**.",
     "ko": "프로젝트를 마친 것은 큰 **성취**였다.",
-    "tw": "오늘 하루의 **accomplishment** 은 일찍 일어난 것뿐이었음 이것도 칭찬해줘 트친들"
+    "tw": "오늘 하루의 **accomplishment** 은 일찍 일어난 것뿐이었음 이것도 칭찬해줘 트친들",
+    "tip": "동의어: achievement 업적"
   },
   "d19-c23": {
     "en": "The **architect** presented the building design.",
@@ -163,7 +168,8 @@
   "d19-c30": {
     "en": "The editor received the **manuscript** on Monday.",
     "ko": "편집자는 월요일에 **원고**를 받았다.",
-    "tw": "소설가 친구 **manuscript** 마감 3일 남았다는데 인스타 스토리는 올리는중 ㅋㅋ"
+    "tw": "소설가 친구 **manuscript** 마감 3일 남았다는데 인스타 스토리는 올리는중 ㅋㅋ",
+    "tip": "동의어: draft 초안"
   },
   "d19-c31": {
     "en": "The firm announced the **expansion** of its factory.",
@@ -179,7 +185,8 @@
   "d19-c33": {
     "en": "Skilled **labor** is hard to find.",
     "ko": "숙련된 **노동력**은 구하기 어렵다.",
-    "tw": "이번 달 **labor** 는 일손 부족이라 내가 3인분 일하는 중 이런게 직장인임?"
+    "tw": "이번 달 **labor** 는 일손 부족이라 내가 3인분 일하는 중 이런게 직장인임?",
+    "tip": "동의어: workforce 노동력"
   },
   "d19-c34": {
     "en": "The warehouse offers cheap **storage**.",
@@ -201,12 +208,14 @@
   "d19-c37": {
     "en": "The minimum **wage** will rise next year.",
     "ko": "내년에 최저 **임금**이 오른다.",
-    "tw": "알바 시급 **wage** 올랐다는데 계산해보니 커피값 정도임 감사하긴 함"
+    "tw": "알바 시급 **wage** 올랐다는데 계산해보니 커피값 정도임 감사하긴 함",
+    "tip": "동의어: salary 급여"
   },
   "d19-c38": {
     "en": "Please read the **summary** before the meeting.",
     "ko": "회의 전에 **요약**을 읽어 주세요.",
-    "tw": "책 **summary** 만 읽고 다 읽은 척 하다가 질문에서 탄로남 ㅋㅋ"
+    "tw": "책 **summary** 만 읽고 다 읽은 척 하다가 질문에서 탄로남 ㅋㅋ",
+    "tip": "동의어: overview 개요"
   },
   "d19-c39": {
     "en": "Health **insurance** covers most costs.",
@@ -222,7 +231,8 @@
   "d19-c41": {
     "en": "Please take the **minutes** of the meeting.",
     "ko": "회의 **회의록**을 작성해 주세요.",
-    "tw": "팀 회의 **minutes** 쓰는 담당 됐음.. 말 빠른 팀장님 따라가려면 손에서 불남"
+    "tw": "팀 회의 **minutes** 쓰는 담당 됐음.. 말 빠른 팀장님 따라가려면 손에서 불남",
+    "tip": "동의어: proceedings 회의록"
   },
   "d19-c42": {
     "en": "You have an **obligation** to report the error.",
@@ -233,7 +243,8 @@
   "d19-c43": {
     "en": "The contractor gave us a **quote** for the repair.",
     "ko": "시공업체는 수리 **견적**을 알려 주었다.",
-    "tw": "이사 업체 **quote** 받았는데 3개 업체가 가격이 2배 차이남 이왜진?? 뭐가 맞음"
+    "tw": "이사 업체 **quote** 받았는데 3개 업체가 가격이 2배 차이남 이왜진?? 뭐가 맞음",
+    "tip": "동의어: estimate 견적"
   },
   "d19-c44": {
     "en": "The inventor filed for a **patent**.",
@@ -291,7 +302,8 @@
   "d19-e01": {
     "en": "At that price, the jacket is a real **bargain**.",
     "ko": "그 가격이라면 그 재킷은 정말 **싼 물건**이다.",
-    "tw": "마트 1+1 **bargain** 이라길래 샀는데 필요 없는거였음 이것도 낭비 맞음"
+    "tw": "마트 1+1 **bargain** 이라길래 샀는데 필요 없는거였음 이것도 낭비 맞음",
+    "tip": "동의어: deal 좋은 거래"
   },
   "d19-e02": {
     "en": "The shop sells fashion **accessories**.",
@@ -306,7 +318,8 @@
   "d19-e04": {
     "en": "The employee **handbook** explains the vacation policy.",
     "ko": "직원 **안내서**는 휴가 정책을 설명한다.",
-    "tw": "신입사원 **handbook** 3번 읽었는데 막상 현장에선 하나도 도움 안됨 ㅋㅋ"
+    "tw": "신입사원 **handbook** 3번 읽었는데 막상 현장에선 하나도 도움 안됨 ㅋㅋ",
+    "tip": "동의어: manual 설명서"
   },
   "d19-e05": {
     "en": "What is the **difference** between the two models?",
@@ -331,12 +344,14 @@
   "d19-e09": {
     "en": "The **disease** spread quickly through the town.",
     "ko": "그 **질병**은 마을에 빠르게 퍼졌다.",
-    "tw": "환절기 **disease** 로 쉬게 됐는데 눈치보임.. 아파도 눈치봄 직장인 ㅠㅠ"
+    "tw": "환절기 **disease** 로 쉬게 됐는데 눈치보임.. 아파도 눈치봄 직장인 ㅠㅠ",
+    "tip": "동의어: illness 질병"
   },
   "d19-e10": {
     "en": "Rest is the best **remedy** for a cold.",
     "ko": "휴식은 감기의 가장 좋은 **치료법**이다.",
-    "tw": "감기 **remedy** 는 걍 자는게 최고임 약보다 이불이 더 잘 듣는듯 ㅋㅋ"
+    "tw": "감기 **remedy** 는 걍 자는게 최고임 약보다 이불이 더 잘 듣는듯 ㅋㅋ",
+    "tip": "동의어: cure 치료법"
   },
   "d19-e11": {
     "en": "The nurse helped each **patient** to the exam room.",
@@ -351,7 +366,8 @@
   "d19-e13": {
     "en": "She works in the finance **division**.",
     "ko": "그녀는 재무 **부서**에서 일한다.",
-    "tw": "이번 인사로 마케팅 **division** 에 갔는데 팀장님이 전에 싸운 분임 ㅋㅋ 큰일남"
+    "tw": "이번 인사로 마케팅 **division** 에 갔는데 팀장님이 전에 싸운 분임 ㅋㅋ 큰일남",
+    "tip": "동의어: department 부서"
   },
   "d19-e14": {
     "en": "New staff must complete an online **tutorial**.",
@@ -361,7 +377,8 @@
   "d19-e15": {
     "en": "The firm has a strong customer **base**.",
     "ko": "그 회사는 탄탄한 고객 **기반**을 갖고 있다.",
-    "tw": "집 **base** 부터 바꿔야 하는데 월세 올라서 이사 못감 ㅠㅠ 불가능"
+    "tw": "집 **base** 부터 바꿔야 하는데 월세 올라서 이사 못감 ㅠㅠ 불가능",
+    "tip": "동의어: foundation 토대"
   },
   "d19-e16": {
     "en": "The magazine has a growing **readership**.",
@@ -371,7 +388,8 @@
   "d19-e17": {
     "en": "The **kickoff** meeting is at nine a.m.",
     "ko": "**시작** 회의는 오전 9시이다.",
-    "tw": "프로젝트 **kickoff** 미팅하는데 아무도 말 안함 침묵 3분 이게 첫 장면임"
+    "tw": "프로젝트 **kickoff** 미팅하는데 아무도 말 안함 침묵 3분 이게 첫 장면임",
+    "tip": "동의어: launch 개시"
   },
   "d19-e18": {
     "en": "The **discovery** of oil changed the town.",
@@ -381,7 +399,8 @@
   "d19-e19": {
     "en": "The word has a different meaning in this **context**.",
     "ko": "그 단어는 이 **문맥**에서 다른 뜻을 가진다.",
-    "tw": "카톡 읽씹 당했는데 **context** 파악하기 전엔 오해하지 않기로 했음 ㅠㅠ"
+    "tw": "카톡 읽씹 당했는데 **context** 파악하기 전엔 오해하지 않기로 했음 ㅠㅠ",
+    "tip": "동의어: background 배경"
   },
   "d19-e20": {
     "en": "Each **finalist** gave a short speech.",
@@ -406,52 +425,62 @@
   "d19-e24": {
     "en": "She works for a law **firm**.",
     "ko": "그녀는 법률 **회사**에서 일한다.",
-    "tw": "이 **firm** 은 연봉도 높고 복지도 좋은데 야근 지옥임 장단점이 확실함"
+    "tw": "이 **firm** 은 연봉도 높고 복지도 좋은데 야근 지옥임 장단점이 확실함",
+    "tip": "동의어: company 회사"
   },
   "d19-e25": {
     "en": "The **patron** left a big tip.",
     "ko": "**고객**은 큰 팁을 남겼다.",
-    "tw": "단골 **patron** 인데 사장님이 내 얼굴만 보고 메뉴 만들어줌 이게 행복 아님?"
+    "tw": "단골 **patron** 인데 사장님이 내 얼굴만 보고 메뉴 만들어줌 이게 행복 아님?",
+    "tip": "동의어: customer 고객"
   },
   "d19-e26": {
     "en": "Quarterly **earnings** beat expectations.",
     "ko": "분기 **수익**이 기대를 넘었다.",
-    "tw": "이번 분기 **earnings** 보고서 쓰는데 내 월급은 안 올랐고 회사만 올랐음 ㅋㅋ"
+    "tw": "이번 분기 **earnings** 보고서 쓰는데 내 월급은 안 올랐고 회사만 올랐음 ㅋㅋ",
+    "tip": "동의어: profit 수익"
   },
   "d19-e27": {
     "en": "Her **tenure** as CEO lasted ten years.",
     "ko": "그녀의 CEO **재임 기간**은 10년이었다.",
-    "tw": "우리 부장님 **tenure** 30년 넘었는데 노트북 켜는 법 아직 못 배우심 ㅋㅋ"
+    "tw": "우리 부장님 **tenure** 30년 넘었는데 노트북 켜는 법 아직 못 배우심 ㅋㅋ",
+    "tip": "동의어: term 임기"
   },
   "d19-e28": {
     "en": "A long **queue** formed at the register.",
     "ko": "계산대에 긴 **줄**이 생겼다.",
-    "tw": "맛집 앞에 **queue** 서는데 2시간 기다림.. 이게 맛이 있어야 하는데 평범하면 어쩌지"
+    "tw": "맛집 앞에 **queue** 서는데 2시간 기다림.. 이게 맛이 있어야 하는데 평범하면 어쩌지",
+    "tip": "동의어: line 줄"
   },
   "d19-e29": {
     "en": "Lack of funds is the main **obstacle**.",
     "ko": "자금 부족이 주된 **장애물**이다.",
-    "tw": "취업 앞에 놓인 가장 큰 **obstacle** 는 내 의지임 알람 5개를 끄고 잠.."
+    "tw": "취업 앞에 놓인 가장 큰 **obstacle** 는 내 의지임 알람 5개를 끄고 잠..",
+    "tip": "동의어: hurdle 장애물"
   },
   "d19-e30": {
     "en": "My **associate** will handle the paperwork.",
     "ko": "내 **동료**가 서류 작업을 처리할 것이다.",
-    "tw": "같이 일하는 **associate** 가 나만 퇴근 못하게 하는 마법을 가졌음 ㅠㅠ"
+    "tw": "같이 일하는 **associate** 가 나만 퇴근 못하게 하는 마법을 가졌음 ㅠㅠ",
+    "tip": "동의어: colleague 동료"
   },
   "d19-e31": {
     "en": "A fuel **surcharge** applies to international orders.",
     "ko": "해외 주문에는 유류 **추가 요금**이 붙는다.",
-    "tw": "배달앱 최소주문금액 맞추려다 **surcharge** 붙은 것도 모르고 결제 눌러버림 ㅋㅋ"
+    "tw": "배달앱 최소주문금액 맞추려다 **surcharge** 붙은 것도 모르고 결제 눌러버림 ㅋㅋ",
+    "tip": "동의어: extra charge 추가 요금"
   },
   "d19-e32": {
     "en": "Construction noise was a **disturbance** to office staff.",
     "ko": "공사 소음은 사무직원들에게 **방해**였다.",
-    "tw": "옆집 소음 때문에 **disturbance** 받아서 오늘 잠 못잠 ㅠㅠ 새벽 3시에 청소기는 뭐임"
+    "tw": "옆집 소음 때문에 **disturbance** 받아서 오늘 잠 못잠 ㅠㅠ 새벽 3시에 청소기는 뭐임",
+    "tip": "동의어: disruption 혼란"
   },
   "d19-e33": {
     "en": "His **dismissal** shocked the whole team.",
     "ko": "그의 **해고**는 팀 전체를 놀라게 했다.",
-    "tw": "후배가 **dismissal** 당했다는 소식에 이번주 내내 분위기 어두움 ㅠㅠ"
+    "tw": "후배가 **dismissal** 당했다는 소식에 이번주 내내 분위기 어두움 ㅠㅠ",
+    "tip": "동의어: termination 해고"
   },
   "d19-e34": {
     "en": "The **conglomerate** owns hotels and airlines.",
@@ -476,7 +505,8 @@
   "d19-e38": {
     "en": "The **veterinarian** examined the dog.",
     "ko": "**수의사**가 그 개를 진찰했다.",
-    "tw": "우리집 강아지 병원에서 **veterinarian** 선생님한테 반했음 나보다 더 얌전함 ㅋㅋ"
+    "tw": "우리집 강아지 병원에서 **veterinarian** 선생님한테 반했음 나보다 더 얌전함 ㅋㅋ",
+    "tip": "헷갈림: vegetarian 채식주의자"
   },
   "d19-e39": {
     "en": "Under no **circumstances** should you share your password.",
@@ -487,7 +517,8 @@
   "d19-e40": {
     "en": "Please read the **proceedings** of last week's meeting.",
     "ko": "지난주 회의 **회의록**을 읽어 주세요.",
-    "tw": "어제 회의 **proceedings** 를 보니 내 이름이 안 적혀있음 이왜진?? 나 있었는데"
+    "tw": "어제 회의 **proceedings** 를 보니 내 이름이 안 적혀있음 이왜진?? 나 있었는데",
+    "tip": "헷갈림: proceeds 수익금"
   },
   "d19-e41": {
     "en": "Researchers announced a **breakthrough** in battery tech.",
@@ -497,17 +528,20 @@
   "d19-e42": {
     "en": "Since its **inception**, the firm has grown fast.",
     "ko": "**창립** 이후 그 회사는 빠르게 성장했다.",
-    "tw": "이번 일의 **inception** 부터 다시 생각해 봤는데 애초에 내가 하는게 아니었음 ㅠㅠ"
+    "tw": "이번 일의 **inception** 부터 다시 생각해 봤는데 애초에 내가 하는게 아니었음 ㅠㅠ",
+    "tip": "동의어: beginning 시작"
   },
   "d19-e43": {
     "en": "The launch was a major **milestone** for the company.",
     "ko": "출시는 회사의 중요한 **획기적 사건**이었다.",
-    "tw": "취직 후 첫 월급이 내 인생의 **milestone** 임 트친들 축하좀 알티 부탁ㅠㅠ"
+    "tw": "취직 후 첫 월급이 내 인생의 **milestone** 임 트친들 축하좀 알티 부탁ㅠㅠ",
+    "tip": "동의어: landmark 획기적 사건"
   },
   "d19-e44": {
     "en": "The **proliferation** of fake news worries experts.",
     "ko": "가짜 뉴스의 **확산**이 전문가들을 걱정시킨다.",
-    "tw": "독감 **proliferation** 이 심각해서 우리 회사도 반이 결근중ㅋㅋ 나도 조만간 갈듯"
+    "tw": "독감 **proliferation** 이 심각해서 우리 회사도 반이 결근중ㅋㅋ 나도 조만간 갈듯",
+    "tip": "동의어: spread 확산"
   },
   "d19-e45": {
     "en": "The book is a **compilation** of her essays.",
@@ -517,7 +551,8 @@
   "d19-e46": {
     "en": "Public **perception** of the brand has improved.",
     "ko": "그 브랜드에 대한 대중의 **인식**이 좋아졌다.",
-    "tw": "친구랑 **perception** 차이로 싸웠는데 알고보니 같은 말을 하고있었음 ㅋㅋ"
+    "tw": "친구랑 **perception** 차이로 싸웠는데 알고보니 같은 말을 하고있었음 ㅋㅋ",
+    "tip": "동의어: awareness 인식"
   },
   "d19-e47": {
     "en": "The newspaper's **circulation** fell below 10,000.",
@@ -527,16 +562,19 @@
   "d19-e48": {
     "en": "A recent **upswing** in sales lifted spirits.",
     "ko": "최근 매출 **호전**이 분위기를 올렸다.",
-    "tw": "이번달 매출 **upswing** 이라 사장님 기분 좋음 알바비 오르려나 기대중 ㅋㅋ"
+    "tw": "이번달 매출 **upswing** 이라 사장님 기분 좋음 알바비 오르려나 기대중 ㅋㅋ",
+    "tip": "동의어: upturn 호전"
   },
   "d19-e49": {
     "en": "The scientist tested her **hypothesis**.",
     "ko": "과학자는 자신의 **가설**을 검증했다.",
-    "tw": "과학 **hypothesis** 세워서 실험해보려는데 첫 결과부터 틀려버림 ㅠㅠ 걍 제출함"
+    "tw": "과학 **hypothesis** 세워서 실험해보려는데 첫 결과부터 틀려버림 ㅠㅠ 걍 제출함",
+    "tip": "동의어: assumption 가정"
   },
   "d19-e50": {
     "en": "New **legislation** will protect workers.",
     "ko": "새 **법률**이 노동자를 보호할 것이다.",
-    "tw": "정부 새 **legislation** 소식에 이번달 월세 지원 가능한가 하고 검색만 3시간함"
+    "tw": "정부 새 **legislation** 소식에 이번달 월세 지원 가능한가 하고 검색만 3시간함",
+    "tip": "동의어: law 법률"
   }
 }

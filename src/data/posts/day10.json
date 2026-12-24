@@ -14,7 +14,8 @@
   "d10-c03": {
     "en": "The manufacturer will **recall** the faulty heaters.",
     "ko": "제조업체는 결함 있는 난로를 **회수할** 것이다.",
-    "tw": "**recall** 하려고 해도 어제 저녁 메뉴가 하나도 안떠오름. 나 괜찮은거임?"
+    "tw": "**recall** 하려고 해도 어제 저녁 메뉴가 하나도 안떠오름. 나 괜찮은거임?",
+    "tip": "동의어: remember 기억하다"
   },
   "d10-c04": {
     "en": "Customer safety is our top **priority**.",
@@ -44,12 +45,14 @@
     "en": "Thank you for your **support** during the project.",
     "ko": "프로젝트 기간 동안의 **지원**에 감사드립니다.",
     "tw": "팬 **support** 열심히 했더니 우리 오빠가 내 트윗 좋아요 눌렀음 ㅜㅜㅜ",
-    "p": "fan_5yrs"
+    "p": "fan_5yrs",
+    "tip": "동의어: assistance 지원"
   },
   "d10-c09": {
     "en": "The **total** cost comes to five hundred dollars.",
     "ko": "**총** 비용은 500달러가 된다.",
-    "tw": "**total** 계산해보니 오늘 쓴 돈 5만원.. 한 일은 숨쉬기뿐임 ㅋㅋ"
+    "tw": "**total** 계산해보니 오늘 쓴 돈 5만원.. 한 일은 숨쉬기뿐임 ㅋㅋ",
+    "tip": "동의어: sum 총액"
   },
   "d10-c10": {
     "en": "We are **grateful** for your continued business.",
@@ -74,17 +77,20 @@
     "en": "Please **continue** to the next page.",
     "ko": "다음 페이지로 **계속하세요**.",
     "tw": "오늘도 **continue** 되는 야근.. 나의 퇴근은 언제 오는가 ㅜㅜ",
-    "p": "overtime_fairy"
+    "p": "overtime_fairy",
+    "tip": "동의어: carry on 계속하다"
   },
   "d10-c14": {
     "en": "The festival will **take place** in the main square.",
     "ko": "축제는 중앙 광장에서 **열릴** 것이다.",
-    "tw": "올해 팬미팅 **take place** 한다는 공지 떴다!! 알티 부탁 ㅜㅜㅜ"
+    "tw": "올해 팬미팅 **take place** 한다는 공지 떴다!! 알티 부탁 ㅜㅜㅜ",
+    "tip": "동의어: be held 열리다"
   },
   "d10-c15": {
     "en": "The doctor will see you **in a moment**.",
     "ko": "의사가 **잠시 후에** 진료할 것이다.",
-    "tw": "친구가 **in a moment** 도착한다더니 1시간째 안옴. 이게 맞냐?"
+    "tw": "친구가 **in a moment** 도착한다더니 1시간째 안옴. 이게 맞냐?",
+    "tip": "동의어: shortly 곧"
   },
   "d10-c16": {
     "en": "The sales **figures** show a steady increase.",
@@ -101,12 +107,14 @@
   "d10-c18": {
     "en": "Please keep your **belongings** with you at all times.",
     "ko": "항상 **소지품**을 몸에서 떼지 마세요.",
-    "tw": "지하철에 내 **belongings** 두고 내렸는데 분실물센터에 있대!! 천사들 ㅜㅜ"
+    "tw": "지하철에 내 **belongings** 두고 내렸는데 분실물센터에 있대!! 천사들 ㅜㅜ",
+    "tip": "동의어: possessions 소지품"
   },
   "d10-c19": {
     "en": "The team will **research** the market before launching.",
     "ko": "팀은 출시 전에 시장을 **조사할** 것이다.",
-    "tw": "맛집 **research** 하느라 3시간 썼는데 결국 편의점 감 ㅋㅋ 인생"
+    "tw": "맛집 **research** 하느라 3시간 썼는데 결국 편의점 감 ㅋㅋ 인생",
+    "tip": "동의어: investigate 조사하다"
   },
   "d10-c20": {
     "en": "They want to **explore** new business opportunities.",
@@ -139,7 +147,8 @@
   "d10-c25": {
     "en": "The local restaurant business has begun to **flourish**.",
     "ko": "지역 음식점 사업이 **번창하기** 시작했다.",
-    "tw": "베란다에 둔 화분이 **flourish** 하고 있음 ㅋㅋ 나만 시드는중"
+    "tw": "베란다에 둔 화분이 **flourish** 하고 있음 ㅋㅋ 나만 시드는중",
+    "tip": "동의어: thrive 번영하다"
   },
   "d10-c26": {
     "en": "The cooking **competition** attracted many contestants.",
@@ -150,17 +159,20 @@
   "d10-c27": {
     "en": "The **aircraft** landed safely despite the storm.",
     "ko": "그 **항공기**는 폭풍에도 안전하게 착륙했다.",
-    "tw": "**aircraft** 창가자리에서 구름 보는 중 ㅜㅜ 기분 좋아짐"
+    "tw": "**aircraft** 창가자리에서 구름 보는 중 ㅜㅜ 기분 좋아짐",
+    "tip": "동의어: plane 비행기"
   },
   "d10-c28": {
     "en": "The view from the top floor is **incredible**.",
     "ko": "꼭대기 층에서의 전망이 **믿을 수 없을 정도**이다.",
-    "tw": "어제 본 뮤지컬 **incredible** 해서 배우들 얼굴이 아직도 눈에 선함 ㅜㅜ"
+    "tw": "어제 본 뮤지컬 **incredible** 해서 배우들 얼굴이 아직도 눈에 선함 ㅜㅜ",
+    "tip": "동의어: amazing 놀라운"
   },
   "d10-c29": {
     "en": "The company has an office in the business **district**.",
     "ko": "그 회사는 상업 **지구**에 사무실을 두고 있다.",
-    "tw": "우리 **district** 는 배달 안되는 곳이 너무 많아서 슬픔 ㅜㅜ 시골인가"
+    "tw": "우리 **district** 는 배달 안되는 곳이 너무 많아서 슬픔 ㅜㅜ 시골인가",
+    "tip": "동의어: area 지역"
   },
   "d10-c30": {
     "en": "The customer gave a **negative** review online.",
@@ -170,7 +182,8 @@
   "d10-c31": {
     "en": "We plan to **upgrade** our computer system.",
     "ko": "우리는 컴퓨터 시스템을 **개선할** 계획이다.",
-    "tw": "폰 **upgrade** 했는데 사진은 여전히 흔들림 ㅋㅋ 폰이 아니라 내가 문제"
+    "tw": "폰 **upgrade** 했는데 사진은 여전히 흔들림 ㅋㅋ 폰이 아니라 내가 문제",
+    "tip": "동의어: improve 개선하다"
   },
   "d10-c32": {
     "en": "An advertising **agency** designed the campaign.",
@@ -180,7 +193,8 @@
   "d10-c33": {
     "en": "You can pick up a free **sample** at the counter.",
     "ko": "카운터에서 무료 **샘플**을 가져가실 수 있습니다.",
-    "tw": "마트에서 **sample** 먹다가 5번 돌았음 ㅋㅋ 점원이 날 알아봄"
+    "tw": "마트에서 **sample** 먹다가 5번 돌았음 ㅋㅋ 점원이 날 알아봄",
+    "tip": "동의어: taste 맛보다"
   },
   "d10-c34": {
     "en": "The boss brought a **treat** for the whole team.",
@@ -207,7 +221,8 @@
   "d10-c38": {
     "en": "The goods are stored in a **warehouse** nearby.",
     "ko": "물품은 근처 **창고**에 보관되어 있다.",
-    "tw": "알바하는 **warehouse** 가 겨울엔 냉동고 수준임 ㅜㅜ 핫팩 20개"
+    "tw": "알바하는 **warehouse** 가 겨울엔 냉동고 수준임 ㅜㅜ 핫팩 20개",
+    "tip": "동의어: storage facility 보관 시설"
   },
   "d10-c39": {
     "en": "Local **residents** complained about the noise.",
@@ -224,12 +239,14 @@
   "d10-c41": {
     "en": "The package arrived **intact** despite the long trip.",
     "ko": "소포는 긴 여정에도 **온전하게** 도착했다.",
-    "tw": "폰 떨어뜨렸는데 화면 **intact** 해서 기적임 ㅜㅜ 케이스 만세"
+    "tw": "폰 떨어뜨렸는데 화면 **intact** 해서 기적임 ㅜㅜ 케이스 만세",
+    "tip": "동의어: undamaged 손상되지 않은"
   },
   "d10-c42": {
     "en": "She made an **extraordinary** effort to finish on time.",
     "ko": "그녀는 제시간에 끝내려고 **엄청난** 노력을 했다.",
-    "tw": "**extraordinary** 한 일 없는 하루가 이렇게 소중할줄이야.. 철듦"
+    "tw": "**extraordinary** 한 일 없는 하루가 이렇게 소중할줄이야.. 철듦",
+    "tip": "동의어: remarkable 놀라운"
   },
   "d10-c43": {
     "en": "The company made a **generous** donation to the school.",
@@ -245,7 +262,8 @@
   "d10-c45": {
     "en": "I still have a lot of **paperwork** to finish today.",
     "ko": "나는 오늘 끝내야 할 **서류 작업**이 아직 많다.",
-    "tw": "이사하고 나니 **paperwork** 가 산더미.. 전입신고에 확정일자에 은행 주소 변경까지 ㅜㅜ"
+    "tw": "이사하고 나니 **paperwork** 가 산더미.. 전입신고에 확정일자에 은행 주소 변경까지 ㅜㅜ",
+    "tip": "동의어: documents 서류"
   },
   "d10-c46": {
     "en": "Call first; **that way**, you will not wait long.",
@@ -274,7 +292,8 @@
   "d10-c50": {
     "en": "**Keep in mind** that the deadline is Friday.",
     "ko": "마감이 금요일이라는 것을 **명심하세요**.",
-    "tw": "**keep in mind** 할게 너무 많아서 내 뇌 용량 부족. 메모장이 구원임"
+    "tw": "**keep in mind** 할게 너무 많아서 내 뇌 용량 부족. 메모장이 구원임",
+    "tip": "동의어: bear in mind 명심하다"
   },
   "d10-e01": {
     "en": "The hotel offers **sightseeing** tours every morning.",
@@ -289,17 +308,20 @@
   "d10-e03": {
     "en": "The **harvest** begins in late September.",
     "ko": "**수확**은 9월 말에 시작된다.",
-    "tw": "외갓집에서 **harvest** 도와드렸는데 허리 나감.. 농부님들 존경함 ㅜㅜ"
+    "tw": "외갓집에서 **harvest** 도와드렸는데 허리 나감.. 농부님들 존경함 ㅜㅜ",
+    "tip": "동의어: crop 수확물"
   },
   "d10-e04": {
     "en": "The shop sells handmade **pottery**.",
     "ko": "그 가게는 수제 **도자기**를 판다.",
-    "tw": "**pottery** 원데이클래스 갔는데 내가 만든게 재떨이 같음 ㅋㅋ"
+    "tw": "**pottery** 원데이클래스 갔는데 내가 만든게 재떨이 같음 ㅋㅋ",
+    "tip": "동의어: ceramics 도자기"
   },
   "d10-e05": {
     "en": "There is a bank in the **neighboring** town.",
     "ko": "**이웃** 마을에 은행이 있다.",
-    "tw": "**neighboring** 방 소음에 벽이 얇은거 실감함 ㅜㅜ 옆집 노래 다 들림"
+    "tw": "**neighboring** 방 소음에 벽이 얇은거 실감함 ㅜㅜ 옆집 노래 다 들림",
+    "tip": "동의어: adjacent 인접한"
   },
   "d10-e06": {
     "en": "Sales have **tripled** this year.",
@@ -309,12 +331,14 @@
   "d10-e07": {
     "en": "The **amusement park** opens at nine.",
     "ko": "**놀이공원**은 9시에 문을 연다.",
-    "tw": "**amusement park** 가서 놀이기구 3개 타고 줄만 서다 옴"
+    "tw": "**amusement park** 가서 놀이기구 3개 타고 줄만 서다 옴",
+    "tip": "동의어: theme park 놀이공원"
   },
   "d10-e08": {
     "en": "The **journey** to the airport took three hours.",
     "ko": "공항까지의 **여정**은 세 시간이 걸렸다.",
-    "tw": "겨울엔 집 앞 편의점 가는 것도 **journey** 임"
+    "tw": "겨울엔 집 앞 편의점 가는 것도 **journey** 임",
+    "tip": "동의어: trip 여행"
   },
   "d10-e09": {
     "en": "The **gardener** trims the hedges every week.",
@@ -367,18 +391,21 @@
   "d10-e18": {
     "en": "The design was **original** and creative.",
     "ko": "그 디자인은 **독창적**이고 창의적이었다.",
-    "tw": "**original** 아이디어라고 자신했는데 검색하니까 3만개 나옴 ㅋㅋ"
+    "tw": "**original** 아이디어라고 자신했는데 검색하니까 3만개 나옴 ㅋㅋ",
+    "tip": "동의어: creative 창의적인"
   },
   "d10-e19": {
     "en": "His **remark** about the budget surprised everyone.",
     "ko": "예산에 대한 그의 **발언**은 모두를 놀라게 했다.",
     "tw": "팀장님의 한 **remark** 에 오늘 하루 멘탈 가출함 ㅜㅜ 말이 칼임",
-    "p": "newbie_survive"
+    "p": "newbie_survive",
+    "tip": "동의어: comment 발언"
   },
   "d10-e20": {
     "en": "Honesty is an important **trait** in a manager.",
     "ko": "정직은 매니저의 중요한 **특성**이다.",
-    "tw": "내 **trait** 중 하나가 약속시간에 늦는거임;; 고쳐지지가 않음 ㅜㅜ"
+    "tw": "내 **trait** 중 하나가 약속시간에 늦는거임;; 고쳐지지가 않음 ㅜㅜ",
+    "tip": "동의어: characteristic 특징"
   },
   "d10-e21": {
     "en": "He tried to **persuade** the client to sign.",
@@ -389,12 +416,14 @@
   "d10-e22": {
     "en": "The **author** will sign copies of her new book.",
     "ko": "**저자**가 신간에 사인을 해 줄 것이다.",
-    "tw": "좋아하는 **author** 신간 나왔는데 책값이 밥값보다 비싸졌음 ㅜㅜ"
+    "tw": "좋아하는 **author** 신간 나왔는데 책값이 밥값보다 비싸졌음 ㅜㅜ",
+    "tip": "동의어: writer 작가"
   },
   "d10-e23": {
     "en": "The board will **discuss** the budget next week.",
     "ko": "이사회는 다음 주에 예산을 **논의할** 것이다.",
-    "tw": "동기랑 점심메뉴 **discuss** 하는데 결론은 매번 김치찌개임 ㅋㅋ"
+    "tw": "동기랑 점심메뉴 **discuss** 하는데 결론은 매번 김치찌개임 ㅋㅋ",
+    "tip": "동의어: talk about 이야기하다"
   },
   "d10-e24": {
     "en": "The clinic promotes health and **wellness**.",
@@ -414,7 +443,8 @@
   "d10-e27": {
     "en": "The tour helps visitors **get a better sense of** local history.",
     "ko": "그 투어는 방문객이 지역 역사를 **더 잘 이해하도록** 돕는다.",
-    "tw": "새 업무 **get a better sense of** 하려고 선배 졸졸 따라다니는중"
+    "tw": "새 업무 **get a better sense of** 하려고 선배 졸졸 따라다니는중",
+    "tip": "동의어: understand 이해하다"
   },
   "d10-e28": {
     "en": "The museum displays ancient **artifacts** from Egypt.",
@@ -444,7 +474,8 @@
   "d10-e33": {
     "en": "A local **artisan** made this ceramic bowl.",
     "ko": "지역 **장인**이 이 도자기 그릇을 만들었다.",
-    "tw": "**artisan** 이 만든 가죽지갑 샀는데 내 돈은 안만들어줌 ㅜㅜ"
+    "tw": "**artisan** 이 만든 가죽지갑 샀는데 내 돈은 안만들어줌 ㅜㅜ",
+    "tip": "동의어: craftsman 장인"
   },
   "d10-e34": {
     "en": "Visitors can pick apples at the **orchard**.",
@@ -479,7 +510,8 @@
   "d10-e40": {
     "en": "It was a **fascinating** lecture about space travel.",
     "ko": "우주 여행에 관한 **흥미로운** 강의였다.",
-    "tw": "**fascinating** 한 다큐인줄 알고 켰는데 5분만에 꿈나라 ㅜㅜ"
+    "tw": "**fascinating** 한 다큐인줄 알고 켰는데 5분만에 꿈나라 ㅜㅜ",
+    "tip": "동의어: intriguing 흥미로운"
   },
   "d10-e41": {
     "en": "The museum has an **interactive** display for children.",
@@ -489,13 +521,15 @@
   "d10-e42": {
     "en": "**Overcrowding** is a problem on weekends.",
     "ko": "주말에는 **초만원**이 문제이다.",
-    "tw": "출근 지하철 **overcrowding** 심해서 내 발이 공중에 떠있음. 진짜임"
+    "tw": "출근 지하철 **overcrowding** 심해서 내 발이 공중에 떠있음. 진짜임",
+    "tip": "동의어: congestion 혼잡"
   },
   "d10-e43": {
     "en": "The actor signed an **autograph** for each fan.",
     "ko": "배우는 팬마다 **사인**을 해 줬다.",
     "tw": "공항에서 연예인 **autograph** 받으려다 가방 놓침 ㅜㅜ 종이 한 장보다 가방",
-    "p": "fan_5yrs"
+    "p": "fan_5yrs",
+    "tip": "동의어: signature 서명"
   },
   "d10-e44": {
     "en": "The **curator** selected the paintings for the exhibition.",
@@ -522,12 +556,14 @@
   "d10-e48": {
     "en": "The new law may **accelerate** the process.",
     "ko": "새 법은 그 절차를 **가속화할** 수 있다.",
-    "tw": "월요일은 시간이 **accelerate** 돼야 하는데 오히려 느려짐 이왜진 ㅜㅜ"
+    "tw": "월요일은 시간이 **accelerate** 돼야 하는데 오히려 느려짐 이왜진 ㅜㅜ",
+    "tip": "동의어: speed up 속도를 높이다"
   },
   "d10-e49": {
     "en": "Daily vitamin **intake** is important for health.",
     "ko": "비타민의 일일 **섭취**는 건강에 중요하다.",
-    "tw": "오늘 카페인 **intake** 4잔 돌파. 심장이 비트박스함"
+    "tw": "오늘 카페인 **intake** 4잔 돌파. 심장이 비트박스함",
+    "tip": "동의어: consumption 섭취"
   },
   "d10-e50": {
     "en": "He studied **chemistry** at university.",
@@ -538,7 +574,8 @@
   "d10-e51": {
     "en": "Iron **deficiency** can cause tiredness.",
     "ko": "철분 **결핍**은 피로를 유발할 수 있다.",
-    "tw": "비타민 **deficiency** 라는데 의사선생님이 \"과일 드세요\" 하심 ㅋㅋ"
+    "tw": "비타민 **deficiency** 라는데 의사선생님이 \"과일 드세요\" 하심 ㅋㅋ",
+    "tip": "헷갈림: efficiency 효율"
   },
   "d10-e52": {
     "en": "He needs months of **rehabilitation** after the injury.",
@@ -548,7 +585,8 @@
   "d10-e53": {
     "en": "Certain foods can **trigger** allergies.",
     "ko": "특정 음식은 알레르기를 **유발할** 수 있다.",
-    "tw": "친구 말 한마디가 내 흑역사를 **trigger** 해서 새벽에 이불킥 ㅜㅜ"
+    "tw": "친구 말 한마디가 내 흑역사를 **trigger** 해서 새벽에 이불킥 ㅜㅜ",
+    "tip": "동의어: cause 유발하다"
   },
   "d10-e54": {
     "en": "The salesperson gave a convincing **pitch**.",

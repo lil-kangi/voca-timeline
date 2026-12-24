@@ -60,7 +60,8 @@
   "d22-c11": {
     "en": "It is **probable** that prices will rise next year.",
     "ko": "내년에 가격이 오를 **가능성이 높다**.",
-    "tw": "오늘 비올 **probable** 이라는데 우산 두고 나옴 ㅇㅈ? ㅇㅇ ㅇㅈ"
+    "tw": "오늘 비올 **probable** 이라는데 우산 두고 나옴 ㅇㅈ? ㅇㅇ ㅇㅈ",
+    "tip": "동의어: likely 가능성 있는"
   },
   "d22-c12": {
     "en": "We **alternate** shifts every week.",
@@ -89,7 +90,8 @@
   "d22-c16": {
     "en": "The dress code is **informal** on Fridays.",
     "ko": "금요일에는 복장이 **격식을 차리지 않는다**.",
-    "tw": "팀장님이 회식에서 **informal** 하게 말놓자는데 절대 못놓음ㅋㅋㅋ"
+    "tw": "팀장님이 회식에서 **informal** 하게 말놓자는데 절대 못놓음ㅋㅋㅋ",
+    "tip": "동의어: casual 격식을 차리지 않는"
   },
   "d22-c17": {
     "en": "She took an **intensive** course in accounting.",
@@ -100,7 +102,8 @@
   "d22-c18": {
     "en": "The factory is in a **remote** area.",
     "ko": "공장은 **외진** 지역에 있다.",
-    "tw": "제주 **remote** 한 마을 숙소왔는데 와이파이 없음 힐링인지 고문인지"
+    "tw": "제주 **remote** 한 마을 숙소왔는데 와이파이 없음 힐링인지 고문인지",
+    "tip": "동의어: isolated 외딴"
   },
   "d22-c19": {
     "en": "He is **able** to handle multiple clients at once.",
@@ -128,7 +131,8 @@
   "d22-c23": {
     "en": "Please download the **updated** version of the file.",
     "ko": "파일의 **최신** 버전을 내려받으세요.",
-    "tw": "**updated** 버전 깔았더니 앱이 더 느려짐 이왜진?? 롤백 가능?"
+    "tw": "**updated** 버전 깔았더니 앱이 더 느려짐 이왜진?? 롤백 가능?",
+    "tip": "동의어: revised 개정된"
   },
   "d22-c24": {
     "en": "She is **suitable** for the sales manager position.",
@@ -157,7 +161,8 @@
   "d22-c28": {
     "en": "Attendance at the safety seminar is **mandatory**.",
     "ko": "안전 세미나 참석은 **의무적이다**.",
-    "tw": "회식 참석 **mandatory** 래... 자율이라며 이게 자율이야?"
+    "tw": "회식 참석 **mandatory** 래... 자율이라며 이게 자율이야?",
+    "tip": "동의어: compulsory 의무적인"
   },
   "d22-c29": {
     "en": "Customers returned the **defective** products.",
@@ -168,7 +173,8 @@
   "d22-c30": {
     "en": "The refund process is too **complicated**.",
     "ko": "환불 절차가 너무 **복잡하다**.",
-    "tw": "환승 3번 **complicated** 한 길 구글맵도 포기한듯ㅋㅋ"
+    "tw": "환승 3번 **complicated** 한 길 구글맵도 포기한듯ㅋㅋ",
+    "tip": "동의어: complex 복잡한"
   },
   "d22-c31": {
     "en": "The team launched an **aggressive** marketing campaign.",
@@ -233,7 +239,8 @@
   "d22-c41": {
     "en": "The economy remained **stagnant** last year.",
     "ko": "경제는 작년에 **침체된** 상태를 유지했다.",
-    "tw": "요즘 경기 **stagnant** 하다던데 내 통장도 같이 침체중ㅋㅋ"
+    "tw": "요즘 경기 **stagnant** 하다던데 내 통장도 같이 침체중ㅋㅋ",
+    "tip": "동의어: sluggish 부진한"
   },
   "d22-c42": {
     "en": "The café uses **disposable** cups for takeout.",
@@ -250,12 +257,14 @@
   "d22-c44": {
     "en": "The company uses **sophisticated** tracking software.",
     "ko": "그 회사는 **정교한** 추적 소프트웨어를 쓴다.",
-    "tw": "이 카메라 너무 **sophisticated** 해서 설명서만 50쪽임ㅋㅋ"
+    "tw": "이 카메라 너무 **sophisticated** 해서 설명서만 50쪽임ㅋㅋ",
+    "tip": "동의어: advanced 고급의"
   },
   "d22-c45": {
     "en": "The application process is **straightforward**.",
     "ko": "신청 절차는 **간단하다**.",
-    "tw": "팀장님 **straightforward** 하게 말하시는거 좋은데 상처받음 ㅠ"
+    "tw": "팀장님 **straightforward** 하게 말하시는거 좋은데 상처받음 ㅠ",
+    "tip": "동의어: simple 간단한"
   },
   "d22-c46": {
     "en": "They took **appropriated** measures to cut costs.",
@@ -265,7 +274,8 @@
   "d22-c47": {
     "en": "The agency issued a **provisional** license.",
     "ko": "기관은 **임시** 면허를 발급했다.",
-    "tw": "**provisional** 합격이래 정식 아니면 뭔가 불안함 ㅋㅋ"
+    "tw": "**provisional** 합격이래 정식 아니면 뭔가 불안함 ㅋㅋ",
+    "tip": "동의어: temporary 임시의"
   },
   "d22-c48": {
     "en": "You have a **delinquent** account that needs payment.",
@@ -288,12 +298,14 @@
   "d22-c51": {
     "en": "The market was **vibrant** and full of tourists.",
     "ko": "시장은 **활기차고** 관광객으로 가득했다.",
-    "tw": "홍대 **vibrant** 한 분위기 좋아서 퇴근하고 또 놀러감"
+    "tw": "홍대 **vibrant** 한 분위기 좋아서 퇴근하고 또 놀러감",
+    "tip": "동의어: lively 활기찬"
   },
   "d22-c52": {
     "en": "The lab uses **cutting-edge** technology.",
     "ko": "그 연구소는 **최첨단** 기술을 사용한다.",
-    "tw": "이 폰 **cutting-edge** 라는데 배터리는 석기시대임ㅋㅋ"
+    "tw": "이 폰 **cutting-edge** 라는데 배터리는 석기시대임ㅋㅋ",
+    "tip": "동의어: state-of-the-art 최첨단의"
   },
   "d22-c53": {
     "en": "She is an **ambitious** young manager.",
@@ -303,17 +315,20 @@
   "d22-c54": {
     "en": "The hotel is in an **upscale** neighborhood.",
     "ko": "그 호텔은 **부유층** 동네에 있다.",
-    "tw": "**upscale** 레스토랑 가봤는데 메뉴판에 가격이 없음 무섭다"
+    "tw": "**upscale** 레스토랑 가봤는데 메뉴판에 가격이 없음 무섭다",
+    "tip": "동의어: high-end 고급의"
   },
   "d22-c55": {
     "en": "It was a **major** decision for the company.",
     "ko": "그것은 회사에 **중대한** 결정이었다.",
-    "tw": "**major** 문제 터졌다 금요일 6시에 ㅠㅠ 집가고싶다"
+    "tw": "**major** 문제 터졌다 금요일 6시에 ㅠㅠ 집가고싶다",
+    "tip": "동의어: principal 주요한"
   },
   "d22-e01": {
     "en": "We were **fortunate** to get the last room.",
     "ko": "우리는 마지막 객실을 얻어서 **운이 좋았다**.",
-    "tw": "운 좋게 소개팅 상대가 이상형임 **fortunate** 하다 ㄹㅇ"
+    "tw": "운 좋게 소개팅 상대가 이상형임 **fortunate** 하다 ㄹㅇ",
+    "tip": "동의어: lucky 운이 좋은"
   },
   "d22-e02": {
     "en": "She is taking an **intermediate** Spanish class.",
@@ -323,17 +338,20 @@
   "d22-e03": {
     "en": "Fresh produce is **plentiful** this season.",
     "ko": "이번 시즌에는 신선한 농산물이 **풍부하다**.",
-    "tw": "냉장고에 간식 **plentiful** 해서 야식 걱정 없음 ㅇㅇ"
+    "tw": "냉장고에 간식 **plentiful** 해서 야식 걱정 없음 ㅇㅇ",
+    "tip": "동의어: abundant 풍부한"
   },
   "d22-e04": {
     "en": "The evidence was not **conclusive**.",
     "ko": "증거는 **결정적이지** 않았다.",
-    "tw": "**conclusive** 증거 나왔음 내 룸메가 내 푸딩 먹음 ㅋㅋㅋ"
+    "tw": "**conclusive** 증거 나왔음 내 룸메가 내 푸딩 먹음 ㅋㅋㅋ",
+    "tip": "동의어: definitive 확정적인"
   },
   "d22-e05": {
     "en": "The **surrounding** area has many cafés.",
     "ko": "**주변** 지역에는 카페가 많다.",
-    "tw": "**surrounding** 이 다 카페라서 오늘도 커피 3잔 마심"
+    "tw": "**surrounding** 이 다 카페라서 오늘도 커피 3잔 마심",
+    "tip": "동의어: nearby 근처의"
   },
   "d22-e06": {
     "en": "**Several** employees have asked for a day off.",
@@ -375,12 +393,14 @@
   "d22-e13": {
     "en": "She is **adaptable** to new environments.",
     "ko": "그녀는 새 환경에 **적응할 수 있다**.",
-    "tw": "나 **adaptable** 한 사람임 근데 새 환경은 3개월 걸림"
+    "tw": "나 **adaptable** 한 사람임 근데 새 환경은 3개월 걸림",
+    "tip": "동의어: flexible 유연한"
   },
   "d22-e14": {
     "en": "The figures in the report seem **questionable**.",
     "ko": "보고서의 수치는 **의심스러워** 보인다.",
-    "tw": "인터넷 후기 **questionable** 해서 믿어도 되나 싶음 이거 광고임?"
+    "tw": "인터넷 후기 **questionable** 해서 믿어도 되나 싶음 이거 광고임?",
+    "tip": "동의어: doubtful 의심스러운"
   },
   "d22-e15": {
     "en": "He sent a **numerical** summary of the results.",
@@ -390,7 +410,8 @@
   "d22-e16": {
     "en": "Remote work has become **commonplace**.",
     "ko": "원격 근무는 **평범한** 일이 되었다.",
-    "tw": "길거리 카페 **commonplace** 한 컨셉이라 질림 신선한거 없나"
+    "tw": "길거리 카페 **commonplace** 한 컨셉이라 질림 신선한거 없나",
+    "tip": "동의어: mundane 평범한"
   },
   "d22-e17": {
     "en": "The clinic cares for **elderly** patients.",
@@ -410,7 +431,8 @@
   "d22-e20": {
     "en": "I bought a **secondhand** laptop for work.",
     "ko": "나는 업무용으로 **중고** 노트북을 샀다.",
-    "tw": "**secondhand** 책 샀는데 전주인 필기가 더 알찼음ㅋㅋㅋ"
+    "tw": "**secondhand** 책 샀는데 전주인 필기가 더 알찼음ㅋㅋㅋ",
+    "tip": "동의어: used 중고의"
   },
   "d22-e21": {
     "en": "The loud construction was **disturbing** our meeting.",
@@ -426,7 +448,8 @@
   "d22-e23": {
     "en": "The patient was **immobile** after the surgery.",
     "ko": "환자는 수술 후 **움직일 수 없었다**.",
-    "tw": "허리 삐끗해서 **immobile** 상태 침대와 한몸 됨ㅋㅋ"
+    "tw": "허리 삐끗해서 **immobile** 상태 침대와 한몸 됨ㅋㅋ",
+    "tip": "동의어: stationary 정지된"
   },
   "d22-e24": {
     "en": "The concert will be a **live** broadcast.",
@@ -441,12 +464,14 @@
   "d22-e26": {
     "en": "The manager made an **arbitrary** decision.",
     "ko": "매니저는 **독단적인** 결정을 내렸다.",
-    "tw": "**arbitrary** 하게 좌석 정해주는데 나만 맨 뒷자리임ㅋㅋ"
+    "tw": "**arbitrary** 하게 좌석 정해주는데 나만 맨 뒷자리임ㅋㅋ",
+    "tip": "동의어: random 임의의"
   },
   "d22-e27": {
     "en": "The merger will create **immense** profits.",
     "ko": "합병은 **막대한** 수익을 낼 것이다.",
-    "tw": "월급보다 **immense** 한 카드값 어떻게 갚음 알려줄 트친"
+    "tw": "월급보다 **immense** 한 카드값 어떻게 갚음 알려줄 트친",
+    "tip": "동의어: vast 막대한"
   },
   "d22-e28": {
     "en": "The negotiation took place in a **hostile** atmosphere.",
@@ -456,7 +481,8 @@
   "d22-e29": {
     "en": "The volunteers showed **commendable** dedication.",
     "ko": "자원봉사자들은 **칭찬할 만한** 헌신을 보였다.",
-    "tw": "**commendable** 한 일 했는데 칭찬 한마디도 없음ㅋㅋ"
+    "tw": "**commendable** 한 일 했는데 칭찬 한마디도 없음ㅋㅋ",
+    "tip": "동의어: praiseworthy 칭찬할 만한"
   },
   "d22-e30": {
     "en": "The material is **resilient** and returns to its shape.",
@@ -466,17 +492,20 @@
   "d22-e31": {
     "en": "Water is **scarce** in the region.",
     "ko": "그 지역은 물이 **부족하다**.",
-    "tw": "퇴근 후 내 체력 **scarce** 하다 방전 상태 ㅠㅠ"
+    "tw": "퇴근 후 내 체력 **scarce** 하다 방전 상태 ㅠㅠ",
+    "tip": "동의어: insufficient 부족한"
   },
   "d22-e32": {
     "en": "There were **sporadic** delays on the train line.",
     "ko": "그 노선에서 **산발적인** 지연이 있었다.",
-    "tw": "**sporadic** 하게 비 와서 우산 폈다 접었다 개귀찮"
+    "tw": "**sporadic** 하게 비 와서 우산 폈다 접었다 개귀찮",
+    "tip": "동의어: occasional 가끔의"
   },
   "d22-e33": {
     "en": "She is a tech-**savvy** marketer.",
     "ko": "그녀는 기술에 **밝은** 마케터이다.",
-    "tw": "**savvy** 한 친구가 주식 알려줬는데 나 물렸음ㅋㅋㅋ"
+    "tw": "**savvy** 한 친구가 주식 알려줬는데 나 물렸음ㅋㅋㅋ",
+    "tip": "동의어: knowledgeable 박식한"
   },
   "d22-e34": {
     "en": "The tension in the room was **palpable**.",
@@ -486,7 +515,8 @@
   "d22-e35": {
     "en": "The farm had a **bountiful** harvest this year.",
     "ko": "농장은 올해 **풍성한** 수확을 거두었다.",
-    "tw": "이번 추석 음식 **bountiful** 해서 배터짐 살 어떡하지"
+    "tw": "이번 추석 음식 **bountiful** 해서 배터짐 살 어떡하지",
+    "tip": "동의어: plentiful 풍부한"
   },
   "d22-e36": {
     "en": "Our prices are **unbeatable**.",
@@ -497,17 +527,20 @@
   "d22-e37": {
     "en": "The company has **rigid** rules about dress.",
     "ko": "그 회사는 복장에 대해 **엄격한** 규칙이 있다.",
-    "tw": "**rigid** 한 회사 규칙 때문에 머리색도 못 바꿈 ㅠ"
+    "tw": "**rigid** 한 회사 규칙 때문에 머리색도 못 바꿈 ㅠ",
+    "tip": "동의어: strict 엄격한"
   },
   "d22-e38": {
     "en": "She remained **steadfast** in her decision.",
     "ko": "그녀는 결정을 **굳게** 지켰다.",
-    "tw": "**steadfast** 하게 칼퇴하는 우리 팀장님 존경스러움ㅋㅋ"
+    "tw": "**steadfast** 하게 칼퇴하는 우리 팀장님 존경스러움ㅋㅋ",
+    "tip": "동의어: unwavering 확고한"
   },
   "d22-e39": {
     "en": "He gave a **candid** opinion of the plan.",
     "ko": "그는 계획에 대해 **솔직한** 의견을 냈다.",
-    "tw": "**candid** 하게 말해서 미안한데 그 옷 별로임 ㅋㅋ"
+    "tw": "**candid** 하게 말해서 미안한데 그 옷 별로임 ㅋㅋ",
+    "tip": "동의어: frank 솔직한"
   },
   "d22-e40": {
     "en": "**Mounting** debts forced the firm to close.",
@@ -518,12 +551,14 @@
   "d22-e41": {
     "en": "His **neglectful** attitude caused the error.",
     "ko": "그의 **태만한** 태도가 오류를 일으켰다.",
-    "tw": "**neglectful** 했나 화분 다 죽음 식물 킬러 인정 ㅠㅠ"
+    "tw": "**neglectful** 했나 화분 다 죽음 식물 킬러 인정 ㅠㅠ",
+    "tip": "동의어: careless 부주의한"
   },
   "d22-e42": {
     "en": "The ticket system was **bewildering** to new users.",
     "ko": "발권 시스템은 신규 사용자에게 **당혹스러웠다**.",
-    "tw": "**bewildering** 한 지하철 환승 구조 길 잃고 지각함"
+    "tw": "**bewildering** 한 지하철 환승 구조 길 잃고 지각함",
+    "tip": "동의어: confusing 혼란을 주는"
   },
   "d22-e43": {
     "en": "He became **complacent** after the early success.",
@@ -533,7 +568,8 @@
   "d22-e44": {
     "en": "The goals are **attainable** with teamwork.",
     "ko": "그 목표는 협업으로 **달성할 수 있다**.",
-    "tw": "이번 목표 **attainable** 한가? 일단 해보는거지 뭐"
+    "tw": "이번 목표 **attainable** 한가? 일단 해보는거지 뭐",
+    "tip": "동의어: achievable 달성할 수 있는"
   },
   "d22-e45": {
     "en": "Investors are **wary** of risky stocks.",

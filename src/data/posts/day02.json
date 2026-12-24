@@ -49,7 +49,8 @@
   "d02-c09": {
     "en": "A worker is **emptying** a trash can.",
     "ko": "작업자가 쓰레기통을 **비우고** 있다.",
-    "tw": "퇴근전에 쓰레기통 **empty** 하는게 막내 업무인거 맞음?? 이왜진"
+    "tw": "퇴근전에 쓰레기통 **empty** 하는게 막내 업무인거 맞음?? 이왜진",
+    "tip": "동의어: vacant 비어 있는"
   },
   "d02-c10": {
     "en": "They are **clearing** the table.",
@@ -72,7 +73,8 @@
   "d02-c13": {
     "en": "A cook is **stirring** soup in a pot.",
     "ko": "요리사가 냄비의 수프를 **젓고** 있다.",
-    "tw": "라면 끓이다 국물 **stir** 하는데 계란 터짐 오늘도 망했네"
+    "tw": "라면 끓이다 국물 **stir** 하는데 계란 터짐 오늘도 망했네",
+    "tip": "동의어: mix 섞다"
   },
   "d02-c14": {
     "en": "She is **sipping** tea at her desk.",
@@ -92,7 +94,8 @@
   "d02-c17": {
     "en": "Shoppers are **browsing** in a bookstore.",
     "ko": "쇼핑객들이 서점에서 **둘러보고** 있다.",
-    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 결제 누를까 말까"
+    "tw": "온라인몰 **browse** 만 한다던게 장바구니 20만원 됐음 결제 누를까 말까",
+    "tip": "동의어: look around 둘러보다"
   },
   "d02-c18": {
     "en": "A book is **lying** on the desk.",
@@ -115,12 +118,14 @@
   "d02-c21": {
     "en": "Fans are **waving** flags.",
     "ko": "팬들이 깃발을 **흔들고** 있다.",
-    "tw": "콘서트에서 응원봉 **wave** 하다 옆사람 눈 칠뻔함;; 진짜 죄송해요"
+    "tw": "콘서트에서 응원봉 **wave** 하다 옆사람 눈 칠뻔함;; 진짜 죄송해요",
+    "tip": "헷갈림: waive 면제하다"
   },
   "d02-c22": {
     "en": "A fence **borders** the property.",
     "ko": "울타리가 그 부지의 **경계를 이룬다**.",
-    "tw": "우리집 마당이랑 옆집이 울타리로 **border** 되어있는데 감 넘어옴;;"
+    "tw": "우리집 마당이랑 옆집이 울타리로 **border** 되어있는데 감 넘어옴;;",
+    "tip": "동의어: boundary 경계"
   },
   "d02-c23": {
     "en": "Workers are **setting up** a stage.",
@@ -167,7 +172,8 @@
   "d02-c30": {
     "en": "Men are **lifting** a heavy box.",
     "ko": "남자들이 무거운 상자를 **들어 올리고** 있다.",
-    "tw": "이삿날 냉장고 **lift** 하다 허리 나감.. 트친들 파스 추천좀"
+    "tw": "이삿날 냉장고 **lift** 하다 허리 나감.. 트친들 파스 추천좀",
+    "tip": "동의어: raise 올리다"
   },
   "d02-c31": {
     "en": "He is **polishing** a pair of shoes.",
@@ -217,7 +223,8 @@
   "d02-c39": {
     "en": "Hikers are **climbing** a hill.",
     "ko": "등산객들이 언덕을 **오르고** 있다.",
-    "tw": "북한산 **climb** 하다가 중간에 포기각 쟀는데 내려가는게 더 힘듦"
+    "tw": "북한산 **climb** 하다가 중간에 포기각 쟀는데 내려가는게 더 힘듦",
+    "tip": "동의어: go up 올라가다"
   },
   "d02-c40": {
     "en": "A man is **rowing** a boat across the lake.",
@@ -228,7 +235,8 @@
   "d02-c41": {
     "en": "Passengers are **exiting** the train.",
     "ko": "승객들이 열차에서 **내리고** 있다.",
-    "tw": "지하철에서 **exit** 하려는데 문 앞 사람들이 안비켜줘서 한 정거장 더 갈뻔;;"
+    "tw": "지하철에서 **exit** 하려는데 문 앞 사람들이 안비켜줘서 한 정거장 더 갈뻔;;",
+    "tip": "동의어: leave 나가다"
   },
   "d02-c42": {
     "en": "A technician is **mounting** a camera on the wall.",
@@ -263,7 +271,8 @@
   "d02-c47": {
     "en": "Travelers are **taking off** their coats.",
     "ko": "여행객들이 코트를 **벗고** 있다.",
-    "tw": "식당 들어가서 코트 **take off** 하다가 옆자리 국물에 소매 담금;; 죄송합니다"
+    "tw": "식당 들어가서 코트 **take off** 하다가 옆자리 국물에 소매 담금;; 죄송합니다",
+    "tip": "동의어: remove 벗다, 떼어 내다"
   },
   "d02-e01": {
     "en": "Snow covers the **roof** of the building.",
@@ -299,7 +308,8 @@
   "d02-e07": {
     "en": "Trash is thrown into the **bin**.",
     "ko": "쓰레기가 **통**에 버려진다.",
-    "tw": "분리수거 **bin** 앞에서 재활용인지 일반인지 5분 고민함 나만 그럼?"
+    "tw": "분리수거 **bin** 앞에서 재활용인지 일반인지 5분 고민함 나만 그럼?",
+    "tip": "동의어: container 용기"
   },
   "d02-e08": {
     "en": "A sailor is tying a **rope**.",
@@ -320,17 +330,20 @@
   "d02-e11": {
     "en": "He is **throwing away** old magazines.",
     "ko": "그가 오래된 잡지를 **버리고** 있다.",
-    "tw": "자취방 대청소 하면서 **throw away** 한 쓰레기 봉투 7개임 미쳤다"
+    "tw": "자취방 대청소 하면서 **throw away** 한 쓰레기 봉투 7개임 미쳤다",
+    "tip": "동의어: discard 버리다"
   },
   "d02-e12": {
     "en": "Boats are **sailing** across the bay.",
     "ko": "배들이 만을 가로질러 **항해하고** 있다.",
-    "tw": "요트타고 **sail** 하는 상상만 했는데 현실은 배달앱 켜는중임"
+    "tw": "요트타고 **sail** 하는 상상만 했는데 현실은 배달앱 켜는중임",
+    "tip": "헷갈림: sale 판매"
   },
   "d02-e13": {
     "en": "A **pedestrian** is crossing the street.",
     "ko": "**보행자**가 길을 건너고 있다.",
-    "tw": "신호 무시한 **pedestrian** 때문에 급브레이크 밟음 심장 떨어질뻔"
+    "tw": "신호 무시한 **pedestrian** 때문에 급브레이크 밟음 심장 떨어질뻔",
+    "tip": "동의어: passerby 행인"
   },
   "d02-e14": {
     "en": "A **motorcycle** is parked in front of the shop.",
@@ -340,12 +353,14 @@
   "d02-e15": {
     "en": "Workers are wearing **hard hats**.",
     "ko": "인부들이 **안전모**를 쓰고 있다.",
-    "tw": "공사장 옆 지나가는데 다들 **hard hat** 쓰고 있고 나만 맨머리라 괜히 머리 감싸고 뛰어감"
+    "tw": "공사장 옆 지나가는데 다들 **hard hat** 쓰고 있고 나만 맨머리라 괜히 머리 감싸고 뛰어감",
+    "tip": "동의어: safety helmet 안전모"
   },
   "d02-e16": {
     "en": "Cars are stopped at the **traffic light**.",
     "ko": "차들이 **신호등**에서 멈춰 있다.",
-    "tw": "**traffic light** 초록불 된지 1초만에 뒤에서 빵빵거림 숨 좀 쉬자"
+    "tw": "**traffic light** 초록불 된지 1초만에 뒤에서 빵빵거림 숨 좀 쉬자",
+    "tip": "동의어: traffic signal 신호등"
   },
   "d02-e17": {
     "en": "A **cyclist** is riding along the road.",
@@ -365,7 +380,8 @@
   "d02-e20": {
     "en": "A **pathway** leads through the garden.",
     "ko": "**길**이 정원을 통과한다.",
-    "tw": "공원 **pathway** 에 낙엽 쌓여서 걷는 소리 ㄹㅇ 좋음.. 가을 느낌임"
+    "tw": "공원 **pathway** 에 낙엽 쌓여서 걷는 소리 ㄹㅇ 좋음.. 가을 느낌임",
+    "tip": "동의어: walkway 보도"
   },
   "d02-e21": {
     "en": "He is using a **hammer**.",
@@ -380,7 +396,8 @@
   "d02-e23": {
     "en": "A sign hangs above the **entryway**.",
     "ko": "**출입구** 위에 간판이 걸려 있다.",
-    "tw": "**entryway** 앞에서 택배기사님이랑 눈 마주침 후드티에 슬리퍼였음…"
+    "tw": "**entryway** 앞에서 택배기사님이랑 눈 마주침 후드티에 슬리퍼였음…",
+    "tip": "동의어: entrance 입구"
   },
   "d02-e24": {
     "en": "Workers are at the **construction site**.",
@@ -400,7 +417,8 @@
   "d02-e27": {
     "en": "Chairs are arranged **side by side**.",
     "ko": "의자들이 **나란히** 배열되어 있다.",
-    "tw": "친구랑 **side by side** 로 앉았는데 영화 내내 팝콘만 서로 뺏어먹음"
+    "tw": "친구랑 **side by side** 로 앉았는데 영화 내내 팝콘만 서로 뺏어먹음",
+    "tip": "동의어: next to each other 나란히"
   },
   "d02-e28": {
     "en": "**Scaffolding** surrounds the old building.",
@@ -425,7 +443,8 @@
   "d02-e32": {
     "en": "Tables are set up on the **patio**.",
     "ko": "**테라스**에 탁자들이 놓여 있다.",
-    "tw": "친구네 **patio** 에서 고기 구웠는데 연기가 이웃집으로 감.. 진짜 죄송합니다"
+    "tw": "친구네 **patio** 에서 고기 구웠는데 연기가 이웃집으로 감.. 진짜 죄송합니다",
+    "tip": "동의어: terrace 테라스"
   },
   "d02-e33": {
     "en": "Ducks are swimming in the **pond**.",
@@ -440,7 +459,8 @@
   "d02-e35": {
     "en": "Workers are **erecting** a tent.",
     "ko": "인부들이 천막을 **세우고** 있다.",
-    "tw": "마당에 텐트 **erect** 하다가 팩이 안박혀서 결국 거실에서 잤음"
+    "tw": "마당에 텐트 **erect** 하다가 팩이 안박혀서 결국 거실에서 잤음",
+    "tip": "동의어: put up 세우다"
   },
   "d02-e36": {
     "en": "An **oar** is leaning against the boat.",
@@ -455,22 +475,26 @@
   "d02-e38": {
     "en": "A fruit **stall** is open at the market.",
     "ko": "시장에 과일 **가판대**가 열려 있다.",
-    "tw": "시장 호떡 **stall** 앞 줄이 20명인데 서있는 나 ㄹㅇ 호떡에 진심임"
+    "tw": "시장 호떡 **stall** 앞 줄이 20명인데 서있는 나 ㄹㅇ 호떡에 진심임",
+    "tip": "동의어: stand 가판대"
   },
   "d02-e39": {
     "en": "A **vendor** is selling vegetables.",
     "ko": "**상인**이 채소를 팔고 있다.",
-    "tw": "시장 **vendor** 이모가 덤으로 귤 한봉지 주심 나 오늘 사랑받았음"
+    "tw": "시장 **vendor** 이모가 덤으로 귤 한봉지 주심 나 오늘 사랑받았음",
+    "tip": "동의어: merchant 상인"
   },
   "d02-e40": {
     "en": "An **open-air market** is crowded with shoppers.",
     "ko": "**야외 시장**이 쇼핑객들로 붐빈다.",
-    "tw": "주말 **open-air market** 에서 사온 과일이 마트보다 두배 맛있음 존맛"
+    "tw": "주말 **open-air market** 에서 사온 과일이 마트보다 두배 맛있음 존맛",
+    "tip": "동의어: outdoor market 야외 시장"
   },
   "d02-e41": {
     "en": "**Spectators** are cheering in the stands.",
     "ko": "**관중**이 관중석에서 환호하고 있다.",
-    "tw": "야구장 **spectator** 들 사이에서 치맥하는데 경기는 안봄 분위기에 취함"
+    "tw": "야구장 **spectator** 들 사이에서 치맥하는데 경기는 안봄 분위기에 취함",
+    "tip": "동의어: audience 관객"
   },
   "d02-e42": {
     "en": "People are **marching** down the street.",
@@ -480,7 +504,8 @@
   "d02-e43": {
     "en": "Crews are **resurfacing** the road.",
     "ko": "작업반이 도로를 **재포장하고** 있다.",
-    "tw": "출근길 도로 **resurface** 한다고 새벽부터 막힘.. 아스팔트 냄새 가득"
+    "tw": "출근길 도로 **resurface** 한다고 새벽부터 막힘.. 아스팔트 냄새 가득",
+    "tip": "동의어: repave 재포장하다"
   },
   "d02-e44": {
     "en": "A **stadium** is filled with fans.",
@@ -490,7 +515,8 @@
   "d02-e45": {
     "en": "A worker is **pruning** a tree.",
     "ko": "작업자가 나무를 **가지치기하고** 있다.",
-    "tw": "엄마가 마당 나무 **prune** 한다더니 너무 잘라서 앙상해짐"
+    "tw": "엄마가 마당 나무 **prune** 한다더니 너무 잘라서 앙상해짐",
+    "tip": "동의어: trim 다듬다"
   },
   "d02-e46": {
     "en": "**Debris** is scattered on the ground.",
@@ -510,7 +536,8 @@
   "d02-e49": {
     "en": "Workers are **tearing down** an old wall.",
     "ko": "인부들이 오래된 벽을 **허물고** 있다.",
-    "tw": "옆건물 **tear down** 하는 소리에 낮잠 실패 이게 공사야 전쟁이야"
+    "tw": "옆건물 **tear down** 하는 소리에 낮잠 실패 이게 공사야 전쟁이야",
+    "tip": "동의어: demolish 허물다"
   },
   "d02-e50": {
     "en": "A farmer is stacking **hay**.",
@@ -520,7 +547,8 @@
   "d02-e51": {
     "en": "Volunteers are picking up **litter**.",
     "ko": "자원봉사자들이 **쓰레기**를 줍고 있다.",
-    "tw": "한강 치킨 먹고 **litter** 안치우고 간 사람들 진심 양심 어디감"
+    "tw": "한강 치킨 먹고 **litter** 안치우고 간 사람들 진심 양심 어디감",
+    "tip": "동의어: trash 쓰레기"
   },
   "d02-e52": {
     "en": "A steel **beam** supports the roof.",

@@ -20,7 +20,8 @@
   "d17-c04": {
     "en": "The travel agent sent us the final **itinerary**.",
     "ko": "여행사 직원이 최종 **일정표**를 보내 주었다.",
-    "tw": "친구랑 **itinerary** 짜는데 나만 엑셀 쓰고 걔는 먹는 순서만 적음ㅋㅋ"
+    "tw": "친구랑 **itinerary** 짜는데 나만 엑셀 쓰고 걔는 먹는 순서만 적음ㅋㅋ",
+    "tip": "동의어: schedule 일정"
   },
   "d17-c05": {
     "en": "The board approved the budget **proposal**.",
@@ -78,7 +79,8 @@
   "d17-c14": {
     "en": "The café has a relaxed **atmosphere**.",
     "ko": "그 카페는 느긋한 **분위기**를 갖고 있다.",
-    "tw": "이 카페 **atmosphere** 개좋음 조명도 노래도 딱인데 자리가 없음 진심"
+    "tw": "이 카페 **atmosphere** 개좋음 조명도 노래도 딱인데 자리가 없음 진심",
+    "tip": "동의어: mood 분위기"
   },
   "d17-c15": {
     "en": "The price hike will **impact** our sales.",
@@ -142,12 +144,14 @@
   "d17-c25": {
     "en": "We need a **replacement** for the broken printer.",
     "ko": "고장 난 프린터의 **교체품**이 필요하다.",
-    "tw": "폰 **replacement** 하려고 매장 갔다가 신형 가격 보고 조용히 나옴 ㅠㅠ"
+    "tw": "폰 **replacement** 하려고 매장 갔다가 신형 가격 보고 조용히 나옴 ㅠㅠ",
+    "tip": "동의어: successor 후임자"
   },
   "d17-c26": {
     "en": "The hotel offers many **amenities**, including a gym.",
     "ko": "그 호텔은 헬스장을 포함한 다양한 **편의시설**을 제공한다.",
-    "tw": "이 호텔 **amenity** 미쳤음 수영장에 헬스장에 야식 무료 ㄹㅇ 여기 살래"
+    "tw": "이 호텔 **amenity** 미쳤음 수영장에 헬스장에 야식 무료 ㄹㅇ 여기 살래",
+    "tip": "동의어: facility 시설"
   },
   "d17-c27": {
     "en": "Her **acceptance** of the job offer surprised everyone.",
@@ -162,12 +166,14 @@
   "d17-c29": {
     "en": "His **recovery** from surgery took six weeks.",
     "ko": "그의 수술 **회복**에는 6주가 걸렸다.",
-    "tw": "감기 **recovery** 중인데 침대랑 합체해서 안 떨어짐 알바 안가면 안됨?"
+    "tw": "감기 **recovery** 중인데 침대랑 합체해서 안 떨어짐 알바 안가면 안됨?",
+    "tip": "동의어: rebound 회복"
   },
   "d17-c30": {
     "en": "Travel **expenditure** must be approved in advance.",
     "ko": "출장 **비용**은 사전에 승인받아야 한다.",
-    "tw": "이번달 **expenditure** 내역 보니까 치킨이랑 택시가 반이상임 인정? 인정ㅠㅠ"
+    "tw": "이번달 **expenditure** 내역 보니까 치킨이랑 택시가 반이상임 인정? 인정ㅠㅠ",
+    "tip": "동의어: expense 비용"
   },
   "d17-c31": {
     "en": "A scheduling **conflict** forced us to postpone.",
@@ -178,7 +184,8 @@
   "d17-c32": {
     "en": "Fresh **ingredients** make the soup taste better.",
     "ko": "신선한 **재료**가 수프를 더 맛있게 만든다.",
-    "tw": "라면에 파 계란 넣는 순간 **ingredient** 가 완성됨 이게 요리지 뭐"
+    "tw": "라면에 파 계란 넣는 순간 **ingredient** 가 완성됨 이게 요리지 뭐",
+    "tip": "동의어: component 성분"
   },
   "d17-c33": {
     "en": "**Security** will check your badge at the gate.",
@@ -195,7 +202,8 @@
   "d17-c35": {
     "en": "The museum is responsible for the **preservation** of old maps.",
     "ko": "박물관은 옛 지도의 **보존**을 책임진다.",
-    "tw": "문화재 **preservation** 중요한건 아는데 내 폰 사진 용량은 누가 지켜줌 ㅠㅠ"
+    "tw": "문화재 **preservation** 중요한건 아는데 내 폰 사진 용량은 누가 지켜줌 ㅠㅠ",
+    "tip": "동의어: conservation 보존"
   },
   "d17-c36": {
     "en": "The **departure** time was moved to eight a.m.",
@@ -276,7 +284,8 @@
   "d17-c50": {
     "en": "The **recession** hurt small businesses badly.",
     "ko": "**불황**은 소규모 사업체에 큰 타격을 주었다.",
-    "tw": "**recession** 이라 편의점 알바 자리도 없다는데 취업은 언제하냐 ㅠㅠ"
+    "tw": "**recession** 이라 편의점 알바 자리도 없다는데 취업은 언제하냐 ㅠㅠ",
+    "tip": "동의어: downturn 불경기"
   },
   "d17-c51": {
     "en": "The manager praised her **subordinates** for their hard work.",
@@ -291,7 +300,8 @@
   "d17-c53": {
     "en": "A power outage caused a major **disruption** to service.",
     "ko": "정전이 서비스에 큰 **중단**을 일으켰다.",
-    "tw": "지하철 운행 **disruption** 으로 출근 1시간 늦음 이건 내 잘못 아니죠 팀장님"
+    "tw": "지하철 운행 **disruption** 으로 출근 1시간 늦음 이건 내 잘못 아니죠 팀장님",
+    "tip": "동의어: disturbance 혼란"
   },
   "d17-c54": {
     "en": "The **acquisition** of the smaller firm was completed.",
@@ -302,7 +312,8 @@
   "d17-c55": {
     "en": "The engineers tested a **prototype** of the new phone.",
     "ko": "엔지니어들은 새 휴대폰의 **시제품**을 테스트했다.",
-    "tw": "앱 **prototype** 만들어봤는데 버튼 누르면 꺼짐ㅋㅋ 일단 베타라고 우김"
+    "tw": "앱 **prototype** 만들어봤는데 버튼 누르면 꺼짐ㅋㅋ 일단 베타라고 우김",
+    "tip": "동의어: model 원형"
   },
   "d17-c56": {
     "en": "The doctor wrote a **prescription** for the medicine.",
@@ -359,12 +370,14 @@
   "d17-e06": {
     "en": "His **refusal** to sign delayed the deal.",
     "ko": "그의 서명 **거부**가 거래를 지연시켰다.",
-    "tw": "고백했다 **refusal** 당했는데 이유가 '너무 좋은 친구'래.. 트친들 위로좀"
+    "tw": "고백했다 **refusal** 당했는데 이유가 '너무 좋은 친구'래.. 트친들 위로좀",
+    "tip": "동의어: rejection 거절"
   },
   "d17-e07": {
     "en": "The **attorney** reviewed the contract terms.",
     "ko": "**변호사**가 계약 조건을 검토했다.",
-    "tw": "드라마 속 **attorney** 은 다 말빨 개쎔 현실은 내 월세 계약서도 못읽음"
+    "tw": "드라마 속 **attorney** 은 다 말빨 개쎔 현실은 내 월세 계약서도 못읽음",
+    "tip": "동의어: lawyer 변호사"
   },
   "d17-e08": {
     "en": "Rising **labor costs** hurt small factories.",
@@ -374,7 +387,8 @@
   "d17-e09": {
     "en": "Her **paycheck** arrives every second Friday.",
     "ko": "그녀의 **급료**는 격주 금요일에 들어온다.",
-    "tw": "**paycheck** 들어오자마자 카드값으로 슝 나가는거 개신기함 통장 스쳐가는 중"
+    "tw": "**paycheck** 들어오자마자 카드값으로 슝 나가는거 개신기함 통장 스쳐가는 중",
+    "tip": "동의어: wage 급여"
   },
   "d17-e10": {
     "en": "The **salary review** is held every April.",
@@ -384,7 +398,8 @@
   "d17-e11": {
     "en": "Our main **opponent** in the bid is a large firm.",
     "ko": "입찰에서 우리의 주요 **상대**는 대기업이다.",
-    "tw": "게임에서 만난 **opponent** 이 나보다 3배 잘함 걍 빛이 보이지 않음ㅠㅠ"
+    "tw": "게임에서 만난 **opponent** 이 나보다 3배 잘함 걍 빛이 보이지 않음ㅠㅠ",
+    "tip": "동의어: competitor 경쟁자"
   },
   "d17-e12": {
     "en": "Formal **dress** is required at the gala.",
@@ -410,7 +425,8 @@
   "d17-e16": {
     "en": "This design will serve as a **model** for others.",
     "ko": "이 디자인은 다른 제품의 **본보기**가 될 것이다.",
-    "tw": "오늘의 **model** 직원 뽑혔는데 상품이 커피 쿠폰 1장임ㅋㅋ 인생 최고 영광"
+    "tw": "오늘의 **model** 직원 뽑혔는데 상품이 커피 쿠폰 1장임ㅋㅋ 인생 최고 영광",
+    "tip": "동의어: prototype 원형"
   },
   "d17-e17": {
     "en": "The team works at a fast **pace**.",
@@ -437,7 +453,8 @@
   "d17-e21": {
     "en": "Please explain the **situation** to the client.",
     "ko": "고객에게 **상황**을 설명해 주세요.",
-    "tw": "지금 내 **situation** 설명하자면 월요일 8시 지하철 문 앞에 끼어있음 ㅠㅠ"
+    "tw": "지금 내 **situation** 설명하자면 월요일 8시 지하철 문 앞에 끼어있음 ㅠㅠ",
+    "tip": "동의어: circumstance 상황"
   },
   "d17-e22": {
     "en": "Dial 911 in an **emergency**.",
@@ -457,7 +474,8 @@
   "d17-e25": {
     "en": "The goods are kept in the **depot** until shipping.",
     "ko": "상품은 발송 전까지 **보관소**에 보관된다.",
-    "tw": "쿠팡 물건 **depot** 에서 출발햇다는 문자 왔는데 3일째 안옴ㅋㅋ 거기서 뭐함"
+    "tw": "쿠팡 물건 **depot** 에서 출발햇다는 문자 왔는데 3일째 안옴ㅋㅋ 거기서 뭐함",
+    "tip": "동의어: warehouse 창고"
   },
   "d17-e26": {
     "en": "My **predecessor** left detailed notes.",
@@ -472,7 +490,8 @@
   "d17-e28": {
     "en": "The dispute went to **arbitration**.",
     "ko": "그 분쟁은 **중재**로 넘어갔다.",
-    "tw": "룸메랑 설거지 문제로 **arbitration** 까지 가는건 좀 오바 아님? 나만 그럼?"
+    "tw": "룸메랑 설거지 문제로 **arbitration** 까지 가는건 좀 오바 아님? 나만 그럼?",
+    "tip": "동의어: mediation 중재"
   },
   "d17-e29": {
     "en": "Our Seoul **counterpart** will join the call.",
@@ -492,7 +511,8 @@
   "d17-e32": {
     "en": "A small **blemish** reduced the price of the vase.",
     "ko": "작은 **흠** 때문에 꽃병 가격이 내려갔다.",
-    "tw": "새로산 흰옷에 **blemish** 하나 발견.. 3초동안 인생 무상 느낌ㅠㅠ"
+    "tw": "새로산 흰옷에 **blemish** 하나 발견.. 3초동안 인생 무상 느낌ㅠㅠ",
+    "tip": "동의어: flaw 결점"
   },
   "d17-e33": {
     "en": "The mayor welcomed visiting **dignitaries**.",
@@ -513,7 +533,8 @@
   "d17-e36": {
     "en": "Police found a **forgery** of the painting.",
     "ko": "경찰은 그 그림의 **위조품**을 발견했다.",
-    "tw": "중고거래에서 **forgery** 명품 살뻔햇음 가격이 너무 착해서 의심했더니 역시나ㅋㅋ"
+    "tw": "중고거래에서 **forgery** 명품 살뻔햇음 가격이 너무 착해서 의심했더니 역시나ㅋㅋ",
+    "tip": "동의어: counterfeit 위조품"
   },
   "d17-e37": {
     "en": "The **cultivation** of client relationships takes time.",
@@ -523,12 +544,14 @@
   "d17-e38": {
     "en": "The auditor found an **inconsistency** in the figures.",
     "ko": "감사관은 수치에서 **불일치**를 발견했다.",
-    "tw": "어제 한 말이랑 오늘 말이 **inconsistency** 이라고 팀장님한테 지적당함 기억 안남 ㅠ"
+    "tw": "어제 한 말이랑 오늘 말이 **inconsistency** 이라고 팀장님한테 지적당함 기억 안남 ㅠ",
+    "tip": "동의어: discrepancy 불일치"
   },
   "d17-e39": {
     "en": "Customs officials ordered the **confiscation** of the goods.",
     "ko": "세관 직원은 그 물품의 **압수**를 명령했다.",
-    "tw": "학교 앞에서 폰 **confiscation** 당함ㅋㅋ 선생님 제 폰 돌려주세요 제발 ㅠㅠ"
+    "tw": "학교 앞에서 폰 **confiscation** 당함ㅋㅋ 선생님 제 폰 돌려주세요 제발 ㅠㅠ",
+    "tip": "동의어: seizure 압수"
   },
   "d17-e40": {
     "en": "Each **policyholder** will get a letter.",
@@ -578,7 +601,8 @@
   "d17-e49": {
     "en": "The **redemption** of the bonds is due in June.",
     "ko": "채권 **상환**은 6월이 만기이다.",
-    "tw": "학자금 **redemption** 다 끝냈다ㅠㅠㅠ 10년만에 자유임 오늘 치킨 쏨 알티부탁"
+    "tw": "학자금 **redemption** 다 끝냈다ㅠㅠㅠ 10년만에 자유임 오늘 치킨 쏨 알티부탁",
+    "tip": "동의어: repayment 상환"
   },
   "d17-e50": {
     "en": "The **composition** of the committee has changed.",

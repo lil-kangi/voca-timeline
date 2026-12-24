@@ -7,7 +7,8 @@
   "d29-c02": {
     "en": "The table is made of **solid** oak.",
     "ko": "그 탁자는 **단단한** 오크로 만들어졌다.",
-    "tw": "새로 산 의자 **solid** 해서 안심했는데 내 체중 재다가 삐걱거림 ㅋㅋ"
+    "tw": "새로 산 의자 **solid** 해서 안심했는데 내 체중 재다가 삐걱거림 ㅋㅋ",
+    "tip": "동의어: sturdy 견고한"
   },
   "d29-c03": {
     "en": "This **compact** printer fits on any desk.",
@@ -17,7 +18,8 @@
   "d29-c04": {
     "en": "The store sells sports **apparel** and shoes.",
     "ko": "그 매장은 스포츠 **의류**와 신발을 판다.",
-    "tw": "세일 때 쟁인 **apparel** 입을 날이 없어서 옷장이 전시장 됨 ㅋㅋ"
+    "tw": "세일 때 쟁인 **apparel** 입을 날이 없어서 옷장이 전시장 됨 ㅋㅋ",
+    "tip": "동의어: clothing 의류"
   },
   "d29-c05": {
     "en": "The **portable** speaker is perfect for picnics.",
@@ -38,7 +40,8 @@
   "d29-c08": {
     "en": "The jacket is made of **synthetic** fabric.",
     "ko": "그 재킷은 **합성** 섬유로 만들어졌다.",
-    "tw": "**synthetic** 소재 옷 입었다가 정전기 때문에 하루종일 번쩍함 ㅠㅠ"
+    "tw": "**synthetic** 소재 옷 입었다가 정전기 때문에 하루종일 번쩍함 ㅠㅠ",
+    "tip": "동의어: artificial 인공의"
   },
   "d29-c09": {
     "en": "Our ad follows the latest fashion **trend**.",
@@ -48,12 +51,14 @@
   "d29-c10": {
     "en": "Use our shelves to **unclutter** your living room.",
     "ko": "우리 선반으로 거실을 **정돈하세요**.",
-    "tw": "주말에 방 **unclutter** 하려고 시작한건데 결국 옷더미 위에서 낮잠 잠ㅋㅋ"
+    "tw": "주말에 방 **unclutter** 하려고 시작한건데 결국 옷더미 위에서 낮잠 잠ㅋㅋ",
+    "tip": "동의어: tidy up 정돈하다"
   },
   "d29-c11": {
     "en": "The kitchen has **state-of-the-art** appliances.",
     "ko": "주방에는 **최첨단** 가전이 갖춰져 있다.",
-    "tw": "**state-of-the-art** 건조기 샀는데 아직 작동법도 모름 설명서 3페이지째"
+    "tw": "**state-of-the-art** 건조기 샀는데 아직 작동법도 모름 설명서 3페이지째",
+    "tip": "동의어: cutting-edge 최첨단의"
   },
   "d29-c12": {
     "en": "This detergent removes any **stain**.",
@@ -68,17 +73,20 @@
   "d29-c14": {
     "en": "The company will **debut** its new line next week.",
     "ko": "회사는 다음 주 신제품 라인을 **선보일** 것이다.",
-    "tw": "이번 신곡 오늘 6시에 **debut** 한다 트친들 같이 스밍 돌립시다 알티 부탁"
+    "tw": "이번 신곡 오늘 6시에 **debut** 한다 트친들 같이 스밍 돌립시다 알티 부탁",
+    "tip": "동의어: launch 선보이다"
   },
   "d29-c15": {
     "en": "Shipping is a **flat rate** of $5.",
     "ko": "배송비는 **균일가** 5달러이다.",
-    "tw": "**flat rate** 택시비 보고 안심 이 정도면 야근하고도 탈수 있겠음 ㅋㅋ"
+    "tw": "**flat rate** 택시비 보고 안심 이 정도면 야근하고도 탈수 있겠음 ㅋㅋ",
+    "tip": "동의어: fixed rate 고정 요금"
   },
   "d29-c16": {
     "en": "Each room **is outfitted with** a mini fridge.",
     "ko": "각 객실에는 미니 냉장고가 **갖춰져 있다**.",
-    "tw": "우리 회사 휴게실 안마의자 **be outfitted with** 해서 월요병 반은 나음"
+    "tw": "우리 회사 휴게실 안마의자 **be outfitted with** 해서 월요병 반은 나음",
+    "tip": "동의어: be equipped with ~을 갖추다"
   },
   "d29-c17": {
     "en": "The school offers a **culinary** arts program.",
@@ -103,7 +111,8 @@
   "d29-c21": {
     "en": "A **high-profile** chef will open the restaurant.",
     "ko": "**유명한** 셰프가 그 식당을 열 것이다.",
-    "tw": "**high-profile** 사건 터져서 점심시간 내내 그 얘기만 함 회사 분위기 싸하다"
+    "tw": "**high-profile** 사건 터져서 점심시간 내내 그 얘기만 함 회사 분위기 싸하다",
+    "tip": "동의어: notable 유명한"
   },
   "d29-c22": {
     "en": "There are no **restrictions** on the coupon.",
@@ -124,7 +133,8 @@
   "d29-c25": {
     "en": "We ship **freight** to over 50 countries.",
     "ko": "우리는 50개국 이상에 **화물**을 배송한다.",
-    "tw": "택배 **freight** 가 지연된다더니 일주일째 배송준비중 상태 이왜진"
+    "tw": "택배 **freight** 가 지연된다더니 일주일째 배송준비중 상태 이왜진",
+    "tip": "동의어: cargo 화물"
   },
   "d29-c26": {
     "en": "The **fund-raiser** will be held at the park.",
@@ -135,12 +145,14 @@
   "d29-c27": {
     "en": "Our ads help clients **achieve their goals**.",
     "ko": "우리 광고는 고객이 **목표를 달성하도록** 돕는다.",
-    "tw": "올해 **achieve one's goal** 하나도 못했는데 벌써 12월임 시간 어디갔냐"
+    "tw": "올해 **achieve one's goal** 하나도 못했는데 벌써 12월임 시간 어디갔냐",
+    "tip": "동의어: accomplish 달성하다"
   },
   "d29-c28": {
     "en": "We need a **seasoned** manager for this branch.",
     "ko": "이 지점에는 **경험 많은** 매니저가 필요하다.",
-    "tw": "**seasoned** 직장인은 팀장님 한숨 소리만으로 오늘 야근 여부 앎ㅋㅋ"
+    "tw": "**seasoned** 직장인은 팀장님 한숨 소리만으로 오늘 야근 여부 앎ㅋㅋ",
+    "tip": "헷갈림: seasonal 계절의"
   },
   "d29-c29": {
     "en": "The class offers **hands-on** experience.",
@@ -157,12 +169,14 @@
   "d29-c31": {
     "en": "The restaurant is good but a little **pricey**.",
     "ko": "그 식당은 좋지만 조금 **비싸다**.",
-    "tw": "요즘 커피 너무 **pricey** 해서 믹스커피로 갈아탐 이게 현실임 ㅠㅠ"
+    "tw": "요즘 커피 너무 **pricey** 해서 믹스커피로 갈아탐 이게 현실임 ㅠㅠ",
+    "tip": "동의어: expensive 비싼"
   },
   "d29-c32": {
     "en": "Our ads are **cost-effective** for small firms.",
     "ko": "우리 광고는 소규모 회사에 **비용 효율이 높다**.",
-    "tw": "가성비 **cost-effective** 한 식당 발견 이 가격에 이 양이면 사장님 은인"
+    "tw": "가성비 **cost-effective** 한 식당 발견 이 가격에 이 양이면 사장님 은인",
+    "tip": "동의어: economical 경제적인"
   },
   "d29-c33": {
     "en": "The band's **popularity** has grown quickly.",
@@ -173,12 +187,14 @@
   "d29-c34": {
     "en": "The workshop is open to **novices**.",
     "ko": "그 워크숍은 **초보자**에게 열려 있다.",
-    "tw": "헬스장에서 **novice** 는 그저 눈치만 봄 아령도 어색하다 ㅠㅠ"
+    "tw": "헬스장에서 **novice** 는 그저 눈치만 봄 아령도 어색하다 ㅠㅠ",
+    "tip": "동의어: beginner 초보자"
   },
   "d29-c35": {
     "en": "The firm has an **in-house** design team.",
     "ko": "그 회사에는 **사내** 디자인 팀이 있다.",
-    "tw": "**in-house** 교육 갔다가 졸았음 PPT 100장 넘기는 소리에 잠듬ㅋㅋ"
+    "tw": "**in-house** 교육 갔다가 졸았음 PPT 100장 넘기는 소리에 잠듬ㅋㅋ",
+    "tip": "동의어: internal 내부의"
   },
   "d29-c36": {
     "en": "The area is mainly **residential**.",
@@ -224,7 +240,8 @@
   "d29-c43": {
     "en": "Experience in sales is **desirable**.",
     "ko": "영업 경험을 **우대한다**.",
-    "tw": "공고에 영어 가능자 **desirable** 이라 써있는데 난 영어 울렁증임 ㅋㅋ"
+    "tw": "공고에 영어 가능자 **desirable** 이라 써있는데 난 영어 울렁증임 ㅋㅋ",
+    "tip": "동의어: preferred 선호되는"
   },
   "d29-c44": {
     "en": "The **compensation package** includes a car allowance.",
@@ -257,7 +274,8 @@
   "d29-c49": {
     "en": "The office is in an **adjoining** building.",
     "ko": "사무실은 **인접한** 건물에 있다.",
-    "tw": "**adjoining** 방 사람 노래 연습하는 소리에 나도 강제로 팬 됨ㅋㅋ"
+    "tw": "**adjoining** 방 사람 노래 연습하는 소리에 나도 강제로 팬 됨ㅋㅋ",
+    "tip": "동의어: adjacent 인접한"
   },
   "d29-c50": {
     "en": "The hotel **boasts** a rooftop pool.",
@@ -267,7 +285,8 @@
   "d29-c51": {
     "en": "The hotel offers **luxurious** rooms.",
     "ko": "그 호텔은 **고급** 객실을 제공한다.",
-    "tw": "호텔 조식 **luxurious** 해서 3접시 먹고 점심 건너뜀 본전 뽑음"
+    "tw": "호텔 조식 **luxurious** 해서 3접시 먹고 점심 건너뜀 본전 뽑음",
+    "tip": "동의어: lavish 호화로운"
   },
   "d29-c52": {
     "en": "**Responsibilities include** managing a small team.",
@@ -282,7 +301,8 @@
   "d29-c54": {
     "en": "The resort offers **magnificent** views.",
     "ko": "그 리조트는 **화려한** 경치를 제공한다.",
-    "tw": "여행가서 본 일출 **magnificent** 함.. 사진으로 못담음 눈에만 담았음 ㅠㅠ"
+    "tw": "여행가서 본 일출 **magnificent** 함.. 사진으로 못담음 눈에만 담았음 ㅠㅠ",
+    "tip": "동의어: splendid 훌륭한"
   },
   "d29-c55": {
     "en": "It is a **family-owned** restaurant in the old town.",
@@ -292,7 +312,8 @@
   "d29-c56": {
     "en": "There is an **on-premises** cafeteria.",
     "ko": "**구내** 식당이 있다.",
-    "tw": "**on-premises** 헬스장이라 퇴근하고 가기 편함 근데 안감 편해서 안가ㅋㅋ"
+    "tw": "**on-premises** 헬스장이라 퇴근하고 가기 편함 근데 안감 편해서 안가ㅋㅋ",
+    "tip": "동의어: on-site 현장의"
   },
   "d29-c57": {
     "en": "All fares **are subject to** change without notice.",
@@ -303,7 +324,8 @@
   "d29-c58": {
     "en": "Free parking is a **perk** of the job.",
     "ko": "무료 주차는 그 직장의 **특전**이다.",
-    "tw": "회사 **perk** 중에 간식 서랍이 제일 좋음 이거 때문에 퇴사 못함 ㅋㅋ"
+    "tw": "회사 **perk** 중에 간식 서랍이 제일 좋음 이거 때문에 퇴사 못함 ㅋㅋ",
+    "tip": "동의어: benefit 혜택"
   },
   "d29-c59": {
     "en": "You can **earn** points with every purchase.",
@@ -335,7 +357,8 @@
   "d29-c64": {
     "en": "Take a **scenic** drive along the coast.",
     "ko": "해안을 따라 **경치 좋은** 드라이브를 즐기세요.",
-    "tw": "**scenic** 한 카페 발견했는데 창가자리는 이미 만석임ㅋㅋ 사람들 빠르다"
+    "tw": "**scenic** 한 카페 발견했는데 창가자리는 이미 만석임ㅋㅋ 사람들 빠르다",
+    "tip": "동의어: picturesque 그림 같은"
   },
   "d29-c65": {
     "en": "The tour visits sites of cultural **heritage**.",
@@ -345,17 +368,20 @@
   "d29-c66": {
     "en": "Join our day **excursion** to the island.",
     "ko": "섬으로 가는 당일 **짧은 여행**에 함께하세요.",
-    "tw": "회사 **excursion** 간다는데 일요일에 나가야 한대 이건 놀러가는게 아니라 연장근무"
+    "tw": "회사 **excursion** 간다는데 일요일에 나가야 한대 이건 놀러가는게 아니라 연장근무",
+    "tip": "동의어: outing 나들이"
   },
   "d29-c67": {
     "en": "The fireworks display was **spectacular**.",
     "ko": "불꽃놀이는 **장관**이었다.",
-    "tw": "**spectacular** 한 불꽃놀이 보러 갔다가 사람에 밀려 폰만 하늘로 올림 ㅋㅋ"
+    "tw": "**spectacular** 한 불꽃놀이 보러 갔다가 사람에 밀려 폰만 하늘로 올림 ㅋㅋ",
+    "tip": "동의어: stunning 놀랄 만큼 멋진"
   },
   "d29-c68": {
     "en": "Guests **on board** will receive a free meal.",
     "ko": "**탑승한** 승객에게 무료 식사가 제공된다.",
-    "tw": "비행기 **on board** 하자마자 잠듬 눈 떠보니 착륙임 개꿀"
+    "tw": "비행기 **on board** 하자마자 잠듬 눈 떠보니 착륙임 개꿀",
+    "tip": "동의어: aboard 탑승한"
   },
   "d29-c69": {
     "en": "The tour offers **panoramic** views of the city.",
@@ -390,7 +416,8 @@
   "d29-e05": {
     "en": "The shop is open **year-round**.",
     "ko": "그 가게는 **일 년 내내** 문을 연다.",
-    "tw": "**year-round** 반팔 입는다는 친구 진심 체질이 다른듯 난 5월에도 패딩 입음"
+    "tw": "**year-round** 반팔 입는다는 친구 진심 체질이 다른듯 난 5월에도 패딩 입음",
+    "tip": "동의어: all year 일 년 내내"
   },
   "d29-e06": {
     "en": "Check your **membership benefits** online.",
@@ -410,7 +437,8 @@
   "d29-e09": {
     "en": "The store announced a **markdown** on winter coats.",
     "ko": "매장은 겨울 코트 **가격 인하**를 발표했다.",
-    "tw": "**markdown** 시작했다는 소리에 퇴근하자마자 매장 달려감 재고 하나도 없음"
+    "tw": "**markdown** 시작했다는 소리에 퇴근하자마자 매장 달려감 재고 하나도 없음",
+    "tip": "동의어: discount 할인"
   },
   "d29-e10": {
     "en": "The **clearance sale** ends on Sunday.",
@@ -420,7 +448,8 @@
   "d29-e11": {
     "en": "The first 50 visitors receive a **giveaway**.",
     "ko": "첫 방문객 50명은 **증정품**을 받는다.",
-    "tw": "이벤트 **giveaway** 당첨됐다 나 오늘 운 다쓴듯.. 내일 로또 사야겟음"
+    "tw": "이벤트 **giveaway** 당첨됐다 나 오늘 운 다쓴듯.. 내일 로또 사야겟음",
+    "tip": "동의어: freebie 공짜 증정품"
   },
   "d29-e12": {
     "en": "We sell **competitively priced** laptops.",
@@ -430,12 +459,14 @@
   "d29-e13": {
     "en": "The firm will **run an ad** in the local paper.",
     "ko": "회사는 지역 신문에 **광고를 낼** 것이다.",
-    "tw": "사장님이 **put an ad** 한 이후 손님이 늘었는데 정작 사장님이 제일 놀람"
+    "tw": "사장님이 **put an ad** 한 이후 손님이 늘었는데 정작 사장님이 제일 놀람",
+    "tip": "동의어: advertise 광고하다"
   },
   "d29-e14": {
     "en": "The gift is **a show of gratitude** to our clients.",
     "ko": "그 선물은 고객에 대한 **감사의 표시**이다.",
-    "tw": "**a show of gratitude** 로 팀원들한테 커피 돌림 내돈내산 성의임 ㅋㅋ"
+    "tw": "**a show of gratitude** 로 팀원들한테 커피 돌림 내돈내산 성의임 ㅋㅋ",
+    "tip": "동의어: a token of appreciation 감사의 표시"
   },
   "d29-e15": {
     "en": "Enter the **promotional code** at checkout.",
@@ -450,7 +481,8 @@
   "d29-e17": {
     "en": "**On-the-job experience** is valued more than a degree.",
     "ko": "**실무 경력**이 학위보다 더 중시된다.",
-    "tw": "**on-the-job experience** 쌓는다는게 결국 복사랑 커피 심부름이엇음 ㅋㅋ"
+    "tw": "**on-the-job experience** 쌓는다는게 결국 복사랑 커피 심부름이엇음 ㅋㅋ",
+    "tip": "동의어: hands-on experience 실무 경험"
   },
   "d29-e18": {
     "en": "Please state your **salary expectation** in the letter.",
@@ -460,7 +492,8 @@
   "d29-e19": {
     "en": "The firm **prides itself on** excellent service.",
     "ko": "그 회사는 훌륭한 서비스**를 자랑스럽게 여긴다**.",
-    "tw": "난 **pride oneself on** 칼퇴 하는 능력 하나는 자신 있음 ㅋㅋㅋ"
+    "tw": "난 **pride oneself on** 칼퇴 하는 능력 하나는 자신 있음 ㅋㅋㅋ",
+    "tip": "동의어: take pride in ~을 자랑스러워하다"
   },
   "d29-e20": {
     "en": "A **furnished unit** is available next month.",
@@ -512,7 +545,8 @@
   "d29-e29": {
     "en": "This **spice** adds a unique flavor.",
     "ko": "이 **향신료**는 독특한 맛을 더한다.",
-    "tw": "엄마 레시피에 **spice** 한 스푼이 뭐냐 대충 이 정도 하면서 눈대중으로만 함"
+    "tw": "엄마 레시피에 **spice** 한 스푼이 뭐냐 대충 이 정도 하면서 눈대중으로만 함",
+    "tip": "동의어: seasoning 양념"
   },
   "d29-e30": {
     "en": "Tickets to the **charity ball** cost $200.",
@@ -522,17 +556,20 @@
   "d29-e31": {
     "en": "The company will **scale back** its production.",
     "ko": "회사는 생산을 **축소할** 것이다.",
-    "tw": "올해 지출 **scale back** 하려고 가계부 쓰는중 3일째 중단 ㅋㅋ"
+    "tw": "올해 지출 **scale back** 하려고 가계부 쓰는중 3일째 중단 ㅋㅋ",
+    "tip": "동의어: cut back 줄이다"
   },
   "d29-e32": {
     "en": "We sell **high-end** audio equipment.",
     "ko": "우리는 **고급** 오디오 장비를 판다.",
-    "tw": "**high-end** 헤드폰 샀는데 음질 차이를 모르겟음 내 귀가 문제임 ㅋㅋ"
+    "tw": "**high-end** 헤드폰 샀는데 음질 차이를 모르겟음 내 귀가 문제임 ㅋㅋ",
+    "tip": "동의어: upscale 고급의"
   },
   "d29-e33": {
     "en": "The system will **alert** you to new messages.",
     "ko": "시스템이 새 메시지를 **알려줄** 것이다.",
-    "tw": "폰 알람이 **alert** 해주는데 아무도 안일어남 ㅋㅋ 진동만 울리다 끝남"
+    "tw": "폰 알람이 **alert** 해주는데 아무도 안일어남 ㅋㅋ 진동만 울리다 끝남",
+    "tip": "동의어: notify 알리다"
   },
   "d29-e34": {
     "en": "The **retail price** is $50.",
@@ -558,12 +595,14 @@
   "d29-e38": {
     "en": "A **placement agency** helped me find a job.",
     "ko": "**직업 소개소**가 일자리를 구하는 것을 도왔다.",
-    "tw": "**placement agency** 에서 연락 왔는데 월급이 말도 안됨 이왜진 ㅠㅠ"
+    "tw": "**placement agency** 에서 연락 왔는데 월급이 말도 안됨 이왜진 ㅠㅠ",
+    "tip": "동의어: employment agency 직업 소개소"
   },
   "d29-e39": {
     "en": "Bring your **credentials** to the interview.",
     "ko": "면접에 **자격 증명서**를 지참하세요.",
-    "tw": "이력서에 **credential** 쓸 칸이 많은데 내 경력은 한 줄 컷임 ㅠㅠ"
+    "tw": "이력서에 **credential** 쓸 칸이 많은데 내 경력은 한 줄 컷임 ㅠㅠ",
+    "tip": "동의어: qualifications 자격 요건"
   },
   "d29-e40": {
     "en": "The firm offers **flextime** to staff.",
@@ -589,7 +628,8 @@
   "d29-e44": {
     "en": "The **inhabitants** of the town voted yes.",
     "ko": "그 마을 **주민들**은 찬성표를 던졌다.",
-    "tw": "우리 아파트 **inhabitant** 중에 새벽에 청소기 돌리는 분 누구세요 진심"
+    "tw": "우리 아파트 **inhabitant** 중에 새벽에 청소기 돌리는 분 누구세요 진심",
+    "tip": "동의어: resident 주민"
   },
   "d29-e45": {
     "en": "New roads will raise **property values**.",
@@ -609,12 +649,14 @@
   "d29-e48": {
     "en": "The **inaugural issue** sold out in one day.",
     "ko": "**창간호**는 하루 만에 매진되었다.",
-    "tw": "**inaugural issue** 잡지 샀다 첫 호는 못참지 소장각 ㄹㅇ 덕질 맞음 ㅋㅋ"
+    "tw": "**inaugural issue** 잡지 샀다 첫 호는 못참지 소장각 ㄹㅇ 덕질 맞음 ㅋㅋ",
+    "tip": "동의어: first issue 창간호"
   },
   "d29-e49": {
     "en": "The **voyage** to Jeju takes three hours.",
     "ko": "제주로 가는 **항해**는 세 시간 걸린다.",
-    "tw": "오랜만에 **voyage** 가는데 멀미약 먹고 탔는데도 멀미함 ㅠㅠ 바다는 힘듦"
+    "tw": "오랜만에 **voyage** 가는데 멀미약 먹고 탔는데도 멀미함 ㅠㅠ 바다는 힘듦",
+    "tip": "동의어: journey 여정"
   },
   "d29-e50": {
     "en": "**Currency exchange rates** change daily.",

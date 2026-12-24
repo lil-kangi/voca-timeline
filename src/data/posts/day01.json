@@ -79,7 +79,8 @@
   "d01-c14": {
     "en": "The hotel **overlooks** the harbor.",
     "ko": "그 호텔은 항구를 **내려다본다**.",
-    "tw": "호텔 뷰 개좋음 바다 **overlook** 하는 방이라 방값도 개비쌈"
+    "tw": "호텔 뷰 개좋음 바다 **overlook** 하는 방이라 방값도 개비쌈",
+    "tip": "헷갈림: oversee 감독하다"
   },
   "d01-c15": {
     "en": "The man is **carrying** a stack of papers.",
@@ -102,12 +103,14 @@
   "d01-c18": {
     "en": "A gardener is **trimming** the bushes.",
     "ko": "정원사가 덤불을 **다듬고** 있다.",
-    "tw": "사장님이 가게 앞 화단 나무 **trim** 하라고 가위 주심 끝내고 보니 한쪽만 짧음 비대칭 장인됨..."
+    "tw": "사장님이 가게 앞 화단 나무 **trim** 하라고 가위 주심 끝내고 보니 한쪽만 짧음 비대칭 장인됨...",
+    "tip": "동의어: cut 자르다"
   },
   "d01-c19": {
     "en": "Workers are **paving** a section of the road.",
     "ko": "인부들이 도로 한 구간을 **포장하고** 있다.",
-    "tw": "출근길 또 도로 **repave** 중이네 우회하다 지각 확정임…"
+    "tw": "출근길 또 도로 **repave** 중이네 우회하다 지각 확정임…",
+    "tip": "동의어: resurface 재포장하다"
   },
   "d01-c20": {
     "en": "Employees are **assembling** in the lobby.",
@@ -194,12 +197,14 @@
   "d01-c34": {
     "en": "She is **plugging in** the printer.",
     "ko": "그녀가 프린터의 **플러그를 꽂고** 있다.",
-    "tw": "프린터 안된다길래 **plug in** 했더니 해결됨… 부끄럽다 진짜"
+    "tw": "프린터 안된다길래 **plug in** 했더니 해결됨… 부끄럽다 진짜",
+    "tip": "동의어: connect 연결하다"
   },
   "d01-c35": {
     "en": "Pedestrians are **crossing** the street.",
     "ko": "보행자들이 길을 **건너고** 있다.",
-    "tw": "신호 바뀌기전에 **cross** 하려다 서류 날림 지금 도로에서 줍는 중"
+    "tw": "신호 바뀌기전에 **cross** 하려다 서류 날림 지금 도로에서 줍는 중",
+    "tip": "동의어: go across 건너다"
   },
   "d01-c36": {
     "en": "Paintings are **hanging** on the wall.",
@@ -257,7 +262,8 @@
   "d01-c45": {
     "en": "The audience is **clapping** after the speech.",
     "ko": "청중이 연설 후에 **박수 치고** 있다.",
-    "tw": "발표 끝나자 다들 **clap** 해줘서 눈물날뻔햇음ㅜㅜ"
+    "tw": "발표 끝나자 다들 **clap** 해줘서 눈물날뻔햇음ㅜㅜ",
+    "tip": "동의어: applaud 박수 치다"
   },
   "d01-c46": {
     "en": "A man is **kneeling** to fix the pipe.",
@@ -280,7 +286,8 @@
   "d01-e02": {
     "en": "A **lid** is covering the pot.",
     "ko": "**뚜껑**이 냄비를 덮고 있다.",
-    "tw": "주방에서 냄비 **lid** 못찾아서 20분 헤맴 알고보니 손에 들고 있었음"
+    "tw": "주방에서 냄비 **lid** 못찾아서 20분 헤맴 알고보니 손에 들고 있었음",
+    "tip": "동의어: cover 덮개"
   },
   "d01-e03": {
     "en": "There are several **pillows** on the bed.",
@@ -302,7 +309,8 @@
   "d01-e06": {
     "en": "He is **turning on** the light.",
     "ko": "그가 전등을 **켜고** 있다.",
-    "tw": "아침에 사무실 불 제일먼저 **turn on** 하는 사람 나뿐임? 아무도 몰라줌"
+    "tw": "아침에 사무실 불 제일먼저 **turn on** 하는 사람 나뿐임? 아무도 몰라줌",
+    "tip": "동의어: switch on 켜다"
   },
   "d01-e07": {
     "en": "A man is **vacuuming** the carpet.",
@@ -351,12 +359,14 @@
   "d01-e15": {
     "en": "The chef is **chopping** onions.",
     "ko": "요리사가 양파를 **썰고** 있다.",
-    "tw": "양파 **chop** 하다가 울고있는데 손님이 무슨일 있냐고 물어봄 양파 때문이에요"
+    "tw": "양파 **chop** 하다가 울고있는데 손님이 무슨일 있냐고 물어봄 양파 때문이에요",
+    "tip": "동의어: cut up 잘게 썰다"
   },
   "d01-e16": {
     "en": "A waiter is placing a **plate** in front of a guest.",
     "ko": "웨이터가 손님 앞에 **접시**를 놓고 있다.",
-    "tw": "**plate** 3개 들고 가다 한개 영면.. 월급에서 깐대요ㅜㅜ"
+    "tw": "**plate** 3개 들고 가다 한개 영면.. 월급에서 깐대요ㅜㅜ",
+    "tip": "동의어: dish 접시"
   },
   "d01-e17": {
     "en": "A clerk is **weighing** a package.",
@@ -383,7 +393,8 @@
   "d01-e21": {
     "en": "A **sculpture** stands in the center of the plaza.",
     "ko": "광장 한가운데 **조각상**이 서 있다.",
-    "tw": "광장 **sculpture** 앞에서 약속 잡으면 다 헤맴. 비슷한 거 너무 많음"
+    "tw": "광장 **sculpture** 앞에서 약속 잡으면 다 헤맴. 비슷한 거 너무 많음",
+    "tip": "동의어: statue 조각상"
   },
   "d01-e22": {
     "en": "She is wearing a **necklace**.",
@@ -398,7 +409,8 @@
   "d01-e24": {
     "en": "He is **buttoning** his shirt.",
     "ko": "그가 셔츠 **단추를 채우고** 있다.",
-    "tw": "면접 직전에 셔츠 **button** 한칸 밀린거 발견함 멘붕"
+    "tw": "면접 직전에 셔츠 **button** 한칸 밀린거 발견함 멘붕",
+    "tip": "동의어: fasten 채우다, 잠그다"
   },
   "d01-e25": {
     "en": "Meat is cooking on the **grill**.",
@@ -440,7 +452,8 @@
   "d01-e32": {
     "en": "Racks are filled with **garments**.",
     "ko": "옷걸이에 **의복**이 가득하다.",
-    "tw": "세일기간 **garment** 정리하다보니 내 것도 사고싶어짐 위험함"
+    "tw": "세일기간 **garment** 정리하다보니 내 것도 사고싶어짐 위험함",
+    "tip": "동의어: apparel 의류"
   },
   "d01-e33": {
     "en": "The cook is wearing an **apron**.",
@@ -450,7 +463,8 @@
   "d01-e34": {
     "en": "A worker is stacking **cartons** in the warehouse.",
     "ko": "작업자가 창고에서 **상자**를 쌓고 있다.",
-    "tw": "우유 **carton** 100개 검수 중 유통기한 보다 눈 빠짐"
+    "tw": "우유 **carton** 100개 검수 중 유통기한 보다 눈 빠짐",
+    "tip": "동의어: box 상자"
   },
   "d01-e35": {
     "en": "She is filling a glass with **tap water**.",
@@ -465,7 +479,8 @@
   "d01-e37": {
     "en": "A **couch** is placed near the window.",
     "ko": "**소파**가 창가 근처에 놓여 있다.",
-    "tw": "대기실 **couch** 너무 푹신해서 면접자가 잠듦ㅋㅋㅋ 깨워야하나"
+    "tw": "대기실 **couch** 너무 푹신해서 면접자가 잠듦ㅋㅋㅋ 깨워야하나",
+    "tip": "동의어: sofa 소파"
   },
   "d01-e38": {
     "en": "The **auditorium** is full of people.",
@@ -496,7 +511,8 @@
   "d01-e43": {
     "en": "The **corridor** is empty.",
     "ko": "**복도**가 비어 있다.",
-    "tw": "건물 **corridor** 불 꺼지면 야근자들 공포체험 시작"
+    "tw": "건물 **corridor** 불 꺼지면 야근자들 공포체험 시작",
+    "tip": "동의어: hallway 복도"
   },
   "d01-e44": {
     "en": "There is a **fireplace** in the lobby.",
@@ -511,7 +527,8 @@
   "d01-e46": {
     "en": "He is **jotting down** a note.",
     "ko": "그가 메모를 **적고** 있다.",
-    "tw": "손님 주문 **jot down** 했는데 내 글씨 내가 못읽음ㅋㅋㅋ 이왜진"
+    "tw": "손님 주문 **jot down** 했는데 내 글씨 내가 못읽음ㅋㅋㅋ 이왜진",
+    "tip": "동의어: write down 적다"
   },
   "d01-e47": {
     "en": "She is **squeezing** a lemon into a glass.",

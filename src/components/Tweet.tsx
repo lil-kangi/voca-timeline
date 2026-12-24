@@ -18,10 +18,16 @@ type Props = {
   context?: string // 위쪽 회색 한 줄 (예: "Day 1에서")
 }
 
-/** 한 줄 팁 (데이터: '헷갈림: …' / '짝꿍: …' / '품사: …'). 종류마다 이모지 + 이름을 붙인다 */
+/** 한 줄 팁 (데이터: '헷갈림: …' / '짝꿍: …' / '품사: …' / '동의어: …'). 종류마다 이모지 + 이름을 붙인다 */
+const TIP_LABEL: [string, string][] = [
+  ['헷갈림', '⚠️ 헷갈림 주의'],
+  ['짝꿍', '🔗 짝꿍 표현'],
+  ['동의어', '🟰 같은 뜻'],
+  ['품사', '🔁 품사 변신'],
+]
 function tipText(tip: string) {
   const body = tip.slice(tip.indexOf(':') + 1).trim()
-  const label = tip.startsWith('헷갈림') ? '⚠️ 헷갈림 주의' : tip.startsWith('짝꿍') ? '🔗 짝꿍 표현' : '🔁 품사 변신'
+  const label = TIP_LABEL.find(([k]) => tip.startsWith(k))?.[1] ?? '🔁 품사 변신'
   return `${label} · ${body}`
 }
 

@@ -2,7 +2,8 @@
   "d25-c01": {
     "en": "The meeting starts **precisely** at nine.",
     "ko": "회의는 **정확히** 9시에 시작한다.",
-    "tw": "**precisely** 퇴근 1분 전에 일 던지는 팀장님 타이밍 장인임ㅋㅋ"
+    "tw": "**precisely** 퇴근 1분 전에 일 던지는 팀장님 타이밍 장인임ㅋㅋ",
+    "tip": "동의어: exactly 정확히"
   },
   "d25-c02": {
     "en": "Please report **directly** to the manager.",
@@ -13,12 +14,14 @@
   "d25-c03": {
     "en": "The sign was **clearly** visible from the road.",
     "ko": "표지판은 도로에서 **또렷하게** 보였다.",
-    "tw": "**clearly** 내가 잘못 들은게 아님 분명히 칼퇴라 했음 ㅋㅋ"
+    "tw": "**clearly** 내가 잘못 들은게 아님 분명히 칼퇴라 했음 ㅋㅋ",
+    "tip": "동의어: obviously 명백히"
   },
   "d25-c04": {
     "en": "The trip will take **approximately** two hours.",
     "ko": "이동에는 **대략** 두 시간이 걸릴 것이다.",
-    "tw": "퇴근까지 **approximately** 3시간 남음 시계가 안 감 진심"
+    "tw": "퇴근까지 **approximately** 3시간 남음 시계가 안 감 진심",
+    "tip": "동의어: roughly 대략"
   },
   "d25-c05": {
     "en": "The items will be shipped **separately**.",
@@ -40,17 +43,20 @@
   "d25-c08": {
     "en": "Please close the lid **tightly** after use.",
     "ko": "사용 후 뚜껑을 **꽉** 닫으세요.",
-    "tw": "신발끈 **tightly** 묶고 달리기 도전 3일째 포기각 ㅋㅋ"
+    "tw": "신발끈 **tightly** 묶고 달리기 도전 3일째 포기각 ㅋㅋ",
+    "tip": "동의어: securely 단단히"
   },
   "d25-c09": {
     "en": "The product is **virtually** identical to the old one.",
     "ko": "그 제품은 구형과 **사실상** 동일하다.",
-    "tw": "**virtually** 거의 다했는데 파일이 날아감 눈물 ㅠㅠㅠ"
+    "tw": "**virtually** 거의 다했는데 파일이 날아감 눈물 ㅠㅠㅠ",
+    "tip": "동의어: almost 거의"
   },
   "d25-c10": {
     "en": "The building was **completely** renovated last year.",
     "ko": "그 건물은 작년에 **완전히** 개조되었다.",
-    "tw": "**completely** 방전 상태 퇴근하고 말도 못함 눕고 싶음"
+    "tw": "**completely** 방전 상태 퇴근하고 말도 못함 눕고 싶음",
+    "tip": "동의어: entirely 완전히"
   },
   "d25-c11": {
     "en": "A high price does not **necessarily** mean good quality.",
@@ -61,7 +67,8 @@
   "d25-c12": {
     "en": "The shop was **nearly** empty at noon.",
     "ko": "그 가게는 정오에 **거의** 비어 있었다.",
-    "tw": "**nearly** 지각할뻔 지하철 문 닫히는 순간 탑승 성공 ㅠㅠ"
+    "tw": "**nearly** 지각할뻔 지하철 문 닫히는 순간 탑승 성공 ㅠㅠ",
+    "tip": "동의어: almost 거의"
   },
   "d25-c13": {
     "en": "Staff may dress **casually** on Fridays.",
@@ -72,17 +79,20 @@
   "d25-c14": {
     "en": "It was an **unusually** busy week.",
     "ko": "그것은 **유난히** 바쁜 한 주였다.",
-    "tw": "**unusually** 오늘 일찍 일어남 이유는 모름 하늘이 놀람 ㅋㅋ"
+    "tw": "**unusually** 오늘 일찍 일어남 이유는 모름 하늘이 놀람 ㅋㅋ",
+    "tip": "동의어: exceptionally 유난히"
   },
   "d25-c15": {
     "en": "She handled the complaint **effortlessly**.",
     "ko": "그녀는 불만을 **힘들이지 않고** 처리했다.",
-    "tw": "**effortlessly** 칼퇴하는 동료 부럽다 나는 노력해도 못하는데 ㅠ"
+    "tw": "**effortlessly** 칼퇴하는 동료 부럽다 나는 노력해도 못하는데 ㅠ",
+    "tip": "동의어: easily 쉽게"
   },
   "d25-c16": {
     "en": "The machine measures weight **accurately**.",
     "ko": "그 기계는 무게를 **정확하게** 측정한다.",
-    "tw": "**accurately** 맞추는 점쟁이 월요일에 짤린다는데 소름임"
+    "tw": "**accurately** 맞추는 점쟁이 월요일에 짤린다는데 소름임",
+    "tip": "동의어: precisely 정확히"
   },
   "d25-c17": {
     "en": "Please reply **promptly** to all inquiries.",
@@ -114,32 +124,38 @@
   "d25-c22": {
     "en": "Please handle the glass **carefully**.",
     "ko": "유리를 **조심스럽게** 다루세요.",
-    "tw": "**carefully** 포장 뜯었는데 안에 파손됨 조심히 뜯은 의미 ㅠㅠ"
+    "tw": "**carefully** 포장 뜯었는데 안에 파손됨 조심히 뜯은 의미 ㅠㅠ",
+    "tip": "동의어: cautiously 조심스럽게"
   },
   "d25-c23": {
     "en": "The train departed **punctually** at noon.",
     "ko": "열차는 정오에 **정시에** 출발했다.",
-    "tw": "**punctually** 출근 했는데 아무도 없음 나만 시간 지키는 사람임?"
+    "tw": "**punctually** 출근 했는데 아무도 없음 나만 시간 지키는 사람임?",
+    "tip": "동의어: on time 제시간에"
   },
   "d25-c24": {
     "en": "Sales rose **slightly** in the third quarter.",
     "ko": "3분기에 매출이 **약간** 올랐다.",
-    "tw": "**slightly** 아픈거 같은데 약 먹을 정도는 아님 애매함 ㅠㅠ"
+    "tw": "**slightly** 아픈거 같은데 약 먹을 정도는 아님 애매함 ㅠㅠ",
+    "tip": "동의어: somewhat 다소"
   },
   "d25-c25": {
     "en": "The new CEO was **officially** announced today.",
     "ko": "새 CEO가 오늘 **공식적으로** 발표되었다.",
-    "tw": "**officially** 연애 시작함 오늘부터 1일 축하해줘 트친들 ㅠㅠ"
+    "tw": "**officially** 연애 시작함 오늘부터 1일 축하해줘 트친들 ㅠㅠ",
+    "tip": "동의어: formally 정식으로"
   },
   "d25-c26": {
     "en": "The store **normally** opens at ten.",
     "ko": "그 가게는 **보통** 10시에 연다.",
-    "tw": "**normally** 7시에 일어나는데 오늘은 정전 때문에 늦잠 지각각"
+    "tw": "**normally** 7시에 일어나는데 오늘은 정전 때문에 늦잠 지각각",
+    "tip": "동의어: typically 보통"
   },
   "d25-c27": {
     "en": "Customers **frequently** ask about discounts.",
     "ko": "고객들은 **자주** 할인에 대해 묻는다.",
-    "tw": "**frequently** 가는 카페 직원이 내 메뉴 외움 단골 인증 ㅋㅋ"
+    "tw": "**frequently** 가는 카페 직원이 내 메뉴 외움 단골 인증 ㅋㅋ",
+    "tip": "동의어: often 자주"
   },
   "d25-c28": {
     "en": "The hotel is **conveniently** located near the airport.",
@@ -173,32 +189,38 @@
   "d25-c33": {
     "en": "I **mistakenly** sent the file to the wrong person.",
     "ko": "나는 **실수로** 파일을 엉뚱한 사람에게 보냈다.",
-    "tw": "**mistakenly** 남의 택배 뜯음 죄송합니다 주인님 ㅠㅠㅠ"
+    "tw": "**mistakenly** 남의 택배 뜯음 죄송합니다 주인님 ㅠㅠㅠ",
+    "tip": "동의어: wrongly 잘못하여"
   },
   "d25-c34": {
     "en": "The company is growing **rapidly**.",
     "ko": "그 회사는 **급속히** 성장하고 있다.",
-    "tw": "시간이 **rapidly** 지나감 벌써 금요일?? 이번 주 뭐했냐 나"
+    "tw": "시간이 **rapidly** 지나감 벌써 금요일?? 이번 주 뭐했냐 나",
+    "tip": "동의어: swiftly 신속히"
   },
   "d25-c35": {
     "en": "Staff **typically** work from nine to six.",
     "ko": "직원들은 **보통** 9시부터 6시까지 일한다.",
-    "tw": "**typically** 평일엔 라면으로 해결 오늘도 라면임 질림 ㅠㅠ"
+    "tw": "**typically** 평일엔 라면으로 해결 오늘도 라면임 질림 ㅠㅠ",
+    "tip": "동의어: usually 보통"
   },
   "d25-c36": {
     "en": "The phone rang **continually** all morning.",
     "ko": "전화는 아침 내내 **끊임없이** 울렸다.",
-    "tw": "**continually** 울리는 단톡 알림 무음으로 해놔도 폰이 뜨거움"
+    "tw": "**continually** 울리는 단톡 알림 무음으로 해놔도 폰이 뜨거움",
+    "tip": "동의어: constantly 끊임없이"
   },
   "d25-c37": {
     "en": "Please be careful, **especially** with the glass.",
     "ko": "**특히** 유리에 주의하세요.",
-    "tw": "**especially** 월요일 아침은 더 힘듦 안그래도 힘든 인생 ㅠㅠ"
+    "tw": "**especially** 월요일 아침은 더 힘듦 안그래도 힘든 인생 ㅠㅠ",
+    "tip": "동의어: particularly 특히"
   },
   "d25-c38": {
     "en": "The new system works **efficiently**.",
     "ko": "새 시스템은 **효율적으로** 작동한다.",
-    "tw": "**efficiently** 일하려고 했는데 정리만 3시간 함 생산성 0 ㅋㅋ"
+    "tw": "**efficiently** 일하려고 했는데 정리만 3시간 함 생산성 0 ㅋㅋ",
+    "tip": "헷갈림: effectively 효과적으로"
   },
   "d25-c39": {
     "en": "The office is **temporarily** closed for repairs.",
@@ -220,7 +242,8 @@
   "d25-c42": {
     "en": "**Ultimately**, the decision is up to you.",
     "ko": "**궁극적으로** 결정은 당신에게 달려 있다.",
-    "tw": "**ultimately** 결론은 퇴사하고싶다 였음 회의 3시간 끝에 ㅋㅋ"
+    "tw": "**ultimately** 결론은 퇴사하고싶다 였음 회의 3시간 끝에 ㅋㅋ",
+    "tip": "동의어: eventually 결국"
   },
   "d25-c43": {
     "en": "The flight arrived **unexpectedly** early.",
@@ -235,27 +258,32 @@
   "d25-c45": {
     "en": "The rules **explicitly** ban personal calls.",
     "ko": "규정은 사적인 통화를 **명확히** 금지한다.",
-    "tw": "**explicitly** 문서에 써있음 읽어봤냐고 묻는 팀장님 ㅋㅋ 안읽음"
+    "tw": "**explicitly** 문서에 써있음 읽어봤냐고 묻는 팀장님 ㅋㅋ 안읽음",
+    "tip": "동의어: expressly 명확히"
   },
   "d25-c46": {
     "en": "She **meticulously** checked every invoice.",
     "ko": "그녀는 모든 청구서를 **꼼꼼하게** 확인했다.",
-    "tw": "**meticulously** 준비한 보고서 오타 하나 발견 심장 쿵 ㅠㅠ"
+    "tw": "**meticulously** 준비한 보고서 오타 하나 발견 심장 쿵 ㅠㅠ",
+    "tip": "동의어: carefully 주의 깊게"
   },
   "d25-c47": {
     "en": "The CEO spoke **briefly** about next year's plan.",
     "ko": "CEO는 내년 계획에 대해 **간략하게** 말했다.",
-    "tw": "**briefly** 눈 붙이려다 2시간 잠 알람 소리 어디갔음 ㅠㅠ"
+    "tw": "**briefly** 눈 붙이려다 2시간 잠 알람 소리 어디갔음 ㅠㅠ",
+    "tip": "동의어: momentarily 잠깐"
   },
   "d25-c48": {
     "en": "The system is **routinely** backed up at night.",
     "ko": "시스템은 밤에 **정기적으로** 백업된다.",
-    "tw": "**routinely** 하는 월요일 회의 안건 매번 똑같음 이게 생산성?"
+    "tw": "**routinely** 하는 월요일 회의 안건 매번 똑같음 이게 생산성?",
+    "tip": "동의어: regularly 정기적으로"
   },
   "d25-c49": {
     "en": "The two tasks run **simultaneously**.",
     "ko": "두 작업이 **동시에** 실행된다.",
-    "tw": "**simultaneously** 3개 업무 하는중 내 뇌가 터질듯 ㅠㅠ 살려줘"
+    "tw": "**simultaneously** 3개 업무 하는중 내 뇌가 터질듯 ㅠㅠ 살려줘",
+    "tip": "동의어: at the same time 동시에"
   },
   "d25-c50": {
     "en": "The board voted **unanimously** for the plan.",
@@ -266,7 +294,8 @@
   "d25-e01": {
     "en": "He is **actually** a very good cook.",
     "ko": "그는 **사실은** 요리를 아주 잘한다.",
-    "tw": "**actually** 나 요리 잘함 근데 귀찮아서 배달만 시킴 ㅋㅋ"
+    "tw": "**actually** 나 요리 잘함 근데 귀찮아서 배달만 시킴 ㅋㅋ",
+    "tip": "동의어: in fact 사실은"
   },
   "d25-e02": {
     "en": "I have been busy **lately**.",
@@ -277,7 +306,8 @@
   "d25-e03": {
     "en": "Prices are **gradually** returning to normal.",
     "ko": "가격은 **점차** 정상으로 돌아오고 있다.",
-    "tw": "**gradually** 살 빠지는중 한달에 0.5kg 이건 빠진게 아닌듯 ㅋㅋ"
+    "tw": "**gradually** 살 빠지는중 한달에 0.5kg 이건 빠진게 아닌듯 ㅋㅋ",
+    "tip": "동의어: progressively 점진적으로"
   },
   "d25-e04": {
     "en": "Use the product **minimally** to extend its life.",
@@ -287,12 +317,14 @@
   "d25-e05": {
     "en": "He **hastily** left the meeting room.",
     "ko": "그는 회의실을 **급히** 떠났다.",
-    "tw": "**hastily** 나오다 신발 짝짝이로 신음 회사에서 알았음 ㅠㅠ"
+    "tw": "**hastily** 나오다 신발 짝짝이로 신음 회사에서 알았음 ㅠㅠ",
+    "tip": "동의어: hurriedly 서둘러서"
   },
   "d25-e06": {
     "en": "Please fill out the form **correctly**.",
     "ko": "양식을 **올바르게** 작성해 주세요.",
-    "tw": "**correctly** 풀었다 믿었던 시험 답 밀렸음 이게 머임 ㅠㅠ"
+    "tw": "**correctly** 풀었다 믿었던 시험 답 밀렸음 이게 머임 ㅠㅠ",
+    "tip": "동의어: accurately 정확하게"
   },
   "d25-e07": {
     "en": "Stock prices fell **sharply** on Monday.",
@@ -303,7 +335,8 @@
   "d25-e08": {
     "en": "The trip will cost **roughly** five hundred dollars.",
     "ko": "여행 비용은 **대략** 500달러가 들 것이다.",
-    "tw": "**roughly** 계산해도 이번 달 적자임 통장이 비명 ㅠㅠ"
+    "tw": "**roughly** 계산해도 이번 달 적자임 통장이 비명 ㅠㅠ",
+    "tip": "동의어: approximately 대략"
   },
   "d25-e09": {
     "en": "Winners are chosen **randomly** from entries.",
@@ -314,7 +347,8 @@
   "d25-e10": {
     "en": "The CEO spoke **openly** about the problems.",
     "ko": "CEO는 문제점에 대해 **공개적으로** 말했다.",
-    "tw": "**openly** 말하자면 나 회사가기 싫음 용기내서 말했다 ㅋㅋ"
+    "tw": "**openly** 말하자면 나 회사가기 싫음 용기내서 말했다 ㅋㅋ",
+    "tip": "동의어: publicly 공개적으로"
   },
   "d25-e11": {
     "en": "**Hopefully**, the shipment will arrive today.",
@@ -329,7 +363,8 @@
   "d25-e13": {
     "en": "The policy applies **broadly** to all departments.",
     "ko": "그 정책은 **광범위하게** 모든 부서에 적용된다.",
-    "tw": "**broadly** 말해서 내 연애운은 망했음 올해도 솔로 ㅠㅠ"
+    "tw": "**broadly** 말해서 내 연애운은 망했음 올해도 솔로 ㅠㅠ",
+    "tip": "동의어: generally 대체로"
   },
   "d25-e14": {
     "en": "He **carelessly** left the safe open.",
@@ -339,32 +374,38 @@
   "d25-e15": {
     "en": "The medicine works **effectively** against headaches.",
     "ko": "그 약은 두통에 **효과적으로** 작용한다.",
-    "tw": "**effectively** 시간관리 하려고 플래너 샀는데 꾸미기만 함 ㅋㅋ"
+    "tw": "**effectively** 시간관리 하려고 플래너 샀는데 꾸미기만 함 ㅋㅋ",
+    "tip": "헷갈림: efficiently 효율적으로"
   },
   "d25-e16": {
     "en": "The company **traditionally** holds a picnic in May.",
     "ko": "회사는 **전통적으로** 5월에 야유회를 연다.",
-    "tw": "**traditionally** 설날엔 떡국 먹는데 나는 치킨 시킴 ㅋㅋ 룰 파괴자"
+    "tw": "**traditionally** 설날엔 떡국 먹는데 나는 치킨 시킴 ㅋㅋ 룰 파괴자",
+    "tip": "동의어: customarily 관례상"
   },
   "d25-e17": {
     "en": "**Surprisingly**, the project finished under budget.",
     "ko": "**놀랍게도** 프로젝트는 예산보다 적게 들고 끝났다.",
-    "tw": "**surprisingly** 이 영화 재밌었음 기대 안했는데 눈물 남 ㅠㅠ"
+    "tw": "**surprisingly** 이 영화 재밌었음 기대 안했는데 눈물 남 ㅠㅠ",
+    "tip": "동의어: amazingly 놀랍게도"
   },
   "d25-e18": {
     "en": "Employees **voluntarily** joined the cleanup.",
     "ko": "직원들은 **자발적으로** 청소에 참여했다.",
-    "tw": "**voluntarily** 야근하는 사람 없음 다 강제임 하고싶어서 하는 사람이 어딨음 ㅋㅋ"
+    "tw": "**voluntarily** 야근하는 사람 없음 다 강제임 하고싶어서 하는 사람이 어딨음 ㅋㅋ",
+    "tip": "동의어: willingly 자진해서"
   },
   "d25-e19": {
     "en": "It was **obviously** a mistake.",
     "ko": "그것은 **명백히** 실수였다.",
-    "tw": "**obviously** 내가 잘못함 근데 인정은 안할거임 ㅋㅋ 사람이니까"
+    "tw": "**obviously** 내가 잘못함 근데 인정은 안할거임 ㅋㅋ 사람이니까",
+    "tip": "동의어: clearly 명백하게"
   },
   "d25-e20": {
     "en": "The team meets **regularly** on Mondays.",
     "ko": "팀은 월요일마다 **정기적으로** 만난다.",
-    "tw": "**regularly** 운동하기로 했는데 3일째 안감 헬스장 회비 기부중 ㅠㅠ"
+    "tw": "**regularly** 운동하기로 했는데 3일째 안감 헬스장 회비 기부중 ㅠㅠ",
+    "tip": "동의어: periodically 정기적으로"
   },
   "d25-e21": {
     "en": "She works **diligently** to meet deadlines.",
@@ -384,32 +425,38 @@
   "d25-e24": {
     "en": "The old clerk served the firm **loyally** for decades.",
     "ko": "나이 든 직원은 수십 년간 회사에 **충성스럽게** 봉직했다.",
-    "tw": "**loyally** 10년째 같은 카페 감 사장님이 내 이름 암 단골 ㅇㅇ"
+    "tw": "**loyally** 10년째 같은 카페 감 사장님이 내 이름 암 단골 ㅇㅇ",
+    "tip": "동의어: faithfully 충실히"
   },
   "d25-e25": {
     "en": "He **sensibly** saved part of his bonus.",
     "ko": "그는 보너스 일부를 **분별 있게** 저축했다.",
-    "tw": "**sensibly** 소비하자고 다짐함 장바구니엔 20만원 담김 ㅠㅠ"
+    "tw": "**sensibly** 소비하자고 다짐함 장바구니엔 20만원 담김 ㅠㅠ",
+    "tip": "헷갈림: sensitively 민감하게"
   },
   "d25-e26": {
     "en": "Revenue grew **substantially** last year.",
     "ko": "작년에 매출이 **상당히** 성장했다.",
-    "tw": "**substantially** 월급 올랐는데 물가도 올라서 의미없음 ㅋㅋㅋ"
+    "tw": "**substantially** 월급 올랐는데 물가도 올라서 의미없음 ㅋㅋㅋ",
+    "tip": "동의어: significantly 상당히"
   },
   "d25-e27": {
     "en": "The new rule **significantly** reduced errors.",
     "ko": "새 규칙은 오류를 **상당히** 줄였다.",
-    "tw": "**significantly** 달라진 내 얼굴 다이어트 성공?? 아님 필터 때문임"
+    "tw": "**significantly** 달라진 내 얼굴 다이어트 성공?? 아님 필터 때문임",
+    "tip": "동의어: substantially 상당히"
   },
   "d25-e28": {
     "en": "He **reluctantly** agreed to work overtime.",
     "ko": "그는 **마지못해** 초과 근무에 동의했다.",
-    "tw": "**reluctantly** 회식 참석함 억지로 갔는데 고기 존맛이라 만족 ㅋㅋ"
+    "tw": "**reluctantly** 회식 참석함 억지로 갔는데 고기 존맛이라 만족 ㅋㅋ",
+    "tip": "동의어: unwillingly 마지못해"
   },
   "d25-e29": {
     "en": "She spoke **persuasively** at the sales meeting.",
     "ko": "그녀는 영업 회의에서 **설득력 있게** 말했다.",
-    "tw": "**persuasively** 말하는 사람한테 속음 알고보니 사기였음 ㅠㅠ"
+    "tw": "**persuasively** 말하는 사람한테 속음 알고보니 사기였음 ㅠㅠ",
+    "tip": "동의어: convincingly 설득력 있게"
   },
   "d25-e30": {
     "en": "The alarm rang **repeatedly** until noon.",
@@ -419,7 +466,8 @@
   "d25-e31": {
     "en": "The file was **improperly** saved and lost.",
     "ko": "파일이 **부적절하게** 저장되어 사라졌다.",
-    "tw": "**improperly** 분리수거 했다고 경비 아저씨한테 혼남 ㅠㅠ 죄송합니다"
+    "tw": "**improperly** 분리수거 했다고 경비 아저씨한테 혼남 ㅠㅠ 죄송합니다",
+    "tip": "동의어: inappropriately 부적절하게"
   },
   "d25-e32": {
     "en": "The firm is **externally** audited every year.",
@@ -429,17 +477,20 @@
   "d25-e33": {
     "en": "Drive **cautiously** on icy roads.",
     "ko": "빙판길에서는 **조심스럽게** 운전하세요.",
-    "tw": "**cautiously** 문 열었는데 바퀴벌레 있음 진심 이사가고싶음 ㅠㅠ"
+    "tw": "**cautiously** 문 열었는데 바퀴벌레 있음 진심 이사가고싶음 ㅠㅠ",
+    "tip": "동의어: carefully 신중히"
   },
   "d25-e34": {
     "en": "She argued **convincingly** for a bigger budget.",
     "ko": "그녀는 더 큰 예산을 **설득력 있게** 주장했다.",
-    "tw": "**convincingly** 말해서 사줬는데 쓰레기였음 말빨에 속았다 ㅠㅠ"
+    "tw": "**convincingly** 말해서 사줬는데 쓰레기였음 말빨에 속았다 ㅠㅠ",
+    "tip": "동의어: persuasively 설득력 있게"
   },
   "d25-e35": {
     "en": "I was **utterly** exhausted after the conference.",
     "ko": "나는 컨퍼런스 후 **완전히** 지쳤다.",
-    "tw": "**utterly** 어이없음 내 옷에 커피 쏟은 사람이 내 탓함 이왜진"
+    "tw": "**utterly** 어이없음 내 옷에 커피 쏟은 사람이 내 탓함 이왜진",
+    "tip": "동의어: completely 완전히"
   },
   "d25-e36": {
     "en": "The room was **artificially** cooled in summer.",
@@ -449,7 +500,8 @@
   "d25-e37": {
     "en": "He **deliberately** ignored the warning.",
     "ko": "그는 **고의로** 경고를 무시했다.",
-    "tw": "**deliberately** 늦게 퇴근한 거 아님 진짜 일이 많았음 ㅠㅠ 믿어줘"
+    "tw": "**deliberately** 늦게 퇴근한 거 아님 진짜 일이 많았음 ㅠㅠ 믿어줘",
+    "tip": "동의어: intentionally 의도적으로"
   },
   "d25-e38": {
     "en": "The team worked **productively** all day.",
@@ -470,12 +522,14 @@
   "d25-e41": {
     "en": "The speaker **abruptly** ended the talk.",
     "ko": "연사는 **갑자기** 강연을 끝냈다.",
-    "tw": "**abruptly** 끊긴 통화 폰 배터리 0퍼였음 하필 중요한 순간 ㅠㅠ"
+    "tw": "**abruptly** 끊긴 통화 폰 배터리 0퍼였음 하필 중요한 순간 ㅠㅠ",
+    "tip": "동의어: suddenly 갑자기"
   },
   "d25-e42": {
     "en": "Please explain the plan **concisely**.",
     "ko": "계획을 **간결하게** 설명해 주세요.",
-    "tw": "**concisely** 보고하래서 3줄로 했더니 너무 짧다고 함 ㅋㅋ 어쩌라고"
+    "tw": "**concisely** 보고하래서 3줄로 했더니 너무 짧다고 함 ㅋㅋ 어쩌라고",
+    "tip": "동의어: briefly 간략하게"
   },
   "d25-e43": {
     "en": "Fruit grows **abundantly** in this region.",
@@ -500,7 +554,8 @@
   "d25-e47": {
     "en": "He speaks English **proficiently**.",
     "ko": "그는 영어를 **능숙하게** 구사한다.",
-    "tw": "**proficiently** 엑셀 쓰는 동료 부럽다 나는 합계 하나도 겨우함 ㅠㅠ"
+    "tw": "**proficiently** 엑셀 쓰는 동료 부럽다 나는 합계 하나도 겨우함 ㅠㅠ",
+    "tip": "동의어: skillfully 능숙하게"
   },
   "d25-e48": {
     "en": "The idea came **spontaneously** during lunch.",
@@ -510,7 +565,8 @@
   "d25-e49": {
     "en": "The sign was **conspicuously** placed near the door.",
     "ko": "표지판은 문 근처에 **눈에 띄게** 놓여 있었다.",
-    "tw": "**conspicuously** 튀는 옷 입었더니 다 쳐다봄 수줍 ㅠㅠ 후회중"
+    "tw": "**conspicuously** 튀는 옷 입었더니 다 쳐다봄 수줍 ㅠㅠ 후회중",
+    "tip": "동의어: noticeably 눈에 띄게"
   },
   "d25-e50": {
     "en": "She laughed **exaggeratedly** at the boss's joke.",
