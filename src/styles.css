@@ -94,6 +94,13 @@ a { color: var(--accent); text-decoration: none; }
 .post { display: flex; padding: 12px 16px; border-bottom: 1px solid var(--line); transition: background .2s; position: relative; }
 .post:hover { background: var(--bg-hover); }
 .post.noline { border-bottom: 0; }
+/* 약점 탭: 트윗 아래 연상 메모 칸 (트윗과 한 덩어리로, 본문 줄에 맞춰) */
+.weak-item { border-bottom: 1px solid var(--line); }
+.weak-item .post { border-bottom: 0; }
+.memo { padding: 0 16px 12px 64px; }
+.memo textarea { display: block; width: 100%; resize: none; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--ink); font: inherit; font-size: 16px; line-height: 20px; padding: 9px 12px; outline: none; word-break: keep-all; }
+.memo textarea::placeholder { color: var(--sub); }
+.memo textarea:focus { border-color: var(--accent); }
 .post.hl { background: rgba(29, 155, 240, 0.06); }
 .ctx { display: flex; align-items: center; gap: 12px; padding: 12px 16px 0; margin-bottom: -8px; color: var(--sub); font-size: 13px; font-weight: 700; line-height: 16px; }
 .ctx .ci { width: 40px; display: flex; justify-content: flex-end; }

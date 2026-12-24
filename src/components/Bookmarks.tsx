@@ -44,22 +44,34 @@ export function Bookmarks({ onProfile }: { onProfile: () => void }) {
         </div>
       ) : (
         ids.map((id) => (
-          <div key={id}>
+          <div key={id} className={tab === 'weak' ? 'weak-item' : undefined}>
             <Tweet word={WORD.get(id)!} post={getPost(id)} hide marked={!!bookmarks[id]} onMark={() => toggleBookmark(id)} rate={rate} context={`Day ${WORD.get(id)!.day} 단어 · 저장함`} />
-            {tab === 'weak' && (
-              <div style={{ padding: '0 16px 12px 64px', borderBottom: '1px solid var(--line)', marginTop: -1 }}>
-                <input
-                  className="searchbox"
-                  style={{ margin: 0, width: '100%', color: 'var(--ink)' }}
-                  defaultValue={memos[id] ?? ''}
-                  placeholder="📝 연상 메모 남기기 (예: 프롭 = 받침대)"
-                  onBlur={(e) => setMemo(id, e.target.value)}
-                />
-              </div>
-            )}
+            {tab === 'weak' && <MemoBox id={id} value={memos[id] ?? ''} />}
           </div>
         ))
       )}
     </>
+  )
+}
+
+/** 약점 단어 연상 메모: 글이 길면 줄이 늘어나 잘리지 않게, 칸을 벗어나면 저장 */
+function MemoBox({ id, value }: { id: string; value: string }) {
+  const fit = (el: HTMLTextAreaElement | null) => {
+    if (!el) return
+    el.style.height = 'auto'
+    el.style.height = `${el.scrollHeight + 2}px`
+  }
+  return (
+    <div className="memo">
+      <textarea
+        ref={fit}
+        rows={1}
+        defaultValue={value}
+        placeholder="연상 메모 (예: 프롭 = 받침대)"
+        aria-label="연상 메모"
+        onInput={(e) => fit(e.currentTarget)}
+        onBlur={(e) => setMemo(id, e.target.value.trim())}
+      />
+    </div>
   )
 }
